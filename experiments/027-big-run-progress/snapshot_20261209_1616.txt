@@ -1,0 +1,256 @@
+﻿snapshot at 2026-12-09 16:17:53 (local time, +11:00); outdir D:\tools\runs\big9e8
+
+== processes
+runner python pids: 29404, 36688
+texelutil processes: 12; priority classes: BelowNormal
+last boot: 2026-12-03 16:16:25
+
+== runner status (pipeline.py status big_run.json; read-only; its rate includes any stop)
+  last log lines:
+    2026-12-09 15:15:50 stage 2: 4800 of 12706 batches done
+    2026-12-09 15:46:31 stage 2: 4850 of 12706 batches done
+    2026-12-09 15:46:31 stage 2: 4900 of 12706 batches done
+    2026-12-09 16:05:25 stage 2: 4950 of 12706 batches done
+    2026-12-09 16:09:29 stage 2: 5000 of 12706 batches done
+  {
+   "updated": "2026-12-09 16:17:56",
+   "chunks_done": 900,
+   "chunks_total": 900,
+   "draws_done": 900000000,
+   "survivors": 74872441,
+   "candidates": 50801071,
+   "s1_thread_seconds": 3316940.222,
+   "first_chunk_finished": "2026-12-05 03:28:21",
+   "s2_batches_done": 5087,
+   "s2_batches_total": 12706,
+   "retry_tasks_done": 0,
+   "fallback_done": 0,
+   "fallback_total": 0
+  }
+  phase 1 complete
+
+== phase-1 rate (from progress.log; one 's1 cNNNNNN' line per finished chunk, finished in chunk order)
+start/resume times: 2026-12-05 03:21:27, 2026-12-05 09:05:38, 2026-12-06 16:05:42
+chunks finished: 900 of 900 (0 left); last: c000899 at 2026-12-08 19:40:47
+rates and the phase-1 end they imply (ESTIMATED: assumes the rate stays as it was in the window):
+  first start to the stop (03:21:27-08:52:28): 68 chunks in 5.52 h = 12.33 chunks/h -> phase 1 ends ~Wed 2026-12-09 16:17 (0 h)
+  whole run so far (incl. the 13-min stop): 900 chunks in 108.94 h = 8.26 chunks/h -> phase 1 ends ~Wed 2026-12-09 16:17 (0 h)
+  since 09:45 (after the chunks that straddled the stop): 822 chunks in 102.55 h = 8.02 chunks/h -> phase 1 ends ~Wed 2026-12-09 16:17 (0 h)
+  last 6 h: no chunks
+  last 3 h: no chunks
+stage-1 thread-s per chunk (texel wall time summed over batches; rises when texel waits for the CPU):
+  chunks 0-67 (before the stop): median 2865, n = 68
+  chunks 71+ (after the resume): median 3537, n = 829
+  last 12 chunks: c000888=4327 c000889=3497 c000890=3422 c000891=6472 c000892=4648 c000893=3626 c000894=3970 c000895=3415 c000896=3553 c000897=3629 c000898=4156 c000899=3848
+gaps of more than 20 min between finished chunks (a slow batch at the head of the queue):
+  03:55:46 -> 05:17:23 (82 min) before c000008
+  07:31:01 -> 07:54:37 (24 min) before c000051
+  08:19:48 -> 08:46:57 (27 min) before c000064
+  08:49:02 -> 09:24:23 (35 min) before c000068
+  09:43:29 -> 10:11:55 (28 min) before c000078
+  10:28:38 -> 11:45:28 (77 min) before c000087
+  11:47:25 -> 12:13:56 (27 min) before c000091
+  13:06:51 -> 13:31:46 (25 min) before c000108
+  16:29:06 -> 16:49:45 (21 min) before c000148
+  16:51:57 -> 17:14:29 (23 min) before c000152
+  17:14:29 -> 17:36:45 (22 min) before c000153
+  19:18:23 -> 19:40:01 (22 min) before c000177
+  20:04:58 -> 20:32:49 (28 min) before c000185
+  21:33:47 -> 21:57:36 (24 min) before c000200
+  22:11:47 -> 23:15:43 (64 min) before c000203
+  00:13:40 -> 00:39:11 (26 min) before c000227
+  02:52:21 -> 03:13:42 (21 min) before c000263
+  04:15:23 -> 04:52:46 (37 min) before c000283
+  05:31:05 -> 05:58:06 (27 min) before c000301
+  06:09:05 -> 07:32:35 (84 min) before c000310
+  08:17:40 -> 17:26:05 (548 min) before c000332
+  18:22:23 -> 18:52:10 (30 min) before c000355
+  19:17:33 -> 19:38:00 (20 min) before c000365
+  19:38:00 -> 20:43:19 (65 min) before c000366
+  20:49:05 -> 21:20:40 (32 min) before c000373
+  21:27:21 -> 21:51:13 (24 min) before c000382
+  21:52:50 -> 22:55:07 (62 min) before c000385
+  22:56:33 -> 23:18:03 (22 min) before c000388
+  00:00:11 -> 00:37:49 (38 min) before c000409
+  00:39:51 -> 01:31:34 (52 min) before c000413
+  02:01:05 -> 03:22:59 (82 min) before c000431
+  03:51:57 -> 04:14:59 (23 min) before c000449
+  04:39:03 -> 05:05:00 (26 min) before c000459
+  05:36:56 -> 06:16:35 (40 min) before c000471
+  08:09:45 -> 08:44:49 (35 min) before c000503
+  09:13:29 -> 09:37:11 (24 min) before c000513
+  11:13:32 -> 11:44:54 (31 min) before c000538
+  12:55:43 -> 13:20:30 (25 min) before c000561
+  14:56:58 -> 15:24:54 (28 min) before c000588
+  16:12:12 -> 16:44:43 (33 min) before c000605
+  16:52:13 -> 17:19:53 (28 min) before c000612
+  17:37:16 -> 18:07:40 (30 min) before c000620
+  19:06:21 -> 20:25:15 (79 min) before c000637
+  22:56:55 -> 23:32:54 (36 min) before c000677
+  23:38:06 -> 00:12:53 (35 min) before c000685
+  01:49:56 -> 02:11:25 (21 min) before c000709
+  05:33:52 -> 06:00:04 (26 min) before c000753
+  06:45:50 -> 07:19:49 (34 min) before c000766
+  07:39:48 -> 08:55:45 (76 min) before c000774
+  10:02:47 -> 10:23:53 (21 min) before c000799
+  10:33:56 -> 11:54:13 (80 min) before c000804
+  13:31:45 -> 14:03:40 (32 min) before c000835
+  14:05:54 -> 14:30:29 (25 min) before c000838
+  14:32:03 -> 15:27:13 (55 min) before c000841
+
+== unusual lines (progress.log lines that are not start/phase/gen/s1-chunk lines; all of console.txt beyond progress.log)
+  2026-12-05 04:36:57 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000008\b00227.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 05:17:10 stage 1: position kept as candidate after error timeout: Q4K2/1Q2bN2/1pQ2N1N/N1b4p/3BQ2P/2p4b/4bqR1/k1N2Nn1 w - -
+  2026-12-05 11:12:22 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000087\b00395.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 11:33:05 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000091\b00394.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 12:13:38 stage 1: position kept as candidate after error timeout: b3Q1K1/4q3/bPnpP1bB/1n1brB1P/5q2/3P1n2/k2P1RR1/1r2q3 w - -
+  2026-12-05 22:34:51 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000203\b00088.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 22:41:15 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000204\b00097.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 23:15:28 stage 1: position kept as candidate after error timeout: 4n1r1/2Pp2N1/6nK/bPRr3R/p2p2Nb/4Pr2/Q2qPqk1/r1B5 w - -
+  2026-12-05 23:21:38 stage 1: position kept as candidate after error timeout: 1Br1r2R/N1nn1B2/R1q4q/1p2Qp1n/pK1B2b1/5P1b/2q2P2/3k1N2 b - -
+  2026-12-06 06:52:12 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000310\b00346.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 07:32:25 stage 1: position kept as candidate after error timeout: 2b1Q3/3nK3/3B3P/1Br5/P1b1Ppq1/3b1P1P/Q2b1Pn1/2NrBk1r b - e3
+  2026-12-06 08:58:28 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000332\b00412.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 16:45:43 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000332\b00412.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 17:25:56 stage 1: position kept as candidate after error timeout: B4b2/q3b1k1/p1pQ4/1pP1K3/3RR2Q/q2bP3/r1qqr3/Q1r3nn w - b6
+  2026-12-06 20:02:47 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000366\b00198.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 20:39:51 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000373\b00049.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 20:43:05 stage 1: position kept as candidate after error timeout: 7Q/Kr1rrrnq/1N2R3/kq1b2Pb/7p/PP2N2P/2r1bq2/1n4B1 w - -
+  2026-12-06 21:19:57 stage 1: position kept as candidate after error timeout: 1rq2NKN/6Qp/r4R1p/2q4n/4QBrk/4b3/P2nNR1R/NN2N3 b - -
+  2026-12-06 22:14:31 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000385\b00091.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 22:38:00 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000388\b00202.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 22:54:37 stage 1: position kept as candidate after error timeout: 1K3nq1/p1rR1N2/7r/n1B3nQ/q2pR2n/1P1P3P/1P1Nk3/1r3br1 b - -
+  2026-12-07 01:03:39 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000413\b00251.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-07 02:42:26 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000431\b00156.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-07 03:22:58 stage 1: position kept as candidate after error timeout: 2Qb2r1/1pqNRbk1/p1bpN3/8/1R4p1/2r3qb/1R1KBq2/4B3 b - -
+  2026-12-07 19:49:24 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000637\b00322.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-08 08:18:29 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000774\b00108.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-08 11:13:52 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000804\b00336.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-08 11:53:56 stage 1: position kept as candidate after error timeout: bk6/1P2N2b/rp2Q1b1/Q2n2rn/6bQ/3b1q2/rR1p4/2KN1n2 w - -
+  2026-12-08 14:49:53 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000841\b00008.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-08 19:40:47 phase 1 complete
+  2026-12-08 19:49:11 phase 2: selected 50823 candidates (pi = 0.001)
+  2026-12-08 20:01:36 phase 3 (stage 2): 12706 of 12706 batches to do
+  2026-12-08 20:44:24 stage 2: 50 of 12706 batches done
+  2026-12-08 21:09:06 stage 2: 100 of 12706 batches done
+  2026-12-08 21:09:06 stage 2: 150 of 12706 batches done
+  2026-12-08 21:09:07 stage 2: 200 of 12706 batches done
+  2026-12-08 21:09:19 stage 2: 250 of 12706 batches done
+  2026-12-08 21:23:48 stage 2: 300 of 12706 batches done
+  2026-12-08 21:23:48 stage 2: 350 of 12706 batches done
+  2026-12-08 21:59:07 stage 2: 400 of 12706 batches done
+  2026-12-08 22:06:18 stage 2: 450 of 12706 batches done
+  2026-12-08 22:18:57 stage 2: 500 of 12706 batches done
+  2026-12-08 22:47:32 stage 2: 550 of 12706 batches done
+  2026-12-08 22:58:06 stage 2: 600 of 12706 batches done
+  2026-12-08 23:11:05 stage 2: 650 of 12706 batches done
+  2026-12-08 23:11:05 stage 2: 700 of 12706 batches done
+  2026-12-08 23:39:52 stage 2: 750 of 12706 batches done
+  2026-12-09 00:24:57 stage 2: 800 of 12706 batches done
+  2026-12-09 00:24:57 stage 2: 850 of 12706 batches done
+  2026-12-09 00:24:58 stage 2: 900 of 12706 batches done
+  2026-12-09 00:42:32 stage 2: 950 of 12706 batches done
+  2026-12-09 00:42:32 stage 2: 1000 of 12706 batches done
+  2026-12-09 01:27:56 stage 2: 1050 of 12706 batches done
+  2026-12-09 01:48:06 stage 2: 1100 of 12706 batches done
+  2026-12-09 01:48:07 stage 2: 1150 of 12706 batches done
+  2026-12-09 02:01:14 stage 2: 1200 of 12706 batches done
+  2026-12-09 02:01:14 stage 2: 1250 of 12706 batches done
+  2026-12-09 02:25:05 stage 2: 1300 of 12706 batches done
+  2026-12-09 02:25:10 stage 2: 1350 of 12706 batches done
+  2026-12-09 03:02:08 stage 2: 1400 of 12706 batches done
+  2026-12-09 03:05:29 stage 2: 1450 of 12706 batches done
+  2026-12-09 03:05:30 stage 2: 1500 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1550 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1600 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1650 of 12706 batches done
+  2026-12-09 04:11:12 stage 2: 1700 of 12706 batches done
+  2026-12-09 04:11:12 stage 2: 1750 of 12706 batches done
+  2026-12-09 04:32:22 stage 2: 1800 of 12706 batches done
+  2026-12-09 04:51:45 stage 2: 1850 of 12706 batches done
+  2026-12-09 04:54:12 stage 2: 1900 of 12706 batches done
+  2026-12-09 04:54:13 stage 2: 1950 of 12706 batches done
+  2026-12-09 05:04:03 stage 2: 2000 of 12706 batches done
+  2026-12-09 05:43:30 stage 2: 2050 of 12706 batches done
+  2026-12-09 05:43:30 stage 2: 2100 of 12706 batches done
+  2026-12-09 05:43:31 stage 2: 2150 of 12706 batches done
+  2026-12-09 06:07:27 stage 2: 2200 of 12706 batches done
+  2026-12-09 06:07:27 stage 2: 2250 of 12706 batches done
+  2026-12-09 06:07:28 stage 2: 2300 of 12706 batches done
+  2026-12-09 06:07:28 stage 2: 2350 of 12706 batches done
+  2026-12-09 06:33:03 stage 2: 2400 of 12706 batches done
+  2026-12-09 06:41:40 stage 2: 2450 of 12706 batches done
+  2026-12-09 07:04:42 stage 2: 2500 of 12706 batches done
+  2026-12-09 07:06:59 stage 2: 2550 of 12706 batches done
+  2026-12-09 07:25:43 stage 2: 2600 of 12706 batches done
+  2026-12-09 07:25:44 stage 2: 2650 of 12706 batches done
+  2026-12-09 07:25:44 stage 2: 2700 of 12706 batches done
+  2026-12-09 07:39:34 stage 2: 2750 of 12706 batches done
+  2026-12-09 08:12:28 stage 2: 2800 of 12706 batches done
+  2026-12-09 08:16:45 stage 2: 2850 of 12706 batches done
+  2026-12-09 08:38:19 stage 2: 2900 of 12706 batches done
+  2026-12-09 08:38:19 stage 2: 2950 of 12706 batches done
+  2026-12-09 08:54:24 stage 2: 3000 of 12706 batches done
+  2026-12-09 09:08:14 stage 2: 3050 of 12706 batches done
+  2026-12-09 09:08:14 stage 2: 3100 of 12706 batches done
+  2026-12-09 09:34:05 stage 2: 3150 of 12706 batches done
+  2026-12-09 09:46:53 stage 2: 3200 of 12706 batches done
+  2026-12-09 09:59:58 stage 2: 3250 of 12706 batches done
+  2026-12-09 10:11:05 stage 2: 3300 of 12706 batches done
+  2026-12-09 10:11:06 stage 2: 3350 of 12706 batches done
+  2026-12-09 10:11:06 stage 2: 3400 of 12706 batches done
+  2026-12-09 10:20:36 stage 2: 3450 of 12706 batches done
+  2026-12-09 10:27:59 stage 2: 3500 of 12706 batches done
+  2026-12-09 11:03:54 stage 2: 3550 of 12706 batches done
+  2026-12-09 11:03:55 stage 2: 3600 of 12706 batches done
+  2026-12-09 11:03:55 stage 2: 3650 of 12706 batches done
+  2026-12-09 11:22:03 stage 2: 3700 of 12706 batches done
+  2026-12-09 11:26:29 stage 2: 3750 of 12706 batches done
+  2026-12-09 11:55:55 stage 2: 3800 of 12706 batches done
+  2026-12-09 12:07:19 stage 2: 3850 of 12706 batches done
+  2026-12-09 12:07:19 stage 2: 3900 of 12706 batches done
+  2026-12-09 12:25:14 stage 2: 3950 of 12706 batches done
+  2026-12-09 12:25:14 stage 2: 4000 of 12706 batches done
+  2026-12-09 12:40:08 stage 2: 4050 of 12706 batches done
+  2026-12-09 12:51:22 stage 2: 4100 of 12706 batches done
+  2026-12-09 12:51:22 stage 2: 4150 of 12706 batches done
+  2026-12-09 13:26:48 stage 2: 4200 of 12706 batches done
+  2026-12-09 13:32:00 stage 2: 4250 of 12706 batches done
+  2026-12-09 13:32:01 stage 2: 4300 of 12706 batches done
+  2026-12-09 13:51:56 stage 2: 4350 of 12706 batches done
+  2026-12-09 13:51:56 stage 2: 4400 of 12706 batches done
+  2026-12-09 14:27:30 stage 2: 4450 of 12706 batches done
+  2026-12-09 14:28:04 stage 2: 4500 of 12706 batches done
+  2026-12-09 14:38:57 stage 2: 4550 of 12706 batches done
+  2026-12-09 15:01:25 stage 2: 4600 of 12706 batches done
+  2026-12-09 15:01:26 stage 2: 4650 of 12706 batches done
+  2026-12-09 15:08:20 stage 2: 4700 of 12706 batches done
+  2026-12-09 15:08:21 stage 2: 4750 of 12706 batches done
+  2026-12-09 15:15:50 stage 2: 4800 of 12706 batches done
+  2026-12-09 15:46:31 stage 2: 4850 of 12706 batches done
+  2026-12-09 15:46:31 stage 2: 4900 of 12706 batches done
+  2026-12-09 16:05:25 stage 2: 4950 of 12706 batches done
+  2026-12-09 16:09:29 stage 2: 5000 of 12706 batches done
+console.txt: 1941 lines, progress.log: 1941 lines; console lines not in progress.log: 0
+
+== sign-in task
+  log: 2026-12-05 09:32:50 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-05 09:33:26 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-05 09:33:47 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-06 16:05:40 Started the big run in the background (cmd pid 10244). Command: cmd.exe /c ""C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\run_big.cmd" detached"
+  task state: Ready
+
+== CPU use over about 60 s (12 logical processors; shares of the whole CPU)
+total CPU busy (performance counter, mean of 60 samples): 100%
+all processes other than texel (alive for the whole sample): 13.1%
+texel, estimated as total minus the others (texel processes live one batch each, so most are missed by the
+per-process method): 87%, i.e. about 10.4 of 12 threads
+idle: 0%
+largest users other than texel:
+  Antigravity: 7.5%
+  python: 3.7%
+  msedge: 0.7%
+  audiodg: 0.7%
+  copilotapphost: 0.1%
+free RAM: 16 GB; free on D: 1691 GB
+snapshot end: 2026-12-09 16:19:02

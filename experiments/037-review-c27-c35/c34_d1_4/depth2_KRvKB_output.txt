@@ -1,0 +1,22 @@
+candidates=9016  dead at depth 2=20
+  DEPTH2 8/8/8/8/8/K7/R2k4/b7 b - -
+  DEPTH2 8/8/8/8/8/K7/R3k3/b7 b - -
+  DEPTH2 8/8/8/8/8/K7/R4k2/b7 b - -
+  DEPTH2 8/8/8/8/8/K7/R5k1/b7 b - -
+  DEPTH2 8/8/8/8/8/K7/R6k/b7 b - -
+  DEPTH2 8/8/8/8/8/7K/k6R/7b b - -
+  DEPTH2 8/8/8/8/8/7K/1k5R/7b b - -
+  DEPTH2 8/8/8/8/8/7K/2k4R/7b b - -
+  DEPTH2 8/8/8/8/8/7K/3k3R/7b b - -
+  DEPTH2 8/8/8/8/8/7K/4k2R/7b b - -
+  DEPTH2 b7/R2k4/K7/8/8/8/8/8 b - -
+  DEPTH2 b7/R3k3/K7/8/8/8/8/8 b - -
+  DEPTH2 b7/R4k2/K7/8/8/8/8/8 b - -
+  DEPTH2 b7/R5k1/K7/8/8/8/8/8 b - -
+  DEPTH2 b7/R6k/K7/8/8/8/8/8 b - -
+  DEPTH2 7b/k6R/7K/8/8/8/8/8 b - -
+  DEPTH2 7b/1k5R/7K/8/8/8/8/8 b - -
+  DEPTH2 7b/2k4R/7K/8/8/8/8/8 b - -
+  DEPTH2 7b/3k3R/7K/8/8/8/8/8 b - -
+  DEPTH2 7b/4k2R/7K/8/8/8/8/8 b - -
+claimed list: 20/20 confirmed dead at depth 2 by my code; set equality with mine: True

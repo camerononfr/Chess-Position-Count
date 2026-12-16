@@ -1,0 +1,7 @@
+=== Core Known-Legal Zero-False-Positive Suite (max_nodes=20000000, max_kernels=200000, max_retro=4) ===
+  Controls (#13x3 + C9/C10 + 003 C1-C5)      | n=    10 | FALSE_ILLEGAL=0 | unknown=    10 (budget=    1) |   13.69s (1368.820 ms/pos)
+  Pilot 1e7 Known Legals (2827 + 23)         | n=  2850 | FALSE_ILLEGAL=0 | unknown=  2850 (budget=    0) |   57.71s (20.250 ms/pos)
+  Pilot 10k Known Legals (569 + 4)           | n=   573 | FALSE_ILLEGAL=0 | unknown=   573 (budget=    0) |   17.79s (31.048 ms/pos)
+  Delta-U 004 Known Legals (89)              | n=    89 | FALSE_ILLEGAL=0 | unknown=    89 (budget=    0) |    1.64s (18.392 ms/pos)
+--------------------------------------------------------------------------------------------------------------
+TOTAL_TESTED=3522  TOTAL_FALSE_ILLEGAL=0  WALL_SEC=91.09

@@ -1,0 +1,6 @@
+pilot chunk 0: stats draws 100000, rank_rejections 30946 (python 30946); 8307 survivor rows, 0 with a rank different from python at the same draw index; rows with e.p. 32, m_full != m_cpr 0
+pilot chunk 1: stats draws 100000, rank_rejections 31160 (python 31160); 8236 survivor rows, 0 with a rank different from python at the same draw index; rows with e.p. 32, m_full != m_cpr 0
+pilot chunk 2: stats draws 100000, rank_rejections 30772 (python 30772); 8410 survivor rows, 0 with a rank different from python at the same draw index; rows with e.p. 26, m_full != m_cpr 0
+pilot chunk 50: no gen files yet (stream only)
+pilot chunk 99: no gen files yet (stream only)
+selected 2212 unique ranks (sorted ascending)

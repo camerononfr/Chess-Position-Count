@@ -1,0 +1,11 @@
+2026-12-05 02:32:25 start/resume: big-9e8 v2 DRY RUN (session 6): big_run.json with another seed, 1 chunk, pi 0.005 seed 20261206, 1 chunks x 1000000 draws (pid 20660)
+2026-12-05 02:32:25 phase 1: 1 of 1 chunks to do
+2026-12-05 02:32:36 gen c000000 done in 11.2 s
+2026-12-05 02:36:34 s1 c000000: 83435 survivors, 26757 illegal, 56678 candidates, 2667 thread-s
+2026-12-05 02:36:34 phase 1 complete
+2026-12-05 02:36:35 phase 2: selected 276 candidates (pi = 0.005)
+2026-12-05 02:36:37 phase 3 (stage 2): 69 of 69 batches to do
+2026-12-05 02:44:38 stage 2: 50 of 69 batches done
+2026-12-05 02:45:03 phase 3 complete
+2026-12-05 02:45:04 phase 5: replayed 276 proof games, 0 failed
+2026-12-05 02:45:04 all phases complete (758 s this invocation); see results/estimate.txt

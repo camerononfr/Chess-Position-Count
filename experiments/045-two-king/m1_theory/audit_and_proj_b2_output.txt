@@ -1,0 +1,64 @@
+=== PART 1: ZERO-FALSE-EXCLUSION AUDIT ACROSS ALL 9 KNOWN-LEGAL CORPORA ===
+CORPUS Tromp_1M_1_Texel94903      N=  56011 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=36162/19849/0 kfix1=4 flip_err=0
+CORPUS Tromp_1M_2_Texel95544      N=  56743 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=37003/19740/0 kfix1=2 flip_err=0
+CORPUS pilot1e7_s2_results        N=   2827 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=1849/978/0 kfix1=0 flip_err=0
+CORPUS pilot1e7_022_pass1         N=     23 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=5/18/0 kfix1=0 flip_err=0
+CORPUS pilot10k_009_final         N=    569 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=378/191/0 kfix1=0 flip_err=0
+CORPUS pilot10k_010_newly_solved  N=      4 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=1/3/0 kfix1=0 flip_err=0
+CORPUS deltaU_004_C6_EP_legals    N=     89 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=87/2/0 kfix1=2 flip_err=0
+CORPUS Tromp_100k_LegalFENs       N= 100000 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=95413/4587/0 kfix1=0 flip_err=0
+CORPUS 003_edge_proof_games       N=      5 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=5/0/0 kfix1=0 flip_err=0
+TOTAL  ALL_9_CORPORA              N= 216271 | fail: R2=0 R0B=0 R0AB=0 R1B=0 R3=0 (all32: R1B=0 R3=0) | kloc(0/1/2+)=170903/45368/0 kfix1=8 flip_err=0 parse_err=0
+
+=== PART 2: 1,000,000-DRAW TROMP HT PROJECTION FOR R_0B, R_0AB, R_1B, R_3 (sortedRnd1mFENs) ===
+N_1M=1000000  bad_m_cpr=0  flip_err_1m=0
+SET                     RAW_HITS     HT_ESTIMATE        HT_SE |   EXACT_044_REF REL_DIFF Z_SCORE
+R_0_all32                 233274    1.993529e+45   3.6412e+42 |    1.998302e+45  -0.239%  -1.31
+R_0A_all32                190650    1.628665e+45   3.3795e+42 |    1.634301e+45  -0.345%  -1.67
+R_1_all32                 141981    1.210992e+45   2.9988e+42 |    1.215563e+45  -0.376%  -1.52
+R_2_all32                 115098    9.812718e+44   2.7402e+42 |    9.852772e+44  -0.407%  -1.46
+R_0B_all32                186082    1.588985e+45   3.3475e+42 |               -        -       -
+R_0AB_all32               151731    1.295160e+45   3.0838e+42 |               -        -       -
+R_1B_all32                113169    9.644266e+44   2.7196e+42 |               -        -       -
+R_3_all32                  91489    7.793339e+44   2.4735e+42 |               -        -       -
+R_0B_case000              183898    1.570987e+45   3.3331e+42 |               -        -       -
+R_0B_other31                2184    1.799768e+43   3.9075e+41 |               -        -       -
+R_0AB_case000             150031    1.281173e+45   3.0704e+42 |               -        -       -
+R_0AB_other31               1700    1.398674e+43   3.4432e+41 |               -        -       -
+R_1B_case000              110985    9.464289e+44   2.6977e+42 |               -        -       -
+R_1B_other31                2184    1.799768e+43   3.9075e+41 |               -        -       -
+R_3_case000                89789    7.653471e+44   2.4538e+42 |               -        -       -
+R_3_other31                 1700    1.398674e+43   3.4432e+41 |               -        -       -
+R_3_000only_comb           91886    7.826515e+44   2.4782e+42 |               -        -       -
+R_3_all32_rays             90855    7.741553e+44   2.4662e+42 |               -        -       -
+c000_WTM_a1_R0              6522    2.787712e+43   3.4602e+41 |    2.846267e+43  -2.057%  -1.69
+c000_WTM_a1_R2              3505    1.498049e+43   2.5398e+41 |    1.528667e+43  -2.003%  -1.21
+c000_WTM_a1_R0B             5191    2.216658e+43   3.0868e+41 |               -        -       -
+c000_WTM_a1_R3              2753    1.174725e+43   2.2491e+41 |               -        -       -
+c000_WTM_a1h1_R2            7093    1.517466e+43   1.8048e+41 |    1.528667e+43  -0.733%  -0.62
+c000_WTM_a1h1_R0B          10487    2.240184e+43   2.1887e+41 |               -        -       -
+c000_WTM_a1h1_R0AB          8487    1.813738e+43   1.9713e+41 |               -        -       -
+c000_WTM_a1h1_R1B           6931    1.479269e+43   1.7813e+41 |               -        -       -
+c000_WTM_a1h1_R3            5595    1.194614e+43   1.6018e+41 |               -        -       -
+c000_WTM_d4_R0              2523    1.075931e+43   2.1524e+41 |    1.047421e+43  +2.722%  +1.32
+c000_WTM_d4_R2               928    3.955383e+42   1.3058e+41 |    3.789886e+42  +4.367%  +1.27
+c000_WTM_d4_R0B             2056    8.760893e+42   1.9423e+41 |               -        -       -
+c000_WTM_d4_R3               749    3.190341e+42   1.1727e+41 |               -        -       -
+c000_WTM_d4e4_R2            1780    3.802665e+42   9.0555e+40 |    3.789886e+42  +0.337%  +0.14
+c000_WTM_d4e4_R0B           3974    8.503455e+42   1.3532e+41 |               -        -       -
+c000_WTM_d4e4_R0AB          3241    6.925011e+42   1.2211e+41 |               -        -       -
+c000_WTM_d4e4_R1B           1816    3.884115e+42   9.1548e+40 |               -        -       -
+c000_WTM_d4e4_R3            1442    3.080166e+42   8.1512e+40 |               -        -       -
+R2_kloc_0                  48188    4.098478e+44   1.8348e+42 |               -        -       -
+R2_kloc_1                  43301    3.694861e+44   1.7477e+42 |               -        -       -
+R2_kloc_2                  18035    1.542129e+44   1.1443e+42 |               -        -       -
+R2_kloc_3                   4669    3.997126e+43   5.8665e+41 |               -        -       -
+R2_kloc_4plus                905    7.753685e+42   2.5889e+41 |               -        -       -
+R2_removed_by_B2           23609    2.019379e+44   1.3058e+42 |               -        -       -
+
+=== SUMMARY PROJECTIONS (ESTIMATED FROM 1M TROMP SAMPLE) ===
+Direct HT |R_3|            = 7.793339e+44
+B2 cut fraction inside R_2 = -20.5792%  (removed = 2.019379e+44 +/- 1.3058e+42)
+Ratio-anchored |R_3|       = 7.825150e+44  (1.6222x Osterlund 4.823692e44)
+Diff-anchored  |R_3|       = 7.833393e+44  (1.6239x Osterlund 4.823692e44)
+ELAPSED_SEC 13.133

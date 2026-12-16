@@ -1,0 +1,13 @@
+========================================================================================
+FINAL EXACT D1(4) RECONCILIATION (Arch A, Phi-only) -- 100% CERTIFIED, GAP_FINAL = 0
+========================================================================================
+  Static universe S_4:              1,035,488,528
+  No-Castling Reachable:            1,026,864,320  (static 1,035,174,640; U_C1=26,612, U_1=8,274,176, U_2+=9,532)
+  Castling Reachable:                     159,794  (static       226,316; U_STM=58,140, U_1=8,382, U_2+=0)
+  En Passant Reachable (KPvKP):            84,732  (static        87,572; U_1=2,840, U_2+=0)
+  EXACT D1(4) REACHABLE:            1,027,108,846  (WTM = BTM = 513,554,423)
+  EXACT U_4 UNREACHABLE:                8,379,682  (0.8092% of S_4; incl. 40 Psi-asymmetric castling mirrors)
+  GAP_FINAL:                                    0
+  EXACT D1(<= 4) = 7,224 + 3,888,250 + D1(4) = 1,031,004,320
+  Lippold (1996) Tables 1-2 monotonicity: 28/28 cells PASS!
+  Proof certs: 594 directed seeds, 1342 verified hubs, 782 castling GAP certs, 379,648 NC tree nodes -> 388,013 canon (1,552,052 directed) NC GAP targets

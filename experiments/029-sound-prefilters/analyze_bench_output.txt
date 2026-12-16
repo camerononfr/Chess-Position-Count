@@ -1,0 +1,38 @@
+=== DETAILED SUBGROUP ANALYSIS OF bench_stage1_1500.tsv (n=1500, total=37.852s) ===
+
+--- Caught vs Missed within Each Stage-1 Reason ---
+  unknown                                    [MISSED/PASS]: n=1028 (68.53%) | sum=19.095s (50.45% time) | mean= 18.58ms  med= 12.04ms  p90= 31.09ms  max= 299.41ms
+  No proof kernel                            [MISSED/PASS]: n=  21 ( 1.40%) | sum= 8.854s (23.39% time) | mean=421.62ms  med=303.20ms  p90=901.17ms  max=1052.50ms
+  No proof kernel                            [CAUGHT     ]: n= 344 (22.93%) | sum= 6.718s (17.75% time) | mean= 19.53ms  med= 14.13ms  p90= 27.46ms  max= 219.75ms
+  No possible last move, all moves rejected  [CAUGHT     ]: n=  91 ( 6.07%) | sum= 2.665s ( 7.04% time) | mean= 29.28ms  med=  6.18ms  p90= 81.25ms  max= 312.84ms
+  No extended proof kernel                   [MISSED/PASS]: n=   7 ( 0.47%) | sum= 0.319s ( 0.84% time) | mean= 45.56ms  med= 22.92ms  p90= 92.02ms  max= 183.99ms
+  No possible last move, all moves rejected  [MISSED/PASS]: n=   2 ( 0.13%) | sum= 0.179s ( 0.47% time) | mean= 89.26ms  med= 89.26ms  p90=132.70ms  max= 143.56ms
+  No proof kernel [forced]                   [CAUGHT     ]: n=   1 ( 0.07%) | sum= 0.017s ( 0.04% time) | mean= 16.73ms  med= 16.73ms  p90= 16.73ms  max=  16.73ms
+  No possible last move                      [CAUGHT     ]: n=   1 ( 0.07%) | sum= 0.004s ( 0.01% time) | mean=  3.51ms  med=  3.51ms  p90=  3.51ms  max=   3.51ms
+  Other                                      [CAUGHT     ]: n=   5 ( 0.33%) | sum= 0.003s ( 0.01% time) | mean=  0.61ms  med=  0.50ms  p90=  0.91ms  max=   1.09ms
+
+--- Texel Stage-1 Cost Ladder Across Filter Tiers ---
+  1. N1|N2 (sealed/pawn-prom)         : n=  10 ( 0.67%) | sum= 0.071s ( 0.19% time) | mean=  7.13ms  med=  3.54ms  max=  21.74ms
+  2. N3a-only (Chain DP K1)           : n= 326 (21.73%) | sum= 5.182s (13.69% time) | mean= 15.90ms  med= 13.28ms  max= 146.09ms
+  3. N3b-beyond-N3a (Chain DP K2)     : n=  39 ( 2.60%) | sum= 1.648s ( 4.35% time) | mean= 42.27ms  med= 21.00ms  max= 219.75ms
+  4. N4-only (Enhanced Retro)         : n=  67 ( 4.47%) | sum= 2.504s ( 6.62% time) | mean= 37.38ms  med=  6.31ms  max= 312.84ms
+  5. PASS: Missed No proof kernel     : n=  21 ( 1.40%) | sum= 8.854s (23.39% time) | mean=421.62ms  med=303.20ms  max=1052.50ms
+  6. PASS: Missed other illegal       : n=   9 ( 0.60%) | sum= 0.497s ( 1.31% time) | mean= 55.27ms  med= 23.10ms  max= 183.99ms
+  7. PASS: Stage-1 unknown (legal)    : n=1028 (68.53%) | sum=19.095s (50.45% time) | mean= 18.58ms  med= 12.04ms  max= 299.41ms
+
+--- Prefilter Runtime Breakdown on n=1500 ---
+  All 1500: mean=267.11 us, med=68.00 us, p90=616.97 us, max=8973.60 us
+  Rej  442: mean=376.06 us, med=273.50 us
+  Pas 1058: mean=221.60 us, med=39.20 us
+
+=== ENVIRONMENT & ARTIFACT HASHES ===
+OS: Windows-11-10.0.26300-SP0
+Python: 3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]
+Compiler: g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+SHA256 prefilters.cpp              : 8218d53d7534bc6007b934c7c60b0691e07a8b6e13a4477f75c9db31a08bf488
+SHA256 bench_stage1_time.py        : 70be0a4a4e11ad2d5f17d02430bf00265dc2b5e456b9e3b726a813dd20d80b2a
+SHA256 bench_sample_1500.fen       : c4e37baf1435f1a595e7d1b874ca3ba7d71d24ad1b5b32c6154f35169528f824
+SHA256 bench_stage1_1500.tsv       : 9b4c705c8f4a4e24a1798252b7164b34a509a04a572b7de0cfe7dbb456b93f41
+SHA256 eval_pilot_10chunks.txt     : 759a90bbf52761ff1f894675cb28800336e239d04464e01450bdb050a8aed795
+SHA256 verify_100k_games.txt       : 3db30b25dd619a237821efc9cceb9c61a44b525a830fc8309c850b1fa17eb732
+SHA256 texelutil.exe (patched)     : 462c48c896e792bdf5f61f8ebcb2a578178c18c26913e3ab7ba746dc3b069a02

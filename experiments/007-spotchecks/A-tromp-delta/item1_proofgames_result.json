@@ -1,0 +1,1350 @@
+{
+ "summary": {
+  "legal_lines": 89,
+  "pass": 89,
+  "fail": 0,
+  "total_san_token_mismatches": 0,
+  "python_chess_version": "1.11.2"
+ },
+ "results": [
+  {
+   "line": 1,
+   "fen4": "4R3/k2p1Q1r/r1p2K1p/Pb1P3P/BRPp2b1/1n5Q/qn2n2R/2QQ1Nn1 b - c3",
+   "plies": 161,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "4R3/k2p1Q1r/r1p2K1p/Pb1P3P/BRPp2b1/1n5Q/qn2n2R/2QQ1Nn1 b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 2,
+   "fen4": "R5Rq/3b1Pn1/1Kp2nk1/1RP5/1Pp1p1NB/2Qn2R1/2b1P1Bn/3rbnn1 b - b3",
+   "plies": 169,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "R5Rq/3b1Pn1/1Kp2nk1/1RP5/1Pp1p1NB/2Qn2R1/2b1P1Bn/3rbnn1 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 3,
+   "fen4": "K1R1B3/5p2/2rn3B/1Nq1RPpP/n6p/PPr2n1P/3nB2q/kn2q1b1 w - g6",
+   "plies": 176,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "K1R1B3/5p2/2rn3B/1Nq1RPpP/n6p/PPr2n1P/3nB2q/kn2q1b1 w - g6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "hxg6",
+    "fxg6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 5,
+   "fen4": "6br/nPp5/2PB4/1R1Q1pNq/6pP/1rBQKPp1/1B1n1RP1/Nq1q2k1 b - h3",
+   "plies": 125,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "6br/nPp5/2PB4/1R1Q1pNq/6pP/1rBQKPp1/1B1n1RP1/Nq1q2k1 b - h3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 12,
+   "fen4": "1Q1n2b1/1B1p3r/1q3k2/Br5Q/p2PbPpN/N3b1pP/P3R1PR/b1n3QK b - f3",
+   "plies": 99,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1Q1n2b1/1B1p3r/1q3k2/Br5Q/p2PbPpN/N3b1pP/P3R1PR/b1n3QK b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 14,
+   "fen4": "4B1b1/6nq/p2qN1p1/1Pp5/Ppkb1p2/2Nr1q2/NPKR1P2/1rbR1QBB w - c6",
+   "plies": 150,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "4B1b1/6nq/p2qN1p1/1Pp5/Ppkb1p2/2Nr1q2/NPKR1P2/1rbR1QBB w - c6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxc6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 17,
+   "fen4": "1R4q1/p3kqRR/P3Pr2/5pnQ/pP3Rb1/3KR3/3Q3N/RnqN1rn1 b - b3",
+   "plies": 133,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1R4q1/p3kqRR/P3Pr2/5pnQ/pP3Rb1/3KR3/3Q3N/RnqN1rn1 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "axb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 19,
+   "fen4": "1bB3n1/2p4B/n1N1BN1R/p4QpP/N1qr3p/Q2PR2P/1B1Nn1k1/1b1K4 w - g6",
+   "plies": 136,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1bB3n1/2p4B/n1N1BN1R/p4QpP/N1qr3p/Q2PR2P/1B1Nn1k1/1b1K4 w - g6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "hxg6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 20,
+   "fen4": "8/R2RpqBQ/1k1pPb1P/2q5/3Pp1qn/P1P1N2B/rqr1QK2/1Q1b1n2 b - d3",
+   "plies": 153,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "8/R2RpqBQ/1k1pPb1P/2q5/3Pp1qn/P1P1N2B/rqr1QK2/1Q1b1n2 b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 24,
+   "fen4": "5B2/nR2R2Q/2pbr1QN/4Pp2/b2r1pK1/b1Pq4/B2b1Pk1/1N1Qqb1r w - f6",
+   "plies": 206,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "5B2/nR2R2Q/2pbr1QN/4Pp2/b2r1pK1/b1Pq4/B2b1Pk1/1N1Qqb1r w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 28,
+   "fen4": "N1Qn4/N1bb1P2/1P1n3p/1N3kpP/q2R1np1/5b2/q2BQ1Pn/2rr1QK1 w - g6",
+   "plies": 124,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "N1Qn4/N1bb1P2/1P1n3p/1N3kpP/q2R1np1/5b2/q2BQ1Pn/2rr1QK1 w - g6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "hxg6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 36,
+   "fen4": "1k1b4/1b1n1N2/1B3nn1/1rN2pbr/bB1QpPB1/2Qqp1P1/1qp1P1K1/7Q b - f3",
+   "plies": 147,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1k1b4/1b1n1N2/1B3nn1/1rN2pbr/bB1QpPB1/2Qqp1P1/1qp1P1K1/7Q b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 50,
+   "fen4": "QqQ2Q2/B2r4/pbN2n1N/P2bRRr1/pP1Q1N2/3p4/2QK4/q1Rn1kq1 b - b3",
+   "plies": 161,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "QqQ2Q2/B2r4/pbN2n1N/P2bRRr1/pP1Q1N2/3p4/2QK4/q1Rn1kq1 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "axb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 54,
+   "fen4": "2B1Q1Br/1Pp4B/2P2n2/2Bp1q1p/k1pP3n/r3Qb2/q3NR2/1n1NNKR1 b - d3",
+   "plies": 145,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2B1Q1Br/1Pp4B/2P2n2/2Bp1q1p/k1pP3n/r3Qb2/q3NR2/1n1NNKR1 b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 56,
+   "fen4": "qkn4B/pr3p2/1B3P2/1NRPpK2/1RB1p1P1/P1p1P3/bB1R1n2/bn2r3 w - e6",
+   "plies": 124,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "qkn4B/pr3p2/1B3P2/1NRPpK2/1RB1p1P1/P1p1P3/bB1R1n2/bn2r3 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 57,
+   "fen4": "2n5/1rrQ2Q1/1nqQ1R2/q2q1R2/k2pPN1b/3p2NK/qpbP2Rn/1B5r b - e3",
+   "plies": 149,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2n5/1rrQ2Q1/1nqQ1R2/q2q1R2/k2pPN1b/3p2NK/qpbP2Rn/1B5r b - e3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 59,
+   "fen4": "2rRRQ1q/n2NN3/p4qN1/1PpN1B1k/1p1N1B2/QP4q1/4br2/K1bN3q w - c6",
+   "plies": 152,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2rRRQ1q/n2NN3/p4qN1/1PpN1B1k/1p1N1B2/QP4q1/4br2/K1bN3q w - c6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxc6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 69,
+   "fen4": "1kN4R/1r1R1rn1/1Pq2p1K/n4b2/2n2PpR/b2BR1p1/6PN/B1b2rbR b - f3",
+   "plies": 163,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1kN4R/1r1R1rn1/1Pq2p1K/n4b2/2n2PpR/b2BR1p1/6PN/B1b2rbR b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 73,
+   "fen4": "4Rn1r/QQB4Q/2Nq2q1/2b1pP2/1q1b1p2/R1N2kr1/K1br1P2/N3rBR1 w - e6",
+   "plies": 160,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "4Rn1r/QQB4Q/2Nq2q1/2b1pP2/1q1b1p2/R1N2kr1/K1br1P2/N3rBR1 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 74,
+   "fen4": "2n2qN1/b4r2/1R1p1Q1P/2kPp3/rRr1p3/rQRRPbnb/4q3/1K2Nr2 w - e6",
+   "plies": 156,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2n2qN1/b4r2/1R1p1Q1P/2kPp3/rRr1p3/rQRRPbnb/4q3/1K2Nr2 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 76,
+   "fen4": "3NB2r/1b3RKP/1q5R/1nbPpQ2/2q1b3/n1Bp2N1/2RPNq2/3k1Nbb w - e6",
+   "plies": 182,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "3NB2r/1b3RKP/1q5R/1nbPpQ2/2q1b3/n1Bp2N1/2RPNq2/3k1Nbb w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 77,
+   "fen4": "R4rr1/2k2p1p/BqN2P2/2b1pP1P/rPbrN1B1/1R6/1K1NP1pb/N5Q1 w - e6",
+   "plies": 140,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "R4rr1/2k2p1p/BqN2P2/2b1pP1P/rPbrN1B1/1R6/1K1NP1pb/N5Q1 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 79,
+   "fen4": "1rN5/2b4n/3qQQ2/1Q2RPpk/b4np1/br1p3N/b1r3PN/RRB3KN w - g6",
+   "plies": 160,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1rN5/2b4n/3qQQ2/1Q2RPpk/b4np1/br1p3N/b1r3PN/RRB3KN w - g6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxg6+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 82,
+   "fen4": "2bNN3/kp2rpB1/4nRB1/5NPp/q2rrn1p/2P4P/2rpBQ1K/2br4 w - h6",
+   "plies": 120,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2bNN3/kp2rpB1/4nRB1/5NPp/q2rrn1p/2P4P/2rpBQ1K/2br4 w - h6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 85,
+   "fen4": "2n5/3KN1qQ/ppQ5/bP1N4/PpR2QNn/5bnR/2rbn1P1/rN3kn1 b - a3",
+   "plies": 185,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2n5/3KN1qQ/ppQ5/bP1N4/PpR2QNn/5bnR/2rbn1P1/rN3kn1 b - a3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxa3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 87,
+   "fen4": "1QBqN2R/q3bKpr/N1nqN1P1/N1r5/2b3pP/4n1R1/R1n1k3/3q2rR b - h3",
+   "plies": 169,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1QBqN2R/q3bKpr/N1nqN1P1/N1r5/2b3pP/4n1R1/R1n1k3/3q2rR b - h3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 89,
+   "fen4": "B1K4Q/2N2Q2/2p2r2/BBPp1N2/n1pPN1Br/npR1bb2/1Nb5/2n1k2q b - d3",
+   "plies": 181,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "B1K4Q/2N2Q2/2p2r2/BBPp1N2/n1pPN1Br/npR1bb2/1Nb5/2n1k2q b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 90,
+   "fen4": "5r2/b4nrN/1N1Qp3/k1pPR3/1b1pb3/2nPnNb1/1QPKRN2/1r4BQ w - c6",
+   "plies": 150,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "5r2/b4nrN/1N1Qp3/k1pPR3/1b1pb3/2nPnNb1/1QPKRN2/1r4BQ w - c6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc6+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 95,
+   "fen4": "2BQr1bb/5p1r/p2Qb1N1/np1N1PB1/NP1npPk1/8/PRbR2K1/1N4N1 b - f3",
+   "plies": 127,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2BQr1bb/5p1r/p2Qb1N1/np1N1PB1/NP1npPk1/8/PRbR2K1/1N4N1 b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 100,
+   "fen4": "r4nN1/1BR3r1/B4K1p/b1B3rP/3Rp1Pp/1k1p1b1R/q1qr1n2/2bRQ3 b - g3",
+   "plies": 141,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "r4nN1/1BR3r1/B4K1p/b1B3rP/3Rp1Pp/1k1p1b1R/q1qr1n2/2bRQ3 b - g3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "hxg3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 107,
+   "fen4": "K3bR2/4NP2/1QNbbN2/3npN1r/b1r1RPp1/4b1p1/1q2B1PN/3nn2k b - f3",
+   "plies": 165,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "K3bR2/4NP2/1QNbbN2/3npN1r/b1r1RPp1/4b1p1/1q2B1PN/3nn2k b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 109,
+   "fen4": "q2N1b1R/1pb5/1P1pp1qr/1k1Pb1R1/pP1B3B/Q1n1R2B/3pPK2/2r3n1 b - b3",
+   "plies": 143,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "q2N1b1R/1pb5/1P1pp1qr/1k1Pb1R1/pP1B3B/Q1n1R2B/3pPK2/2r3n1 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "axb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 111,
+   "fen4": "2Qn4/3q2R1/3qP1K1/2pPQ3/2n5/1RQppB2/1bnP1N1r/k1n1nNQQ w - c6",
+   "plies": 148,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2Qn4/3q2R1/3qP1K1/2pPQ3/2n5/1RQppB2/1bnP1N1r/k1n1nNQQ w - c6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 118,
+   "fen4": "2r1QrR1/nkp1R1K1/2qR4/2P1Pp2/r2NpbR1/1b3P2/1r1qP1Q1/2RN1B2 w - f6",
+   "plies": 120,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2r1QrR1/nkp1R1K1/2qR4/2P1Pp2/r2NpbR1/1b3P2/1r1qP1Q1/2RN1B2 w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 120,
+   "fen4": "2b4r/PRNPn3/1Q1N2k1/5pPN/4Q2K/2QrBrpB/2R3Pn/2N2bbn w - f6",
+   "plies": 178,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2b4r/PRNPn3/1Q1N2k1/5pPN/4Q2K/2QrBrpB/2R3Pn/2N2bbn w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf6+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 124,
+   "fen4": "2Kn1bk1/B6q/1Q2p3/2pP2P1/bRp2N1p/3qbbNr/1rP1P1RP/N4b1n w - c6",
+   "plies": 148,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2Kn1bk1/B6q/1Q2p3/2pP2P1/bRp2N1p/3qbbNr/1rP1P1RP/N4b1n w - c6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 127,
+   "fen4": "1b1KN3/2Qp3q/3B3R/pbrPp1Bb/1k4b1/1n1npBNr/4P2p/3bN1N1 w - e6",
+   "plies": 172,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1b1KN3/2Qp3q/3B3R/pbrPp1Bb/1k4b1/1n1npBNr/4P2p/3bN1N1 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 128,
+   "fen4": "1k1rb3/1pp2Q1P/1P1B4/b2n1P1n/QpPQ1nbK/3r3B/3q2N1/3N1Qnn b - c3",
+   "plies": 165,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1k1rb3/1pp2Q1P/1P1B4/b2n1P1n/QpPQ1nbK/3r3B/3q2N1/3N1Qnn b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxc3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 129,
+   "fen4": "b1RKQN2/R5p1/n2QN1Pk/Rr3q2/1B1rnNpP/p2b4/pq3r2/r1b5 b - h3",
+   "plies": 139,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "b1RKQN2/R5p1/n2QN1Pk/Rr3q2/1B1rnNpP/p2b4/pq3r2/r1b5 b - h3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 133,
+   "fen4": "4r1nK/5brp/rQpNp2P/2qkr3/3n2pP/2rPP3/2B2NN1/2RR1R1N b - h3",
+   "plies": 151,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "4r1nK/5brp/rQpNp2P/2qkr3/3n2pP/2rPP3/2B2NN1/2RR1R1N b - h3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 135,
+   "fen4": "Nqq4Q/1N1p1BN1/7R/qb1Pp2K/N2rp1nQ/2q1P2n/q1rb2kb/1B6 w - e6",
+   "plies": 184,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "Nqq4Q/1N1p1BN1/7R/qb1Pp2K/N2rp1nQ/2q1P2n/q1rb2kb/1B6 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 139,
+   "fen4": "2n3N1/RP2pN1k/4P2b/3pP2K/pb1N1r1R/1N2Bp2/3RQ1Bn/q1q2b1n w - d6",
+   "plies": 136,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2n3N1/RP2pN1k/4P2b/3pP2K/pb1N1r1R/1N2Bp2/3RQ1Bn/q1q2b1n w - d6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 145,
+   "fen4": "1qn2qq1/6Nb/2p1B3/NP1qRpPK/1B1R2p1/1nrR2Pn/r2P4/Q2r3k w - f6",
+   "plies": 216,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1qn2qq1/6Nb/2p1B3/NP1qRpPK/1B1R2p1/1nrR2Pn/r2P4/Q2r3k w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 148,
+   "fen4": "4rBB1/4p3/qPppPbqN/1kq1N1R1/p1r1pP1P/1n6/P5Kn/1b1n3R b - f3",
+   "plies": 109,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "4rBB1/4p3/qPppPbqN/1kq1N1R1/p1r1pP1P/1n6/P5Kn/1b1n3R b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 150,
+   "fen4": "1R1q3B/BB1r1pbN/q1RQ1P2/Q3qk2/p2r1Pp1/KpQ3R1/n1q1q3/8 b - f3",
+   "plies": 171,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1R1q3B/BB1r1pbN/q1RQ1P2/Q3qk2/p2r1Pp1/KpQ3R1/n1q1q3/8 b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 153,
+   "fen4": "k4r1q/1np5/1Q3n2/b1RpP3/2PNpBP1/2q1Pb2/bq1Bp3/2NBKQ1R w - d6",
+   "plies": 126,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "k4r1q/1np5/1Q3n2/b1RpP3/2PNpBP1/2q1Pb2/bq1Bp3/2NBKQ1R w - d6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 156,
+   "fen4": "b1KN3b/k1p1B2Q/n1Pr2n1/Rn1R1P1b/2Pp1q2/q6p/1N1R2q1/Q4BR1 b - c3",
+   "plies": 135,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "b1KN3b/k1p1B2Q/n1Pr2n1/Rn1R1P1b/2Pp1q2/q6p/1N1R2q1/Q4BR1 b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 157,
+   "fen4": "k3r1q1/1ppqB2p/2Qq2N1/1P2R1n1/1pP2r1P/nR6/1K2nN2/1QNB1Q1Q b - c3",
+   "plies": 153,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "k3r1q1/1ppqB2p/2Qq2N1/1P2R1n1/1pP2r1P/nR6/1K2nN2/1QNB1Q1Q b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxc3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 165,
+   "fen4": "8/r2B3k/1R1r3r/2nQb2N/bPpR4/q1pn1r2/2P2Q1N/NRbrNK1R b - b3",
+   "plies": 177,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "8/r2B3k/1R1r3r/2nQb2N/bPpR4/q1pn1r2/2P2Q1N/NRbrNK1R b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 176,
+   "fen4": "NN3nb1/nn3k1p/4rN1P/2q4r/R1QB1rPp/bp3R1b/2R4K/b3rN2 b - g3",
+   "plies": 157,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "NN3nb1/nn3k1p/4rN1P/2q4r/R1QB1rPp/bp3R1b/2R4K/b3rN2 b - g3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "hxg3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 177,
+   "fen4": "BBbK2kq/8/NNRpN3/1P3bPp/6p1/bQ2q2N/r3NQP1/2Rnn1q1 w - h6",
+   "plies": 168,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "BBbK2kq/8/NNRpN3/1P3bPp/6p1/bQ2q2N/r3NQP1/2Rnn1q1 w - h6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 183,
+   "fen4": "Rn6/1Qrbp1P1/B3kN2/n1b2R1P/2Pp4/3pPpBB/Kb1P3b/2r1Q2n b - c3",
+   "plies": 143,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "Rn6/1Qrbp1P1/B3kN2/n1b2R1P/2Pp4/3pPpBB/Kb1P3b/2r1Q2n b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 184,
+   "fen4": "5rR1/2k1B3/rpPr1P1q/1P3nrp/pP1QK2R/3Q3B/3RNr2/1bnNn3 b - b3",
+   "plies": 135,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "5rR1/2k1B3/rpPr1P1q/1P3nrp/pP1QK2R/3Q3B/3RNr2/1bnNn3 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "axb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 186,
+   "fen4": "R3qBn1/5k2/1KB1qb2/Q1R3Pp/1N1n1Pp1/1N1QbQPq/1p2b3/4rRR1 w - h6",
+   "plies": 158,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "R3qBn1/5k2/1KB1qb2/Q1R3Pp/1N1n1Pp1/1N1QbQPq/1p2b3/4rRR1 w - h6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 187,
+   "fen4": "6R1/K7/B3rP1q/3pP3/1r2Pbq1/Rnnp3B/1qqP4/1RBBkqQQ w - d6",
+   "plies": 198,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "6R1/K7/B3rP1q/3pP3/1r2Pbq1/Rnnp3B/1qqP4/1RBBkqQQ w - d6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 188,
+   "fen4": "2rBnN2/r2RQBp1/3p3k/1Pp4B/4R1qR/1pKn1q2/RPPNR1r1/4q3 w - c6",
+   "plies": 164,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2rBnN2/r2RQBp1/3p3k/1Pp4B/4R1qR/1pKn1q2/RPPNR1r1/4q3 w - c6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxc6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 194,
+   "fen4": "q2n4/2NR3Q/pn1pp1B1/PbrP4/2Pp2Qn/BN2Brq1/1K2N1k1/n5q1 b - c3",
+   "plies": 147,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "q2n4/2NR3Q/pn1pp1B1/PbrP4/2Pp2Qn/BN2Brq1/1K2N1k1/n5q1 b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 198,
+   "fen4": "K2bR3/p1kp1p2/5P1N/Pb1r1R2/nR3Pp1/2qQB1P1/Rp1P2N1/rR2n2B b - f3",
+   "plies": 167,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "K2bR3/p1kp1p2/5P1N/Pb1r1R2/nR3Pp1/2qQB1P1/Rp1P2N1/rR2n2B b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 203,
+   "fen4": "1b1bQQn1/2r1N1p1/K2Bq1b1/4P1P1/RN2k1Pp/1b1n4/r1Q2r1P/1rr2B2 b - g3",
+   "plies": 147,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1b1bQQn1/2r1N1p1/K2Bq1b1/4P1P1/RN2k1Pp/1b1n4/r1Q2r1P/1rr2B2 b - g3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "hxg3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 206,
+   "fen4": "Rr3B2/1k5P/b2Q2RQ/1N1bPpQ1/2n1p2b/1r2bB1n/n2NP1NP/5Kn1 w - f6",
+   "plies": 150,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "Rr3B2/1k5P/b2Q2RQ/1N1bPpQ1/2n1p2b/1r2bB1n/n2NP1NP/5Kn1 w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 220,
+   "fen4": "R2b2bN/n1R3p1/K1B2rP1/1B4Pp/1qqpqB2/5k1N/1Pn1N2B/Q2Q1b2 w - h6",
+   "plies": 158,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "R2b2bN/n1R3p1/K1B2rP1/1B4Pp/1qqpqB2/5k1N/1Pn1N2B/Q2Q1b2 w - h6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 222,
+   "fen4": "Rb5Q/2br1r1q/1Q2b2Q/n1r3bR/5Pp1/n1Nk2p1/B2pr1PB/3bQ2K b - f3",
+   "plies": 171,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "Rb5Q/2br1r1q/1Q2b2Q/n1r3bR/5Pp1/n1Nk2p1/B2pr1PB/3bQ2K b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 226,
+   "fen4": "n3Rnk1/Bn2npr1/1n4BB/2b1rP1p/Q1BNpP2/1pP4P/4K3/B5qR b - f3",
+   "plies": 139,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "n3Rnk1/Bn2npr1/1n4BB/2b1rP1p/Q1BNpP2/1pP4P/4K3/B5qR b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf3+"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 228,
+   "fen4": "3b2B1/1kq1p2K/2n1bR1n/1qp1PN1p/4pPq1/QqP1P1B1/1B2r1B1/5R1Q b - f3",
+   "plies": 143,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "3b2B1/1kq1p2K/2n1bR1n/1qp1PN1p/4pPq1/QqP1P1B1/1B2r1B1/5R1Q b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 232,
+   "fen4": "R1N1r1bk/2B2Q1N/6pN/1K1npPP1/P2Rp1r1/4PR2/2bbn1n1/B2N2b1 w - e6",
+   "plies": 156,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "R1N1r1bk/2B2Q1N/6pN/1K1npPP1/P2Rp1r1/4PR2/2bbn1n1/B2N2b1 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 237,
+   "fen4": "R1n5/3p2pQ/1kprN1P1/1p1Q1pP1/1KP3Rp/2r1qbRP/2BP3N/r5Q1 w - f6",
+   "plies": 138,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "R1n5/3p2pQ/1kprN1P1/1p1Q1pP1/1KP3Rp/2r1qbRP/2BP3N/r5Q1 w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 242,
+   "fen4": "1n1Br3/1K1k1nQB/R5Qr/B2n1r2/pPpb1rp1/2pR1N1b/2Pq4/3Qn3 b - b3",
+   "plies": 161,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1n1Br3/1K1k1nQB/R5Qr/B2n1r2/pPpb1rp1/2pR1N1b/2Pq4/3Qn3 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxb3",
+    "axb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 248,
+   "fen4": "qqBR2rN/1r4bQ/pR1p3q/k2PpP2/4Kb2/3nBp1P/P3nP1N/5r1B w - e6",
+   "plies": 152,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "qqBR2rN/1r4bQ/pR1p3q/k2PpP2/4Kb2/3nBp1P/P3nP1N/5r1B w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxe6",
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 250,
+   "fen4": "2r1Q2b/5q1b/p2KbR1Q/r1rN1B2/BBNPp2Q/4p3/4P3/nkqN1Q1n b - d3",
+   "plies": 149,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2r1Q2b/5q1b/p2KbR1Q/r1rN1B2/BBNPp2Q/4p3/4P3/nkqN1Q1n b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 253,
+   "fen4": "KN2R1n1/2qp1n1b/p6r/P2rN2N/3Pp1R1/RBB1p1R1/4P2k/1Rb1Q1rr b - d3",
+   "plies": 171,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "KN2R1n1/2qp1n1b/p6r/P2rN2N/3Pp1R1/RBB1p1R1/4P2k/1Rb1Q1rr b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 254,
+   "fen4": "6r1/Brn2bn1/k3P3/p1R3bN/1npP3n/K1p4N/1nP1Bn1q/3RB1qN b - d3",
+   "plies": 145,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "6r1/Brn2bn1/k3P3/p1R3bN/1npP3n/K1p4N/1nP1Bn1q/3RB1qN b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 266,
+   "fen4": "B1N1Q2N/qbpbQ2B/2n3Q1/1kP1p2K/2pPp3/B5rn/R1r1N3/2n1b2Q b - d3",
+   "plies": 143,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "B1N1Q2N/qbpbQ2B/2n3Q1/1kP1p2K/2pPp3/B5rn/R1r1N3/2n1b2Q b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd3",
+    "cxd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 268,
+   "fen4": "3nNbNK/2Brp3/b3P2N/2p3Q1/1nPPpq1b/np2N3/1r2nRRN/1k6 b - d3",
+   "plies": 123,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "3nNbNK/2Brp3/b3P2N/2p3Q1/1nPPpq1b/np2N3/1r2nRRN/1k6 b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 269,
+   "fen4": "2k2N2/2pq1R2/2b3N1/1qPq1pNK/1Pp1B1R1/q1bn3B/2BN1Pr1/4rbB1 b - b3",
+   "plies": 177,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2k2N2/2pq1R2/2b3N1/1qPq1pNK/1Pp1B1R1/q1bn3B/2BN1Pr1/4rbB1 b - b3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxb3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 270,
+   "fen4": "1Q2Rr1N/1qN5/BNnn1n2/1qq2Pp1/PBQ1Bprb/2pR4/2k1pP2/7K w - g6",
+   "plies": 138,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1Q2Rr1N/1qN5/BNnn1n2/1qq2Pp1/PBQ1Bprb/2pR4/2k1pP2/7K w - g6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxg6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 273,
+   "fen4": "2qQ1r2/K6Q/1r1qnNpb/3pR1P1/B4pP1/Qb1bRN2/N3NB2/Bk2q3 b - g3",
+   "plies": 171,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2qQ1r2/K6Q/1r1qnNpb/3pR1P1/B4pP1/Qb1bRN2/N3NB2/Bk2q3 b - g3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxg3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 274,
+   "fen4": "3NKRb1/N4nrr/4Q2N/2PprP1B/R2P3n/R1pr4/1RPknB2/1n5N w - d6",
+   "plies": 180,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "3NKRb1/N4nrr/4Q2N/2PprP1B/R2P3n/R1pr4/1RPknB2/1n5N w - d6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxd6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 284,
+   "fen4": "1K2N3/2p5/QPR2prr/pnn2P1n/1R1bRPp1/2B4P/NRP4b/N2k2q1 b - f3",
+   "plies": 121,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1K2N3/2p5/QPR2prr/pnn2P1n/1R1bRPp1/2B4P/NRP4b/N2k2q1 b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 287,
+   "fen4": "K1Bkbb2/n1prRrB1/1PPNpb2/3n2B1/2pPQ2q/8/4N1r1/r1N1r2n b - d3",
+   "plies": 153,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "K1Bkbb2/n1prRrB1/1PPNpb2/3n2B1/2pPQ2q/8/4N1r1/r1N1r2n b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 296,
+   "fen4": "K1N1qn2/n5r1/2Q4b/N2Pp3/1n1N1k2/p1RpRrq1/3P1B1r/BrQ2Q1B w - e6",
+   "plies": 154,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "K1N1qn2/n5r1/2Q4b/N2Pp3/1n1N1k2/p1RpRrq1/3P1B1r/BrQ2Q1B w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 303,
+   "fen4": "N3qn2/K1N2r1N/4b2B/2PRQPp1/2rn2n1/b1n1p1pP/6P1/kn1q1Rq1 w - g6",
+   "plies": 146,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "N3qn2/K1N2r1N/4b2B/2PRQPp1/2rn2n1/b1n1p1pP/6P1/kn1q1Rq1 w - g6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "fxg6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 307,
+   "fen4": "2b1KQ2/1bk5/1Npb2RB/r1nPp3/q1NpBP2/3QNNn1/2nP3R/2q1R3 w - e6",
+   "plies": 182,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2b1KQ2/1bk5/1Npb2RB/r1nPp3/q1NpBP2/3QNNn1/2nP3R/2q1R3 w - e6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxe6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 308,
+   "fen4": "q2rrk1N/pq2pp2/4n2p/Pn1BPNBP/Pp1Q4/1n3P2/1B4q1/N2K2B1 b - a3",
+   "plies": 173,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "q2rrk1N/pq2pp2/4n2p/Pn1BPNBP/Pp1Q4/1n3P2/1B4q1/N2K2B1 b - a3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "bxa3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 309,
+   "fen4": "2nr1n1q/2QRRpB1/3r1P2/B4kPp/6p1/2pNK1Pr/1bPNNn1n/3B3b w - h6",
+   "plies": 150,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "2nr1n1q/2QRRpB1/3r1P2/B4kPp/6p1/2pNK1Pr/1bPNNn1n/3B3b w - h6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxh6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 311,
+   "fen4": "1B3Bnr/2pN1q1p/2QB2kP/Q1P1q1bb/2Ppr3/5Rq1/5qBB/K1R1n3 b - c3",
+   "plies": 145,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1B3Bnr/2pN1q1p/2QB2kP/Q1P1q1bb/2Ppr3/5Rq1/5qBB/K1R1n3 b - c3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "dxc3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 313,
+   "fen4": "5BB1/1P1np2b/3PP1pn/n1R3R1/nk2pPN1/b7/Qb4PK/b3rrBQ b - f3",
+   "plies": 155,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "5BB1/1P1np2b/3PP1pn/n1R3R1/nk2pPN1/b7/Qb4PK/b3rrBQ b - f3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "exf3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 317,
+   "fen4": "N1Bk3B/1nn5/2p1b1K1/b1P2r1N/PbpP4/2Q1QR1r/nnq3N1/5QqQ b - d3",
+   "plies": 155,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "N1Bk3B/1nn5/2p1b1K1/b1P2r1N/PbpP4/2Q1QR1r/nnq3N1/5QqQ b - d3",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "cxd3"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 319,
+   "fen4": "bb4R1/1N1nP1qk/3NB3/nR3pP1/P3K3/b1rB1pBb/R1bP1P1r/5n2 w - f6",
+   "plies": 136,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "bb4R1/1N1nP1qk/3NB3/nR3pP1/P3K3/b1rB1pBb/R1bP1P1r/5n2 w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  },
+  {
+   "line": 323,
+   "fen4": "1n4b1/3RP1p1/3N2P1/K2kBpPr/NP1q1P2/5bn1/n1BRQq2/1b3qBn w - f6",
+   "plies": 178,
+   "replay_ok": true,
+   "error": null,
+   "final_fen4": "1n4b1/3RP1p1/3N2P1/K2kBpPr/NP1q1P2/5bn1/n1BRQq2/1b3qBn w - f6",
+   "fen_match": true,
+   "legal_ep_moves": [
+    "gxf6"
+   ],
+   "ep_ok": true,
+   "san_token_mismatches": 0,
+   "pass": true
+  }
+ ]
+}

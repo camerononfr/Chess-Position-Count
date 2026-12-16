@@ -1,0 +1,986 @@
+[
+  {
+    "sha": "b1883f8ddf28802871a5ae0b1e930982bac40d37",
+    "node_id": "C_kwDOChBSGNoAKGIxODgzZjhkZGYyODgwMjg3MWE1YWUwYjFlOTMwOTgyYmFjNDBkMzc",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2026-09-19T22:26:54Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2026-09-26T08:07:01Z"
+      },
+      "message": "Document estimation of number of legal chess positions",
+      "tree": {
+        "sha": "8a916b7677c57922f7ee1685688fd163cb139401",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/8a916b7677c57922f7ee1685688fd163cb139401"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/b1883f8ddf28802871a5ae0b1e930982bac40d37",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "89dc7dae8ffee94ab101e6d644d7c710ba7734be",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/89dc7dae8ffee94ab101e6d644d7c710ba7734be",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/89dc7dae8ffee94ab101e6d644d7c710ba7734be"
+      }
+    ]
+  },
+  {
+    "sha": "b7633526166119c0626772829855497c2b0193ea",
+    "node_id": "C_kwDOChBSGNoAKGI3NjMzNTI2MTY2MTE5YzA2MjY3NzI4Mjk4NTU0OTdjMmIwMTkzZWE",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2026-05-23T20:03:33Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2026-05-23T20:07:43Z"
+      },
+      "message": "proofgame.md: Spelling and grammar fixes",
+      "tree": {
+        "sha": "e474fb36e87eddf250c641362e2ca42d52a20e8e",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/e474fb36e87eddf250c641362e2ca42d52a20e8e"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/b7633526166119c0626772829855497c2b0193ea",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/b7633526166119c0626772829855497c2b0193ea",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/b7633526166119c0626772829855497c2b0193ea",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/b7633526166119c0626772829855497c2b0193ea/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7e18d3e324e24d60049267c8869969765c0769af",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/7e18d3e324e24d60049267c8869969765c0769af",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/7e18d3e324e24d60049267c8869969765c0769af"
+      }
+    ]
+  },
+  {
+    "sha": "35f4b43915f60e1450728ba77d4c5a2db2f30d77",
+    "node_id": "C_kwDOChBSGNoAKDM1ZjRiNDM5MTVmNjBlMTQ1MDcyOGJhNzdkNGM1YTJkYjJmMzBkNzc",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2025-07-25T17:46:45Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2025-07-25T17:46:45Z"
+      },
+      "message": "proofgame.md: Fix spelling error",
+      "tree": {
+        "sha": "107dc01a7e2015edabc8889dcd0d81703613a74c",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/107dc01a7e2015edabc8889dcd0d81703613a74c"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/35f4b43915f60e1450728ba77d4c5a2db2f30d77",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/35f4b43915f60e1450728ba77d4c5a2db2f30d77",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/35f4b43915f60e1450728ba77d4c5a2db2f30d77",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/35f4b43915f60e1450728ba77d4c5a2db2f30d77/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "19f01045ab388210adf7e521669ecd36b77ba6e5",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/19f01045ab388210adf7e521669ecd36b77ba6e5",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/19f01045ab388210adf7e521669ecd36b77ba6e5"
+      }
+    ]
+  },
+  {
+    "sha": "514ab3f9544bac728d9d99abab61c2777ec1bc22",
+    "node_id": "C_kwDOChBSGNoAKDUxNGFiM2Y5NTQ0YmFjNzI4ZDlkOTlhYmFiNjFjMjc3N2VjMWJjMjI",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2023-07-10T18:29:14Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2023-07-10T18:29:14Z"
+      },
+      "message": "Fix spelling error",
+      "tree": {
+        "sha": "37e143d929ee3904961631ad734cda97021b2f1e",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/37e143d929ee3904961631ad734cda97021b2f1e"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/514ab3f9544bac728d9d99abab61c2777ec1bc22",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/514ab3f9544bac728d9d99abab61c2777ec1bc22",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/514ab3f9544bac728d9d99abab61c2777ec1bc22",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/514ab3f9544bac728d9d99abab61c2777ec1bc22/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "bcb712e28fdfba78b4f316ac6106afb93c831c33",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/bcb712e28fdfba78b4f316ac6106afb93c831c33",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/bcb712e28fdfba78b4f316ac6106afb93c831c33"
+      }
+    ]
+  },
+  {
+    "sha": "7c86422b6dcacba1517b5e2dc1156cf9a0c9a872",
+    "node_id": "C_kwDOChBSGNoAKDdjODY0MjJiNmRjYWNiYTE1MTdiNWUyZGMxMTU2Y2Y5YTBjOWE4NzI",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-10-16T17:35:13Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-10-16T17:37:31Z"
+      },
+      "message": "Fix spelling error",
+      "tree": {
+        "sha": "6bc3eadff2f3c5879284ef7389a53b14370efe25",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/6bc3eadff2f3c5879284ef7389a53b14370efe25"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/7c86422b6dcacba1517b5e2dc1156cf9a0c9a872",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/7c86422b6dcacba1517b5e2dc1156cf9a0c9a872",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/7c86422b6dcacba1517b5e2dc1156cf9a0c9a872",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/7c86422b6dcacba1517b5e2dc1156cf9a0c9a872/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d2be019ff748d247ea55fad427559e90be01c1a9",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d2be019ff748d247ea55fad427559e90be01c1a9",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/d2be019ff748d247ea55fad427559e90be01c1a9"
+      }
+    ]
+  },
+  {
+    "sha": "86ea89fd513b4254ae3b93b8626f699acfda7fc1",
+    "node_id": "C_kwDOChBSGNoAKDg2ZWE4OWZkNTEzYjQyNTRhZTNiOTNiODYyNmY2OTlhY2ZkYTdmYzE",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-27T16:58:07Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-27T16:58:07Z"
+      },
+      "message": "Fix typo",
+      "tree": {
+        "sha": "9b41a3d09169e39c2127b7d737570987d7e91d9b",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/9b41a3d09169e39c2127b7d737570987d7e91d9b"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/86ea89fd513b4254ae3b93b8626f699acfda7fc1",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/86ea89fd513b4254ae3b93b8626f699acfda7fc1",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/86ea89fd513b4254ae3b93b8626f699acfda7fc1",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/86ea89fd513b4254ae3b93b8626f699acfda7fc1/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "18e79eb03dd2ff289495c4e663ec814f747c6322",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/18e79eb03dd2ff289495c4e663ec814f747c6322",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/18e79eb03dd2ff289495c4e663ec814f747c6322"
+      }
+    ]
+  },
+  {
+    "sha": "0a4f6553c987c0ea4c1df2d1b2bd0065a6f6dd52",
+    "node_id": "C_kwDOChBSGNoAKDBhNGY2NTUzYzk4N2MwZWE0YzFkZjJkMWIyYmQwMDY1YTZmNmRkNTI",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-22T22:25:52Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-22T22:25:52Z"
+      },
+      "message": "Documentation fixes",
+      "tree": {
+        "sha": "28cc0ad8e75a0bc55151749a1010bad59c3a49c7",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/28cc0ad8e75a0bc55151749a1010bad59c3a49c7"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/0a4f6553c987c0ea4c1df2d1b2bd0065a6f6dd52",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/0a4f6553c987c0ea4c1df2d1b2bd0065a6f6dd52",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/0a4f6553c987c0ea4c1df2d1b2bd0065a6f6dd52",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/0a4f6553c987c0ea4c1df2d1b2bd0065a6f6dd52/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d09738803c83dcc6bf16ed4531fd8ca30c89e2cb",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d09738803c83dcc6bf16ed4531fd8ca30c89e2cb",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/d09738803c83dcc6bf16ed4531fd8ca30c89e2cb"
+      }
+    ]
+  },
+  {
+    "sha": "d09738803c83dcc6bf16ed4531fd8ca30c89e2cb",
+    "node_id": "C_kwDOChBSGNoAKGQwOTczODgwM2M4M2RjYzZiZjE2ZWQ0NTMxZmQ4Y2EzMGM4OWUyY2I",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-18T20:06:13Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-18T20:06:13Z"
+      },
+      "message": "Fix typo",
+      "tree": {
+        "sha": "a8364dc6ade4cd73549d64e7e38c49e9296992b9",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/a8364dc6ade4cd73549d64e7e38c49e9296992b9"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/d09738803c83dcc6bf16ed4531fd8ca30c89e2cb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d09738803c83dcc6bf16ed4531fd8ca30c89e2cb",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/d09738803c83dcc6bf16ed4531fd8ca30c89e2cb",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/d09738803c83dcc6bf16ed4531fd8ca30c89e2cb/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e78017668be9ba83e34e4baa75d0ec91c55514cd",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/e78017668be9ba83e34e4baa75d0ec91c55514cd",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/e78017668be9ba83e34e4baa75d0ec91c55514cd"
+      }
+    ]
+  },
+  {
+    "sha": "e78017668be9ba83e34e4baa75d0ec91c55514cd",
+    "node_id": "C_kwDOChBSGNoAKGU3ODAxNzY2OGJlOWJhODNlMzRlNGJhYTc1ZDBlYzkxYzU1NTE0Y2Q",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-18T18:29:03Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-18T18:29:03Z"
+      },
+      "message": "Document how ChessPositionRanking project defines and uses \"S\"",
+      "tree": {
+        "sha": "9cc48f8247c4a6f5e46040db7f37d5f5f7901ebb",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/9cc48f8247c4a6f5e46040db7f37d5f5f7901ebb"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/e78017668be9ba83e34e4baa75d0ec91c55514cd",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/e78017668be9ba83e34e4baa75d0ec91c55514cd",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/e78017668be9ba83e34e4baa75d0ec91c55514cd",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/e78017668be9ba83e34e4baa75d0ec91c55514cd/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e05b219cf07240c0ccdf2b1415e25aa6adb34714",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/e05b219cf07240c0ccdf2b1415e25aa6adb34714",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/e05b219cf07240c0ccdf2b1415e25aa6adb34714"
+      }
+    ]
+  },
+  {
+    "sha": "c21788a05f7be4216845497467f01d1029a89045",
+    "node_id": "C_kwDOChBSGNoAKGMyMTc4OGEwNWY3YmU0MjE2ODQ1NDk3NDY3ZjAxZDEwMjlhODkwNDU",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-16T21:46:55Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-16T21:46:55Z"
+      },
+      "message": "Small documentation improvements",
+      "tree": {
+        "sha": "77c347442020e18553cbd87450be3b298acc59a0",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/77c347442020e18553cbd87450be3b298acc59a0"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/c21788a05f7be4216845497467f01d1029a89045",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/c21788a05f7be4216845497467f01d1029a89045",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/c21788a05f7be4216845497467f01d1029a89045",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/c21788a05f7be4216845497467f01d1029a89045/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e333222fc931cfc5601b336856d4dcb1d6f24571",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/e333222fc931cfc5601b336856d4dcb1d6f24571",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/e333222fc931cfc5601b336856d4dcb1d6f24571"
+      }
+    ]
+  },
+  {
+    "sha": "e333222fc931cfc5601b336856d4dcb1d6f24571",
+    "node_id": "C_kwDOChBSGNoAKGUzMzMyMjJmYzkzMWNmYzU2MDFiMzM2ODU2ZDRkY2IxZDZmMjQ1NzE",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-16T14:34:00Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-16T14:34:00Z"
+      },
+      "message": "Documentation fixes",
+      "tree": {
+        "sha": "53ee0cb32fa9a218c654896ef19770fac31d5bfd",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/53ee0cb32fa9a218c654896ef19770fac31d5bfd"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/e333222fc931cfc5601b336856d4dcb1d6f24571",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/e333222fc931cfc5601b336856d4dcb1d6f24571",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/e333222fc931cfc5601b336856d4dcb1d6f24571",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/e333222fc931cfc5601b336856d4dcb1d6f24571/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "bfa470d450baffd748e164a2a2c103ebc852a9f2",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/bfa470d450baffd748e164a2a2c103ebc852a9f2",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/bfa470d450baffd748e164a2a2c103ebc852a9f2"
+      }
+    ]
+  },
+  {
+    "sha": "bfa470d450baffd748e164a2a2c103ebc852a9f2",
+    "node_id": "C_kwDOChBSGNoAKGJmYTQ3MGQ0NTBiYWZmZDc0OGUxNjRhMmEyYzEwM2ViYzg1MmE5ZjI",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-02T13:15:22Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2022-04-15T20:47:36Z"
+      },
+      "message": "Document \"texelutil proofgame\" functionality",
+      "tree": {
+        "sha": "b0f042b92eb6c2506e752ec8c0f553ebce491c11",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/b0f042b92eb6c2506e752ec8c0f553ebce491c11"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/bfa470d450baffd748e164a2a2c103ebc852a9f2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/bfa470d450baffd748e164a2a2c103ebc852a9f2",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/bfa470d450baffd748e164a2a2c103ebc852a9f2",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/bfa470d450baffd748e164a2a2c103ebc852a9f2/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b59f20335b624e8ad2b857a73e62d7fc25796c71",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/b59f20335b624e8ad2b857a73e62d7fc25796c71",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/b59f20335b624e8ad2b857a73e62d7fc25796c71"
+      }
+    ]
+  }
+]

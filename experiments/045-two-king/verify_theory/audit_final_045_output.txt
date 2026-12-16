@@ -1,0 +1,46 @@
+=== 1. EXACT 30+ DIGIT INTEGER AUDIT OF SUMMARY.md & README.md ===
+  SUMMARY.md  :  67 exact >=30-digit integers checked | unmatched=0
+  README.md   :   1 exact >=30-digit integers checked | unmatched=0
+
+=== 2. SPECIFIC ARITHMETIC & SCALING SPOT-CHECKS IN SUMMARY.md ===
+  [PASS] C34 B2-on Q_kq - K_kq (R_0AB) = 32873614699094680435242678015189295 (3.287e+34)
+  [PASS] edge_bck_e8_h7   R_0B/R_0=61.51% R_0AB/R_0A=61.20% (claimed 61.51%)
+  [PASS] edge_bck_e8_g8   R_0B/R_0=60.61% R_0AB/R_0A=60.28% (claimed 60.61%)
+  [PASS] edge_bck_e8_g7   R_0B/R_0=85.03% R_0AB/R_0A=84.75% (claimed 85.03%)
+  [PASS] edge_ep4L_a8_d4  R_0B/R_0=41.34% R_0AB/R_0A=40.85% (claimed 41.34%)
+  [PASS] edge_ep4L_a8_f4  R_0B/R_0=39.73% R_0AB/R_0A=39.51% (claimed 39.73%)
+  [PASS] edge_ep4L_a8_e4  R_0B/R_0=78.44% R_0AB/R_0A=78.41% (claimed 78.44%)
+  [PASS] (d4,d6) R_0B/R_0 = 67.33% (claimed 67.33%)
+  [PASS] All 37 headline HT estimates/SEs/ratios present and exact in SUMMARY.md
+
+=== 3. LEGAL CORPUS ROW COUNT VS DISTINCT 4-FIELD FEN COUNT ===
+  10-corpus total rows         = 216321
+  10-corpus distinct D1 FENs   = 213514
+  duplicate rows across corpora= 2807
+
+=== 4. FILE LINK INTEGRITY AUDIT ACROSS ALL 045 MARKDOWN DOCS ===
+  Checked 131 file:/// links across 8 markdown files | broken=1
+    [BROKEN LINK] experiments\045-two-king\verify_exact\REPORT_EXACT.md -> file:///c:/Users/eljay/Music/Chess%20Positions/experiments/044-mode-a-exact/m2_exact/SPEC_R.md
+
+=== 5. ALL 4 CPU_CAP_VERIFICATION.LOG AUDIT ===
+  Total logged runs = 108 | per_log = {'m1_theory': 12, 'verify_theory': 8, 'counter': 49, 'verify_exact': 39} | violations = 0
+
+=== 6. ZERO-BIG9E8 / ZERO-018 CODE CONTACT AUDIT ===
+  Total mentions in code files = 6
+    [COMMENT] experiments\045-two-king\m1_theory\audit_and_proj_b2.cpp:15: // Zero contact with big9e8 or 018-big-run. Built strictly out-of-tree under D:\tools\builds\twoking045\.
+    [CODE_CHECK] experiments\045-two-king\post_run_job\run_full_045.ps1:8: NOTE: Run with -Threads 12 ONLY AFTER big9e8 has finished! While big9e8 is running, smoke-test
+    [CODE_CHECK] experiments\045-two-king\verify_exact\compare_045_exact.py:14: 8. Optional `--post-run-verify-dir` mode for post-big9e8 independent verification.
+    [CODE_CHECK] experiments\045-two-king\verify_exact\verify_post_run_clean.ps1:5: Run ONLY AFTER big9e8 finishes (or pass -CappedSlot B to run single-threaded under BelowNormal cap).
+    [COMMENT] experiments\045-two-king\verify_exact\verify_post_run_clean.ps1:11: # Post-big9e8 fast spot-check verification (parallel across 6 independent shard workers):
+    [COMMENT] experiments\045-two-king\verify_exact\verify_post_run_clean.ps1:14: # Post-big9e8 full clean-room --b2 off |R_2| gate + full s_k=a1/h1 exact 8-ray verification:
+
+=== 7. REPO HYGIENE AUDIT (ZERO BINARIES/CACHES) ===
+  Forbidden artifacts in experiments/045-two-king/: 0
+
+=== 8. GIT ISOLATION AUDIT (ONLY experiments/045-two-king/ TOUCHED) ===
+  Entries inside experiments/045-two-king/ : 1
+  Entries OUTSIDE experiments/045-two-king/: 1
+  Tracked modified files (git diff)        : []
+    [OUTSIDE_MOD] ?? experiments/041-lower-bound/
+
+AUDIT_SCRIPT_COMPLETE

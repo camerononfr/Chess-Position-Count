@@ -1,0 +1,3 @@
+goals 60; true predecessor found 60, absent 0; index >= 48 (beyond the cap): 26; index < 48: 34
+number of predecessors: min 11, median 100, max 225; goals with > 48 predecessors: 54
+RESULT: no completeness failure (S1 misses are the 48-predecessor cap)

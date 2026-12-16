@@ -1,0 +1,3 @@
+BFS reachable: WTM=12727457 BTM=12724717 total=25452174
+raw states=57255660  candidates WTM=12727481 BTM=12724744 total=25452225  | candidates not reached WTM=24 BTM=27 total=51
+SETS IDENTICAL

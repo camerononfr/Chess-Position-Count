@@ -1,0 +1,46 @@
+=== 1. KING-PAIR & ORBIT VERIFICATION ===
+Total ordered pairs: 4096
+Non-adjacent pairs (cheb >= 2): 3612
+K_conn connected pairs: 2684
+Disconnected non-adjacent pairs: 928
+G_K(sb) king-graph connected for all 64 sb: True
+D_4 orbits: 342 (size hist: {4: 13, 8: 329})
+D_4 x Z_2 orbits: 185 (size hist: {4: 3, 8: 30, 16: 152})
+
+=== 2. SAFE KING ROUTING VERIFICATION ===
+min |A_W(Q; sb) cap A_W(Q; sb')| orthogonal: 20 (ex sw: 19), witness=(27, 35, 20)
+min |A_W(Q; sb) cap A_W(Q; sb')| diagonal:   22 (ex sw: 21), witness=(27, 36, 22)
+min |A_W(pt; sb) cap A_W(pt; sb')| by piece type (without sw): {'Q': 20, 'R': 36, 'BL': 12, 'BD': 12, 'N': 46}
+
+=== 3. CONNECTED-COMPLEMENT HUB (build_hub) ACROSS ALL 342 D_4 ORBITS ===
+  c4_queen_heavy_15W_11B (N=26): 342/342 succeeded, failures=0, min_empty_both_Q=7
+  c4_queen_heavy_13W_13B (N=26): 342/342 succeeded, failures=0, min_empty_both_Q=7
+  c4_bishop_heavy_pB3 (N=26): 342/342 succeeded, failures=0, min_empty_both_Q=7
+  c4_0q_rook_bishop_13W_13B (N=26): 342/342 succeeded, failures=0, min_empty_both_Q=7
+  c4_knight_heavy_15W_11B (N=26): 342/342 succeeded, failures=0, min_empty_both_Q=7
+  c4_rook_heavy_15W_11B (N=26): 342/342 succeeded, failures=0, min_empty_both_Q=7
+  c0_max_30_pieces (N=30): 342/342 succeeded, failures=0, min_empty_both_Q=5
+
+=== 4. 0-MOVE & k-HOLE CLOSED SET MIN |T| = |S u E| ACROSS ALL 342 D_4 ORBITS ===
+  Exact 0-hole closed set min |T| histogram (all 342 D_4 orbits, 116.35s): {12: 342}
+  => For any minimal k-hole sealed trap (S, E) with |E|=k: |S|+|E| = |T| >= 12 (hence 0-hole |S|>=12, 1-hole |S|>=11)
+
+=== 5. PROMOTION PARITY (c=4 exact + c=4..30 4-file-pair BFS) ===
+  c=4 4x(2x8 pvp) realized: 2572 / 3646, misses=1074, outside c4_tight=0
+  c=4 35-shift algebra matches 4x(2x8 pvp) BFS identically: True
+  c= 5: 0/1-step 8-file DP misses outside tail_b = 4
+  c= 6: 0/1-step 8-file DP misses outside tail_b = 4
+  c= 7: 0/1-step 8-file DP misses outside tail_b = 4
+  c= 8: 0/1-step 8-file DP misses outside tail_b = 4
+  c= 9: 0/1-step 8-file DP misses outside tail_b = 4
+  c=10: 0/1-step 8-file DP misses outside tail_b = 4
+  c=11: 0/1-step 8-file DP misses outside tail_b = 0
+  c=12: 0/1-step 8-file DP misses outside tail_b = 0
+  c=13: 0/1-step 8-file DP misses outside tail_b = 0
+  c=14: 0/1-step 8-file DP misses outside tail_b = 0
+  c=15: 0/1-step 8-file DP misses outside tail_b = 0
+  c=16: 0/1-step 8-file DP misses outside tail_b = 0
+  c=5 unique Parity-3333 exception (pw=6,pb=7 or 7,6; mW=0 or mB=0; req=(3,3,3,3)): 4 tuples -> [(5, 6, 7, 0, 2, 3, 3, 3, 3), (5, 6, 7, 2, 0, 3, 3, 3, 3), (5, 7, 6, 0, 2, 3, 3, 3, 3), (5, 7, 6, 2, 0, 3, 3, 3, 3)]
+  c=6..10 (6,7)/(7,6) with m>=3 solved explicitly via 2-step 8-file witness F_W={a,c,f}, K_W={b,e}, K_B={c}!
+
+Done in 605.78s

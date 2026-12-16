@@ -1,0 +1,29 @@
+=== MONTE CARLO CHECK ON sortedRnd1mFENs (n = 1000000) ===
+m_tromp_head != num1 mismatches: 0 (must be 0)
+m_tromp_cpr  != num1 (C6 slice): 16 (expected 16)
+m_tromp_cpr  == 0:               0 (must be 0)
+
+N_bc_cpr           est= 5.269506e+45  SE=4.279e+42  95%CI=[ 5.261119e+45,  5.277893e+45]  exact= 5.276902e+45  z= -1.73
+N_adjk_cpr         est= 4.727684e+45  SE=4.358e+42  95%CI=[ 4.719143e+45,  4.736225e+45]  exact= 4.734803e+45  z= -1.63
+N_local_cpr        est= 2.025841e+45  SE=3.690e+42  95%CI=[ 2.018610e+45,  2.033073e+45]  exact= 2.030206e+45  z= -1.18
+N_local_000        est= 2.002751e+45  SE=3.675e+42  95%CI=[ 1.995549e+45,  2.009954e+45]  exact= 2.007586e+45  z= -1.32
+S1_000             est= 9.570928e+44  SE=3.256e+42  95%CI=[ 9.507115e+44,  9.634741e+44]  exact= 9.557702e+44  z= +0.41
+S2_000             est= 1.802699e+44  SE=1.590e+42  95%CI=[ 1.771536e+44,  1.833862e+44]  exact= 1.789430e+44  z= +0.83
+B2_000             est= 1.225928e+45  SE=3.046e+42  95%CI=[ 1.219958e+45,  1.231899e+45]  exact= 1.230759e+45  z= -1.59
+N_bonf2_000_comb   est= 1.249018e+45  SE=3.070e+42  95%CI=[ 1.243001e+45,  1.255035e+45]  exact= 1.253379e+45  z= -1.42
+S1_noep            est= 9.605375e+44  SE=3.261e+42  95%CI=[ 9.541462e+44,  9.669289e+44]
+S2_noep            est= 1.808371e+44  SE=1.592e+42  95%CI=[ 1.777165e+44,  1.839577e+44]
+N_bonf2_noep_comb  est= 1.246141e+45  SE=3.067e+42  95%CI=[ 1.240129e+45,  1.252152e+45]
+S1_all_cpr         est= 9.673764e+44  SE=3.271e+42  95%CI=[ 9.609653e+44,  9.737874e+44]
+S2_all_cpr         est= 1.819789e+44  SE=1.597e+42  95%CI=[ 1.788488e+44,  1.851090e+44]
+N_bonf2_all_cpr    est= 1.240444e+45  SE=3.061e+42  95%CI=[ 1.234443e+45,  1.246444e+45]
+
+=== ZERO-FALSE-EXCLUSION AUDIT ON PROVEN-LEGAL CORPORA ===
+  Tromp 1M #1 (Texel.out.94903)                            n=  56011  fail(bc=0, adjK=0, local=0, far=0)
+  Tromp 1M #2 (Texel.out.95544)                            n=  56743  fail(bc=0, adjK=0, local=0, far=0)
+  Pilot 1e7 Stage-2 (s2_results.txt)                       n=   2827  fail(bc=0, adjK=0, local=0, far=0)
+  Pilot 1e7 Resolved 23 (pass1_summary.txt)                n=     23  fail(bc=0, adjK=0, local=0, far=0)
+  Pilot 10k Legal (texel_final_out.txt)                    n=    569  fail(bc=0, adjK=0, local=0, far=0)
+  Tromp 100k Random Legal Games (sortedRnd100kLegalFENs)   n= 100000  fail(bc=0, adjK=0, local=0, far=0)
+SUBTOTAL D1 Proven-Legal Corpora: n=116173, total failures=0
+GRAND TOTAL (incl. 100k games):   n=216173, total failures=0

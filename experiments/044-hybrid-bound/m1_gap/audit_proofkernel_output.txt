@@ -1,0 +1,85 @@
+=== MILESTONE 1 DELIVERABLE B: TEXEL PROOFKERNEL / EXTPROOFKERNEL INPUT AUDIT ===
+Binary: D:\tools\builds\texel-patched\texelutil.exe
+Seed: 20261208, PID: 25904
+
+--- SUITE 1: Non-Pawn Piece-Square & Side-to-Move Invariance (pilot1e7 real positions) ---
+  Collected 10 base positions for category 'pk_bare'
+  Collected 10 base positions for category 'pk_forced'
+  Collected 10 base positions for category 'ext_pk'
+  Collected 10 base positions for category 'unknown'
+  Ran 280 Suite-1 FENs through texelutil (EP=1, NFI=1) in 7.03s
+
+  Category     |   Base Match |  Piece Shuffle Match |   Shuffle+STM Flip
+  ------------------------------------------------------------------------
+  pk_bare      |    10/10     |        50/50         |       10/10       
+  pk_forced    |    10/10     |        50/50         |       10/10       
+  ext_pk       |    10/10     |        50/50         |       10/10       
+  unknown      |    10/10     |        50/50         |       10/10       
+
+  RESULT: 100% INVARIANT (0 mismatches across ALL shuffles and STM flips!)
+
+--- SUITE 2: Targeted Positive Controls (Minimal 1-Edit Flips) ---
+
+  Control                                                                  | Expected                             | Actual                               | OK
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------
+  P1a_bishop_colour_OK (real pilot1e7, B@f4->d1)                           | unknown:                             | unknown:                             | PASS
+  P1b_bishop_colour_FLIP (1-bishop light<->dark -> No PK)                  | illegal: No proof kernel             | illegal: No proof kernel             | PASS
+  P2a_sealed_home_INTACT (b@f8->h2 intact on home sq)                      | unknown:                             | unknown:                             | PASS
+  P2b_sealed_home_MOVED (move same-col B off home sq -> wxDB)              | illegal: No proof kernel forced: wxDB | illegal: No proof kernel forced: wxDB | PASS
+  P3a_sealed_prom_h8_FREE (30m: 2 wLB @ f1,e4; g7,h7=p; a8 unsealed)       | unknown:                             | unknown:                             | PASS
+  P3b_sealed_prom_h8_REQ (30m: move wLB e4->h8 [light!], caught by Step-1 distLowerBound) | illegal: Other                       | illegal: Other                       | PASS
+  P4a_castling_kingDiagBlock_OFF (30m: cstl='-', d-pawn promotes d8)       | unknown:                             | unknown:                             | PASS
+  P4b_castling_kingDiagBlock_ON (30m: cstl='k', e8 blocks d-file prom!)    | illegal: No proof kernel             | illegal: No proof kernel             | PASS
+  P5a_canRQProm_Q_on_d8 (30m: cstl='k', e-pawn, 2Q with Q@d8 -> rqProm=T)  | unknown:                             | unknown:                             | PASS
+  P5b_canRQProm_Q_off_d8f8 (30m: cstl='k', e-pawn, 2Q @ d1,a5 -> rqProm=F) | illegal: No proof kernel             | illegal: No proof kernel             | PASS
+  P5c_canRQProm_N_control (30m: cstl='k', e-pawn, 3N @ b1,g1,a5 -> N ok)   | unknown:                             | unknown:                             | PASS
+  P6a_extPK_base (real No extended proof kernel)                           | illegal: No extended proof kernel    | illegal: No extended proof kernel    | PASS
+  P6b_extPK_rank_shift (g6->g5, SAME goalColumns & home pawns!)            | unknown:                             | unknown:                             | PASS
+  P7a_C10_witness_default_NFI_ON (useNonForcedIrreversible=true)           | illegal: No proof kernel forced: wxLB | illegal: No proof kernel forced: wxLB | PASS
+  P7b_C10_witness_patched_NFI_OFF (TEXEL_PATCH_NFI=1)                      | unknown:                             | unknown:                             | PASS
+  P7c_check_retro_OK (30m: free quiet moves)                               | unknown:                             | unknown:                             | PASS
+  P7d_check_retro_FAIL (30m: orth+orth double check Ra5+Rh5 on wK@e5)      | illegal: No possible last move       | illegal: No possible last move       | PASS
+  P8a_32man_deadlock_OK (knights swapped b1<->g1, all pawns home)          | legal:                               | legal:                               | PASS
+  P8b_32man_deadlock_MOVED (swap Ra1<->Qd1 behind 8 home pawns -> deadlocked!) | illegal: Other                       | illegal: Other                       | PASS
+  P8c_32man_legal_Nf3                                                      | legal:                               | legal:                               | PASS
+
+  Suite 2 summary: 20/20 controls matched exact predicted Stage-1 verdicts.
+
+--- Suite 2 Exact Control FENs (for independent reproduction) ---
+  P1a_bishop_colour_OK (real pilot1e7, B@f4->d1): n2n1K1n/k1nb2RR/r1B3BR/Npr1N3/PbP2Bb1/1P2r2P/6q1/1n5R b - - 0 1  [EP=1, NFI=1]
+  P1b_bishop_colour_FLIP (1-bishop light<->dark -> No PK): n2n1K1n/k1nb2RR/r1B3BR/Npr1N3/PbP3b1/1P2r2P/6q1/1n1B3R b - - 0 1  [EP=1, NFI=1]
+  P2a_sealed_home_INTACT (b@f8->h2 intact on home sq): 5b1n/K2kpbpN/1pr3PB/QP2P3/2R1R1qN/R5n1/1q2Npn1/2Q1Q1Q1 b - - 0 1  [EP=1, NFI=1]
+  P2b_sealed_home_MOVED (move same-col B off home sq -> wxDB): 7n/K2kpbpN/1pr3PB/QP2P3/2R1R1qN/R5n1/1q2Npnb/2Q1Q1Q1 b - - 0 1  [EP=1, NFI=1]
+  P3a_sealed_prom_h8_FREE (30m: 2 wLB @ f1,e4; g7,h7=p; a8 unsealed): 1nbqkbn1/2pppppp/1p5r/1r6/4B3/1P6/2PPPPPP/RN1QKB1R w - - 0 1  [EP=1, NFI=1]
+  P3b_sealed_prom_h8_REQ (30m: move wLB e4->h8 [light!], caught by Step-1 distLowerBound): 1nbqkbnB/2pppppp/1p5r/1r6/8/1P6/2PPPPPP/RN1QKB1R w - - 0 1  [EP=1, NFI=1]
+  P4a_castling_kingDiagBlock_OFF (30m: cstl='-', d-pawn promotes d8): rnb1kbnr/ppp1pppp/q7/Q7/8/8/PPP1PPPP/RNBQKB1R w - - 0 1  [EP=1, NFI=1]
+  P4b_castling_kingDiagBlock_ON (30m: cstl='k', e8 blocks d-file prom!): rnb1kbnr/ppp1pppp/q7/Q7/8/8/PPP1PPPP/RNBQKB1R w k - 0 1  [EP=1, NFI=1]
+  P5a_canRQProm_Q_on_d8 (30m: cstl='k', e-pawn, 2Q with Q@d8 -> rqProm=T): rnbQkbnr/pppp1ppp/8/8/8/8/PPPP1PPP/RNBQKBNR b k - 0 1  [EP=1, NFI=1]
+  P5b_canRQProm_Q_off_d8f8 (30m: cstl='k', e-pawn, 2Q @ d1,a5 -> rqProm=F): rnb1kbnr/pppp1ppp/8/Q7/8/8/PPPP1PPP/RNBQKBNR b k - 0 1  [EP=1, NFI=1]
+  P5c_canRQProm_N_control (30m: cstl='k', e-pawn, 3N @ b1,g1,a5 -> N ok): rnb1kbnr/pppp1ppp/8/N7/8/8/PPPP1PPP/RNBQKBNR b k - 0 1  [EP=1, NFI=1]
+  P6a_extPK_base (real No extended proof kernel): 1Rnqn1rN/bqb2KQ1/1BB3p1/1R1p3N/6Pr/N2q1k2/RP1Qrr2/Q7 w - - 0 1  [EP=1, NFI=1]
+  P6b_extPK_rank_shift (g6->g5, SAME goalColumns & home pawns!): 1Rnqn1rN/bqb2KQ1/1BB5/1R1p2pN/6Pr/N2q1k2/RP1Qrr2/Q7 w - - 0 1  [EP=1, NFI=1]
+  P7a_C10_witness_default_NFI_ON (useNonForcedIrreversible=true): r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1  [EP=1, NFI=0]
+  P7b_C10_witness_patched_NFI_OFF (TEXEL_PATCH_NFI=1): r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1  [EP=1, NFI=1]
+  P7c_check_retro_OK (30m: free quiet moves): rnbqkbnr/ppppppp1/8/8/8/8/PPPPPP1P/RNBQKBNR w - - 0 1  [EP=1, NFI=1]
+  P7d_check_retro_FAIL (30m: orth+orth double check Ra5+Rh5 on wK@e5): 1nbqkbn1/ppppppp1/8/r3K2r/8/8/PPPPPP1P/RNBQ1BNR w - - 0 1  [EP=1, NFI=1]
+  P8a_32man_deadlock_OK (knights swapped b1<->g1, all pawns home): rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1  [EP=1, NFI=1]
+  P8b_32man_deadlock_MOVED (swap Ra1<->Qd1 behind 8 home pawns -> deadlocked!): rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/QNBKRBNR w kq - 0 1  [EP=1, NFI=1]
+  P8c_32man_legal_Nf3: rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 0 1  [EP=1, NFI=1]
+
+--- C10 Witness stderr excerpt (showing computeLastMoves NFI rewind -> wxLB) ---
+  Checking move: e6f7 (Q, kq, -, 0)
+  found:2 nodes:622 csp:37 cspNodes:40
+  Forced last move: b7b6 (-, kq, -, 0)
+  New goalPos: r1NqkbNr/Rppppqpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+  Checking move: e6f7 (R, kq, -, 0)
+  found:2 nodes:623 csp:37 cspNodes:40
+  Forced last move: b7b6 (-, kq, -, 0)
+  New goalPos: r1NqkbNr/Rpppprpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+  Only irreversible moves possible, assuming move: e6f7 (Q, kq, -, 0)
+  New goalPos: r1NqkbNr/R1pppqpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 0 1
+  Forced last move: b7b6 (-, kq, -, 0)
+  New goalPos: r1NqkbNr/Rppppqpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+
+Wrote 60-FEN batch to D:\tools\tmp\044\m1\texel_cap_check_in.fen for direct texelutil Get-Process cap check.
+TOTAL_ELAPSED_SEC 13.21

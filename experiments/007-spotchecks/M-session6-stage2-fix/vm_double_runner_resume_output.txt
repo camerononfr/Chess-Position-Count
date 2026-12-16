@@ -1,0 +1,13 @@
+single-runner resume of D: rc 0, 186 s
+estimate.txt (timing excluded): SAME
+deterministic files D (after resume) vs C: 19 same, 0 different, 0 missing
+draws n = 12000; survivors 1026 (0.08550); stage-1 illegal 329; candidates 697 (0.05808)
+stage 2: pi = 0.05; selected 40; legal 40, illegal 0, unknown 0 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.954900e+44  SE 1.8330e+43 (phase1 1.833e+43, phase2 0.000e+00)  CI95 [4.595638e+44, 5.314162e+44]
+  unknowns legal:   L = 4.954900e+44  SE 1.8330e+43  CI95 [4.595638e+44, 5.314162e+44]
+  95% interval covering both: [4.595638e+44, 5.314162e+44]
+  relative variance per draw (phase 1): 16.4229
+Tromp convention (m_full, + B 8.18e+39): low 4.954916e+44, high 4.954916e+44, interval [4.595654e+44, 5.314178e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+

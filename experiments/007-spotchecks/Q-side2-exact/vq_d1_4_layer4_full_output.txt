@@ -1,0 +1,10 @@
+﻿=== V-Q Layer 4 (Full): Exhaustive Castling (226,316) & EP (87,572) Audit ===
+[4a] Castling exact set identity: V-Q Layer 3 == 035 REACHED (159,794/159,794), U_STM=58,140, U_1=8,382, Total=226,316 -> EXACT MATCH!
+[4b] V-Q C++ zero-filter 1-ply retro on 100% of 66,522 unreachable castling states:
+=== V-Q Layer 5/6 C++ Retro Audit (unreach, threads=2) ===
+File: D:\tools\tmp\vq_exact\layer4_castling_unreach_66522.txt
+Checked: 66522 | Failures: 0 | Elapsed: 0.24 s
+[4c] Direct python-chess zero-filter 1-ply retro on 100% of U_1(C) (8,382/8,382): 0 predecessors (14.53 s) -> PASS!
+[4d] Direct python-chess zero-filter 1-ply retro on 100% of U_STM (58,140/58,140, incl. all 120 2-bit): 0 predecessors (8.26 s) -> PASS!
+[4e] Direct python-chess EP audit: all 2,840/2,840 Layer-3 unreached EP confirmed illegal pre-push (710/710 035 u_ep_canon exact subset); 84,732/84,732 pre-push legal reached -> PASS!
+LAYER 4 FULL VERDICT: PASS (23.69 s)

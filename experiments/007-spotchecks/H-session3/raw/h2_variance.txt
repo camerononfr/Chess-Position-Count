@@ -1,0 +1,5 @@
+n=1000000 legal draws=56011 (0.0560)  E[w]=0.054898  Var(w)=0.051378  relvar per draw=17.047
+numlegal.md std_dev: rel SE 4.0923e-04 -> draws needed 1.0179e+08; for a 3x narrower CI 9.1614e+08
+numlegal.md CI half-width/1.96: rel SE 4.0934e-04 -> draws needed 1.0174e+08; for a 3x narrower CI 9.1565e+08
+implied rel. SE of the 1M-sample estimate itself: 4.1288e-03
+feat1m.tsv re-tally: rows 1000000, no rule fires 82606 (0.0826)

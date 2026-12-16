@@ -1,0 +1,1 @@
+proof games (113466 lines, 113466 distinct positions): 113466 games, 19487392 plies checked, 1006017 promotions; violations in 0 games; final O - max(0,minopp_true) = 0 (tight) in 100011 games

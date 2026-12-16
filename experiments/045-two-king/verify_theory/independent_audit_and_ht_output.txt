@@ -1,0 +1,62 @@
+=== PART 1: INDEPENDENT 10-CORPUS KNOWN-LEGAL AUDIT (SPEC_R3.md) ===
+CORPUS Tromp_1M_1_94903         N=  56011 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:36162,1:19849,2+:0) dbl=1833(loc1:1715) ep=179(kfix:4) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS Tromp_1M_2_95544         N=  56743 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:37003,1:19740,2+:0) dbl=1808(loc1:1697) ep=193(kfix:2) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS Tromp_100k_LegalFENs     N= 100000 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:95413,1:4587,2+:0) dbl=52(loc1:47) ep=0(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS pilot1e7_s2_2827         N=   2827 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:1849,1:978,2+:0) dbl=97(loc1:91) ep=8(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS pilot1e7_022_u23         N=     23 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:5,1:18,2+:0) dbl=1(loc1:1) ep=0(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS pilot10k_009_569         N=    569 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:378,1:191,2+:0) dbl=13(loc1:12) ep=1(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS pilot10k_010_u4          N=      4 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:1,1:3,2+:0) dbl=1(loc1:1) ep=0(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS deltaU_004_C6_89         N=     89 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:87,1:2,2+:0) dbl=0(loc1:0) ep=89(kfix:2) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS pilot1k_002_50           N=     50 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:26,1:24,2+:0) dbl=2(loc1:2) ep=0(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+CORPUS edge_003_proof_games     N=      5 | fail: R2=0 B2=0 R3=0 R3_all32=0 | kloc=(0:5,1:0,2+:0) dbl=0(loc1:0) ep=0(kfix:0) rk_kfix=0 err=(p:0,f:0,b:0,k:0)
+TOTAL  ALL_10_CORPORA           N= 216321 | fail: R2=0 B2=0 R0B=0 R0AB=0 R1B=0 R3=0 R3_all32=0
+LEGAL_STATS kloc=(0:170929, 1:45392, 2+:0) dbl_checks=3807(kloc1=3566) ep=470(kfix1=8) rook_kfix1=0 errs=(parse:0,flip:0,epbr:0,kfix:0)
+
+=== PART 2: INDEPENDENT 1M TROMP HORVITZ-THOMPSON PROJECTIONS (sortedRnd1mFENs) ===
+N_1M=1000000 bad_m=0 flip_err=0 kfix_err=0 kfix1_in_R2=50 kfix1_in_R3=23
+SET                   RAW_HITS     HT_ESTIMATE        HT_SE |   EXACT_044_REF REL_DIFF Z_SCORE
+R_BC_all32              606651    5.191307e+45   4.2369e+42 |    5.199515e+45  -0.158%   -1.94
+R_0_all32               233274    1.993529e+45   3.6412e+42 |    1.998302e+45  -0.239%   -1.31
+R_0A_all32              190650    1.628665e+45   3.3795e+42 |    1.634301e+45  -0.345%   -1.67
+R_1_all32               141981    1.210992e+45   2.9988e+42 |    1.215563e+45  -0.376%   -1.52
+R_2_all32               115098    9.812718e+44   2.7402e+42 |    9.852772e+44  -0.407%   -1.46
+R_0_case000             230589    1.971328e+45   3.6273e+42 |    1.976445e+45  -0.259%   -1.41
+R_0A_case000            188553    1.611360e+45   3.3660e+42 |    1.617264e+45  -0.365%   -1.75
+R_1_case000             139296    1.188791e+45   2.9761e+42 |    1.193707e+45  -0.412%   -1.65
+R_2_case000             113001    9.639674e+44   2.7194e+42 |    9.682405e+44  -0.441%   -1.57
+R_0B_all32              186082    1.588985e+45   3.3475e+42 |               -        -       -
+R_0B_case000            183898    1.570987e+45   3.3331e+42 |               -        -       -
+R_0B_other31              2184    1.799768e+43   3.9075e+41 |               -        -       -
+R_0AB_all32             151731    1.295160e+45   3.0838e+42 |               -        -       -
+R_0AB_case000           150031    1.281173e+45   3.0704e+42 |               -        -       -
+R_0AB_other31             1700    1.398674e+43   3.4432e+41 |               -        -       -
+R_1B_all32              113169    9.644266e+44   2.7196e+42 |               -        -       -
+R_1B_case000            110985    9.464289e+44   2.6977e+42 |               -        -       -
+R_1B_other31              2184    1.799768e+43   3.9075e+41 |               -        -       -
+R_3_all32                91489    7.793339e+44   2.4735e+42 |               -        -       -
+R_3_case000              89789    7.653471e+44   2.4538e+42 |               -        -       -
+R_3_other31               1700    1.398674e+43   3.4432e+41 |               -        -       -
+R_3_000only              91886    7.826515e+44   2.4782e+42 |               -        -       -
+R_3_all32_rays           90855    7.741553e+44   2.4662e+42 |               -        -       -
+R_2_kloc_0               48188    4.098478e+44   1.8348e+42 |               -        -       -
+R_2_kloc_1               43301    3.694861e+44   1.7477e+42 |               -        -       -
+R_2_kloc_2               18035    1.542129e+44   1.1443e+42 |               -        -       -
+R_2_kloc_3                4669    3.997126e+43   5.8665e+41 |               -        -       -
+R_2_kloc_4plus             905    7.753685e+42   2.5889e+41 |               -        -       -
+R_3_000_sk_a1_2x          2753    2.349449e+43   4.4982e+41 |               -        -       -
+R_3_000_sk_h1_2x          2842    2.429008e+43   4.5751e+41 |               -        -       -
+R_3_000_sk_d4_2x           749    6.380682e+42   2.3454e+41 |               -        -       -
+R_3_000_sk_e4_2x           693    5.939983e+42   2.2666e+41 |               -        -       -
+R_0B_000_sk_a1_2x         5191    4.433316e+43   6.1736e+41 |               -        -       -
+R_0B_000_sk_d4_2x         2056    1.752179e+43   3.8847e+41 |               -        -       -
+R_2_000_sk_a1_2x          3505    2.996099e+43   5.0796e+41 |    3.057335e+43  -2.003%   -1.21
+R_2_000_sk_d4_2x           928    7.910765e+42   2.6117e+41 |    7.579773e+42  +4.367%   +1.27
+
+=== B2 REDUCTION RATIOS & RATIO-SCALED PROJECTIONS ONTO EXACT 044 INTEGERS ===
+  R_0B  / R_0  = 0.797071 (cut -20.293%) -> scaled onto exact |R_0|  = 1.592789e+45
+  R_0AB / R_0A = 0.795228 (cut -20.477%) -> scaled onto exact |R_0A| = 1.299642e+45
+  R_1B  / R_1  = 0.796394 (cut -20.361%) -> scaled onto exact |R_1|  = 9.680667e+44
+  R_3   / R_2  = 0.794208 (cut -20.579%) -> scaled onto exact |R_2|  = 7.825150e+44 (1.6222x Osterlund)
+  R_3(000)/R_2(000) = 0.793955 (cut -20.604%) -> scaled onto exact |R_2(000)| = 7.687398e+44
+ELAPSED_SEC 10.395
+STATUS PASS

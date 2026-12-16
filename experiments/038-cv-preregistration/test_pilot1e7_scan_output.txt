@@ -1,0 +1,11 @@
+﻿=== FRESH 100-CHUNK SCAN (pilot1e7, 2T BelowNormal) ===
+cv_scan: model=C3_p0_3f_B2o17_4f seed=20261204 range=[0,100) draws/chunk=100000 threads=2 todo=100 skipped=0
+  progress: 25/100 chunks done (last=c000025, 35.9s elapsed)
+  progress: 50/100 chunks done (last=c000048, 72.2s elapsed)
+  progress: 75/100 chunks done (last=c000074, 103.7s elapsed)
+  progress: 100/100 chunks done (last=c000099, 133.7s elapsed)
+CV_SCAN_COMPLETE chunks_done=100 skipped=0 elapsed_sec=133.745
+
+=== RESUME CHECK (expect todo=0 skipped=100) ===
+cv_scan: model=C3_p0_3f_B2o17_4f seed=20261204 range=[0,100) draws/chunk=100000 threads=2 todo=0 skipped=100
+CV_SCAN_COMPLETE chunks_done=0 skipped=100 elapsed_sec=3.806

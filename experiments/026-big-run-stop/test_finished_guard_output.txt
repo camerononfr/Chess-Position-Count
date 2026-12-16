@@ -1,0 +1,13 @@
+﻿test start: 2026-12-05T09:33:23.7024108+11:00
+1. finished outdir (expect: finished, nothing started):
+   2026-12-05 09:33:24 The big run has finished ('all phases complete' in D:\tools\tmp\s6\finished_guard\done\progress.log). Nothing started. (To re-run its last phases on purpose, use run_big.cmd.)
+   exit 0
+2. unfinished outdir while the real run is going (expect: already running, nothing started):
+   2026-12-05 09:33:25 The big run is already running (python pid 24480, 29436). Nothing started.
+   exit 0
+3. real task on demand with the edited launcher (expect: already running):
+   log: 2026-12-05 09:33:26 The big run is already running (python pid 24480, 29436). Nothing started.
+   task result 0x0
+run python pids before 24480, 29436, after 24480, 29436: unchanged True
+Windows Terminal events since step 3: 0
+test end: 2026-12-05T09:33:28.7442619+11:00

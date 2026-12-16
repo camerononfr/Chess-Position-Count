@@ -1,0 +1,13 @@
+﻿Memory check (read-only, 2026-12-10 07:53:15)
+total 31.8 GB, free 16.6 GB, commit used 23.1 of 36.0 GB
+top 6 processes by working set:
+  twoking_counter              pid  16332  WS   2.78 GB  started 12/10/2026 7:47:07 AM
+  language_server              pid   1576  WS   0.98 GB  started 12/6/2026 4:05:49 PM
+  Memory Compression           pid   3068  WS   0.79 GB  started 
+  claude                       pid  22092  WS   0.55 GB  started 12/6/2026 4:06:32 PM
+  Antigravity                  pid   9016  WS   0.51 GB  started 12/6/2026 4:05:51 PM
+  texelutil                    pid  31640  WS   0.46 GB  started 12/10/2026 7:39:17 AM
+non-runner compute processes:
+  pid 36208 python.exe started 12/10/2026 7:33:31 AM cpu-s 0 WS 0.01 GB prio BelowNormal :: D:\tools\venv\Scripts\python.exe -B -I experiments\045-two-king\verify_exact\clean_ref_py.py --part 8x8_fast --json-out D:\tools\tmp\045\v_e
+  pid 17936 python.exe started 12/10/2026 7:33:31 AM cpu-s 582 WS 0.22 GB prio BelowNormal :: "D:\tools\python\cpython-3.12-windows-x86_64-none\python.exe" -B -I experiments\045-two-king\verify_exact\clean_ref_py.py --part 8x8_fast --
+  pid 16332 twoking_counter.exe started 12/10/2026 7:47:07 AM cpu-s 124 WS 2.78 GB prio BelowNormal :: D:\tools\builds\twoking045\twoking_counter.exe --shard 59 1806 --ray on --b2 on --ma on --out "D:\tools\tmp\045\smoke_ckpt\case000_ray_b2on\

@@ -1,0 +1,12 @@
+$ perl estimate.pl 1000000 < Texel.out.94903
+Exp[Y] ~ 0.0548983 * N
+Var[Y] ~ 0.0513776 * N^2
+Sigma[Y] ~ 0.226666 * N
+Sigma[Y[S]] ~ 0.000226666 * N
+n = 1000000 samples 56011/94903 legal  53930 1674 369 25 1 10    2 avg 1/mult 0.980134556902513
+estimate 4.79082e+44 +- 3.87698e+42 at 95% confidence
+exit=0
+$ perl estimate.pl 1000000 < Texel.out.95544   (raw)
+no legality: 1 pxp capture on each of ab,cd,ef,gh. White cannot promote to bishop on h8, since g7-g6 blocks Ng6-h8. Thus White needs a wDB promotion on d8, leaving only e8 for both wLB promotions. But
+
+exit=1

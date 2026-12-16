@@ -1,0 +1,6 @@
+{"name": "crashtest-A", "outdir": "D:/tools/runs/crashtest/A", "cprgen": "D:/tools/builds/cprgen/cprgen.exe",
+ "texelutil": "D:/tools/builds/texel-patched/texelutil.exe", "mingw_bin": "D:/tools/winlibs/mingw64/bin",
+ "texel_env": {"TEXEL_PATCH_EP": "1", "TEXEL_PATCH_NFI": "1"},
+ "seed": 4242, "n_chunks": 4, "draws_per_chunk": 15000, "workers": 2, "s1_batch": 100,
+ "s2_seed": 7, "s2_pi": 0.004, "s2_batch": 2, "s2_timeout": 1800, "retry_seeds": [1, 2], "retry_timeout": 900,
+ "priority": "below_normal"}

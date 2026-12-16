@@ -1,0 +1,24 @@
+=== @verifier-audit CLEAN-ROOM INDEPENDENT M3 VERIFICATION ===
+
+[PART A] Clean-Room 4x4 Chess DP (with Castling + En Passant + 5-Zone + DFA) Bijection & Uniformity:
+  DP_WTM (Order B) = 157,764 == DP_WTM (Order A) = 157,764
+  DP_ALL (2*WTM)   = 315,528 == BruteForce |R|   = 315,528 (exact_set_eq=True)
+  Subcase slices (WTM): castling=362, en_passant=3,520
+  Roundtrip rank(unrank(r)) == r failures = 0 / 315,528
+  40k xoshiro256** (8 jumped chunks): 100-bin chi2 = 103.876 (df=99, p=0.3489)
+  BTM share = 0.50215 (true 0.50000); EP share = 0.02185 (true 0.02231)
+  Rej rate  = 0.65580 (exact theory 0.66162)
+  Adversarial S=1025 (41k draws): chi2_1024 = 1006.85 (p=0.6430), rej=0.99566 vs 0.99805
+
+[PART B] Independent MC Check of Theorem 1.2(3b) (Unknown-W_R 2P Diff) & Per-Chunk Rounded 3P:
+  Thm 1.2(3b) Unknown-W_R 2P Diff: mean=959.780 vs L=960 | Var_emp/Var_theory = 0.9999
+  Per-chunk rounded 3P (K=20): mean=236519.70 vs L=236400.00 | E[Var_draw]/Var_emp = 1.0020, E[Var_chunk]/Var_emp = 1.0044
+  95% CI coverage: draw-level SE = 91.08%, K-chunk Student-t_19 = 92.14%
+
+[PART C] Exact Raw Data Recomputation (pilot1e7 + Tromp 1M + 029 + Table 4.1):
+  Settled pilot1e7: L = 4.823004e+44, SE = 6.3016e+41 (0 mismatch vs M3)
+  Tromp 1M 9-stage ladder max Fraction vs float rel diff = 8.629e-14
+  029 complexity-ladder S1 multiplier = 1.065477x
+  Table 4.1 exact match: 018 4d HW = +-0.0335%, 3c spd = 4.00x, 4c spd = 4.71x (+-0.0154%), 5b floor = 10.36x
+
+ALL INDEPENDENT M3 CHECKS PASSED.

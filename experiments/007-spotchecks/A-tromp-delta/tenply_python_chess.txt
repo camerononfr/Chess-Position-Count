@@ -1,0 +1,4 @@
+r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6 0 6
+legal EP: ['exd6']
+matches input 4 fields: True
+model m_full 1 minopp 7 cpr-representable choices 0

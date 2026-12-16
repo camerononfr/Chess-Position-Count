@@ -1,0 +1,8 @@
+cmd: python -I item5_estimator.py ../../004-tromp-ep-bug/delta_10k_texel_out.txt ../../004-tromp-ep-bug/delta_10k_survivors.json item2_final.json ../../../external/ChessPositionRanking/Texel.out.94903 ../../../external/ChessPositionRanking/Texel.out.95544
+DeltaU sample: n=10000 legal=89 (m_cpr=0: 57, m_cpr>0: 32) illegal=234
+  B_omit   = 6.6426e+39  SE 8.7737e+38  +-1.96SE 1.7196e+39
+  B_mult   = 1.5344e+39  SE 2.8005e+38  +-1.96SE 5.4890e+38
+  B_total  = 8.1770e+39  SE 9.1987e+38  +-1.96SE 1.8029e+39
+  1M#1: Tromp 4.790819e+44 +- 3.876982e+42 (legal 56011) -> corrected 4.790900e+44 +- 3.876982e+42  CI [4.752131e+44, 4.829670e+44]  shift +0.00171%
+  1M#2: Tromp 4.853040e+44 +- 3.900399e+42 (legal 56743) -> corrected 4.853122e+44 +- 3.900400e+42  CI [4.814118e+44, 4.892126e+44]  shift +0.00168%
+  2M: Tromp 4.821929e+44 +- 2.749735e+42 (legal 112754) -> corrected 4.822011e+44 +- 2.749735e+42  CI [4.794514e+44, 4.849508e+44]  shift +0.00170%

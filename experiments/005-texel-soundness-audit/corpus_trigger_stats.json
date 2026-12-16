@@ -1,0 +1,17 @@
+{
+  "occ_lt25_all": {
+    "n": 31,
+    "texel_illegal": 0,
+    "assumed_nonforced_irrev": 1
+  },
+  "pawn_check_all": {
+    "n": 1270,
+    "texel_illegal": 0,
+    "assumed_nonforced_irrev": 304
+  },
+  "first_1k_legal": {
+    "n": 1000,
+    "texel_illegal": 0,
+    "assumed_nonforced_irrev": 49
+  }
+}

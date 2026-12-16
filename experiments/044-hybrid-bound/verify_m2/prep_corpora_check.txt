@@ -1,0 +1,21 @@
+=== verify_m2 Prep: Known-Legal Corpora Loader Check (COMPUTED) ===
+python=3.12.16 dont_write_bytecode=True python_chess=1.11.2
+  tromp_1m_1_94903          :   56011 rows  [OK]
+  tromp_1m_2_95544          :   56743 rows  [OK]
+  pilot1e7_s2_2827          :    2827 rows  [OK]
+  pilot1e7_u23_022          :      23 rows  [OK]
+  pilot10k_009_569          :     569 rows  [OK]
+  pilot10k_010_u4           :       4 rows  [OK]
+  deltaU_004_89             :      89 rows  [OK]
+  pilot1k_002_50            :      50 rows  [OK]
+  sortedRnd100kLegalFENs    :  100000 rows  [OK]
+  edge_003_and_C6_plies     :     402 rows  [OK]
+Total rows loaded          : 216718
+Distinct 4-field D1 FENs   : 213893
+100kLegal non-'-' EP lines : 0 (non-strictly-legal under D1: 0)
+Elapsed                    : 7.261 s
+STATUS: PASS
+
+--- STDERR ---
+c:\Users\eljay\Music\Chess Positions\experiments\044-hybrid-bound\verify_m2\load_legal_corpora.py:4: SyntaxWarning: invalid escape sequence '\S'
+  Run ONLY via run_capped.ps1 with: D:\tools\venv\Scripts\python.exe -B -I

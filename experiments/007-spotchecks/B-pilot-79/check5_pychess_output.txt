@@ -1,0 +1,12 @@
+  73  Both Kings in Check                           python-chess confirms specific reason: True
+  38  Side Not To Move in Check                     python-chess confirms specific reason: True
+  14  Adjacent Kings                                python-chess confirms specific reason: True
+   7  No Possible Last Move (1-ply retro)           python-chess confirms specific reason: None
+   6  Illegal Capture-Promotion Budget              python-chess confirms specific reason: None
+   6  Triple+ Check                                 python-chess confirms specific reason: None
+   4  Illegal Opposing Pawn Budget                  python-chess confirms specific reason: None
+   1  Illegal Promotion Budget Exceeded             python-chess confirms specific reason: None
+   1  Illegal White Pawn Capture Budget             python-chess confirms specific reason: None
+python-chess categories: 125  confirmed: 125
+other categories (to texelutil): 25
+UNCONFIRMED python-chess-category rows: []

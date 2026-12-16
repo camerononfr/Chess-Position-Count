@@ -1,0 +1,120 @@
+{
+  "verdict": "PASS",
+  "total_wall_sec": 544.76,
+  "stage1": {
+    "manifest_count": 25,
+    "orig_exe_sha": "7bf3c18ffd239107492c67193c7667c49a14cabcba6a39ed8863018db000f9d1"
+  },
+  "stage2": {
+    "vs_exe_sha": "34fd5cf6c3ff5d92fb1328264271479f860ddf6a5479eeec56a1a84cf7db9b66",
+    "certify_18_sec": 5.188910500030033,
+    "bonus_default": {
+      "index": 0,
+      "fen4": "1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 33.5661,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    "bonus_high": {
+      "index": 0,
+      "fen4": "1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 14.9898,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    }
+  },
+  "stage3": {
+    "audit_rows": 18,
+    "fi_rejected": 12
+  },
+  "stage4_regressions": {
+    "passed": 3
+  },
+  "verify_18_sec": 314.62,
+  "sweeps": {
+    "SuiteA_68_targeted_legals": {
+      "total": 68,
+      "illegal": 0,
+      "unknown": 68,
+      "budget_exceeded": 1,
+      "engine_sec": 13.1857,
+      "wall_sec": 13.22976859996561,
+      "false_lines": []
+    },
+    "SuiteC_6_nearmiss17_legals": {
+      "total": 6,
+      "illegal": 0,
+      "unknown": 6,
+      "budget_exceeded": 0,
+      "engine_sec": 0.168304,
+      "wall_sec": 0.21267590002389625,
+      "false_lines": []
+    },
+    "Corpus_deltaU_89_legals": {
+      "total": 89,
+      "illegal": 0,
+      "unknown": 89,
+      "budget_exceeded": 0,
+      "engine_sec": 1.26696,
+      "wall_sec": 1.3114325000206009,
+      "false_lines": []
+    },
+    "Corpus_pilot10k_573_legals": {
+      "total": 573,
+      "illegal": 0,
+      "unknown": 573,
+      "budget_exceeded": 0,
+      "engine_sec": 13.9269,
+      "wall_sec": 13.967232900031377,
+      "false_lines": []
+    },
+    "Corpus_pilot1e7_2850_legals": {
+      "total": 2850,
+      "illegal": 0,
+      "unknown": 2850,
+      "budget_exceeded": 0,
+      "engine_sec": 43.6603,
+      "wall_sec": 22.65199650003342,
+      "false_lines": []
+    },
+    "SuiteB_hi22_2326_100k_64split": {
+      "total": 2326,
+      "illegal": 0,
+      "unknown": 2326,
+      "budget_exceeded": 412,
+      "engine_sec": 49.4762,
+      "wall_sec": 27.766680700005963,
+      "false_lines": []
+    },
+    "SuiteB_lo22_2269_10k_16split": {
+      "total": 2269,
+      "illegal": 0,
+      "unknown": 2269,
+      "budget_exceeded": 2073,
+      "engine_sec": 108.3096,
+      "wall_sec": 66.85963649995392,
+      "false_lines": []
+    },
+    "Tromp_sample10k_full_default": {
+      "total": 10000,
+      "illegal": 0,
+      "unknown": 10000,
+      "budget_exceeded": 3,
+      "engine_sec": 200.9305,
+      "wall_sec": 104.54638459999114,
+      "false_lines": []
+    },
+    "Tromp_all_112754_300k": {
+      "total": 112754,
+      "illegal": 0,
+      "unknown": 112754,
+      "budget_exceeded": 764,
+      "engine_sec": 474.27200000000005,
+      "wall_sec": 244.3213834000053,
+      "false_lines": []
+    }
+  },
+  "total_legals_tested_excl_10k_subset": 120938
+}

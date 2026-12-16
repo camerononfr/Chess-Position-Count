@@ -1,0 +1,16 @@
+# classify (first-match) on Tromp's sortedRnd1mFENs
+ 102541 adjK
+  79824 budTrapped
+   1132 cornerB
+    702 epBad
+ 665446 ntmChk
+   4183 pawnCap
+   6969 retro1
+  82606 survivor
+  29962 tm3
+  26635 trompDbl
+# survivor agreement with features (feat1m_node.tsv): rows rule/rule and survivor/survivor
+ 917394 rule rule
+  82606 survivor survivor
+# multiplicities on Tromp's 1M: num1 vs m_full, m_full vs m_cpr
+num1!=m_full: 0  m_full!=m_cpr: 16

@@ -1,0 +1,3 @@
+cert039-v1 summary: total=1 illegal=0 unknown=1 elapsed=0.062s
+--------------------------------------------------------------------------------------------------------------
+[pilot10k_last_unk] UNKNOWN |    14.11 ms | UNKNOWN_SURVIVING_WITNESS    | 1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -

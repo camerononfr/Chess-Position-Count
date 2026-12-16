@@ -1,0 +1,5777 @@
+{
+ "stats": {
+  "survivors": 323,
+  "m_full native": 78,
+  "m_full native == model": 78,
+  "m_cpr==0": 245,
+  "items": 449,
+  "items ranked+roundtrip ok": 95,
+  "items crash": 354,
+  "items bad roundtrip": 0,
+  "items unresolved": 0,
+  "mismatches vs 004 json": 0
+ },
+ "mismatches": [],
+ "per_survivor": {
+  "0": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8700154539750938518005533063334188281475042262",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "1": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "2": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4321766543246610826781445585869871421777921395",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4321766561261965342311521627569660171044865395",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 3,
+     "outcome": "ranked",
+     "rank": "4321766605318002670201183975796964449421313395",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    }
+   ],
+   "m_model": 4,
+   "m_cpr": 3,
+   "m_full_native": 4,
+   "m_full": 4,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "3": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "4": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8707547993323026271200524180775051234477499127",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8707547928980044591778351065467914737197499127",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 2,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "5": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "6": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "7": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "8": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4342485757858822037676808317377929887291293163",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "9": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "10": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "11": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8707641856426926487235445753618371494439948936",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "12": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "13": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "14": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "15": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "16": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "17": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "18": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "19": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8700593424147608446415749095358876020223832909",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "20": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "21": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "22": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "23": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4326003499445739597511789293956029861791675522",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "24": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "25": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "26": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "27": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "28": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8697368357450426068926354453050248551236096486",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "29": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4344321587090263878773108869308968232123152964",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "30": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "31": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "32": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "33": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "34": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "35": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "36": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "37": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "38": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "39": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "40": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "41": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "42": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "43": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4337227911709082221582686034402856456714815065",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "44": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "45": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "46": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "47": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "48": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "49": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "50": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "51": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "52": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "53": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8704932261814108093547514678126824452148998872",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "54": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "55": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4337243090299474987946867168262191156229301259",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "56": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "57": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "58": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "59": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "60": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "61": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4336553003832111045972554761461254796060411230",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "62": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "63": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "64": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4334108954637011270828328063548914562825479465",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "65": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8705123651103766125719298882783393055368854707",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "66": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "67": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "68": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8690856003671606519822239372643202493844575398",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "69": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "70": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "71": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "72": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "73": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "74": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "75": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "76": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4344232883501826721930280345552367902331466106",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "77": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "78": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "79": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "80": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "81": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "82": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "83": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8692389323004063118736507629543888973215768854",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "84": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "85": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "86": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "87": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "88": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8695901818075296335840845962580312366254586801",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "89": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "90": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "91": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "92": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "93": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "94": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "95": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "96": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "97": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "98": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8690445299848343153769654140393587980711476943",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "99": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "100": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "101": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "102": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "103": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4342685212650405095485148127592570568387189695",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "104": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "105": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "106": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "107": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "108": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8691588709115570690639020152008163186869757912",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8691588667610989762295742054343840962255357912",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 2,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "109": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "110": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "111": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "112": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "113": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "114": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "115": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "116": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "117": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4343508390222763438929167245910469388193203190",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "118": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4342597567993191579929204984720269875951406249",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "119": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "120": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4349028675445937828670670856308507883575812403",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "121": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4328335768245243771133402008576531925085707912",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "122": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "123": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "124": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8699902842887100775407160182404263314098861765",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "125": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "126": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4319844793005683021943199129891453852881884292",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "127": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "128": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "129": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4328315870911905452057647306478906757934789720",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "130": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 2,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "131": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "132": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "133": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "134": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4319944629366462144886583280249846240287472774",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "135": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "136": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "137": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "138": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "139": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "140": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4330515262281810560731279608614679328915672841",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "141": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "142": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "143": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "144": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "145": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "146": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "147": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8685132837404706891393947141328116937755043877",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "148": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "149": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "150": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "151": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "152": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4335558734832558021079233302944205818111510192",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "153": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "154": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "155": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "156": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8704964080171672615455105926728204746283176910",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "157": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "158": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "159": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "160": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8700356290127143908068705649479601039331885565",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "161": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8692361198962680531549251870082573980556060081",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 3,
+     "outcome": "ranked",
+     "rank": "8692361256947098369373930349174917587432860081",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 4,
+     "outcome": "ranked",
+     "rank": "8692361231900040961151976968849981521053660081",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 5,
+     "outcome": "ranked",
+     "rank": "8692361242213311503471539827578323974252060081",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    }
+   ],
+   "m_model": 6,
+   "m_cpr": 4,
+   "m_full_native": 6,
+   "m_full": 6,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "162": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "163": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "164": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "165": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "166": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4334698076429687661122800065363436625399902105",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "167": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "168": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8698363033053075429848155696239801254556617417",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8698363395859357542522939010837934953788617417",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 2,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "169": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4336276814750618515219369157025097612080411732",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4336276805478076157412275869914080406743451732",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "4336277031834030919924372971865866039162651732",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 3,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 4,
+   "m_cpr": 3,
+   "m_full_native": 4,
+   "m_full": 4,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "170": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "171": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "172": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "173": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8699202837551394884758352915717161366564581705",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 3,
+     "outcome": "ranked",
+     "rank": "8699202949606146946775116342030390173028581705",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    }
+   ],
+   "m_model": 4,
+   "m_cpr": 2,
+   "m_full_native": 4,
+   "m_full": 4,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "174": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "175": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "176": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "177": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "178": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "179": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "180": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "181": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "182": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "183": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "184": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "185": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "186": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "187": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "188": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "4335807951153550602853009848731759701673082675",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "189": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8699339536440895342751894524416952253437109219",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "190": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8691239770700969628754646478800341233032827223",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "191": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "192": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "193": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "194": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "195": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "196": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "4348253076456482584336981929612139306335303925",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "197": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8712092274841556445860293585021298035731776772",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 3,
+     "outcome": "ranked",
+     "rank": "8712092270312378275482722441375237152496576772",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 4,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 5,
+     "outcome": "ranked",
+     "rank": "8712092267034625798493613256633880357782976772",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    }
+   ],
+   "m_model": 6,
+   "m_cpr": 3,
+   "m_full_native": 6,
+   "m_full": 6,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "198": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "199": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "200": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "201": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "202": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8691706255898146682198002488471404952265281603",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "203": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "204": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 2,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "205": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "206": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "207": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "208": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8692517023207212425602275856098663101651370756",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "209": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "210": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4342557464790171068292257601942096271057401775",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "211": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "212": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "213": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "214": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "215": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "216": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "217": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4344708411584618101562092685382030777752874322",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "218": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8699912600672380177954925312471519939854270888",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "219": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "220": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "221": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "222": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "223": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "224": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "225": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "226": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "227": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8700058467658843868341980853708437635173993327",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "228": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8685087258677982976834887477655105024958750340",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8685087259004105123540205764169296831652638340",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 2,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "229": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "230": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "231": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4342983720679828576812890078037454199554075887",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "232": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "233": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "234": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "235": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "236": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "4344363933536306572755205781857071437814759570",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 4
+    },
+    {
+     "k": 3,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 4,
+   "m_cpr": 1,
+   "m_full_native": 4,
+   "m_full": 4,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "237": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "238": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "239": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4328477284747921654128808062251740020637856236",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "240": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "241": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8683095548513611476575518739677460905602109794",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "242": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4349040111144541436838319771099590097267645714",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "243": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "244": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "245": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "246": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "247": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4336788333362214157601951425190950537938587384",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4336787926184259866365814441545845389624987384",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "4336788443981214212037823670036083947013787384",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    },
+    {
+     "k": 3,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 4,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 5,
+     "outcome": "ranked",
+     "rank": "4336790344424248314187505588648041106053787384",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 6
+    }
+   ],
+   "m_model": 6,
+   "m_cpr": 4,
+   "m_full_native": 6,
+   "m_full": 6,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "248": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "249": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "250": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "251": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "252": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8704000325018787959475278747478904969241364948",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "253": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "254": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "255": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "256": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "257": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "258": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "259": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "260": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "261": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8703692558362801096581462601537793141557579839",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "262": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "263": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "264": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "265": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8695740114557267984546702882415680044207775314",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "266": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4328849631383533998823931038025907877998067718",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "267": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8690518405762222721985257505312026011749472541",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "268": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "269": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "270": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8684835150983520190148433013897098190501080429",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "271": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "4344133404441932483704221311127796270807150973",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "272": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "273": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "274": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "275": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8699335199634514698037734267641292308232549976",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "276": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "277": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "278": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "279": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "280": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "281": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "282": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "283": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8707892542522045099950957587103885223682203546",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "284": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8691302566442543463369890922096319239155004238",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    },
+    {
+     "k": 2,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "285": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4326542085246972367648729318231496343777809723",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "286": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "287": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "288": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "289": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "290": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4334930294046436342706547050656501012163989611",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "291": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "292": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "293": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8707656941816100675949311851697153139911614067",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "294": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "295": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "296": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "297": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "298": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "299": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "300": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "301": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "302": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "303": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "304": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "305": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "306": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "307": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "308": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "4335231091057337602943401418275909049377897698",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "309": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "310": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8698090041795056821091783155298086410619717784",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "311": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "312": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "313": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8683172792600890679460110609204317090680848692",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "314": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "ranked",
+     "rank": "8698746776471995368745770046826766593149890299",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "315": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "316": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "317": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "8706759654936471069530943463802273848944705134",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "318": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "319": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "320": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 2,
+     "outcome": "ranked",
+     "rank": "8707561131626455226727009662143374333151479341",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 3
+    }
+   ],
+   "m_model": 3,
+   "m_cpr": 1,
+   "m_full_native": 3,
+   "m_full": 3,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  },
+  "321": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    }
+   ],
+   "m_model": 1,
+   "m_cpr": 0,
+   "m_full_native": null,
+   "m_full": 1,
+   "m_full_source": "model only",
+   "bad_roundtrip": []
+  },
+  "322": {
+   "ks": [
+    {
+     "k": 0,
+     "outcome": "crash",
+     "stderr": "tion\\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp"
+    },
+    {
+     "k": 1,
+     "outcome": "ranked",
+     "rank": "4336684162572094291031544766756820688517568410",
+     "same_position": true,
+     "same_k": true,
+     "m_reported": 2
+    }
+   ],
+   "m_model": 2,
+   "m_cpr": 1,
+   "m_full_native": 2,
+   "m_full": 2,
+   "m_full_source": "native cpr unrank",
+   "bad_roundtrip": []
+  }
+ }
+}

@@ -1,0 +1,65 @@
+diff -ru "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgame.cpp" texel-patched/lib/texelutillib/pg/proofgame.cpp
+--- "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgame.cpp"	2026-12-03 17:33:58.983460600 +1100
++++ texel-patched/lib/texelutillib/pg/proofgame.cpp	2026-12-03 20:53:55.690920400 +1100
+@@ -32,6 +32,7 @@
+ 
+ #include <iostream>
+ #include <climits>
++#include <cstdlib>
+ #include <functional>
+ #include <mutex>
+ 
+@@ -91,6 +92,14 @@
+     }
+ }
+ 
++// SESSION-2B PATCH: if env TEXEL_PATCH_EP is set, reverse move generation in
++// computeLastMoves also generates predecessors carrying an en passant square.
++static bool
++patchAllEpSquares() {
++    static const bool v = std::getenv("TEXEL_PATCH_EP") != nullptr;
++    return v;
++}
++
+ static void
+ resetMoveCnt(Position& pos) {
+     pos.setFullMoveCounter(1);
+@@ -146,7 +155,7 @@
+             break;
+ 
+         std::vector<UnMove> unMoves;
+-        RevMoveGen::genMoves(goalPos, unMoves, false);
++        RevMoveGen::genMoves(goalPos, unMoves, patchAllEpSquares());
+ 
+         auto canAnalyze = [](const Position& pos) {
+             return BitBoard::bitCount(pos.occupiedBB()) >= 25; // Hack to avoid expensive endgame positions
+@@ -177,7 +186,7 @@
+                     continue;
+                 } else {
+                     std::vector<UnMove> unMoves2;
+-                    RevMoveGen::genMoves(tmpPos, unMoves2, false);
++                    RevMoveGen::genMoves(tmpPos, unMoves2, patchAllEpSquares());
+                     valid = !unMoves2.empty();
+                 }
+             }
+diff -ru "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgamefilter.cpp" texel-patched/lib/texelutillib/pg/proofgamefilter.cpp
+--- "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgamefilter.cpp"	2026-12-03 17:33:58.984460400 +1100
++++ texel-patched/lib/texelutillib/pg/proofgamefilter.cpp	2026-12-03 20:53:55.783447200 +1100
+@@ -34,6 +34,7 @@
+ #include <iomanip>
+ #include <fstream>
+ #include <string>
++#include <cstdlib>
+ #include <climits>
+ #include <mutex>
+ 
+@@ -276,7 +277,8 @@
+         if (minCost == INT_MAX) {
+             setIllegal("Other");
+         } else {
+-            ProofGame pg(TextIO::startPosFEN, line.fen, true, {}, true, log);
++            // SESSION-2B PATCH: env TEXEL_PATCH_NFI disables useNonForcedIrreversible here.
++            ProofGame pg(TextIO::startPosFEN, line.fen, true, {}, std::getenv("TEXEL_PATCH_NFI") == nullptr, log);
+             ProofGame::Result result;
+             auto opts = ProofGame::Options().setSmallCache(true).setMaxNodes(2);
+             minCost = pg.search(opts, result);

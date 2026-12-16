@@ -1,0 +1,2 @@
+seed 8086; reps 10000; multiplicity law [(1, 0.95), (2, 0.04), (3, 0.01)]; NS = cpr size
+[rare stage-2 illegal (0.1%)] n=10000000 pc=0.056 pi=0.005 u=0.0: truth 4.751884e+44; mean L^ 4.751968e+44 (bias +0.0018% +- 0.0015%); empirical SD/L 0.1450%; mean SE^2 / empirical Var 0.986 (phase-2 share of mean SE^2 0.174); CI95 coverage (outcomes revealed) 0.9484; reported interval coverage 0.9484, mean width/L 0.5637%; compute() failures 0/10000

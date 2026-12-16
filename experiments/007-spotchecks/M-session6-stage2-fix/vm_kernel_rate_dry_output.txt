@@ -1,0 +1,2 @@
+set dry: 56678 positions (56678 distinct), 56678 with output; rc [0, 0, 0, 0]; wall 165 s (4 processes)
+verdicts of the stage-2 first step (EP=1, NFI unset): {'unknown': 56678}

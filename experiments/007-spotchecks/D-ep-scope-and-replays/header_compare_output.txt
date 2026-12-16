@@ -1,0 +1,4 @@
+header cases: 18
+all 18 header per-case values == recomputed cpr WTM per-case: True
+header ep=1 values == recomputed CountChess-full (e7882b7 code) per-case: [False, False, False, False, False, False, False, False, False]
+header total line: 8726713169886222032347729969256422370854716254

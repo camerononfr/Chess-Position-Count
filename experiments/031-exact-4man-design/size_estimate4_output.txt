@@ -1,0 +1,141 @@
+=========================================================================================================
+EXACT 4-MAN STATIC UNIVERSE S_4 COMBINATORIAL SIZING & CROSS-CHECKS (Experiment 031)
+=========================================================================================================
+Timings (1 thread, Python): no-castling=0.723s, castling=0.250s, ep+c1=0.078s, total=1.051s
+
+1. MATERIAL SIGNATURE INVENTORY (PROVEN + COMPUTED)
+   - Undirected families (up to colour swap; matches NULP/Syzygy): 30 = 15 (K+2 vs K) + 15 (K+1 vs K+1)
+       * Pawnless: 20 (10 of K+2 vs K + 10 of K+1 vs K+1)
+       * Pawn-bearing: 10 (5 of K+2 vs K + 5 of K+1 vs K+1)
+       * Like-piece (two identical pieces of one colour): 5 (KQQvK, KRRvK, KBBvK, KNNvK, KPPvK)
+       * Distinct-piece (Syzygy == NULP): 25/30
+   - Directed signatures (White vs Black distinguished):           55 = 30 (K+2 vs K) + 25 (K+1 vs K+1)
+       * 5 colour-symmetric (KQvKQ, KRvKR, KBvKB, KNvKN, KPvKP) + 25 asymmetric pairs (x2 = 50)
+       * Total (directed signature, stm) slices: 110 (55 canonical up to colour swap)
+
+2. EXACT NO-CASTLING, NO-EP STATIC COUNTS PER UNDIRECTED FAMILY (COMPUTED)
+Family     Dir  Sym   One-dir WTM   One-dir BTM  Full (all dir)  NULP classes  Syzygy orbits
+--------------------------------------------------------------------------------------------
+KQQvK       2  8x2     2,828,560     6,830,292      19,317,704     1,208,031      2,415,063
+KQRvK       2  8x2     6,911,296    13,660,584      41,143,760     2,571,940      2,571,940
+KQBvK       2  8x2     7,698,432    13,660,584      42,718,032     2,670,227      2,670,227
+KQNvK       2  8x2     8,245,296    13,660,584      43,811,760     2,738,690      2,738,690
+KQPvK       2  2x2     6,547,394    10,249,464      33,593,716     8,398,429      8,398,429
+KRRvK       2  8x2     4,162,592     6,830,292      21,985,768     1,374,940      2,748,851
+KRBvK       2  8x2     9,366,840    13,660,584      46,054,848     2,878,883      2,878,883
+KRNvK       2  8x2     9,905,048    13,660,584      47,131,264     2,946,334      2,946,334
+KRPvK       2  2x2     7,877,172    10,249,464      36,253,272     9,063,318      9,063,318
+KBBvK       2  8x2     5,082,028     6,830,292      23,824,640     1,489,788      2,978,430
+KBNvK       2  8x2    10,875,504    13,660,584      49,072,176     3,067,466      3,067,466
+KBPvK       2  2x2     8,633,230    10,249,464      37,765,388     9,441,347      9,441,347
+KNNvK       2  8x2     5,749,652     6,830,292      25,159,888     1,573,368      3,145,616
+KNPvK       2  2x2     9,149,450    10,249,464      38,797,828     9,699,457      9,699,457
+KPPvK       2  2x2     3,613,342     3,824,744      14,876,172     3,719,043      7,438,086
+--------------------------------------------------------------------------------------------
+KQvKQ       1  8x2     8,952,608     8,952,608      17,905,216     1,119,216      1,119,216
+KQvKR       2  8x2     8,952,608    10,780,728      39,466,672     2,467,122      2,467,122
+KQvKB       2  8x2     8,952,608    11,832,464      41,570,144     2,598,414      2,598,414
+KQvKN       2  8x2     8,952,608    12,535,256      42,975,728     2,686,438      2,686,438
+KQvKP       2  2x2     6,741,936     9,963,008      33,409,888     8,352,472      8,352,472
+KRvKR       1  8x2    10,780,728    10,780,728      21,561,456     1,347,906      1,347,906
+KRvKB       2  8x2    10,780,728    11,832,464      45,226,384     2,827,104      2,827,104
+KRvKN       2  8x2    10,780,728    12,535,256      46,631,968     2,915,128      2,915,128
+KRvKP       2  2x2     8,100,040     9,963,008      36,126,096     9,031,524      9,031,524
+KBvKB       1  8x2    11,832,464    11,832,464      23,664,928     1,479,198      1,479,198
+KBvKN       2  8x2    11,832,464    12,535,256      48,735,440     3,046,420      3,046,420
+KBvKP       2  2x2     8,891,360     9,963,008      37,708,736     9,427,184      9,427,184
+KNvKN       1  8x2    12,535,256    12,535,256      25,070,512     1,567,222      1,567,222
+KNvKP       2  2x2     9,408,532     9,963,008      38,743,080     9,685,770      9,685,770
+KPvKP       1  2x2     7,436,088     7,436,088      14,872,176     3,718,044      3,718,044
+--------------------------------------------------------------------------------------------
+TOTAL NC    55                                    1,035,174,640   125,110,423
+  Pawnless (20 families, 36 dir): full =     713,028,288, NULP =    44,573,835
+  Pawn     (10 families, 19 dir): full =     322,146,352, NULP =    80,536,588
+  CHECK vs Kryukov NULP E-C- (125,110,423): 125,110,423 == 125,110,423 -> EXACT MATCH!
+  CHECK vs Syzygy KPvKP (3,718,044), KRvKR (1,347,906), KPPvK (7,438,086): ALL 3 EXACT MATCH!
+
+3. EXACT CASTLING-RIGHT 4-MAN STATIC COUNTS & STM-RULE FILTER (COMPUTED)
+Family    Full Static  STM-Allowed  STM-Unreach  NULP Calc   NULP Ref    Match
+------------------------------------------------------------------------------
+kqrk           21,356       21,356            0     10,678     10,678   EXACT!
+krrk           23,284       23,172          112     11,642     11,642   EXACT!
+krbk           24,090       24,090            0     12,045     12,045   EXACT!
+krnk           24,750       24,750            0     12,375     12,375   EXACT!
+krpk           19,692       17,888        1,804      9,846      9,846   EXACT!
+kqkr           21,414       11,920        9,494     10,707     10,707   EXACT!
+krkr           22,982       11,920       11,062     11,491     11,491   EXACT!
+krkb           24,268       11,920       12,348     12,134     12,134   EXACT!
+krkn           24,932       11,920       13,012     12,466     12,466   EXACT!
+krkp           19,548        9,240       10,308      9,774      9,774   EXACT!
+------------------------------------------------------------------------------
+TOTAL C       226,316      168,176       58,140    113,158    113,158   EXACT!
+  2-bit castling masks detail (all 6 non-empty 2-bit masks):
+    krkr cr=Kk: static=2 (STM-allowed=0, STM-rule-unreach=2)
+    krkr cr=Kq: static=2 (STM-allowed=0, STM-rule-unreach=2)
+    krkr cr=Qk: static=2 (STM-allowed=0, STM-rule-unreach=2)
+    krkr cr=Qq: static=2 (STM-allowed=0, STM-rule-unreach=2)
+    krrk cr=KQ: static=95 (STM-allowed=39, STM-rule-unreach=56)
+    krrk cr=kq: static=95 (STM-allowed=39, STM-rule-unreach=56)
+
+4. EXACT EN PASSANT 4-MAN STATIC COUNTS & NULP RECONCILIATION (KPvKP ONLY; COMPUTED)
+  NULP raw EP (ignoring empty ep_sq/orig_sq):   46,034 wtm /   92,068 full -> 23,017 classes == 23,017 EXACT MATCH!
+    - Rejected by D1 (wk on ep_sq):                764 wtm /    1,528 full  (382 classes)
+    - Rejected by D1 (wk/bk on orig_sq):         1,484 wtm /    2,968 full  (742 classes)
+  D1 static EP (ep_sq & orig_sq empty):         43,786 wtm /   87,572 full  (21,893 classes)
+    - Strictly legal D1 EP capture:             43,786 wtm (100.00% of D1 static; PROVEN)
+    - Pre-push y statically illegal (1-ply U):   1,420 wtm /    2,840 full  (710 classes)
+    - Pre-push y statically legal:              42,366 wtm /   84,732 full  (21,183 classes)
+    - Pre-push y failing 1-ply retro check:          0 wtm
+
+5. GRAND TOTAL 4-MAN STATIC UNIVERSE S_4 & NULP A318266(4) EXACT MATCH (COMPUTED)
+  No-castling, no-EP (55 dir):              1,035,174,640
+  Castling-right (all 15 masks):                  226,316  (STM-allowed: 168,176; STM-unreach: 58,140)
+  En passant (D1 static, KPvKP):                   87,572  (pre-push legal: 84,732; pre-push illegal: 2,840)
+  En passant + Castling (E&C):                          0  (PROVEN: impossible with 4 men)
+  GRAND TOTAL S_4 (D1 static universe):     1,035,488,528  (~1.035489e9)
+  Post-trivial-rules S_4 (STM & pre-EP):    1,035,427,548  (minus 60,980 proven 1-ply unreachables)
+  CHECK vs Kryukov NULP / OEIS A318266(4):    125,246,598 == 125,246,598 -> EXACT MATCH TO ALL 9 DIGITS!
+  Exact C1 isolated-illegality in KBPvK (4 corners): 26,612 (13,084 otm + 13,528 opp; per corner: 3,271 otm + 3,382 opp)
+
+6. EXACT ZERO-RESIDUAL RECONCILIATION WITH LIPPOLD (1996) TABLES 1-2 (28/28 CELLS)
+Endgame     Our WTM     Pred W  ResW     Our BTM    Pred B  ResB    Lip (com-cor) W / B
+----------------------------------------------------------------------------------------
+KRRvK     4,162,592   +175,168     0   6,830,292        +0     0        464 / 319,372   
+KBBvK     5,082,028   +193,284     0   6,830,292        +0     0      1,716 / 199,892   
+KBNvK    10,875,504   +398,780     0  13,660,584        +0     0      2,560 / 194,060   
+KQvKQ     8,952,608   +447,888     0   8,952,608  +447,888     0     74,596 / 74,596    
+KQvKR     8,952,608   +447,888     0  10,780,728  +447,888     0     56,680 / 74,748    
+KQvKB     8,952,608   +447,888     0  11,832,464  +447,888     0     89,308 / 75,224    
+KQvKN     8,952,608   +447,888     0  12,535,256  +447,888     0     19,024 / 74,676    
+KRvKR    10,780,728   +447,888     0  10,780,728  +447,888     0     58,736 / 58,736    
+KRvKB    10,780,728   +447,888     0  11,832,464  +447,888     0    101,080 / 61,504    
+KRvKN    10,780,728   +447,888     0  12,535,256  +447,888     0     19,168 / 60,368    
+KQvKP     6,741,936 +1,469,344     0   9,963,008  +333,936     0    156,076 / 55,168    
+KRvKP     8,100,040 +1,704,352     0   9,963,008  +333,936     0    181,816 / 47,426    
+KBvKP     8,891,360 +1,834,560     0   9,963,008  +333,936     0    197,834 / 87,564    
+KNvKP     9,408,532 +1,927,370     0   9,963,008  +333,936     0    205,930 / 14,796    
+  ALL 28 / 28 Lippold Table 1-2 'complete' cells reconciled with ZERO residual!
+
+7. EXACT MEMORY & INDEXING SIZING FOR D1(4) SOLVER ARCHITECTURE
+  Total full static S_4 (all 55 directed):                 1,035,488,528 states
+    -> Tight 2 bits/state (all 55 dir):                    258.87 MB
+  Full No-Sym flat kk-indexed (all 55 dir, 3612 kk):       1,333,030,272 slots (333.26 MB @ 2b, 1333.03 MB @ 1B)
+  Arch A (Phi only, 30 fam, 3612 kk, 1 stm on sym):          666,515,136 slots (166.63 MB @ 2b, 666.52 MB @ 1B)
+  Arch A (Phi only, 30 fam, 3612 kk, 2 stm on sym):          734,016,192 slots (183.50 MB @ 2b, 734.02 MB @ 1B)
+  Arch A-LR (Psi x Phi, 30 fam, 1806 kk, 1 stm on sym):      333,257,568 slots (83.31 MB @ 2b, 333.26 MB @ 1B)  [RECOMMENDED]
+    -> Exact canonical no-castling+EP static states:         258,815,553 states (exact 1/4 of 1,035,262,212)
+    -> Arch A-LR (2 stm on sym, avoids flip in sym BFS):     367,008,096 slots (91.75 MB @ 2b, 367.01 MB @ 1B)
+    -> Largest single family (KBNvK, Arch A-LR):              14,794,752 slots (3.70 MB @ 2b, 14.79 MB @ 1B -- fits in 18 MB L3!)
+    -> Largest single family (KBNvK, Arch A):                 29,589,504 slots (7.40 MB @ 2b, 29.59 MB @ 1B)
+
+8. PYTHON-CHESS ZERO-FILTER VERIFICATION OF CONCRETE 4-MAN EDGE-CASE WITNESSES (COMPUTED)
+  W1a (KBPvK C1-desc b2-b3+)      : 8/8/8/8/3k4/1P6/8/B3K3 b - - 0 1 -> 1 static 1-ply pred(s), ALL 100% C1-unreachable!
+  W1b (KBPvK C1-desc b2-b4+)      : 8/8/8/8/1P1k4/8/8/B3K3 b - - 0 1 -> 1 static 1-ply pred(s), ALL 100% C1-unreachable!
+  W1c (KBPvK C1-desc b2xa3+)      : 8/8/8/8/3k4/P7/8/B3K3 b - - 0 1 -> 5 static 1-ply pred(s), ALL 100% C1-unreachable!
+  W2 (KPvKB 2-ply unreachable)    : 8/8/8/8/8/1k6/bP6/K7 b - - 0 1 -> 5 1-ply preds, 0 2nd-ply preds!
+  W3 (KRRvK cr=K btm Rh1 chk)     : 8/8/8/7k/8/8/8/R3K2R b K - 0 1 -> 0 castling-preserving 1-ply preds!
+  W4 (KRvKB cr=K wtm ba5+kb6)     : 8/8/1k6/b7/8/8/8/4K2R w K - 0 1 -> 0 castling-preserving 1-ply preds!
+  W5 (KRRvK prom double check)    : 2Rk4/8/8/8/8/8/8/3R1K2 b - - 0 1 -> legal via d7xc8=R++ (2 checkers)!
+  W6 (KRvKR cr=K cap-prom only)   : 8/8/8/8/8/8/6k1/4K1rR w K - 0 1 -> 0 non-prom preds, 4 cap-prom preds (h2xg1=R+)!
+  W7 (KRPvK cr=K 5-man cap-disc)  : 8/8/8/8/8/6Pk/8/4K2R b K - 0 1 -> 0 4-man quiet preds, 5 5-man cap preds (h2xg3+)!
+  Witness verification elapsed: 0.190s

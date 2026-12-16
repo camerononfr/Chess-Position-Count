@@ -1,0 +1,21 @@
+00:49:00 run A (undisturbed)
+01:05:13 A finished rc=0 in 973 s
+01:05:30 killed B (1) in phase 1: 1 chunks done, 5 stage-1 batch outputs of unfinished chunks on disk
+01:06:22 killed B (2) in phase 3: 3 of 21 stage-2 batches done
+01:21:12 B finished rc=0; total 1932 s
+01:21:12 files compared byte for byte: 35 same, 0 different
+01:21:12 estimate.txt (timing line excluded): SAME
+01:21:12 replay.tsv (as sorted sets, 41 lines): SAME
+01:21:12 fallback positions in A: 0; retry tasks in A: 0
+01:21:12 kills recorded in B console: 3 starts
+01:21:12 RESULT: PASS (byte-identical after two kills)
+01:21:12 draws n = 60000; survivors 4956 (0.08260); stage-1 illegal 1612; candidates 3344 (0.05573)
+stage 2: pi = 0.01; selected 41; legal 41, illegal 0, unknown 0 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.768488e+44  SE 8.0580e+42 (phase1 8.058e+42, phase2 0.000e+00)  CI95 [4.610553e+44, 4.926422e+44]
+  unknowns legal:   L = 4.768488e+44  SE 8.0580e+42  CI95 [4.610553e+44, 4.926422e+44]
+  95% interval covering both: [4.610553e+44, 4.926422e+44]
+  relative variance per draw (phase 1): 17.1340
+Tromp convention (m_full, + B 8.18e+39): low 4.768503e+44, high 4.768503e+44, interval [4.610569e+44, 4.926438e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+

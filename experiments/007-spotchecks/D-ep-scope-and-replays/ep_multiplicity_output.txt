@@ -1,0 +1,143 @@
+== Part 1: spot FENs
+FEN r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6 0 1
+  minOpp=7 (maxuwp,maxubp)=(1, 1) m_full=1 m_cpr=0
+  n0=0: wep=e5 bep=d5 oL=[('a7', 'a2'), ('b7', 'b2'), ('c7', 'c2'), ('e4', 'e2'), ('f7', 'f2'), ('g7', 'g2'), ('h7', 'h2')] representable=False
+FEN rnb1kbnr/pp2pppp/8/2Pp4/q2p4/8/PP1PPPPP/RNB1KB1R w KQkq d6 0 1
+  minOpp=6 (maxuwp,maxubp)=(2, 2) m_full=7 m_cpr=1
+  n0=0: wep=c5 bep=d5 oL=[('b7', 'b2'), ('d4', 'd2'), ('e7', 'e2'), ('f7', 'f2'), ('g7', 'g2'), ('h7', 'h2')] representable=False
+  n0=1: wep=c5 bep=d5 oL=[('a7', 'a2'), ('d4', 'd2'), ('e7', 'e2'), ('f7', 'f2'), ('g7', 'g2'), ('h7', 'h2')] representable=False
+  n0=2: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b7', 'b2'), ('e7', 'e2'), ('f7', 'f2'), ('g7', 'g2'), ('h7', 'h2')] representable=True
+  n0=3: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b7', 'b2'), ('d4', 'd2'), ('f7', 'f2'), ('g7', 'g2'), ('h7', 'h2')] representable=False
+  n0=4: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b7', 'b2'), ('d4', 'd2'), ('e7', 'e2'), ('g7', 'g2'), ('h7', 'h2')] representable=False
+  n0=5: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b7', 'b2'), ('d4', 'd2'), ('e7', 'e2'), ('f7', 'f2'), ('h7', 'h2')] representable=False
+  n0=6: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b7', 'b2'), ('d4', 'd2'), ('e7', 'e2'), ('f7', 'f2'), ('g7', 'g2')] representable=False
+FEN 2N1B1r1/p3Np2/1Nq1pQQK/p2pP1p1/2brpb2/3P4/2knPP2/b2n4 w - d6 0 1
+  minOpp=1 (maxuwp,maxubp)=(3, 6) m_full=4 m_cpr=3
+  n0=0: wep=e5 bep=d5 oL=[('f7', 'f2')] representable=True
+  n0=1: wep=e5 bep=d5 oL=[('e6', 'e5')] representable=True
+  n0=2: wep=e5 bep=d5 oL=[('e4', 'e2')] representable=False
+  n0=3: wep=e5 bep=d5 oL=[('d5', 'd3')] representable=True
+== Part 2: random search, WTM, wep=e5 bep=d5, seed=20261203, n=200000
+minOpp | (urposition configs with m_full>0) | m_cpr<m_full | m_cpr==0<m_full | 0<m_cpr<m_full
+-28	2	0	0	0
+-27	4	0	0	0
+-26	13	0	0	0
+-25	22	0	0	0
+-24	69	0	0	0
+-23	116	0	0	0
+-22	297	0	0	0
+-21	478	0	0	0
+-20	1113	0	0	0
+-19	1748	0	0	0
+-18	3660	0	0	0
+-17	5572	0	0	0
+-16	10299	0	0	0
+-15	15026	0	0	0
+-14	25162	0	0	0
+-13	35298	0	0	0
+-12	53706	0	0	0
+-11	72114	0	0	0
+-10	99726	0	0	0
+-9	127338	0	0	0
+-8	160950	0	0	0
+-7	194562	0	0	0
+-6	224658	0	0	0
+-5	254754	0	0	0
+-4	266936	0	0	0
+-3	279118	0	0	0
+-2	269033	0	0	0
+-1	258948	0	0	0
+0	228266	0	0	0
+1	197390	62744	260	62484
+2	154520	50513	2684	47829
+3	103268	35830	6546	29284
+4	54270	20124	7965	12159
+5	16994	6546	3820	2726
+6	2950	1035	740	295
+7	194	54	46	8
+8	5	0	0	0
+== Part 3: one example FEN per (minOpp, kind), with per-choice detail
+-- minOpp=1 kind=partial
+FEN bnn5/p1p5/5p1p/1pPpP3/1PpP4/6PP/P1P5/KQRkqrrb w - d6 0 1
+  minOpp=1 (maxuwp,maxubp)=(7, 6) m_full=12 m_cpr=11
+  n0=0: wep=c5 bep=d5 oL=[('h6', 'h3')] representable=True
+  n0=1: wep=c5 bep=d5 oL=[('d5', 'd4')] representable=True
+  n0=2: wep=c5 bep=d5 oL=[('c7', 'c5')] representable=True
+  n0=3: wep=c5 bep=d5 oL=[('c4', 'c2')] representable=False
+  n0=4: wep=c5 bep=d5 oL=[('b5', 'b4')] representable=True
+  n0=5: wep=c5 bep=d5 oL=[('a7', 'a2')] representable=True
+  n0=6: wep=e5 bep=d5 oL=[('h6', 'h3')] representable=True
+  n0=7: wep=e5 bep=d5 oL=[('d5', 'd4')] representable=True
+  n0=8: wep=e5 bep=d5 oL=[('c7', 'c5')] representable=True
+  n0=9: wep=e5 bep=d5 oL=[('c4', 'c2')] representable=True
+  n0=10: wep=e5 bep=d5 oL=[('b5', 'b4')] representable=True
+  n0=11: wep=e5 bep=d5 oL=[('a7', 'a2')] representable=True
+-- minOpp=1 kind=zero
+FEN qrrbbnn1/8/P7/1PPpP3/3p4/p2ppPP1/3Pp3/KQRRBBNk w - d6 0 1
+  minOpp=1 (maxuwp,maxubp)=(6, 5) m_full=2 m_cpr=0
+  n0=0: wep=c5 bep=d5 oL=[('d3', 'd2')] representable=False
+  n0=1: wep=e5 bep=d5 oL=[('d3', 'd2')] representable=False
+-- minOpp=2 kind=partial
+FEN bbnn4/p1p5/5p1p/1pPpP3/1PpP4/6PP/P1P5/KQRRkqrr w - d6 0 1
+  minOpp=2 (maxuwp,maxubp)=(6, 5) m_full=28 m_cpr=24
+  (choices omitted: m_full>12)
+-- minOpp=2 kind=zero
+FEN kqrrbbnn/4P3/5pp1/3pP3/3pP2p/1PP1p2P/3P4/KQRRBBNN w - d6 0 1
+  minOpp=2 (maxuwp,maxubp)=(5, 4) m_full=1 m_cpr=0
+  n0=0: wep=e5 bep=d5 oL=[('d4', 'd2'), ('h4', 'h3')] representable=False
+-- minOpp=3 kind=partial
+FEN rbbnn3/p1p5/5p1p/1pPpP3/1PpP4/6PP/P1P5/KQRRBkqr w - d6 0 1
+  minOpp=3 (maxuwp,maxubp)=(5, 4) m_full=32 m_cpr=26
+  (choices omitted: m_full>12)
+-- minOpp=3 kind=zero
+FEN qrrbbnn1/8/PpP1p3/3pPPp1/3p2P1/p1pP4/3p4/KQRRBBNk w - d6 0 1
+  minOpp=3 (maxuwp,maxubp)=(3, 5) m_full=1 m_cpr=0
+  n0=0: wep=e5 bep=d5 oL=[('d4', 'd3'), ('e6', 'e5'), ('g5', 'g4')] representable=False
+-- minOpp=4 kind=partial
+FEN rrbbnn2/p1p5/5p1p/1pPpP3/1PpP4/6PP/P1P5/KQRRBBkq w - d6 0 1
+  minOpp=4 (maxuwp,maxubp)=(4, 3) m_full=18 m_cpr=14
+  (choices omitted: m_full>12)
+-- minOpp=4 kind=zero
+FEN kqrrbbnn/p4p2/2p3p1/1P1pP3/4p3/2PpP3/P2P1P2/KQRRBBNN w - d6 0 1
+  minOpp=4 (maxuwp,maxubp)=(3, 3) m_full=5 m_cpr=0
+  n0=0: wep=e5 bep=d5 oL=[('c6', 'c3'), ('d3', 'd2'), ('e4', 'e3'), ('f7', 'f2')] representable=False
+  n0=1: wep=e5 bep=d5 oL=[('a7', 'a2'), ('d3', 'd2'), ('e4', 'e3'), ('f7', 'f2')] representable=False
+  n0=2: wep=e5 bep=d5 oL=[('a7', 'a2'), ('c6', 'c3'), ('e4', 'e3'), ('f7', 'f2')] representable=False
+  n0=3: wep=e5 bep=d5 oL=[('a7', 'a2'), ('c6', 'c3'), ('d3', 'd2'), ('f7', 'f2')] representable=False
+  n0=4: wep=e5 bep=d5 oL=[('a7', 'a2'), ('c6', 'c3'), ('d3', 'd2'), ('e4', 'e3')] representable=False
+-- minOpp=5 kind=partial
+FEN qrrbbnn1/p1p5/5p1p/1pPpP3/1PpP4/6PP/P1P5/KQRRBBNk w - d6 0 1
+  minOpp=5 (maxuwp,maxubp)=(3, 2) m_full=4 m_cpr=3
+  n0=0: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b5', 'b4'), ('c7', 'c5'), ('d5', 'd4'), ('h6', 'h3')] representable=True
+  n0=1: wep=c5 bep=d5 oL=[('a7', 'a2'), ('b5', 'b4'), ('c4', 'c2'), ('d5', 'd4'), ('h6', 'h3')] representable=False
+  n0=2: wep=e5 bep=d5 oL=[('a7', 'a2'), ('b5', 'b4'), ('c7', 'c5'), ('d5', 'd4'), ('h6', 'h3')] representable=True
+  n0=3: wep=e5 bep=d5 oL=[('a7', 'a2'), ('b5', 'b4'), ('c4', 'c2'), ('d5', 'd4'), ('h6', 'h3')] representable=True
+-- minOpp=5 kind=zero
+FEN rbbnn3/6p1/pp3p2/2PpP1P1/3p2pp/P2P1P1P/6P1/KQRRBkqr w - d6 0 1
+  minOpp=5 (maxuwp,maxubp)=(3, 3) m_full=4 m_cpr=0
+  n0=0: wep=c5 bep=d5 oL=[('a6', 'a3'), ('d4', 'd3'), ('f6', 'f3'), ('g7', 'g5'), ('h4', 'h3')] representable=False
+  n0=1: wep=c5 bep=d5 oL=[('a6', 'a3'), ('d4', 'd3'), ('f6', 'f3'), ('g4', 'g2'), ('h4', 'h3')] representable=False
+  n0=2: wep=e5 bep=d5 oL=[('a6', 'a3'), ('d4', 'd3'), ('f6', 'f3'), ('g7', 'g5'), ('h4', 'h3')] representable=False
+  n0=3: wep=e5 bep=d5 oL=[('a6', 'a3'), ('d4', 'd3'), ('f6', 'f3'), ('g4', 'g2'), ('h4', 'h3')] representable=False
+-- minOpp=6 kind=partial
+FEN rrbbnn2/2p2p1p/p3p1p1/3pP3/3Pp3/3PP1P1/2P2P1P/KQRRBBkq w - d6 0 1
+  minOpp=6 (maxuwp,maxubp)=(2, 2) m_full=2 m_cpr=1
+  n0=0: wep=e5 bep=d5 oL=[('c7', 'c2'), ('d5', 'd4'), ('e6', 'e5'), ('f7', 'f2'), ('g6', 'g3'), ('h7', 'h2')] representable=True
+  n0=1: wep=e5 bep=d5 oL=[('c7', 'c2'), ('d5', 'd4'), ('e4', 'e3'), ('f7', 'f2'), ('g6', 'g3'), ('h7', 'h2')] representable=False
+-- minOpp=6 kind=zero
+FEN rrbbnn2/2p4p/2P5/p2pP3/P2p1pp1/2p2PP1/2PP3P/KQRRBBkq w - d6 0 1
+  minOpp=6 (maxuwp,maxubp)=(2, 2) m_full=2 m_cpr=0
+  n0=0: wep=e5 bep=d5 oL=[('a5', 'a4'), ('c7', 'c6'), ('d4', 'd2'), ('f4', 'f3'), ('g4', 'g3'), ('h7', 'h2')] representable=False
+  n0=1: wep=e5 bep=d5 oL=[('a5', 'a4'), ('c3', 'c2'), ('d4', 'd2'), ('f4', 'f3'), ('g4', 'g3'), ('h7', 'h2')] representable=False
+-- minOpp=7 kind=partial
+FEN qrrbbnn1/1pp1p1p1/p7/2PpP3/2pP1p2/P4P2/1PP3P1/KQRRBBNk w - d6 0 1
+  minOpp=7 (maxuwp,maxubp)=(1, 1) m_full=4 m_cpr=3
+  n0=0: wep=c5 bep=d5 oL=[('a6', 'a3'), ('b7', 'b2'), ('c7', 'c5'), ('d5', 'd4'), ('e7', 'e5'), ('f4', 'f3'), ('g7', 'g2')] representable=True
+  n0=1: wep=c5 bep=d5 oL=[('a6', 'a3'), ('b7', 'b2'), ('c4', 'c2'), ('d5', 'd4'), ('e7', 'e5'), ('f4', 'f3'), ('g7', 'g2')] representable=False
+  n0=2: wep=e5 bep=d5 oL=[('a6', 'a3'), ('b7', 'b2'), ('c7', 'c5'), ('d5', 'd4'), ('e7', 'e5'), ('f4', 'f3'), ('g7', 'g2')] representable=True
+  n0=3: wep=e5 bep=d5 oL=[('a6', 'a3'), ('b7', 'b2'), ('c4', 'c2'), ('d5', 'd4'), ('e7', 'e5'), ('f4', 'f3'), ('g7', 'g2')] representable=True
+-- minOpp=7 kind=zero
+FEN qrrbbnn1/1p2p3/p1p1Pppp/3pP3/8/P1PP1P1P/1P6/KQRRBBNk w - d6 0 1
+  minOpp=7 (maxuwp,maxubp)=(1, 1) m_full=1 m_cpr=0
+  n0=0: wep=e5 bep=d5 oL=[('a6', 'a3'), ('b7', 'b2'), ('c6', 'c3'), ('d5', 'd3'), ('e7', 'e6'), ('f6', 'f3'), ('h6', 'h3')] representable=False
+exit=0 elapsed_s=8

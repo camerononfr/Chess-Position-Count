@@ -1,0 +1,8 @@
+counts: {'S1 solved': 34, 'S1 total': 60, 'S2 wrongly solved': 0, 'S3 wrongly solved': 0, 'S4 wrongly solved': 0}
+S5: retro predecessors of P0: [('rnbqkbnr/pppp1ppp/4p3/8/8/8/PPPPPPPP/RNBQKBNR b KQkq -', 'e6e5'), ('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR b KQkq -', 'e7e5'), ('rnbqkbnr/pppp1ppp/3p4/4Q3/8/8/PPPPPPPP/RNBQKBNR b KQkq -', 'd6e5'), ('rnbqkbnr/pppp1ppp/3p4/4R3/8/8/PPPPPPPP/RNBQKBNR b KQkq -', 'd6e5'), ('rnbqkbnr/pppp1ppp/3p4/4B3/8/8/PPPPPPPP/RNBQKBNR b KQkq -', 'd6e5'), ('rnbqkbnr/pppp1ppp/3p4/4N3/8/8/PPPPPPPP/RNBQKBNR b KQkq -', 'd6e5')]
+S5: fallback line for the unreachable P0: rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 legal: proof: -- e5
+S5: pipeline.replay_one on it: ('rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq -', True, '2 plies')
+S5: my replay (rejects null moves): (False, "null move token '--'")
+S5b: pipeline.replay_one on a direct texel-style line with a null move: ('rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq -', True, '2 plies')
+RESULT S1-S4 (wrong position can never be proved): FAIL S1: only 34 of 60 solved (completeness)
+RESULT S5 (null move accepted by the pipeline replay): HOLE CONFIRMED

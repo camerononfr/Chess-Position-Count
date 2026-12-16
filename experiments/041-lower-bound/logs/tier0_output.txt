@@ -1,0 +1,16 @@
+{
+  "python_version": "3.12.16",
+  "elapsed_seconds": 191.202,
+  "indep_sets_8x8_k14_15_16": {
+    "k14": 25952226,
+    "k15": 4142000,
+    "k16": 281571
+  },
+  "orbits_d4z2": 185,
+  "tier0_raw_placements_nw8_nb8_S14": "57226200576402903304",
+  "tier0_bishop_tail_4way_ub_placements": "1683507158801002448",
+  "tier0_pw13p_ub_placements": "1512861282",
+  "tier0_proven_placements": "55542693416089039574",
+  "tier0_proven_positions_2x": "111085386832178079148",
+  "tier0_proven_positions_sci": "1.110854e+20"
+}

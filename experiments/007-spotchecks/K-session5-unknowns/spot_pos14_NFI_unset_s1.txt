@@ -1,0 +1,41 @@
+STDOUT:
+4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1 unknown: kernel: wPb0xPa1 wPf0xNg2 bPc1xDBd0 bPd2xLBc0 extKernel: wPb2-b4 bPa7-a5 wPb4xa5 wPf2-f5 bPg7-g5 bNb8-g6 wPf5xg6 bPc7-c5 wPd2-d5 wDBc1-d4 bPc5xd4 wPc2-c7 wLBf1-c6 bPd7xc6
+
+STDERR:
+Finding proof kernel for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+min cost: 91 queue: 0 nodes: 0 time: 1.19209e-06
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:-1 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.00347352
+Checking move: c3f6 (Q, -, -, 0)
+found:0 nodes:196958 csp:0 cspNodes:0
+Checking move: c3f6 (R, -, -, 0)
+found:0 nodes:196958 csp:0 cspNodes:0
+Checking move: c3f6 (B, -, -, 0)
+kernel: [ wPb0xPa1, wPf0xNg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:13086 csp:1 cspNodes:31
+min cost: 92 queue: 0 nodes: 0 time: 9.53674e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:0 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.00163841
+Checking move: c3f6 (N, -, -, 0)
+kernel: [ wPb0xPa1, wPf0xDBg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:12160 csp:1 cspNodes:31
+min cost: 92 queue: 0 nodes: 0 time: 7.15256e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:-1 bl:0 n:0 p:-4 sp:1
+nodes: 2 time: 0.00164509
+Only irreversible moves possible, assuming move: c3f6 (B, -, -, 0)
+New goalPos: 4q1N1/Qn1PpR2/PR2Pb1p/Q1q3p1/b1r3P1/rNQprk1P/1KR1r3/8 w - - 0 1
+min cost: 92 queue: 0 nodes: 0 time: 9.53674e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:0 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.0016315
+kernel: [ wPb0xPa1, wPf0xNg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:13086 csp:1 cspNodes:31

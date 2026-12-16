@@ -1,0 +1,88 @@
+﻿snapshot at 2026-12-05 22:18:31 (local time, +11:00); outdir D:\tools\runs\big9e8
+
+== processes
+runner python pids: 24480, 29436
+texelutil processes: 12; priority classes: BelowNormal
+last boot: 2026-12-03 16:16:18
+
+== runner status (pipeline.py status big_run.json; read-only; its rate includes any stop)
+  last log lines:
+    2026-12-05 21:58:08 gen c000212 done in 32.5 s
+    2026-12-05 21:58:27 s1 c000201: 83052 survivors, 26848 illegal, 56204 candidates, 4327 thread-s
+    2026-12-05 21:58:56 gen c000213 done in 28.3 s
+    2026-12-05 22:11:47 s1 c000202: 83026 survivors, 26806 illegal, 56220 candidates, 5377 thread-s
+    2026-12-05 22:12:17 gen c000214 done in 29.4 s
+  {
+   "updated": "2026-12-05 22:18:33",
+   "chunks_done": 203,
+   "chunks_total": 900,
+   "draws_done": 203000000,
+   "survivors": 16888202,
+   "candidates": 11457679,
+   "s1_thread_seconds": 757317.589,
+   "first_chunk_finished": "2026-12-05 03:28:21",
+   "s2_batches_done": 0,
+   "s2_batches_total": 0,
+   "retry_tasks_done": 0,
+   "fallback_done": 0,
+   "fallback_total": 0
+  }
+  phase 1: 10.8 chunks/hour; about 64.6 h left
+
+== phase-1 rate (from progress.log; one 's1 cNNNNNN' line per finished chunk, finished in chunk order)
+start/resume times: 2026-12-05 03:21:27, 2026-12-05 09:05:38
+chunks finished: 203 of 900 (697 left); last: c000202 at 2026-12-05 22:11:47
+rates and the phase-1 end they imply (ESTIMATED: assumes the rate stays as it was in the window):
+  first start to the stop (03:21:27-08:52:28): 68 chunks in 5.52 h = 12.33 chunks/h -> phase 1 ends ~Tue 2026-12-08 06:51 (56.5 h)
+  whole run so far (incl. the 13-min stop): 203 chunks in 18.95 h = 10.71 chunks/h -> phase 1 ends ~Tue 2026-12-08 15:22 (65.1 h)
+  since 09:45 (after the chunks that straddled the stop): 125 chunks in 12.56 h = 9.95 chunks/h -> phase 1 ends ~Tue 2026-12-08 20:20 (70 h)
+  last 6 h: 58 chunks in 6 h = 9.67 chunks/h -> phase 1 ends ~Tue 2026-12-08 22:24 (72.1 h)
+  last 3 h: 26 chunks in 3 h = 8.67 chunks/h -> phase 1 ends ~Wed 2026-12-09 06:43 (80.4 h)
+stage-1 thread-s per chunk (texel wall time summed over batches; rises when texel waits for the CPU):
+  chunks 0-67 (before the stop): median 2865, n = 68
+  chunks 71+ (after the resume): median 3792, n = 132
+  last 12 chunks: c000191=4186 c000192=4576 c000193=4617 c000194=4375 c000195=4327 c000196=4518 c000197=4236 c000198=4227 c000199=4211 c000200=6141 c000201=4327 c000202=5377
+gaps of more than 20 min between finished chunks (a slow batch at the head of the queue):
+  03:55:46 -> 05:17:23 (82 min) before c000008
+  07:31:01 -> 07:54:37 (24 min) before c000051
+  08:19:48 -> 08:46:57 (27 min) before c000064
+  08:49:02 -> 09:24:23 (35 min) before c000068
+  09:43:29 -> 10:11:55 (28 min) before c000078
+  10:28:38 -> 11:45:28 (77 min) before c000087
+  11:47:25 -> 12:13:56 (27 min) before c000091
+  13:06:51 -> 13:31:46 (25 min) before c000108
+  16:29:06 -> 16:49:45 (21 min) before c000148
+  16:51:57 -> 17:14:29 (23 min) before c000152
+  17:14:29 -> 17:36:45 (22 min) before c000153
+  19:18:23 -> 19:40:01 (22 min) before c000177
+  20:04:58 -> 20:32:49 (28 min) before c000185
+  21:33:47 -> 21:57:36 (24 min) before c000200
+
+== unusual lines (progress.log lines that are not start/phase/gen/s1-chunk lines; all of console.txt beyond progress.log)
+  2026-12-05 04:36:57 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000008\b00227.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 05:17:10 stage 1: position kept as candidate after error timeout: Q4K2/1Q2bN2/1pQ2N1N/N1b4p/3BQ2P/2p4b/4bqR1/k1N2Nn1 w - -
+  2026-12-05 11:12:22 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000087\b00395.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 11:33:05 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000091\b00394.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-05 12:13:38 stage 1: position kept as candidate after error timeout: b3Q1K1/4q3/bPnpP1bB/1n1brB1P/5q2/3P1n2/k2P1RR1/1r2q3 w - -
+console.txt: 429 lines, progress.log: 429 lines; console lines not in progress.log: 0
+
+== sign-in task
+  log: 2026-12-05 09:32:50 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-05 09:33:26 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-05 09:33:47 The big run is already running (python pid 24480, 29436). Nothing started.
+  task state: Ready
+
+== CPU use over about 60 s (12 logical processors; shares of the whole CPU)
+total CPU busy (performance counter, mean of 60 samples): 100%
+all processes other than texel (alive for the whole sample): 40.8%
+texel, estimated as total minus the others (texel processes live one batch each, so most are missed by the
+per-process method): 59%, i.e. about 7.1 of 12 threads
+idle: 0%
+largest users other than texel:
+  RobloxPlayerBeta: 20.6%
+  GeometryDash: 5.9%
+  QuantumEngine: 4.8%
+  MedalEncoder: 2.5%
+  explorer: 2.2%
+free RAM: 14.6 GB; free on D: 1713 GB
+snapshot end: 2026-12-05 22:19:38

@@ -1,0 +1,12 @@
+=== V-S Soundness Regression Suite (Defects #1-#5) ===
+[PASS] Defect 1 (42 plies) true game kernel SURVIVES (refuted=False) | r1bqkb1r/1Ppppp1p/pp3p1n/8/8/8/P2PPPPP/R1BQKB1R w KQkq -
+[PASS] Defect 2 (66 plies) true game kernel SURVIVES (refuted=False) | 1rb1k2r/1Ppp1p1p/4pp2/1p5B/8/3pP3/1P3PPP/R1B1KB1R w - -
+[PASS] Defect 3 (36 plies) true game kernel SURVIVES (refuted=False) | 1Qbqkbnr/1ppppp1p/5p2/1p6/8/8/2PPPPPP/R1BQKBNR w KQk -
+
+=== certify.py (C++ cert_engine.exe) on all 3 Defect Legal Positions ===
+cert039-v1 summary: total=3 illegal=0 unknown=3 elapsed=0.224s
+--------------------------------------------------------------------------------------------------------------
+[Defect1_isOtherPromVictim] UNKNOWN |     6.39 ms | UNKNOWN_SURVIVING_WITNESS    | r1bqkb1r/1Ppppp1p/pp3p1n/8/8/8/P2PPPPP/R1BQKB1R w KQkq -
+[Defect2_otherPromIdx] UNKNOWN |     2.38 ms | UNKNOWN_SURVIVING_WITNESS    | 1rb1k2r/1Ppp1p1p/4pp2/1p5B/8/3pP3/1P3PPP/R1B1KB1R w - -
+[Defect3_prePromCapturedLater] UNKNOWN |     1.32 ms | UNKNOWN_SURVIVING_WITNESS    | 1Qbqkbnr/1ppppp1p/5p2/1p6/8/8/2PPPPPP/R1BQKBNR w KQk -
+OVERALL: PASS (all 3 replayed legal defect games survive in both C++ & Python clean-room verifier!)

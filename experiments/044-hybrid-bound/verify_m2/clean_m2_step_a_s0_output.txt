@@ -1,0 +1,1 @@
+STEP_A_SHARD_DONE shard=0/2 squares=18 elapsed=7695.50s

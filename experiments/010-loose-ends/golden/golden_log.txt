@@ -1,0 +1,41 @@
+start 2026-12-03T23:19:01+11:00  cpr=e4140cb539eb57b5 legal=e70e14fa5b39d00e
+randomRs 100                 exit=0  0.2s
+DIFF randomRs 100 (needs random-1.1): DIFFERENT (200 differing lines)
+unrank 100                   exit=0  577.3s
+DIFF unrank 100: IDENTICAL (100 lines)
+rank 100                     exit=0  534.8s
+DIFF rank 100: IDENTICAL (100 lines)
+legal 100                    exit=0  0.1s
+DIFF legal 100: IDENTICAL (100 lines)
+randomRs 1k                  exit=0  0.1s
+DIFF randomRs 1k (needs random-1.1): DIFFERENT (2000 differing lines)
+unrank 1k                    exit=0  771.3s
+DIFF unrank 1k: IDENTICAL (1000 lines)
+rank 1k                      exit=0  758.3s
+DIFF rank 1k: IDENTICAL (1000 lines)
+legal 1k                     exit=0  0.1s
+DIFF legal 1k: IDENTICAL (1000 lines)
+randomRs 10k                 exit=0  0.2s
+DIFF randomRs 10k (needs random-1.1): DIFFERENT (20000 differing lines)
+unrank 10k                   exit=0  1061.1s
+DIFF unrank 10k: IDENTICAL (10000 lines)
+rank 10k                     exit=0  1058.4s
+DIFF rank 10k: IDENTICAL (10000 lines)
+legal 10k                    exit=0  0.1s
+DIFF legal 10k: IDENTICAL (10000 lines)
+unrank 100k                  exit=0  1276.8s
+DIFF unrank 100k: IDENTICAL (100000 lines)
+rank 100k                    exit=0  1278.7s
+DIFF rank 100k: IDENTICAL (100000 lines)
+rank 100kLegal               exit=0  1395.3s
+unrank 100kLegal             exit=0  1382.8s
+DIFF roundtrip 100kLegal: IDENTICAL (100000 lines)
+rank 1mLegal                 exit=0  1597.3s
+unrank 1mLegal               exit=0  1955.9s
+DIFF roundtrip 1mLegal: IDENTICAL (1000000 lines)
+unrank 1m                    exit=1  26.5s
+DIFF unrank 1m: DIFFERENT (1000000 differing lines)
+stopped by lead after 'roundtrip 1mLegal' (unrank/rank of the random 1M are not Makefile targets; ~1 h more)
+NOTE (lead, 2026-12-04 03:07): the two lines "unrank 1m exit=1 26.5s" and "DIFF unrank 1m: DIFFERENT" are an
+artefact: the lead terminated cpr.exe while that run was starting, so its output file is empty/incomplete. Then the
+script itself was stopped. The unrank/rank of the random 1M sample were NOT run; they are not Makefile targets.

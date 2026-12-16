@@ -1,0 +1,13 @@
+KBw: |U| = 417228 (owner to move 193284, opponent 223944)  [7 s]
+  seeds in this cell (proof games replayed here): 2 ['4k3/8/8/8/3B4/8/8/4K3 w', '4k3/8/8/8/2B5/8/8/4K3 w']
+  closure from seeds: 415836  [106 s]
+  certified via a promotion from a reachable KP position: 640 (KP file: True)
+  GAP certified by session-5 proof games (replayed here): 4; closure now 416482
+  static (otm, opp)        (193284, 223944)   C24 (193284, 223944)
+  1-ply unreachable        (16, 724)   C24 (16, 724)
+  2-ply unreachable        (6, 0)   C24 (6, 0)
+  reachable                (193262, 223220)   C24 (193262, 223220)
+  unsettled                (0, 0)  []
+  proof games replayed here: 6
+  partition check: 416482 + 740 + 6 + 0 = 417228 vs |U| 417228
+  CELL KBw: MATCHES C24  [108 s]

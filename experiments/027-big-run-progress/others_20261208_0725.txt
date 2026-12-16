@@ -1,0 +1,30 @@
+﻿Processes beside the big run (read-only listing, 2026-12-08 07:25:06); runner = 29404/36688, texel workers excluded.
+Python processes other than the runner:
+pid 16600  parent 28008 colab-mcp.exe (its parent uv.exe)  started 12/6/2026 4:05:57 PM  cpu-s 0  priority Normal
+   "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\python.exe" "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\colab-mcp.exe"
+pid 16540  parent 16600 python.exe (its parent colab-mcp.exe)  started 12/6/2026 4:05:57 PM  cpu-s 1758  priority Normal
+   "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\python.exe" "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\colab-mcp.exe"
+pid 2036  parent 30168 powershell.exe (its parent language_server.exe)  started 12/8/2026 7:13:03 AM  cpu-s 0  priority Normal
+   "D:\tools\venv\Scripts\python.exe" -B -I -u "c:\Users\eljay\Music\Chess Positions\experiments\041-lower-bound\scripts\bound_ub.py"
+pid 39532  parent 2036 python.exe (its parent powershell.exe)  started 12/8/2026 7:13:03 AM  cpu-s 703  priority Normal
+   "D:\tools\python\cpython-3.12-windows-x86_64-none\python.exe" -B -I -u "c:\Users\eljay\Music\Chess Positions\experiments\041-lower-bound\scripts\bound_ub.py"
+
+Other processes started since 2026-12-07 23:00 with > 60 cpu-s (excluding texelutil):
+pid 39532 python.exe started 12/8/2026 7:13:03 AM cpu-s 703 priority Normal
+
+Antigravity processes, cpu-s since start:
+pid 30152 started 12/6/2026 4:05:49 PM cpu-s 43811
+pid 9016 started 12/6/2026 4:05:51 PM cpu-s 31838
+pid 34108 started 12/6/2026 4:52:38 PM cpu-s 19942
+pid 7588 started 12/6/2026 4:05:53 PM cpu-s 973
+pid 25800 started 12/6/2026 4:05:48 PM cpu-s 526
+
+041-lower-bound files (newest 8):
+  12/8/2026 7:24:38 AM  041-lower-bound\scripts\proof_game_solver.py
+  12/8/2026 7:19:33 AM  041-lower-bound\data\m2_sampled_positions.jsonl.gz
+  12/8/2026 7:18:26 AM  041-lower-bound\logs\m2_phase1_unit_test.txt
+  12/8/2026 7:18:12 AM  041-lower-bound\logs\bound_ub_output.txt
+  12/8/2026 7:11:34 AM  041-lower-bound\PROOFS.md
+  12/8/2026 7:11:24 AM  041-lower-bound\scripts\bound_ub.py
+  12/8/2026 7:05:22 AM  041-lower-bound\scripts\run_m2_replay.py
+  12/8/2026 5:40:50 AM  041-lower-bound\src\sample_positions.cpp

@@ -1,0 +1,10 @@
+[fresh50k] native 50001 lines (CRLF False), node 50001 lines (CRLF False)
+[fresh50k] header equal: True; columns 17
+[fresh50k] rows compared 50000; rows differing 0; by column {}
+[fresh50k] SHA-256 (LF-normalised) native b76d4d9aec1bc522, node b76d4d9aec1bc522; byte-identical after LF normalisation: True
+[fresh50k] count of 1s per column (native): {'ntmChk': 37004, 'ntmChkPN': 12856, 'ntmChkAdj': 23225, 'adjK': 5171, 'tmChecks': 18897, 'budColour': 19667, 'budTrapped': 19831, 'tm3': 6154, 'ntmChkFar': 8248, 'retro1': 2952, 'pawnCap': 1645, 'trompDbl': 1370, 'cornerB': 426, 'epBad': 279}
+[ep-enriched] native 4367 lines (CRLF False), node 4367 lines (CRLF False)
+[ep-enriched] header equal: True; columns 17
+[ep-enriched] rows compared 4366; rows differing 0; by column {}
+[ep-enriched] SHA-256 (LF-normalised) native 53f5fb7ea50d404e, node 53f5fb7ea50d404e; byte-identical after LF normalisation: True
+[ep-enriched] count of 1s per column (native): {'ntmChk': 3081, 'ntmChkPN': 1010, 'ntmChkAdj': 1925, 'epBad': 3201, 'budColour': 1710, 'budTrapped': 1726, 'pawnCap': 255, 'retro1': 687, 'tmChecks': 1666, 'ntmChkFar': 740, 'adjK': 437, 'tm3': 454, 'cornerB': 48, 'trompDbl': 110}

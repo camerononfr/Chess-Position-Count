@@ -1,0 +1,104 @@
+=== BATCH edges_castling START (n=34, resume=False) ===
+[RUN] cast_KQ_kq_b2off :: --pair e8 e1 --wc KQ --bc kq --b2 off --ma on
+PAIR_NONRAY (e8,e1) (KQ,kq,noEP) b2=0 ma=1 k_fix=0 | R0=1387006328684210102126864885058332213 | R0A=1164485097529899639359085925839848977 | wall s1=1.757s s2=3.820s tot=5.577s | cpu s1=0.875s s2=2.375s tot=3.250s
+[DONE] cast_KQ_kq_b2off wall=5.96s
+[RUN] cast_KQ_kq_b2on :: --pair e8 e1 --wc KQ --bc kq --b2 on --ma on
+PAIR_NONRAY (e8,e1) (KQ,kq,noEP) b2=1 ma=1 k_fix=0 | R0=1229895247128215426712696501907284805 | R0A=1032357955207117887514791244552821133 | wall s1=66.131s s2=177.077s tot=243.207s | cpu s1=25.938s s2=72.969s tot=98.906s
+[DONE] cast_KQ_kq_b2on wall=243.35s
+[RUN] cast_K_kq_b2off :: --pair e8 e1 --wc K --bc kq --b2 off --ma on
+PAIR_NONRAY (e8,e1) (K,kq,noEP) b2=0 ma=1 k_fix=0 | R0=33757641144059115666430678183233612224 | R0A=27950957233968149627297097016616940760 | wall s1=1.487s s2=6.631s tot=8.119s | cpu s1=0.859s s2=3.156s tot=4.016s
+[DONE] cast_K_kq_b2off wall=8.27s
+[RUN] cast_K_kq_b2on :: --pair e8 e1 --wc K --bc kq --b2 on --ma on
+PAIR_NONRAY (e8,e1) (K,kq,noEP) b2=1 ma=1 k_fix=0 | R0=29958890798290464978788227394309386802 | R0A=24798495159687042009163795233604328291 | wall s1=62.892s s2=203.778s tot=266.671s | cpu s1=26.406s s2=83.531s tot=109.938s
+[DONE] cast_K_kq_b2on wall=266.84s
+[RUN] cast_Q_kq_b2off :: --pair e8 e1 --wc Q --bc kq --b2 off --ma on
+PAIR_NONRAY (e8,e1) (Q,kq,noEP) b2=0 ma=1 k_fix=0 | R0=33830217605658368849339562595916249008 | R0A=28006051382706212472422395976690668064 | wall s1=1.295s s2=5.059s tot=6.354s | cpu s1=0.891s s2=2.859s tot=3.750s
+[DONE] cast_Q_kq_b2off wall=6.51s
+[RUN] cast_Q_kq_b2on :: --pair e8 e1 --wc Q --bc kq --b2 on --ma on
+PAIR_NONRAY (e8,e1) (Q,kq,noEP) b2=1 ma=1 k_fix=0 | R0=30002479682556540992298747005485216913 | R0A=24831368774386136689599037911619517586 | wall s1=57.387s s2=199.691s tot=257.078s | cpu s1=26.641s s2=85.703s tot=112.344s
+[DONE] cast_Q_kq_b2on wall=257.25s
+[RUN] cast_KQ_k_b2off :: --pair e8 e1 --wc KQ --bc k --b2 off --ma on
+PAIR_NONRAY (e8,e1) (KQ,k,noEP) b2=0 ma=1 k_fix=0 | R0=35297778855219512756272128036852984694 | R0A=29215330473999771086951073950853190120 | wall s1=1.406s s2=4.820s tot=6.226s | cpu s1=0.953s s2=2.547s tot=3.500s
+[DONE] cast_KQ_k_b2off wall=6.38s
+[RUN] cast_KQ_k_b2on :: --pair e8 e1 --wc KQ --bc k --b2 on --ma on
+PAIR_NONRAY (e8,e1) (KQ,k,noEP) b2=1 ma=1 k_fix=0 | R0=30844408140235377706511002793372919061 | R0A=25525537677242613466968308291480554460 | wall s1=55.546s s2=218.918s tot=274.464s | cpu s1=25.906s s2=91.875s tot=117.781s
+[DONE] cast_KQ_k_b2on wall=274.62s
+[RUN] cast_KQ_q_b2off :: --pair e8 e1 --wc KQ --bc q --b2 off --ma on
+PAIR_NONRAY (e8,e1) (KQ,q,noEP) b2=0 ma=1 k_fix=0 | R0=35222589762090269313396477027316686029 | R0A=29158067944573406875554952636850686716 | wall s1=1.407s s2=5.315s tot=6.722s | cpu s1=0.750s s2=2.688s tot=3.438s
+[DONE] cast_KQ_q_b2off wall=6.87s
+[RUN] cast_KQ_q_b2on :: --pair e8 e1 --wc KQ --bc q --b2 on --ma on
+PAIR_NONRAY (e8,e1) (KQ,q,noEP) b2=1 ma=1 k_fix=0 | R0=30801226286308606909984099269116262568 | R0A=25492724251371159269923784239963028229 | wall s1=61.988s s2=226.590s tot=288.579s | cpu s1=26.484s s2=93.141s tot=119.625s
+[DONE] cast_KQ_q_b2on wall=288.73s
+[RUN] cast_K_k_b2off :: --pair e8 e1 --wc K --bc k --b2 off --ma on
+PAIR_NONRAY (e8,e1) (K,k,noEP) b2=0 ma=1 k_fix=0 | R0=859155852712456825975655234355961809933 | R0A=700869122656444844935746901523744325119 | wall s1=1.517s s2=7.247s tot=8.763s | cpu s1=0.906s s2=3.203s tot=4.109s
+[DONE] cast_K_k_b2off wall=8.89s
+[RUN] cast_K_k_b2on :: --pair e8 e1 --wc K --bc k --b2 on --ma on
+PAIR_NONRAY (e8,e1) (K,k,noEP) b2=1 ma=1 k_fix=0 | R0=751554767091976423572455553409204138319 | R0A=612948345156946261084250492343383575641 | wall s1=62.259s s2=255.879s tot=318.138s | cpu s1=26.734s s2=109.000s tot=135.734s
+[DONE] cast_K_k_b2on wall=318.31s
+[RUN] cast_Q_q_b2off :: --pair e8 e1 --wc Q --bc q --b2 off --ma on
+PAIR_NONRAY (e8,e1) (Q,q,noEP) b2=0 ma=1 k_fix=0 | R0=859155852712456825975655234355961809933 | R0A=700869122656444844935746901523744325119 | wall s1=1.483s s2=7.204s tot=8.687s | cpu s1=1.031s s2=3.406s tot=4.438s
+[DONE] cast_Q_q_b2off wall=8.92s
+[RUN] cast_Q_q_b2on :: --pair e8 e1 --wc Q --bc q --b2 on --ma on
+PAIR_NONRAY (e8,e1) (Q,q,noEP) b2=1 ma=1 k_fix=0 | R0=751554767091976423572455553409204138319 | R0A=612948345156946261084250492343383575641 | wall s1=67.738s s2=278.741s tot=346.479s | cpu s1=26.391s s2=110.531s tot=136.922s
+[DONE] cast_Q_q_b2on wall=346.62s
+[RUN] cast_K_q_b2off :: --pair e8 e1 --wc K --bc q --b2 off --ma on
+PAIR_NONRAY (e8,e1) (K,q,noEP) b2=0 ma=1 k_fix=0 | R0=855976405230122206589235255483872320324 | R0A=698519458548453363125172663312062248715 | wall s1=1.665s s2=7.835s tot=9.500s | cpu s1=0.750s s2=3.281s tot=4.031s
+[DONE] cast_K_q_b2off wall=9.66s
+[RUN] cast_K_q_b2on :: --pair e8 e1 --wc K --bc q --b2 on --ma on
+PAIR_NONRAY (e8,e1) (K,q,noEP) b2=1 ma=1 k_fix=0 | R0=749300745707907614064935179692044526980 | R0A=611289906951476634883107080399463106305 | wall s1=63.479s s2=256.810s tot=320.288s | cpu s1=27.234s s2=109.125s tot=136.359s
+[DONE] cast_K_q_b2on wall=320.44s
+[RUN] cast_Q_k_b2off :: --pair e8 e1 --wc Q --bc k --b2 off --ma on
+PAIR_NONRAY (e8,e1) (Q,k,noEP) b2=0 ma=1 k_fix=0 | R0=859536724943059336297996017338027721014 | R0A=701169612615560761589337263946261255263 | wall s1=1.487s s2=6.888s tot=8.375s | cpu s1=0.875s s2=3.375s tot=4.250s
+[DONE] cast_Q_k_b2off wall=9.52s
+[RUN] cast_Q_k_b2on :: --pair e8 e1 --wc Q --bc k --b2 on --ma on
+PAIR_NONRAY (e8,e1) (Q,k,noEP) b2=1 ma=1 k_fix=0 | R0=751354828185046588614703709682078580034 | R0A=612811670815678656940671816483180729452 | wall s1=57.864s s2=243.352s tot=301.217s | cpu s1=26.516s s2=108.688s tot=135.203s
+[DONE] cast_Q_k_b2on wall=301.35s
+[RUN] edge_bck_e8_h7_b2off :: --pair e8 h7 --wc - --bc k --b2 off --ma on
+PAIR_NONRAY (e8,h7) (-,k,noEP) b2=0 ma=1 k_fix=1 | R0=15588615661465877457099331735679633788635 | R0A=12786386494630684522135419509160366013422 | wall s1=1.462s s2=9.529s tot=10.990s | cpu s1=1.000s s2=4.656s tot=5.656s
+[DONE] edge_bck_e8_h7_b2off wall=11.12s
+[RUN] edge_bck_e8_h7_b2on :: --pair e8 h7 --wc - --bc k --b2 on --ma on
+PAIR_NONRAY (e8,h7) (-,k,noEP) b2=1 ma=1 k_fix=1 | R0=9589276243518473029535543785537473500170 | R0A=7825125811976651081462057037851367578295 | wall s1=23.494s s2=139.592s tot=163.086s | cpu s1=10.250s s2=59.359s tot=69.609s
+[DONE] edge_bck_e8_h7_b2on wall=163.23s
+[RUN] edge_bck_e8_g8_b2off :: --pair e8 g8 --wc - --bc k --b2 off --ma on
+PAIR_NONRAY (e8,g8) (-,k,noEP) b2=0 ma=1 k_fix=1 | R0=16964463408407843937303706273134384941244 | R0A=13843124812994285818770022150279874124231 | wall s1=1.399s s2=8.604s tot=10.003s | cpu s1=0.891s s2=4.453s tot=5.344s
+[DONE] edge_bck_e8_g8_b2off wall=10.20s
+[RUN] edge_bck_e8_g8_b2on :: --pair e8 g8 --wc - --bc k --b2 on --ma on
+PAIR_NONRAY (e8,g8) (-,k,noEP) b2=1 ma=1 k_fix=1 | R0=10282635297430025769673191307390151683970 | R0A=8345039152905400420022792399035637440551 | wall s1=31.940s s2=118.796s tot=150.736s | cpu s1=14.953s s2=53.422s tot=68.375s
+[DONE] edge_bck_e8_g8_b2on wall=150.87s
+[RUN] edge_bck_e8_g7_b2off :: --pair e8 g7 --wc - --bc k --b2 off --ma on
+PAIR_NONRAY (e8,g7) (-,k,noEP) b2=0 ma=1 k_fix=0 | R0=16378464792238290231028668033050756590899 | R0A=13479024313258150044989293158941159917694 | wall s1=1.231s s2=8.701s tot=9.932s | cpu s1=0.750s s2=4.297s tot=5.047s
+[DONE] edge_bck_e8_g7_b2off wall=10.14s
+[RUN] edge_bck_e8_g7_b2on :: --pair e8 g7 --wc - --bc k --b2 on --ma on
+PAIR_NONRAY (e8,g7) (-,k,noEP) b2=1 ma=1 k_fix=0 | R0=13927319969739804524881715548709977829519 | R0A=11423698207737058155308044102180887260434 | wall s1=29.259s s2=156.184s tot=185.442s | cpu s1=13.281s s2=66.484s tot=79.766s
+[DONE] edge_bck_e8_g7_b2on wall=185.58s
+[RUN] edge_ep4L_a8_d4_b2off :: --pair a8 d4 --ep 4 --branch L --b2 off --ma on
+PAIR_NONRAY (a8,d4) (-,-,EP:4L) b2=0 ma=1 k_fix=1 | R0=267498088264182837035441152201806285556 | R0A=193018340500033682057847765755316672462 | wall s1=0.463s s2=4.515s tot=4.977s | cpu s1=0.203s s2=2.266s tot=2.469s
+[DONE] edge_ep4L_a8_d4_b2off wall=5.13s
+[RUN] edge_ep4L_a8_d4_b2on :: --pair a8 d4 --ep 4 --branch L --b2 on --ma on
+PAIR_NONRAY (a8,d4) (-,-,EP:4L) b2=1 ma=1 k_fix=1 | R0=110576462560593575936813806454685387602 | R0A=78839191207454054872032725363303983212 | wall s1=21.493s s2=79.119s tot=100.613s | cpu s1=9.328s s2=33.875s tot=43.203s
+[DONE] edge_ep4L_a8_d4_b2on wall=100.77s
+[RUN] edge_ep4L_a8_f4_b2off :: --pair a8 f4 --ep 4 --branch L --b2 off --ma on
+PAIR_NONRAY (a8,f4) (-,-,EP:4L) b2=0 ma=1 k_fix=1 | R0=265165355522982298250239199366881652896 | R0A=189816468330653691935908271249005548602 | wall s1=0.491s s2=4.544s tot=5.035s | cpu s1=0.344s s2=2.297s tot=2.641s
+[DONE] edge_ep4L_a8_f4_b2off wall=5.17s
+[RUN] edge_ep4L_a8_f4_b2on :: --pair a8 f4 --ep 4 --branch L --b2 on --ma on
+PAIR_NONRAY (a8,f4) (-,-,EP:4L) b2=1 ma=1 k_fix=1 | R0=105352244703085710107670824598346470806 | R0A=75002034334128205272599328498387457463 | wall s1=22.471s s2=84.118s tot=106.589s | cpu s1=10.188s s2=35.406s tot=45.594s
+[DONE] edge_ep4L_a8_f4_b2on wall=106.76s
+[RUN] edge_ep4L_a8_e4_b2off :: --pair a8 e4 --ep 4 --branch L --b2 off --ma on
+PAIR_NONRAY (a8,e4) (-,-,EP:4L) b2=0 ma=1 k_fix=0 | R0=249904306667708388794574696122737875179 | R0A=180238252547809275545694830954021575235 | wall s1=0.453s s2=4.324s tot=4.777s | cpu s1=0.344s s2=2.438s tot=2.781s
+[DONE] edge_ep4L_a8_e4_b2off wall=4.89s
+[RUN] edge_ep4L_a8_e4_b2on :: --pair a8 e4 --ep 4 --branch L --b2 on --ma on
+PAIR_NONRAY (a8,e4) (-,-,EP:4L) b2=1 ma=1 k_fix=0 | R0=196022457553359494141284351370516545757 | R0A=141322604214025786195913447745664770050 | wall s1=37.732s s2=87.390s tot=125.122s | cpu s1=16.297s s2=43.719s tot=60.016s
+[DONE] edge_ep4L_a8_e4_b2on wall=125.27s
+[RUN] edge_ep4R_d5_a1_b2off :: --pair d5 a1 --ep 4 --branch R --b2 off --ma on
+PAIR_NONRAY (d5,a1) (-,-,EP:4R) b2=0 ma=1 k_fix=0 | R0=144027503498102256465615903138981701817 | R0A=116049943571698453443516417177142501767 | wall s1=2.016s s2=7.220s tot=9.235s | cpu s1=1.344s s2=3.203s tot=4.547s
+[DONE] edge_ep4R_d5_a1_b2off wall=9.39s
+[RUN] edge_ep4R_d5_a1_b2on :: --pair d5 a1 --ep 4 --branch R --b2 on --ma on
+PAIR_NONRAY (d5,a1) (-,-,EP:4R) b2=1 ma=1 k_fix=0 | R0=137691286436215162619414733184953309250 | R0A=110908107387318457345047575476231758057 | wall s1=31.100s s2=277.727s tot=308.827s | cpu s1=12.266s s2=111.453s tot=123.719s
+[DONE] edge_ep4R_d5_a1_b2on wall=308.97s
+[RUN] edge_ep4R_a8_d5_b2off :: --pair a8 d5 --ep 4 --branch R --b2 off --ma on
+PAIR_NONRAY (a8,d5) (-,-,EP:4R) b2=0 ma=1 k_fix=0 | R0=264469599376950769461707197026019083965 | R0A=212184636299119173919087051726157355855 | wall s1=0.416s s2=4.244s tot=4.660s | cpu s1=0.281s s2=2.344s tot=2.625s
+[DONE] edge_ep4R_a8_d5_b2off wall=4.81s
+[RUN] edge_ep4R_a8_d5_b2on :: --pair a8 d5 --ep 4 --branch R --b2 on --ma on
+PAIR_NONRAY (a8,d5) (-,-,EP:4R) b2=1 ma=1 k_fix=0 | R0=211430017513828602548932459358148621629 | R0A=169064535479555581821786643910744932103 | wall s1=51.295s s2=109.190s tot=160.485s | cpu s1=21.359s s2=43.625s tot=64.984s
+[DONE] edge_ep4R_a8_d5_b2on wall=160.61s
+=== BATCH edges_castling COMPLETE total_wall=4051.39s ===

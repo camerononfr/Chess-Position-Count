@@ -1,0 +1,7 @@
+gen all.tsv rows 25000; draw idx 0..: True
+ranks equal python: True
+FENs equal unrank mode: True
+rule equal classify mode: True
+survivors: gen 2047, features-no-rule 2047, identical index sets True
+surv.tsv rows 2047 == gen survivors: True
+surv.tsv m_full m_cpr == mults mode: True; rank and 4-field FEN == python/unrank: True; surv.fen == FEN4 + " 0 1": True

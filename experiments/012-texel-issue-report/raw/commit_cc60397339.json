@@ -1,0 +1,101 @@
+{
+  "sha": "cc603973396a5f775262c6b50574d87c094058c6",
+  "node_id": "C_kwDOChBSGNoAKGNjNjAzOTczMzk2YTVmNzc1MjYyYzZiNTA1NzRkODdjMDk0MDU4YzY",
+  "commit": {
+    "author": {
+      "name": "Peter Osterlund",
+      "email": "peterosterlund2@gmail.com",
+      "date": "2022-03-31T05:04:33Z"
+    },
+    "committer": {
+      "name": "Peter Osterlund",
+      "email": "peterosterlund2@gmail.com",
+      "date": "2022-03-31T05:04:33Z"
+    },
+    "message": "Fix broken en passant handling in random position generation",
+    "tree": {
+      "sha": "72ec50cbadd10835acbf299edf24795615b36989",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/72ec50cbadd10835acbf299edf24795615b36989"
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/cc603973396a5f775262c6b50574d87c094058c6",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/peterosterlund2/texel/commits/cc603973396a5f775262c6b50574d87c094058c6",
+  "html_url": "https://github.com/peterosterlund2/texel/commit/cc603973396a5f775262c6b50574d87c094058c6",
+  "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/cc603973396a5f775262c6b50574d87c094058c6/comments",
+  "author": {
+    "login": "peterosterlund2",
+    "id": 4955175,
+    "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/peterosterlund2",
+    "html_url": "https://github.com/peterosterlund2",
+    "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+    "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+    "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+    "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+    "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+    "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "peterosterlund2",
+    "id": 4955175,
+    "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/peterosterlund2",
+    "html_url": "https://github.com/peterosterlund2",
+    "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+    "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+    "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+    "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+    "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+    "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "6a01e21944524d06d8ef17b3c81f3fd3eac950f2",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/6a01e21944524d06d8ef17b3c81f3fd3eac950f2",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/6a01e21944524d06d8ef17b3c81f3fd3eac950f2"
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "additions": 1,
+    "deletions": 1
+  },
+  "files": [
+    {
+      "sha": "c56b607e5bf25d4d8577697fdc5f188364f0f46d",
+      "filename": "app/texelutil/posgen.cpp",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/cc603973396a5f775262c6b50574d87c094058c6/app%2Ftexelutil%2Fposgen.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/cc603973396a5f775262c6b50574d87c094058c6/app%2Ftexelutil%2Fposgen.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/app%2Ftexelutil%2Fposgen.cpp?ref=cc603973396a5f775262c6b50574d87c094058c6",
+      "patch": "@@ -972,7 +972,7 @@ PosGenerator::randomLegalSlowPath(const Position& startPos, Position& pos,\n             if (!leftOk && !rightOk)\n                 continue;\n             if (--epCode == 0) {\n-                epSquare = 1ULL << Square::getSquare(x, y2);\n+                epSquare = Square::getSquare(x, y2);\n                 break;\n             }\n         }"
+    }
+  ]
+}

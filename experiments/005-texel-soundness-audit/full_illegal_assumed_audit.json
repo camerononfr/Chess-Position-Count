@@ -1,0 +1,15 @@
+{
+  "Texel.923_illegal": {
+    "n": 0,
+    "triggered_assumed": 0,
+    "assumed_and_illegal": 0,
+    "hits": []
+  },
+  "Texel.out.94903_all_illegal": {
+    "n": 38892,
+    "triggered_assumed": 0,
+    "assumed_and_illegal": 0,
+    "hits": []
+  },
+  "elapsed_sec": 124.36
+}

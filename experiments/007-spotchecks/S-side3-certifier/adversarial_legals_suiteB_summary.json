@@ -1,0 +1,28 @@
+{
+  "seed": 20261207,
+  "total_games": 300,
+  "total_plies": 30621,
+  "distinct_legal_positions": 4595,
+  "elapsed_sec": 13.87,
+  "stats": {
+    "checkmate": 30,
+    "double_check": 12,
+    "game_had_2plus_prom": 2217,
+    "game_had_prom": 3242,
+    "has_castling_rights": 2239,
+    "has_strict_ep": 248,
+    "high_material_24plus": 1877,
+    "in_check": 477,
+    "just_prom_b": 279,
+    "just_prom_n": 261,
+    "just_prom_q": 213,
+    "just_prom_r": 205,
+    "policy:P1_PROM_UNDERPROM": 1028,
+    "policy:P2_CORNER_CAGES": 1486,
+    "policy:P3_CASTLING_PROMS": 661,
+    "policy:P4_EP_AND_CHECKS": 653,
+    "policy:P5_TIGHT_MATERIAL": 767,
+    "post_ep_or_declined_ep": 248,
+    "visible_extra_piece_or_samecol_B": 2490
+  }
+}

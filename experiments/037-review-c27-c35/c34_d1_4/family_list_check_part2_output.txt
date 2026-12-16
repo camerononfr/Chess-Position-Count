@@ -1,0 +1,3 @@
+KBNvK: listed (canonical) = 165142, with flips = 330284; listed positions where my code DOES find a predecessor: 0
+KBNvK: random sample of 50000 statically legal positions (seed 20261230): 322 in the list; disagreements: 0
+(KBNvK above: full list; loop stopped by the reviewer afterwards)

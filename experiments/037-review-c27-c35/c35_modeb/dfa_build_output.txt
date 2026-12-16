@@ -1,0 +1,14 @@
+wM=0 bM=1 layer sizes=[1, 6, 7, 7, 7, 7, 7, 7, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=1 bM=0 layer sizes=[1, 6, 7, 7, 7, 7, 7, 7, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=0 bM=2 layer sizes=[1, 6, 8, 13, 15, 15, 10, 8, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=1 bM=1 layer sizes=[1, 7, 11, 22, 25, 25, 19, 13, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=2 bM=0 layer sizes=[1, 6, 8, 13, 15, 15, 10, 8, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=0 bM=3 layer sizes=[1, 6, 8, 14, 22, 17, 10, 8, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=1 bM=2 layer sizes=[1, 7, 11, 27, 45, 40, 19, 13, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=2 bM=1 layer sizes=[1, 7, 11, 27, 45, 40, 19, 13, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=3 bM=0 layer sizes=[1, 6, 8, 14, 22, 17, 10, 8, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=0 bM=4 layer sizes=[1, 6, 8, 9, 14, 10, 8, 8, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=1 bM=3 layer sizes=[1, 7, 11, 20, 38, 30, 14, 13, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=2 bM=2 layer sizes=[1, 7, 11, 21, 24, 26, 12, 13, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=3 bM=1 layer sizes=[1, 7, 11, 20, 38, 30, 14, 13, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK
+wM=4 bM=0 layer sizes=[1, 6, 8, 9, 14, 10, 8, 8, 2] fail_final=1 dfa_vs_bruteforce_checks=20000 OK

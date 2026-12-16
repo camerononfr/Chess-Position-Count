@@ -1,0 +1,18 @@
+python.exe : c:\Users\eljay\Music\Chess Positions\experiments\007-spotchecks\L-session5-exact3\run_all.py:4: 
+SyntaxWarning: invalid escape sequence '\i'
+At line:2 char:1
++ & "D:\tools\venv\Scripts\python.exe" -I "$outDir\run_all.py" 2>&1 | O ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (c:\Users\eljay\...e sequence '\i':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Compiles independent_bfs3.cpp to D:\tools\tmp\vk2\independent_bfs3.exe and executes
+[compile independent_bfs3.exe] exit=0  warnings=0
+[replay_output.txt           ] exit=0  time= 0.37s  bytes=581
+[bfs3_output.txt             ] exit=0  time= 2.10s  bytes=2593
+[gzip movegen_audit_20k.tsv.gz] bytes=1439745  sha256=5906b646ab74e972b0e521bc9f9516416c3c3fec0c971f0f7eeba727a5fa8ab7
+[castling_verify_output.txt  ] exit=0  time=22.70s  bytes=1000
+[unreachable_3112_output.txt ] exit=0  time=15.83s  bytes=10157
+[audit_output.txt            ] exit=0  time= 6.59s  bytes=1070
+
+ALL 5 CLEAN END-TO-END VERIFICATION STAGES PASSED in 49.90 s!

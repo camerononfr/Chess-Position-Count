@@ -1,0 +1,2927 @@
+{
+ "seed": 20261203,
+ "n": 300,
+ "n_rejected_population": 9677,
+ "items": [
+  {
+   "idx": 2132,
+   "fen": "R3b1r1/RP1q1N1r/2KBbp2/kq3npP/b3Qnp1/P3N1P1/1R3PrB/6N1 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 758,
+   "fen": "5B2/1pppnqnP/1P3kr1/2P2qN1/1RpP3p/pbB2n2/NR2KQQP/1r4b1 b - d3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2963,
+   "fen": "BR2QNrn/N4b1p/4k1nP/RN1P1P1B/2n1nqpP/1r6/K2b1QP1/q1q5 b - h3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5256,
+   "fen": "1B2Rk2/1N3r1N/5r2/1Ppbn2P/qNn1B2Q/1pr3KB/NP4q1/1B1nRq2 w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4590,
+   "fen": "r2B4/p4r2/2Brr3/2bQK1pP/2k1NRbp/2NBr1p1/PnrP3P/1R4N1 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5241,
+   "fen": "Q6b/5b1Q/NR1qR1Q1/2pP2bQ/Q1bpbK2/3P1RQ1/2rk1n1r/3r1B2 w - c6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1452,
+   "fen": "b4rBN/2b1p1p1/Q1q3r1/2N1RpPQ/Pb3pqn/R3BP2/kQR2K2/n6r w - f6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9207,
+   "fen": "nk1qr3/1Rn2n1p/3b1pBR/1N1bpP1N/4NpPP/4P2r/8/Q1Kr1qnQ b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6161,
+   "fen": "2N1Rnb1/1b2pQQ1/8/2Pp4/1qrp1P2/r2PPn1Q/r1Bq2NB/QR1n1k1K w - d6 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 2220,
+   "fen": "R2bQN2/1K2R3/2p4B/nNbN3n/Pp2pB2/1p2N1n1/1PrpP3/r1bN1qk1 b - a3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1589,
+   "fen": "BN2n1N1/1ppB1N2/1P4N1/nk1bn1Qb/BpP4q/qr2Qr2/1K2R3/1r1q4 b - c3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9084,
+   "fen": "1k4nQ/1rbnpnr1/3rPK1B/1RN1b2b/4pPq1/1B2N1rN/q5Q1/5bQ1 b - f3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7207,
+   "fen": "4br1r/Qr3B1p/p1b2KpP/b5nB/kQ1N2Pp/1P5Q/3q4/Q1R2rB1 b - g3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7471,
+   "fen": "Bb1q4/rBp1P3/2P2N2/N5Pp/Rn1BRq1p/2nbK2n/7P/rN1RQ1kQ w - h6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2551,
+   "fen": "b3R3/p1n3k1/5Q1q/PpPB2R1/bp1Nq1B1/1Pq2b2/bR4Qn/KrqN2r1 w - b6 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7164,
+   "fen": "B3R2N/k6n/1n2r1Bn/3pPRB1/3pp2K/1p1pBNq1/3bP1BQ/2r2N1q w - d6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5202,
+   "fen": "RNqK1Qn1/1p1p2R1/2Nr2b1/kP5p/1Pp3Qn/r3bp2/q1B3r1/q3NQ2 b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2964,
+   "fen": "2bBBk2/2Pq2p1/R5rb/P1n1Pp2/QP1p3q/1R1Kpn2/P1P1Pr1b/5N2 w - f6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9443,
+   "fen": "R1NnR2R/1Rb2B1b/2N4r/k4Pp1/B1bKqp2/r1p2P2/2rp2PQ/Q2n1r2 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4559,
+   "fen": "5n2/1Q1Rr3/b2R1Rb1/2N2qPp/1rR2NBN/1n1Kb1Qp/1q1nR2P/4kQ2 w - h6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9521,
+   "fen": "1R1q2bb/pNK3q1/Pb1P2Bp/2B3Nn/Pp6/2r1P1r1/2k1QN1b/4RRr1 b - a3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7470,
+   "fen": "1B2B3/1pn2b2/1PqB2rr/2b5/NPpn3b/2N1rq1N/N4r1k/n1KR2Qr b - b3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8893,
+   "fen": "2Q2QR1/N1pkp1pn/2P3PP/1pP2R1b/3PrNK1/Bpbn1qbB/4P3/1N6 w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2231,
+   "fen": "1B1nR3/r1n4n/bN5K/4Pp2/1b3pkB/b2RQP2/p1pQNNrr/2n3R1 w - f6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6671,
+   "fen": "1NRn2QR/RpqBrP1p/k3N3/4b1pP/nB3N2/1P1bq1p1/5nP1/1Q2q2K w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 598,
+   "fen": "3BBQb1/1prN2Qb/2p1r2p/n1P3kP/q1Ppr3/B6n/K4PR1/2RNQQ2 b - c3 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6679,
+   "fen": "2Bb3n/1qpB1N1r/1QP2Pq1/b3br2/2Pp1Pb1/R3kKB1/3n1P2/1N1q2B1 b - c3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8762,
+   "fen": "1r6/qn1B3b/1p1n1k2/1PrqpQBR/1Pp1Pb2/2P2N1Q/N1Qb1B2/1Q1nK3 b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7818,
+   "fen": "2Rn2qQ/1r1b3n/5r2/1n1Pp1P1/bR1pPB2/3P2k1/2n1q1NB/1NqRNK1N w - e6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 642,
+   "fen": "b2R2NN/2nrr3/2q3N1/Pp5b/kBqBKp2/Bpr5/1P2b2p/N1Q2q1R w - b6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7630,
+   "fen": "1R4k1/6nr/N3Kp2/5PN1/2B1pPNB/Qq1BP1qb/1prNn1Rb/1NnN4 b - f3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 30,
+   "fen": "k7/1P1q1qB1/n1p1nprb/1BNpn3/R1b1pP2/1NP1p3/Q1q1P1Q1/4KN1R b K f3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9750,
+   "fen": "RbBb1rk1/4qRqQ/6R1/2ppP3/q3pr1K/2N1P3/2BP1p2/q1NQB1R1 w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7457,
+   "fen": "nb1qBr2/p1k1n2p/P1b1Q1Qq/2p1pP1N/pP2N3/3p1r2/6BQ/1KR4B b - b3 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 2824,
+   "fen": "5r2/1b1Q1PnR/2B3K1/Rp1PpP2/1q2Bpn1/2r4b/1PNP1Pk1/q2R1NrN w - e6 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5045,
+   "fen": "2NrR1Rq/1r1pr1B1/b1pPK3/1qP1p1k1/qNQpP1Qr/1N6/b7/1B4Nn b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5011,
+   "fen": "QnBK1nbQ/R2P4/p1r1Nq2/Pp3p2/1N2kB2/1p2Q1n1/qPR3r1/n1N1b3 w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9779,
+   "fen": "qR3bBn/2P1Qp1p/r1p4K/1b1p2QP/R2nk1Pp/3bN3/PB1P3r/2N2R2 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4262,
+   "fen": "Nb4r1/2R1BN1p/b2N1B1B/1p1Q2pP/1q2Rbpk/1r4P1/1BQ1B3/1nn1K2r w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4670,
+   "fen": "2kN2R1/2r1Q3/q1b1K3/2Pp1n1N/PNr1r3/2pn4/p1PPpQ1b/nBN1R2B w - d6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5585,
+   "fen": "1rn5/1pBpp3/B2P1k2/P3P1rK/B1QpPnbq/2n4p/2Rp2Nb/1Rr5 b - e3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4436,
+   "fen": "k7/3p3B/Rr1b2bn/B2nNpP1/q2qR1p1/1R1PbRPq/1Q5r/B3nN1K w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7066,
+   "fen": "q2rb3/nr4R1/r7/3pP1NN/1K1B2qr/r1p1pBBQ/2bPPqQk/3n3R w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1180,
+   "fen": "7r/2B3pR/1nr1q2P/1Q2Pp2/2nb2P1/1N1ppkRn/1bKbP1QP/1BN4Q w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2046,
+   "fen": "2RB1q2/rqn1Q1n1/1R1bnpR1/Q1RN1P1b/K2n1pP1/8/n2rR2k/5r1N b - g3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7288,
+   "fen": "5N2/2P1bB1r/2p1Q2K/kr3BpP/1pP1B1p1/1n1bq1N1/3Rn1P1/1rq1qR1R w - g6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3119,
+   "fen": "1rB4n/1Nb1R3/1n2K3/p2NRPpR/2RQkpPp/P2prP2/1B3rb1/4q2n w - g6 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1865,
+   "fen": "Q2n4/Q2kP2R/5BQb/rpP1p3/1Bp1Q2K/rqPB1NNb/rr2n1P1/8 w - b6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5058,
+   "fen": "2K3N1/bB2knr1/1N2p1rQ/2bRPq1q/3bPp1b/N6B/2p2q2/1r2QR1Q b - e3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1571,
+   "fen": "3RB2b/1q4Kq/P3Qrp1/2PprNBq/Rp2pnP1/R1pP4/2P3k1/N3nr2 w - d6 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5521,
+   "fen": "1R2BrN1/5pbp/B2r1Qb1/K2bpPP1/n1RP1q2/N4pqB/5P1R/qk6 w - e6 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2728,
+   "fen": "3rbqnn/BBp5/Bn3B1n/1KP3b1/2Pp2Nb/b2PkRR1/4p1Qq/6B1 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4967,
+   "fen": "3nN2N/2RpbBbP/2Qb4/PpN2q1p/pnN3k1/Pr3Pq1/1R5P/1R5K w - b6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4782,
+   "fen": "N3q1N1/pr4RK/1Qr2B2/1BppP2q/N1n1R1k1/4pqp1/Pn1PPb2/n6B w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7829,
+   "fen": "B1b4r/2kRqbp1/1P6/ppp1NPP1/1K4Pp/2QQ1b1N/Bq1r3P/R3r3 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 704,
+   "fen": "1n2qn2/1P1p3n/1RQPr3/1b2BPp1/2k1Qprq/b3K2N/1B3P1R/1nQN2r1 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1284,
+   "fen": "5N2/NBp1r3/2P5/1RPpq3/QbP1pqr1/3n1Nn1/N2Kk1RR/3n1Nqb w - d6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9580,
+   "fen": "7k/1q2n1bq/4b1Q1/PbrrPp1Q/3q1pBQ/2BRqP2/3rNK2/r3nR2 w - f6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 371,
+   "fen": "5Qb1/B1Q2rp1/pnQ1k1PQ/1b1N1QRp/R2K2Pp/2rBr3/P2N1n2/5nq1 b - g3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8252,
+   "fen": "3R3q/p3nPnp/p1r1b1N1/1B1pP2r/rB2p2P/1K3P2/n3P1NR/Qnk2b2 w - d6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7083,
+   "fen": "rn1RNb1B/1b3p2/4q1Q1/KrQ2P2/3BPpN1/1Q1b2n1/2nn1Qp1/2Q3nk b - e3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1883,
+   "fen": "1b3n1K/bb1P2p1/N1b3P1/N2R1pP1/R1Pr1k1p/3q1n1B/b1r2P1P/1b1NB3 w - f6 0 1",
+   "classifier_reason": "Illegal White Pawn Capture Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 1397,
+   "fen": "2b3R1/b1nNqK2/BP2r1p1/2r1Pp2/QPp3r1/2p1BPQR/2P3p1/N3kb1n b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 59,
+   "fen": "nRrKQ2n/Nqb4p/6bP/1q3qpn/Q3Q1pP/rpk3Q1/2R1rNP1/8 b - h3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3730,
+   "fen": "Rr2K2q/b2n2np/2Q2bP1/qpPBP1Q1/1pR3qB/1P2kR2/5pR1/2N4r w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6678,
+   "fen": "2n5/1qRBn3/1QppRP2/R1KP1RR1/3pPpN1/n2k4/1rp2Pqr/6b1 b - e3 0 4",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8352,
+   "fen": "R1n5/n1pNQ3/2K3r1/kBB1qpP1/1BrR2p1/q4Q1Q/B1nNbqP1/1q6 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2330,
+   "fen": "1R4b1/pPQ1pnQq/3bP3/PR2n1P1/pP4P1/r1kr2NB/P3B3/1q2NK1q b - b3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3789,
+   "fen": "qNB1B3/1p4nn/4k3/rPrb1rQR/pPKn4/b1n1RP2/2pP3r/q1R5 b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6968,
+   "fen": "2q1Nkb1/p2nRRP1/P1p5/5r2/PpP4n/1rR5/1NB1qRnb/1BB1QRK1 b - a3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6605,
+   "fen": "NB1NQ3/R7/2rp2kp/K1bqP3/R4qpP/R1NRBNp1/qnnP2P1/1b6 b - h3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2706,
+   "fen": "5b2/PQnQN1Rn/3R2nK/1nqqPppN/b3pB2/1rkQP1P1/r1r1B3/8 w - f6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8385,
+   "fen": "3q3N/p2Npb2/3R3k/npP1BQb1/1QpqK3/1r4RP/P1P2b2/2BQ1nR1 w - b6 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5031,
+   "fen": "7k/1R1bp1Qp/1rb1N2n/pPQRBq2/P1K1PRbr/Qp5b/1P2R1B1/7N w - a6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8890,
+   "fen": "1n5B/1brQnpqr/K3N2B/3b1Q2/NPp5/2p4r/R1P1BPqk/q3N1b1 b - b3 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3514,
+   "fen": "1rN5/3p2nQ/b1Qp1KQ1/R2P3P/R2Pp1kB/1bn1Np2/qRQ4r/3N3r b - d3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1292,
+   "fen": "5bQ1/2pqNN2/2P5/3N3r/K3qpPP/1Nb2p1B/pn1r1P1R/R1RqR2k b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2844,
+   "fen": "R1N1r1q1/1pQRpnkn/NPp5/NqbB1r2/pP2Pq2/2P5/3r2p1/1bK3B1 b - b3 0 3",
+   "classifier_reason": "Illegal White Pawn Capture Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 660,
+   "fen": "rnNbb2r/Nq3p2/1pR2P2/2n1B2B/B3pPRP/B3R3/1P1bP1rr/2kK4 b - f3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9346,
+   "fen": "2r3q1/3B1pbP/N2qRPrp/1nB2B2/5pPp/b1K1kN1P/4rn2/N1N1QR2 b - g3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2203,
+   "fen": "1RRQq1KN/6kR/2bQ2NB/1B1rpPr1/P3pn1p/1Bb1Pp2/3Q3P/n6q w - e6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2840,
+   "fen": "r1NBRQn1/6p1/q4QPB/n2qNrr1/6pP/3PR3/1bkQNnK1/4nr2 b - h3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5578,
+   "fen": "1n2N2r/K1b2p2/bP1Qp3/3N1Pp1/1kR1P1rq/B3r1pR/4rRP1/B2Rn2Q w - g6 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3525,
+   "fen": "BqQ1bb1K/N1Q5/k2pB3/1RrN1pP1/1QnPR1pp/2b2P2/Qn4P1/2r2B2 w - f6 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5062,
+   "fen": "K2Q3k/2r3Q1/2RB1rR1/pP4Q1/Np2P3/1rBnR1q1/1PN2q1r/4nnbR w - a6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3217,
+   "fen": "1q2n3/3qppP1/KPN1PbQk/b2q3n/1p2pP2/1PnR2r1/3N2r1/2r1BB1Q b - f3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3497,
+   "fen": "6R1/2BpBppP/r2Bbq1n/b2Q1P2/P1N2pPK/1R3r1q/n1b4P/NR4k1 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9844,
+   "fen": "1N2q1nn/2qBNKQ1/qNb1pQ2/P3P3/4PpRk/8/1r3b1p/2BbR1Qn b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1764,
+   "fen": "2k5/4RpN1/qBBb1PNp/5p2/n1pP1pP1/BR1RK2p/1bPrQn1r/5Q2 b - g3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3162,
+   "fen": "3N1Nr1/1qk2prp/P2pb1Pr/4Kn1P/R1q2PpP/3Nq1P1/2q5/B1Q4n b - h3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 355,
+   "fen": "4Nqn1/q3R2K/2B5/1Q1BpPpB/3bN1rb/b3PpP1/r3RPk1/r1rn3r w - g6 0 3",
+   "classifier_reason": "Illegal Promotion Budget Exceeded",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 9807,
+   "fen": "3B1Nr1/P3NbPn/1p4K1/1Ppr1B1N/1Qp5/knRp2p1/2PBpP1R/B7 w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2154,
+   "fen": "q3q1K1/q1BN1RPR/r1b3nP/1n1q1p2/P4pPr/Bb3p2/5P2/Nk2q1N1 b - g3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5455,
+   "fen": "N1BN2r1/b3Q3/N2p2bR/RP1PPBq1/1K1Pp1r1/qb5q/2Q1r3/k1R2n2 b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3683,
+   "fen": "RNnB4/K1k1N2r/r5pN/1q1pP1Br/B1R1QPR1/1bBpq3/3P4/2b4r w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5607,
+   "fen": "1Bb1R3/P2b4/3N1nrK/1Pp2k2/1rpB2Q1/R1q2RRn/2P2n2/2rqQ1nR w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4291,
+   "fen": "NKQ2r2/2qB1P1R/4Rr1q/1Qkn2Q1/1pP3pR/1p1nnN1b/1P1P2q1/3b4 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9032,
+   "fen": "qQ3B1Q/b1KP1Np1/2N1p1Qn/2rr1pP1/6Pp/Rp3Q2/bN2P3/2k1BnR1 b - g3 0 1",
+   "classifier_reason": "Illegal Promotion Budget Exceeded",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 6641,
+   "fen": "2nB3k/npQRB3/N6p/4B1qr/bPp1b2B/q1p2Rp1/2PrK1p1/2BQ2N1 b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8531,
+   "fen": "1Q5R/4RN1p/2r4r/BK1kr1P1/1Pp1BbPP/r1p1B1p1/2P3Pn/nq2bN2 b - b3 0 3",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7206,
+   "fen": "1kr2R2/1B3r1p/1NNp2p1/qnnPR1P1/2P1QPp1/pR4NP/q1K1b1r1/7b b - f3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8336,
+   "fen": "1bq1K3/p1Q2R2/n1pN2Q1/1BP2q1r/P1Pp3R/r2nn2p/1b1r2bP/Bk3R2 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5327,
+   "fen": "B4q1N/pqq5/2brNqp1/6P1/K3r1Pp/BP2q2R/2BNnB2/3R1k1R b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3058,
+   "fen": "B2N2Bq/NpR2n1Q/5rBp/3pP1r1/1PB2Q2/4pR1k/1q1nP1N1/K1r2b1b w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6004,
+   "fen": "r7/4q1rb/2p2bnQ/Pp1k3b/B1PN1P1N/pn1RnP2/PBRq4/3NK2Q w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5878,
+   "fen": "3QQbk1/n4ppb/3rPPBN/qrP3p1/2Q2Pp1/3R2P1/1q2n2B/KQ4N1 b - f3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4144,
+   "fen": "2n1QBK1/rpppk2p/2bPR3/rPB2NpR/bPp4B/2P1R3/8/1bN3nQ b - b3 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 646,
+   "fen": "n4Q1b/2pP1kPB/N1PppnN1/1P5B/2pPpr1K/4br1n/1q3NR1/1q1R4 b - d3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1271,
+   "fen": "1r4R1/b2N2p1/3N1RPQ/b1Rq3n/3P2pP/qnQ1kKB1/1pbn1n2/3Rr3 b - h3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8722,
+   "fen": "2BnR1R1/kbrr1p2/2Nb4/p3pPn1/n1q1pN1b/2n1PQB1/3Nq1Q1/1N2K3 w - e6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8152,
+   "fen": "Rq2nK1b/krRp4/nB1P4/3bq2Q/2pPqq1q/B1P3R1/6NB/1N1rq2q b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 717,
+   "fen": "2NQ1rR1/p1Np1b1R/1B1Pp1r1/N2qknqN/KB1pP3/3n4/PN1r4/1bQ5 b - e3 0 3",
+   "classifier_reason": "Illegal Capture-Promotion Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 2536,
+   "fen": "1R2Qbnb/2N1Q2B/n1R1q3/4Pp2/k3pp2/1r1PBRnP/N1n1P3/qb3K2 w - f6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1629,
+   "fen": "1N3r2/3p3b/2K1qb2/3Pq1kB/2pPq1b1/1Pr2n1n/RQ4NQ/QQnN1B2 b - d3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5844,
+   "fen": "5q2/1p1P2Kn/1P3QB1/4n1rb/1pPQ2bp/1r2pR2/1k1Q2Nq/B2b1nRB b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1126,
+   "fen": "1N3QN1/Nb3Qpr/2k2p1p/BP2r1P1/1P1nnPpP/1R1Rr3/BbK3q1/5Q2 b - h3 0 3",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7883,
+   "fen": "b1b1Q1bn/n6N/N4p2/1pPq1rp1/kN6/qp2r3/1P1P1qb1/1QNKB3 w - b6 0 1",
+   "classifier_reason": "Illegal Promotion Budget Exceeded",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 930,
+   "fen": "N1RrQ3/3N1pk1/1Bb1pNNP/1bq1PK2/2BpPR2/2q2Q1B/1n1n4/4B2b b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2262,
+   "fen": "4R1Q1/N1n3BR/q3q2N/1pPB1R2/1np2rbb/RKP2p2/4qkR1/q1q4N w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9880,
+   "fen": "4k1Q1/1Pp2q2/2K1rPp1/b1Bbn1Pq/bP3pP1/1N3n2/1BP1rR1b/1R1r2N1 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 961,
+   "fen": "KBNqbQ2/3pr1p1/3BBpP1/3B1b2/q1nbRpP1/N2R1P2/2nP1R2/4r1k1 b - g3 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8537,
+   "fen": "4RR2/nBRN1Q1b/6p1/3Q1pPr/k1n2Pp1/1bP1p3/r2K2QB/nqN1R2q b - f3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5142,
+   "fen": "2Rb4/5Pq1/1QbpPq2/RR1B1kN1/Kr4pP/4Rrp1/2pQn1P1/2n1B1n1 b - h3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8327,
+   "fen": "R3Kr2/b3pp1b/n2pP1kr/r1p1nB1r/3NpPqR/2BQP1Q1/4N3/4bB2 b - f3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7156,
+   "fen": "5Rrr/KpN1b3/1PQR4/r4R2/pPp1n3/P1qBBrk1/n1p1Nb2/1r1rQ3 b - b3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6234,
+   "fen": "1q4b1/1RN3r1/Q1R1b1r1/PKP3Pp/1B5R/3bBbp1/kR2n1P1/Nq2Nr2 w - h6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4236,
+   "fen": "r3qB1Q/b4p1R/5Pq1/N1kpPP2/1pqBpP2/1pP5/B1RKb2Q/3n4 b - f3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9067,
+   "fen": "1bq3N1/1q6/6Qk/KPp4n/1np1BPR1/1QPbp1Np/rRN2Bp1/4b1q1 w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 312,
+   "fen": "q1NRn3/2N5/6bp/B3pPRN/1pBpkb1P/1qbNpQ2/b3P1r1/2R3K1 w - e6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2821,
+   "fen": "rB6/pqN1B3/1Q3nRp/rb1qPNqP/5kpP/1b2RbP1/5Kq1/1r2Nn2 b - h3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8858,
+   "fen": "1rr2K2/q1pR4/1BP1n2b/p2Npn2/PPp2r2/p3Rk2/N1R1Q2P/1Qr2B1b b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 420,
+   "fen": "r1b3bB/2p1R3/p1b2Q2/2PN2Q1/P1PpQ3/3p1q2/QB1P1N1k/1RKr1Q1b b - c3 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2462,
+   "fen": "B4N2/2r1p1qr/1P2pp1n/3KP1n1/k2pPqN1/3N1PN1/1QQ2RR1/n2b3n b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2785,
+   "fen": "Qnq5/1p5R/1P1k4/1Rp1BR2/1pPQR1n1/rN3Rb1/KN1b3n/1qQ3Nq b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5480,
+   "fen": "1b6/pBpp1q2/PRkP1Nb1/Nq1q4/1b1PpR2/P4KBn/NB6/1N4r1 b - d3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1834,
+   "fen": "B1b3Rq/2pbP3/R1k2R2/2B3pP/2n4p/1R1B2rP/1Rnr1nRQ/N3K2n w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8202,
+   "fen": "2rNn3/1N1rp1K1/NBN3p1/RQ1pP1kn/2BPpq1p/6b1/B3nbRP/N7 b - d3 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9956,
+   "fen": "1R1B1N1b/3pnqnK/3Ppp2/Q1k1nRn1/B1Pp2n1/N2bQP2/6Rr/Qr6 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9883,
+   "fen": "1Nn1BB1b/7b/2Nqpn2/1pPrnK2/PbpN1Bb1/3R4/r1P1p3/q1Q3k1 w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9965,
+   "fen": "3Q2Q1/1K4Pb/2pr3p/pPN2np1/1pN4r/1kP1qRPb/1PB4N/3nB1Br w - a6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3581,
+   "fen": "Qbb5/2kR4/1bNp1pB1/b2r1PN1/1Qq1Ppqp/1b6/3P3n/BKQ1RN2 b - e3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9287,
+   "fen": "nQ4Kn/2qr4/Rb4k1/1p1Ppn2/P2p1R2/P2P1nB1/1rN2qB1/r3Q1bq w - e6 0 1",
+   "classifier_reason": "Illegal Promotion Budget Exceeded",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 4976,
+   "fen": "Q2b2r1/Q2Q1N1q/QqBp2p1/K2P1P1n/2pPR1p1/n5Pq/R3B3/1B3k1r b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8478,
+   "fen": "B3n1Q1/r3R1p1/1nRr2PB/1kbQq1bN/KB1PnPp1/3p4/1P1b3b/2R5 b - f3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 101,
+   "fen": "2R1k1nB/1pN1NKqb/b4p2/Qr2P2q/pP5P/p1q3BB/P1Q4n/1RQr4 b - b3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2646,
+   "fen": "nKb1NBQ1/QB3b2/b1q5/2qPp1pk/R7/2Pp4/1qRP2r1/NNrR2q1 w - e6 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 794,
+   "fen": "q1R3qN/1bK3rn/4q3/2k2pPP/b1p1QPpB/N3p1Rn/r3PnP1/2B3q1 w - f6 0 3",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2037,
+   "fen": "3R1q1B/RKQpp2n/2pP4/1rP5/1bpPk3/Br5B/bq2N3/3BbBnR b - d3 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8294,
+   "fen": "4N1Q1/p2R3N/NN3K1n/P1p4Q/PpP1B1pp/2pBb1kQ/5nr1/3q1R1b b - a3 0 2",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6659,
+   "fen": "4BB2/p1R2Nb1/PQNbpnrK/5PBn/Pp3q1b/4Qkn1/2N4R/N2N4 b - a3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8741,
+   "fen": "1Qb3BB/2R4b/1N2R1Br/pPKpnQk1/p1q5/P1n1r2B/q1n3nb/5b2 w - a6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4968,
+   "fen": "1r1R2N1/bQN1kp2/1p1Bn1P1/2qPRBPp/pPq4r/p7/P3b3/2nbqK2 b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1077,
+   "fen": "3k2b1/N3n2r/2R1N1p1/1qpN1pPK/B4bP1/N1bQnp2/B1n1NPrN/5R2 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4839,
+   "fen": "1k2r1R1/3p2NQ/2rP2p1/q2Ppb2/B1K1pR1N/q1b1P2B/B5nP/1qn1Q2B w - e6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9344,
+   "fen": "4Rq2/1bR1p2N/1Qn1P3/BqKpP1p1/3n3B/N1Rp2QP/r2q2nb/5bk1 w - d6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2953,
+   "fen": "1k1Nb3/1n1bp1pB/2n1P1Pn/1p1PPPRR/r2pPp2/3Q4/1B3PN1/1rK2q2 b - e3 0 6",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8705,
+   "fen": "BB4N1/1nP1p2p/RpKbP2P/2n1Pp2/2n2k1R/2Q1Q1bP/q5R1/3rr2q w - f6 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5439,
+   "fen": "3nNrN1/b1r1rpp1/nBbqn1P1/K2Bp1Pp/Qr3k2/2Q1Q1p1/1R2P3/1R6 w - h6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7409,
+   "fen": "r1N5/R4P2/nP4K1/N1RpP2b/2r1pq2/2nPPbBp/Nqnk2BN/Q6Q w - d6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5230,
+   "fen": "1q2KQ2/P1N5/krRNQ1BR/q3pb1r/rpP3n1/1p1B3n/pP2q3/1B5q b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1196,
+   "fen": "n2k3N/1Nr4P/rb1r2r1/p2Ppnb1/N2pQ2R/1RBP3P/B2Q1K1n/1R6 w - e6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5374,
+   "fen": "2R3Q1/1b6/1N4r1/rPpnq1kB/nqpqQRb1/B4P2/rpPKn2Q/4R3 w - c6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8413,
+   "fen": "2bN1q2/3Pp3/n2kP1n1/pR1r1p2/1P1rpP2/pnb4Q/BRBqR3/4N1QK b - f3 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 180,
+   "fen": "k1b3rR/3N2P1/1pB2R1b/pP3r2/pP2B1R1/n4rqn/B2K1P2/4RrBQ b - b3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5005,
+   "fen": "N4r1n/1b2p3/1b2P2B/kn1pP1B1/Q1R2Kn1/BBN5/P1R2pNp/N1qN4 w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8171,
+   "fen": "NrQR1b1Q/2pp1Q1p/1Q2Q2P/nN1br3/1n2BqPp/3P4/B1r1k2K/R5q1 b - g3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2016,
+   "fen": "2r2b2/1nNqp1N1/2NBPp2/pPnr4/1p3P1R/2RP4/1PQ2Kr1/r1Brk2B w - a6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8303,
+   "fen": "2N2N2/R6r/BQ1KR3/B1npPpqB/1kb2n2/R1Qp1p2/2QPqPbr/4B3 w - f6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1721,
+   "fen": "r3N2q/p2B4/B1Q2b1N/Pp1b2Np/1p3rkK/Q2Q1nN1/1P1n4/3NqRnR w - b6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4462,
+   "fen": "1R2b1R1/2r1pBNQ/4PBq1/1RN2b2/pbp1Pp2/K1k2P2/p1Pn3Q/R3rn2 b - e3 0 3",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7792,
+   "fen": "2k2q2/1ppPb1N1/r1PP4/K2n4/2pPrNr1/RBp1n3/2q1QrB1/2rR2N1 b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3349,
+   "fen": "5n2/1r2n1Q1/B3p2b/1bRn4/BPN1Pp1P/k2R1p1b/2RQ1P1b/1B2bK1q b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8112,
+   "fen": "1b3Qn1/3k1K1n/Pbq4Q/B2r2r1/1pPN1p2/1p1P2Bp/1P6/bNrB2rR b - c3 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 4973,
+   "fen": "1q4b1/3n2p1/6Pq/NQ1q1pP1/Rn1pqPr1/1Bp2Qrb/1BB3R1/kK3N1n w - f6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8724,
+   "fen": "b4b2/BN3PQ1/1B1nn2k/NPp5/1pRp1qp1/rP1P1qqN/5Rr1/2QK2n1 w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3218,
+   "fen": "N2q3r/2pbb1Nn/2P1n1r1/1B3q1n/P1pP1R1Q/1pR5/1P2kKQR/1Nq5 b - d3 0 2",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4731,
+   "fen": "1Q1q2Rb/3pNB2/1n1Pr2p/4p1B1/1rkpP1KQ/P1B5/1b3qnP/N1rBn3 b - e3 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: No possible last move, all moves rejected"
+  },
+  {
+   "idx": 7791,
+   "fen": "K3B1b1/4b1n1/2p3q1/1qPNn3/RpPQ1pb1/1k1QRNQ1/Pr1Q1P2/1b3B1r b - c3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7997,
+   "fen": "1R3n2/1bPB1rB1/b2r3q/1K2pP1r/r4NkB/N1N2p2/npB2P2/2R1rB2 w - e6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7139,
+   "fen": "2NbKn2/1pN5/1P1Q2Rp/pP2P1br/nR1QRp2/P2r1Qbq/2NB1B2/1k6 w - a6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1145,
+   "fen": "RRrq1Bn1/2q1Q3/K3p2p/2n2p1P/N1B2PpP/2B1Pp2/bq1N1rP1/r4b1k b - h3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 239,
+   "fen": "rkrR4/4b2p/1R1Q1P1P/NKR1b1pP/2bQ1qRn/b4p1b/n5B1/1r3B2 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3640,
+   "fen": "1NRRK3/1qp1p1B1/qqqpP2Q/b1P1P3/2pP2nk/NP5N/2n2B2/3q1b1r b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4394,
+   "fen": "2n2r2/1pp2KB1/kPq1BN1N/4pnqb/Pp1B1p2/3bPr2/3pn3/B4B1R b - a3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1662,
+   "fen": "5RB1/n2qp2P/R3b3/p1NpNPp1/k1K3n1/4Qp1N/3N1PbB/RQ1r1n2 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5500,
+   "fen": "2bR1k2/1pPBN2n/RR6/rN3pP1/3nP1p1/1n4Pr/2PBqb1n/N2K1n2 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6315,
+   "fen": "r7/BK5Q/1rP5/2q1qpP1/2Q2p2/1bRQ1Pbn/rQN2N2/k1RRB1br w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8467,
+   "fen": "b1R4Q/N4pP1/K1N2Pn1/1q3qNB/4Pp1R/n1qk1B2/bN3qb1/Nr4Q1 b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 874,
+   "fen": "BQb5/1kp4N/N1Pq4/1r2pPBQ/RrR3n1/Nq3pR1/1n2QP2/1Qr2b1K w - e6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 86,
+   "fen": "b1N2kQ1/1bRp3b/1Kq2N2/B3rPp1/b4pP1/3nbP1r/7Q/1N2RRbr w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8551,
+   "fen": "B1r1N1Q1/p1P5/1K3kNn/PR2RQ1b/Pp1pqbB1/1P1n2pr/6Q1/1r1R2n1 b - a3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8002,
+   "fen": "3b1N2/p1k1rPQp/R4r2/P1n1Nq1P/3Nb1Pp/n1B1P3/R1KP1q1Q/1q1B4 b - g3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9437,
+   "fen": "3nBb1N/rpN4B/1P5r/P1PpK1RN/2p2q2/k1r4R/1bPRPn2/Q2q3q w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8571,
+   "fen": "N1b2b1k/3Nn3/2q5/2B1PnpP/n1N2qPN/Q3nN1p/1R1r1B1P/3RBrK1 w - g6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5339,
+   "fen": "2R1r1NR/pr1nP1b1/P2q2p1/k3RK2/Pp1nn1P1/4pq2/1b1RQN2/B3B2n b - a3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8695,
+   "fen": "B6B/BP1bp3/1NQ1P2R/q2kbQnp/3PpqBN/1N5P/K7/nb4b1 b - d3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1896,
+   "fen": "1R1RR2n/B1BQ4/rN6/3p1bPp/1N2RRpR/6K1/2knqqP1/2Q2qrQ w - h6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5465,
+   "fen": "2r3b1/2qKpp1k/nBrPBqn1/RR2qP2/4Pp1R/3n1N2/1Qq4N/3b1QB1 b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7035,
+   "fen": "qBb1q1N1/b1Q3nN/1rQ1k1pp/QQ1QbpP1/B2K2p1/6P1/3Rr3/R2q4 w - f6 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6207,
+   "fen": "2B5/qq1ppBQ1/qB3nRr/1b5N/1n1RpPN1/2K1p1q1/3kP1rN/4Qq2 b - f3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8409,
+   "fen": "1n1R2Qr/N1R1P3/1rn4B/K4pP1/4rPpN/n4p1n/1p2qPPk/RB5n w - f6 0 2",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 870,
+   "fen": "4q1br/rP2nRb1/3bp1K1/1NpRPNq1/1n1Ppr1k/1BP4R/q6p/Q4B2 b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1130,
+   "fen": "nR4nn/NP2R3/1k2K3/1N3pP1/1bn1NpRB/QR2BP1n/1q4R1/5rbn w - f6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9633,
+   "fen": "5nbq/1N2bn1q/k5nB/rPpn4/2n1pN1N/1pK1R3/1PBPPN2/4R1Qr w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6722,
+   "fen": "1R1N1q2/b1rp4/3b3p/n1RPp1BP/1b1pPp1K/Q2b3N/1Bk3n1/1N2QQ1b b - e3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1193,
+   "fen": "1BnN3r/KrBk2b1/2r5/p2B1pPq/R1Qb1pP1/2Bqq3/1R2pP2/1N3b2 w - f6 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3431,
+   "fen": "Qk1N3r/1P1Br2R/qN2b1b1/2pPN1pq/1n1p2Q1/n3qp2/3P3B/2N2Q1K w - c6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6700,
+   "fen": "4r1bb/1Q5N/2b1RKPn/4R3/B1pP2qk/2p2P1B/p1P2P2/R1bnRrB1 b - d3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2117,
+   "fen": "2Br1RNR/p2QP1N1/K5r1/3NbpPr/5pn1/1nQ3B1/1Pkp1P2/1R1b2n1 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3915,
+   "fen": "5R2/7B/1KRkq2b/n4RpP/brnnN2p/pQ3nPP/R6R/1R1rNB1b w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4062,
+   "fen": "1n3q2/rB1Br2n/1B6/Qb1N1pP1/Rpb3p1/k6N/2RnQPPP/3nrKN1 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4844,
+   "fen": "2b3r1/2Bn2Bq/2Qb4/1rBBRQ2/Pp2bB2/1pk1rKq1/1PnN2P1/2N1N3 b - a3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2624,
+   "fen": "1Rb2b1r/1k6/1rRr2NK/pPq1B2B/p1P3rr/P1qB3n/1Q2P3/3R2nR w - a6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7524,
+   "fen": "2b2B1k/R2pb3/2q1p3/3P1P1n/QppPBR1R/4Rb1R/r3P1rq/4Nn1K b - d3 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3003,
+   "fen": "1k6/b2p3b/1p5B/1PBPpNr1/NR1N2q1/1p1qpK2/Nn1bP2p/3B2Nn w - e6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 442,
+   "fen": "1N3q2/3QPrpr/1p1kp2Q/1br1Q1P1/2nbKpPn/4R3/R2R4/1n1B1N1R b - g3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6034,
+   "fen": "R7/P2pn1q1/5r1Q/1R1P1qB1/2pP1bP1/rBn3pN/QkP4N/Rb2b1KQ b - d3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1471,
+   "fen": "q1Q2r2/1R2pP2/PBb1N1q1/1bnpPn1N/3p1r2/PKpPB1R1/2qq4/1R3k2 w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7428,
+   "fen": "1RK1q1Q1/1p4Q1/1P1N2pr/pPnp2p1/2RP1R1q/1kB1r2b/QPb5/2B2n1N w - a6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9047,
+   "fen": "nq4BR/Kp1nQq2/2pq2r1/RPBr1B1P/1pP1N1b1/N2n2n1/8/2R1kbR1 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2985,
+   "fen": "q3BBr1/p6B/p2BNN1p/2pP4/b2p3k/p1QK1N1n/1B1PR2b/Rn1b4 w - c6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9814,
+   "fen": "3k4/1pP3RK/2Q1qb1p/Np1pP3/1PnRp2Q/1B1PBb2/Nr1nP1r1/4r1Q1 w - d6 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3128,
+   "fen": "b3R3/n1N1k1pB/p1n5/KQq1PpP1/Q1qRp3/n1Rr1Rr1/2bNP3/1B4Q1 w - f6 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4025,
+   "fen": "NN4kR/rpbRn1p1/1r2b1P1/1p1B1pPP/nR2bP2/2K1q2Q/7B/1bN3n1 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2796,
+   "fen": "kn2br1R/4p3/1pB1n3/pPNqPQR1/Bn1rbN2/Pp3K2/1PB5/2B1q1b1 w - a6 0 5",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7540,
+   "fen": "3K3k/4Bp2/PpBnp1n1/QP2Pqb1/1pPR1BrR/R7/3Bnrnp/2b5 b - c3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9982,
+   "fen": "3B1N2/K1p1B1pp/1k1Q3N/1pP1q3/bPpb1rnN/3NrQ2/2RnRR2/4B1N1 b - b3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1758,
+   "fen": "k4R2/1Qp2q1Q/2PN1R2/2BP1nbB/1PppPb2/2r1Q3/3PK1B1/1q1r1N1r b - b3 0 2",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6475,
+   "fen": "n4bK1/4p1rn/prn4N/Rn2PPB1/q3Pp1q/P1p5/2PQ1Brk/Q5N1 b - e3 0 3",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9195,
+   "fen": "1B1rnr2/2bK3Q/p3Bp1P/P1N2Pb1/2P2Ppr/6Q1/2N1R1Pr/2kb1Q1r b - f3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7551,
+   "fen": "bq1RQKR1/k5QB/NNp5/P2Ppn2/p4B2/n2pn1pB/Pr1Prb2/2r5 w - e6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1529,
+   "fen": "1Bb1N3/1B2qq1P/4k3/rnN3QK/1B4Pp/1Br2p1p/1PNRnQ1P/b2b4 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3127,
+   "fen": "5b1B/2Nn1qp1/1np1brPR/2P3kK/P3bPpB/6b1/Q1NRN3/1nN2n1r b - f3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8246,
+   "fen": "1BNbrqN1/n1rK1B1r/n1P1Qq1p/6pP/1R3Pp1/k1B1b3/1p4P1/3q2N1 w - g6 0 2",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7735,
+   "fen": "n3rr2/p7/bRq2B2/1NkPp2n/P1NpB3/3PbR2/Q1rK1QB1/q1Q2B1N w - e6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2773,
+   "fen": "q3B1rr/K3BnRn/bn1R3n/4p2P/NPp1N1n1/N1p5/Q1P1N2k/n4B2 b - b3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4121,
+   "fen": "3bQN2/1BrQ1nRp/R1bNp1pP/b2NP1Nn/4Pp2/kpn5/1n6/4K2q b - e3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6275,
+   "fen": "3br3/5Q1P/3Brq2/Ppn1N2P/pNpp4/Pq1Pk1q1/RPK2b1n/1B1B3B w - b6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2829,
+   "fen": "8/brk1p2N/1Nr1R1P1/3NPpnK/3pPPQ1/1bqN1BRB/1p1n2q1/6nB b - e3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9901,
+   "fen": "3N3R/1pnP2Br/1PpRK3/pP1k1r1p/QQ2n3/1b4qR/q1N2p1R/r5B1 w - a6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6907,
+   "fen": "1b1b3q/1nk5/2r5/1r2Pp2/1Qp1PNnb/3RpPn1/2rBP1KN/bBR1R1B1 w - f6 0 1",
+   "classifier_reason": "Illegal Opposing Pawn Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 9360,
+   "fen": "2B2QB1/1RP2p1p/2rn1PN1/1Nr1pP1K/4kq2/1PrP4/3Bp2Q/n2B1b1b w - e6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 7983,
+   "fen": "3Br2b/3Nq1p1/2B1Qk2/1n2RbPq/K3RPpR/b1qn3R/1B2p3/RqN5 b - f3 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8388,
+   "fen": "2RB1n1Q/1Qr2n1k/2Q2r1B/P2q1Ppb/3qN3/b2B2p1/1nq2nP1/N2n1K2 w - g6 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5930,
+   "fen": "1krR1N2/2B1K1qn/q1rp2P1/R2P3b/2Ppp1nQ/4RnQ1/q4N2/1b2Q1r1 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6683,
+   "fen": "BqrB4/k1r5/2P1rQp1/1qb1n1PR/3N1PpN/1K1b3B/1n1n3P/1N1r3r b - f3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8566,
+   "fen": "3K3r/nr1p3q/3PPpbN/4R1R1/1QpPBn1p/B4npP/2P1NP1R/k3Rb2 b - d3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1311,
+   "fen": "2q1N2N/3p2R1/1P1PBK1R/1qPrpb2/bb1pP2n/6kn/1B1r1BQ1/1q2Nq2 b - e3 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9124,
+   "fen": "4bN2/7B/8/1r1N1PpP/3pRpB1/k2B1Pb1/PBqnRq1n/2nKQ1BB w - g6 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9855,
+   "fen": "q3Q1b1/1BN1p3/1nq1P3/2nQPpbn/Q2P4/1r1q1BQ1/2b2Nnk/Q4K2 w - f6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5938,
+   "fen": "2RB3B/1pp1Pb2/bPPp4/N1n2NkK/Ppn1q3/4rbQR/2P1q3/3B1rQ1 b - a3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6027,
+   "fen": "1qnN1Nkq/3pp1Rr/4rN1r/2bnPn2/3rPp2/R1B4b/1K5P/3Rr1B1 b - e3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4124,
+   "fen": "rK2R2N/2NqbB2/R1r1b3/Pp2pPr1/1pn1Q2Q/1P1bk3/5B1b/1B3R1r w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9660,
+   "fen": "1N2QRnR/K1pbpb1B/5N2/PpP2n1N/1pR4b/3rrB2/BP5q/R3k1Q1 w - b6 0 2",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1924,
+   "fen": "4Q2B/rb1rn1nN/R3b1P1/bPpb2k1/1b1q1R1N/1np2K2/2P2N2/1NRr4 w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 160,
+   "fen": "r2Rq3/b3p2q/4P2r/4KQ1N/1kQ1pPN1/2nrR3/NB1Qn1rQ/2RrB3 b - f3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2995,
+   "fen": "2rqQ2q/4p2Q/1bbP1Nr1/k1RRPp2/4pPN1/rK2Q3/1nQ1n1R1/B4N1B b - f3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1277,
+   "fen": "4K3/1k1pb1pq/r1R1Rn1R/5BPb/r1B2nPp/3R1P2/4NB2/Nbb1B1B1 b - g3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 869,
+   "fen": "2B5/q4pq1/n1r1RP2/1P1pp2B/3kPpb1/1NBP1P1K/q2B2Qp/n1rN3b b - e3 0 2",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1194,
+   "fen": "1r4kB/2r1N2Q/1N4pn/2B3rR/3Pp1n1/b3p1B1/rPr1PqP1/2br1N1K b - d3 0 2",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9634,
+   "fen": "1R1N4/3n2Rp/1npPb1Q1/nbPp3k/P1pP1r1q/n3N2R/7R/N2BB1K1 b - d3 0 2",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2259,
+   "fen": "1B2R3/1BnpP1K1/1brP3b/1Pr3R1/3Pp3/1R2q1PR/1pr4Q/r1k2nrN b - d3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3174,
+   "fen": "2rnB2B/2BNb1BK/2p2k1r/2Pp1R2/npP5/4QBRQ/Qq1p1bp1/1B6 b - c3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 191,
+   "fen": "Q1rN1n1B/R5N1/4P3/P1B1QpPb/rpRK1r1p/2n1rppq/p4P1k/8 w - f6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8168,
+   "fen": "q2K2N1/2r1B2b/1bR4N/pP1r1p1B/1p3P2/pPB2n2/1nN1kb1B/Qb2B2R w - a6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5128,
+   "fen": "2NR4/2BbnnnP/1R2qkp1/2N1b1Pb/r2R2Pp/5K1P/r1PPb2Q/QB6 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8396,
+   "fen": "1B2Q1q1/p1RNN1r1/8/PpQ2Bn1/npb1KrRN/QP2q3/n2N4/k2bb2r w - b6 0 1",
+   "classifier_reason": "Triple+ Check",
+   "my_static_reasons": [
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5006,
+   "fen": "2bNn1Q1/4Pp2/Bn3B1Q/3pP2B/3KrP2/1p2pbn1/1qb1P1kQ/2rBN3 w - d6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9506,
+   "fen": "1k3Knr/pR3N1b/P3B3/1b2Qnb1/pP1Q1nB1/3Pb3/2RR4/r1r1qBq1 b - b3 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1908,
+   "fen": "K1rQ3Q/r4q2/p1br2kn/Ppn3NB/N1nPP1N1/Bp3r1q/1P1B4/R7 w - b6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3844,
+   "fen": "N4k1n/1q1n1pR1/1n3Pq1/2NBpP2/K3P3/1RRN1r2/Brb1pN1r/2b3qQ w - e6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8819,
+   "fen": "1r1q4/2R5/Pp1B1b2/P1Kb1kPp/4RQ1p/R3q1qP/1p1BPB2/2N2nnr w - h6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5380,
+   "fen": "1n1b1q2/Bk1n1R2/rK3P2/RPp1Rq1n/2p1NBB1/qRP1Q3/1b2r3/1Q2B3 w - c6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4328,
+   "fen": "1n1R4/p1B3B1/2bKpq1N/PpbnQNbP/kpq5/1P3n2/1R2P2r/r3QN2 w - b6 0 3",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2501,
+   "fen": "2rK1nB1/3RkB2/4p1n1/nnr2N1R/1R1nP1Pp/1bQq3p/1p5P/3Q2nN b - g3 0 2",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5762,
+   "fen": "B3n2r/4bN1N/bB1Bp3/P3P3/npPN1k1R/rp1q1K2/QP1Q1Bn1/2q5 b - c3 0 2",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6801,
+   "fen": "q2r4/7p/rpPB1p2/Qn4p1/1bqQNPpP/N5pP/n1kbR1PK/1B1R4 b - f3 0 3",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5419,
+   "fen": "1b2N2K/rb1prnn1/2nP2rN/rn2q1NB/2pPR3/6rB/2Q2n1k/3B3N b - d3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9849,
+   "fen": "R3b2Q/b2QRKp1/N1q2N1p/2rqQ1BP/k1Qqn1Pp/5r2/1B3n2/b3b2B b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3231,
+   "fen": "1nr1n3/P2K1bn1/2RBQr2/Pp1B3n/Bp1kPB2/b4P2/1P5Q/bn1N4 w - b6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6370,
+   "fen": "BN5Q/4qq1R/2r1nKP1/pPN1B2R/R6q/pkbQ1P2/P2B1Q2/q1n1r3 w - a6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4834,
+   "fen": "3r4/3Kn1rb/1NBP2p1/PP1kbQP1/r1Rb2Pp/2r1nR1N/1Bn2r1r/8 b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5332,
+   "fen": "r7/1b4nq/p2b1pR1/1Pp4P/qp3Q2/1Pn1nNk1/n3rK2/RBBB1Q1n w - c6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9113,
+   "fen": "1QRkKNNb/7N/2p2n2/1pPn2B1/1n3qrQ/BpRpQ2p/1PQP3P/2b5 w - b6 0 4",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2565,
+   "fen": "5QR1/2NN1R2/1n4Qp/3rQ1pP/1QqP2Pp/1QK5/kb1bq3/n1bqB1Br b - g3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6077,
+   "fen": "4kbRB/2B1B2n/1p2R2K/NP3N1P/1Ppr1n2/3n1RrN/2Pn4/rR3Qqb b - b3 0 1",
+   "classifier_reason": "Side Not To Move in Check",
+   "my_static_reasons": [
+    "B side not to move in check"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4837,
+   "fen": "2B2qn1/6KQ/R1q1b3/3pPPpR/qnq1Q3/bprp2B1/k1pPr3/3N2Q1 w - d6 0 1",
+   "classifier_reason": "No Strictly Legal EP Capture",
+   "my_static_reasons": [
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 6387,
+   "fen": "BR1N3b/Pb3K2/2p1Q3/B1Pbq1N1/1qPp4/P2P1bnb/1P4R1/rqkB4 b - c3 0 1",
+   "classifier_reason": "Illegal White Pawn Capture Budget",
+   "my_static_reasons": [],
+   "confirmed_by": "texelutil",
+   "texel_verdict": "illegal: Other"
+  },
+  {
+   "idx": 4608,
+   "fen": "1RQq1N2/1Bk5/1K6/N3rnpP/1p2qbpP/1np1n1P1/QRP1p3/rbB3R1 w - g6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1076,
+   "fen": "1n6/r1Q2n2/1rp1q2N/1RPp4/rr1pNB1b/3P1NR1/1B2r1KP/2rb1bNk w - d6 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 4146,
+   "fen": "7r/pp1Rp1pb/bqN1nBP1/P3P1N1/pPB5/p3R3/P1P2rB1/3bKknQ b - b3 0 2",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 8331,
+   "fen": "rqNn4/P1q1p2B/R7/2qbPPb1/1N1PpPQK/2Bp3B/n2N4/N1k2R2 b - f3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3613,
+   "fen": "3Nn3/k5QR/1Q1nb1pq/1rpPRRp1/2p1Pb2/1bP5/4r1P1/1NB1BKqn w - c6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 87,
+   "fen": "2K1r2N/B2p2b1/1P1Np1Pp/7P/1PBnnqpP/R1Q1Q1P1/R2b4/N1k1r2q b - h3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 3080,
+   "fen": "3Q1r2/1nq5/pQ1nRb1R/bp1QN3/P2q1Pp1/1B2P1p1/q3R1P1/Rk1K3B b - f3 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 1663,
+   "fen": "1r1b1k2/3b3N/1pBB1B1n/2rPp1R1/R2r3q/1PR1p3/NN2Prn1/1QrK2q1 w - e6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9469,
+   "fen": "2R2b1n/8/2B1Nn1Q/1pQ2K1Q/1b1qqkpP/6p1/p1pnN1P1/Br1qQ2r b - h3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "C >=3 checkers",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 9630,
+   "fen": "2n1q1n1/1kN2K1P/qR5b/3rb1pP/2Bq3p/R3NqPP/nr1q3Q/1B2Nn2 w - g6 0 1",
+   "classifier_reason": "Both Kings in Check",
+   "my_static_reasons": [
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 2628,
+   "fen": "K1Q3q1/k1P1p1b1/Qqp1B1NR/2P1pN2/r1pPN2R/r1n3b1/BR6/4q1N1 b - d3 0 1",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  },
+  {
+   "idx": 5656,
+   "fen": "R4Nnb/n2P1rp1/2p1P3/Pp4nb/pN1p2P1/PBPP4/K3RN2/1kr3qB w - b6 0 4",
+   "classifier_reason": "Adjacent Kings",
+   "my_static_reasons": [
+    "A adjacent kings",
+    "B side not to move in check",
+    "D no strictly legal EP"
+   ],
+   "confirmed_by": "python-chess"
+  }
+ ]
+}

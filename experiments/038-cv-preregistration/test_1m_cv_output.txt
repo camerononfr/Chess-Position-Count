@@ -1,0 +1,20 @@
+==============================================================================================
+PRE-REGISTERED CV EXTERNAL OOS VALIDATION -- TROMP 1M (model=C3_p0_3f_B2o17_4f)
+==============================================================================================
+Scan JSON   : D:\tools\tmp\s3_cv\tromp1m_cv.json
+Params file : C:\Users\eljay\Music\Chess Positions\experiments\038-cv-preregistration\prereg_params.json (sha256=c975cdf38ed998e8...)
+Draws n     : 1,000,000 | legal=56,011
+
+--- Diagnostic Balance Checks on (Z_bar - mu_Z) ---
+Feature                mu_exact          Z_bar          diff           SE        z         p
+Z_U_pass_000       0.1865050049   0.1858012000  -0.000703805  0.000389611   -1.806    0.0709
+Z_S1_pass_000      0.0903436682   0.0903104167  -0.000033252  0.000342367   -0.097    0.9226
+Z_S2_pass_000      0.0172273642   0.0174155833  +0.000188219  0.000167983   +1.120    0.2625
+Z_B2_o17           0.0016249588   0.0016633333  +0.000038375  0.000041035   +0.935    0.3497
+Joint Mahalanobis chi2_4 = 6.4761 (p = 0.1663)  |  GATE: PASS
+CV shift Delta_CV = +2.2303e+42 (SE_diff = 1.3452e+42, z_diff = +1.658)
+
+Primary (m_cpr + B_omit): L = 4.790885e+44  SE = 1.9781e+42 (+- 0.8092%)  CI95 = [4.752116e+44, 4.829654e+44]  (z vs Ost = -1.66)
+Secondary CV (frozen b0): L = 4.813188e+44  SE = 1.4541e+42 (+- 0.5921%)  CI95 = [4.784688e+44, 4.841688e+44]  (z vs Ost = -0.72)
+Achieved OOS R^2 = 0.45959 | VR = 1.8505x | SE ratio = 0.73512 | In-sample OLS R^2 = 0.45960
+==============================================================================================

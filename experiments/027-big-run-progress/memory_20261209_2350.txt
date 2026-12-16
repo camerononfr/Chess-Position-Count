@@ -1,0 +1,27 @@
+﻿Memory check (read-only, 2026-12-09 23:49:33); free RAM falls from 16 GB (16:16) to 9.9 GB (23:48).
+total 31.8 GB, free 9.9 GB, commit used 29.7 of 36.8 GB
+
+top 12 processes by working set:
+  clean_twoking_fast           pid  18056  WS   9.58 GB  private   9.87 GB  started 12/9/2026 11:21:31 PM
+  language_server              pid   1576  WS   0.91 GB  private   1.44 GB  started 12/6/2026 4:05:49 PM
+  Memory Compression           pid   3068  WS   0.60 GB  private   0.01 GB  started 
+  claude                       pid  22092  WS   0.58 GB  private   0.73 GB  started 12/6/2026 4:06:32 PM
+  Antigravity                  pid   9016  WS   0.52 GB  private   0.65 GB  started 12/6/2026 4:05:51 PM
+  explorer                     pid   1360  WS   0.39 GB  private   0.43 GB  started 12/6/2026 4:04:37 PM
+  MsMpEng                      pid   4660  WS   0.33 GB  private   0.37 GB  started 
+  texelutil                    pid   6840  WS   0.28 GB  private   0.37 GB  started 12/9/2026 11:44:42 PM
+  msedge                       pid  20288  WS   0.27 GB  private   0.13 GB  started 12/9/2026 11:47:53 PM
+  texelutil                    pid  13040  WS   0.26 GB  private   0.28 GB  started 12/9/2026 11:24:13 PM
+  claude                       pid  34104  WS   0.22 GB  private   0.40 GB  started 12/9/2026 11:46:10 PM
+  claude                       pid  17992  WS   0.22 GB  private   0.25 GB  started 12/6/2026 4:06:29 PM
+
+texelutil total working set: 1.48 GB over 12 processes
+
+non-runner compute processes:
+  pid 18056 clean_twoking_fast.exe started 12/9/2026 11:21:31 PM cpu-s 1283 WS 9.58 GB prio BelowNormal affinity 0x2 :: D:\tools\tmp\045\v_exact\clean_twoking_fast.exe --mode slices --rays off
+
+growth of clean_twoking_fast (pid 18056), samples 20 s apart:
+  23:49:42  WS 9.581 GB  private 9.875 GB  cpu-s 1,286  free RAM 9.76 GB
+  23:50:02  WS 9.584 GB  private 9.878 GB  cpu-s 1,295  free RAM 9.68 GB
+  23:50:22  WS 9.587 GB  private 9.880 GB  cpu-s 1,305  free RAM 8.68 GB
+  23:50:42  WS 9.588 GB  private 9.882 GB  cpu-s 1,315  free RAM 9.33 GB

@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-08T14:53:41Z",
+    "python_version": "3.12.16",
+    "python_chess_version": "1.11.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "priority_class": "BELOW_NORMAL_PRIORITY_CLASS (0x00004000)",
+    "threads": 1,
+    "seed": 42041,
+    "elapsed_sec": 196.95
+  },
+  "replay": {
+    "total": 93,
+    "passed": 93,
+    "failed": 0,
+    "all_16_pairs_covered": true,
+    "total_plies_replayed": 36747,
+    "min_plies": 154,
+    "max_plies": 950,
+    "mean_plies": 395.13,
+    "mean_p1_plies": 334.33,
+    "mean_p2_plies": 60.8
+  }
+}

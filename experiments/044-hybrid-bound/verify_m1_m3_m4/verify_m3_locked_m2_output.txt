@@ -1,0 +1,8 @@
+=== @verifier-audit CLEAN-ROOM LOCKED M3 EXACT-INTEGER VERIFICATION (COMPUTED) ===
+1. Exact 46-digit M2 integers & hybrid_prereg.json v1.2: b=151, w=3, mask=0x7fffff, E[trials]=1.746616 -> PASS
+   p_acc(R_2|R_0A) = 0.60287393 (1.658722 walks/draw); p_acc(R_1|R_0) = 0.60829799
+   |R_2| vs C35 Bonf-2 = -1.8536%; |R_2| vs 10^45 = -1.4723%
+   1M HT z-scores vs exact M2: R_BC=-1.95, R_0=-1.32, R_0A=-1.67, R_1=-1.53, R_2=-1.47
+2. Theorem 2.3 locked P0 ratio = 0.711460 (-28.85%) invariant across c_DP=10..1000 us -> PASS
+3. Locked Central projections (<1e-12 rel diff): 3c=4.00x, 4-Opt2=4.56x, 4c0=2.75x, 4c=4.72x (pi1*=0.0264, pi2*=0.00386), 4d=5.60x, breakeven=422.9 us -> PASS
+ALL LOCKED MILESTONE 3 CHECKS PASSED.

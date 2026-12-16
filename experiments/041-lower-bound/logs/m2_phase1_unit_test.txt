@@ -1,0 +1,23 @@
+=== M2 PHASE 1 CONSTRUCTIVE UNIT TESTS (S_0 -> H(sigma, stm_H)) ===
+  [PASS] K+K_e1_e8_W                    plies= 242 d1=4k3/8/8/8/8/8/8/4K3 w - -
+  [PASS] K+K_e1_e8_B                    plies= 241 d1=4k3/8/8/8/8/8/8/4K3 b - -
+  [PASS] K+K_a1_c2_W                    plies= 250 d1=8/8/8/8/8/8/2k5/K7 w - -
+  [PASS] c4_pw4_pb8_pB2_a1h8_W          plies= 718 d1=bqrNNBBk/b6B/R6B/n6n/n6r/B6q/B6q/KbbRnQbb w - -
+  [PASS] c4_pw5_pb7_pB3_b1d1_B          plies= 823 d1=bBBnBRbb/B6r/B6r/n6n/R6N/q6B/Q6b/bKBkNbbb b - -
+  [PASS] c4_pw6_pb6_pB3333_e1e8_W       plies= 690 d1=BBrNkrbb/b6b/q6Q/n6N/R6n/B6b/B6B/bBBRKbbB w - -
+  [PASS] c4_pw7_pb5_pB3_c3f6_B          plies= 759 d1=bqBN1nRr/b6b/B4k1n/Q7/Q6N/B1K4B/R6q/rbBQQBbb b - -
+  [PASS] c4_pw8_pb4_9Q_a1h8_W           plies= 908 d1=BqrN1nqk/B6q/Q6r/R6N/Q6n/Q6q/QR5q/KQQQQQbb w - -
+  [PASS] c5_0Q_RB_13W12B_W              plies= 764 d1=brrN1nBk/b6B/R6B/R6N/R6n/B6r/B6r/KbbRRBbb w - -
+  [PASS] c4_knight_heavy_15W11B_B       plies= 749 d1=BRNnnNRB/r6r/N6N/n6n/n6n/N6N/Q6q/bKNkNNNb b - -
+  [PASS] c4_rook_heavy_15W11B_W         plies= 784 d1=bnn1knnB/R6R/R6R/N6N/n6n/R6R/q6r/bQRRKRRB w - -
+  [PASS] pure_knight_9W9B_W_triang      plies= 778 d1=nnN2NNk/n6n/N6N/8/8/N6N/n6n/KnN2Nnn w - -
+  [PASS] pure_knight_9W9B_B_triang      plies= 767 d1=nnN2NNk/n6n/N6N/8/8/N6N/n6n/KnN2Nnn b - -
+  [PASS] c5_non3333_pw6pb7_d1d1_W       plies= 800 d1=bnB2Bnr/b6b/B4k1B/n7/N6n/B1K4B/R6R/rbbNBBbb w - -
+  [PASS] c5_pw6pb7_m11_3333_B           plies= 755 d1=brnN1BBk/b6B/R6B/n6N/n6B/b6B/b6r/KbbRBBbb b - -
+  [PASS] c6_p3333_67_mW0_mB3_W          plies= 688 d1=brr2BBk/b6B/n6B/N6N/n6B/b6B/b6q/KbbnBBbb w - -
+  [PASS] c6_p3333_76_mW3_mB0_B          plies= 673 d1=BBn1knbb/b6b/Q6R/N7/N6N/B6b/B6B/bBBRKbbB b - -
+  [PASS] c6_p3333_76_mW0_mB3_W          plies= 686 d1=bBB1BNbb/B6R/B6R/n7/n6n/B6B/Q6b/bKBkNbbb w - -
+  [PASS] c6_p3333_67_mW3_mB0_B          plies= 621 d1=bnB2Bnr/b6b/B4k1B/B7/N7/b1K4B/N6q/rbbNBBbb b - -
+  [PASS] c16_1Q_only_W                  plies= 260 d1=7k/8/8/8/8/8/8/KQ6 w - -
+  [PASS] c16_2N_only_B                  plies= 297 d1=N3k2N/8/8/8/8/8/8/n3K2n b - -
+Total Phase 1 unit tests passed: 21/21 in 8.47s

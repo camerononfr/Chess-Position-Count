@@ -1,0 +1,67 @@
+====================================================================================================
+game: contrast_5a_wBh8_bPg7
+plies: 13 (all legal)
+SAN: 1. h4 h5 2. g4 hxg4 3. h5 Rh6 4. f3 Rf6 5. h6 g3 6. h7 g2 7. h8=B
+final FEN (en_passant='legal'): rnbqkbnB/ppppppp1/5r2/8/8/5P2/PPPPP1p1/RNBQKBNR b KQq - 0 7
+final FEN (en_passant='fen')  : rnbqkbnB/ppppppp1/5r2/8/8/5P2/PPPPP1p1/RNBQKBNR b KQq - 0 7
+stored FEN in proof_games.json: rnbqkbnB/ppppppp1/5r2/8/8/5P2/PPPPP1p1/RNBQKBNR b KQq - 0 1 | first 4 fields match: True
+max repetition count: 1 | max halfmove clock: 1
+captures W/B: 0 1 | pawn captures W/B: 0 1 | promotions W/B: 1 0 | men on board: 31
+status valid: True | property holds: True | h8=B, g7=p
+====================================================================================================
+game: counterexample_5b_all8_rank7_rank2
+plies: 159 (all legal)
+SAN: 1. a4 b5 2. a5 b4 3. c4 d5 4. c5 d4 5. f4 e5 6. f5 e4 7. h4 g5 8. h5 g4 9. Nf3 Be6 10. Ng1 Nd7 11. Nf3 Nb6 12. axb6 Nh6 13. b7 a5 14. Ng1 a4 15. Nf3 a3 16. Ng1 a2 17. Nf3 Rb8 18. b3 Ng8 19. Ng1 Nf6 20. Nf3 Nd5 21. Ng1 Nc3 22. Nf3 Na4 23. bxa4 Ra8 24. a5 Rb8 25. a6 Ra8 26. a7 b3 27. Ng1 b2 28. Nf3 Ke7 29. Ng1 Qd6 30. cxd6+ Kf6 31. d7 c5 32. Nf3 c4 33. Ng1 c3 34. Nf3 c2 35. d3 Bc4 36. dxc4 Rb8 37. c5 Ra8 38. c6 Rb8 39. c7 Ra8 40. Kf2 d3 41. Ng1 d2 42. Nf3 Ke7 43. Ng1 Kd6 44. Nf3 Kc6 45. Ng1 Kb5 46. Kg3 Rb8 47. Nf3 exf3 48. Qe1 f2 49. e4+ Ka5 50. e5 Ka4 51. e6 Ka5 52. e7 Ka4 53. Qe2 Ka5 54. Qd3 f6 55. Na3 Ka4 56. Nb5 Ka5 57. Nd4 Ka4 58. Nf3 Ka5 59. Ne5 fxe5 60. Qb3 e4 61. Qg8 e3 62. Qb3 e2 63. f6 Ka6 64. f7 Ka5 65. Kf4 Ka6 66. Ke5 Ka5 67. Kd4 Ka6 68. Qh3 gxh3 69. Kc5 h2 70. g4 Ka5 71. g5 Ka6 72. g6 Ka5 73. g7 h6 74. Rg1 Ka6 75. Rg5 hxg5 76. Kb4 g4 77. Ka4 g3 78. Ka3 g2 79. h6 Ka5 80. h7
+final FEN (en_passant='legal'): 1r3b1r/PPPPPPPP/8/k7/8/K7/pppppppp/R1B2B2 b - - 0 80
+final FEN (en_passant='fen')  : 1r3b1r/PPPPPPPP/8/k7/8/K7/pppppppp/R1B2B2 b - - 0 80
+stored FEN in proof_games.json: 1r3b1r/PPPPPPPP/8/k7/8/K7/pppppppp/R1B2B2 b - - 0 1 | first 4 fields match: True
+max repetition count: 1 | max halfmove clock: 11
+captures W/B: 4 4 | pawn captures W/B: 4 4 | promotions W/B: 0 0 | men on board: 24
+status valid: True | property holds: True | W pawns=['a7', 'b7', 'c7', 'd7', 'e7', 'f7', 'g7', 'h7'], B pawns=['a2', 'b2', 'c2', 'd2', 'e2', 'f2', 'g2', 'h2'], men=24
+====================================================================================================
+game: sharpness_5b_0cap_4perColour
+plies: 16 (all legal)
+SAN: 1. a4 e5 2. a5 e4 3. b4 f5 4. b5 f4 5. c4 g5 6. c5 g4 7. d4 h5 8. d5 h4
+final FEN (en_passant='legal'): rnbqkbnr/pppp4/8/PPPP4/4pppp/8/4PPPP/RNBQKBNR w KQkq - 0 9
+final FEN (en_passant='fen')  : rnbqkbnr/pppp4/8/PPPP4/4pppp/8/4PPPP/RNBQKBNR w KQkq - 0 9
+stored FEN in proof_games.json: rnbqkbnr/pppp4/8/PPPP4/4pppp/8/4PPPP/RNBQKBNR w KQkq - 0 1 | first 4 fields match: True
+max repetition count: 1 | max halfmove clock: 0
+captures W/B: 0 0 | pawn captures W/B: 0 0 | promotions W/B: 0 0 | men on board: 32
+status valid: True | property holds: True | men=32, W on ranks 5-7=4, B on ranks 2-4=4
+====================================================================================================
+game: counterexample_5b_6white_dfile
+plies: 67 (all legal)
+SAN: 1. Nf3 f6 2. Ng1 g6 3. Nf3 Kf7 4. Ng1 Kg7 5. Nf3 b5 6. Ng1 b4 7. Nf3 b3 8. Ng1 c5 9. Nf3 c4 10. Ng1 d5 11. axb3 Kf7 12. bxc4 Kg7 13. cxd5 Kf7 14. d6 Kg7 15. d7 e5 16. Nf3 e4 17. Ng1 e3 18. fxe3 Nc6 19. Nf3 Nd4 20. exd4 Kf7 21. d5 Kg7 22. d6 Ne7 23. Ng1 Nd5 24. Nf3 Nc3 25. bxc3 Qb6 26. Ng1 Qd4 27. cxd4 Kf7 28. d5 Rb8 29. Nf3 Rb3 30. Ng1 Rd3 31. exd3 Kg7 32. d4 Ba6 33. Nf3 Bd3 34. cxd3
+final FEN (en_passant='legal'): 5b1r/p2P2kp/3P1pp1/3P4/3P4/3P1N2/3P2PP/RNBQKB1R b KQ - 0 34
+final FEN (en_passant='fen')  : 5b1r/p2P2kp/3P1pp1/3P4/3P4/3P1N2/3P2PP/RNBQKB1R b KQ - 0 34
+stored FEN in proof_games.json: 5b1r/p2P2kp/3P1pp1/3P4/3P4/3P1N2/3P2PP/RNBQKB1R b KQ - 0 1 | first 4 fields match: True
+max repetition count: 1 | max halfmove clock: 5
+captures W/B: 9 0 | pawn captures W/B: 9 0 | promotions W/B: 0 0 | men on board: 23
+status valid: True | property holds: True | white d-file pawns=['d2', 'd3', 'd4', 'd5', 'd6', 'd7']
+====================================================================================================
+game: counterexample_5b_7perColour_queenside
+plies: 132 (all legal)
+SAN: 1. h4 h5 2. Nc3 Nc6 3. Nb5 Nb4 4. Rh2 Nd5 5. Rh1 Nc3 6. dxc3 Rh7 7. Nd4 Rh8 8. Nc6 dxc6 9. Rh3 Rh6 10. Qd3 Qd6 11. Qg3 Qg6 12. Qh2 Qh7 13. Kd2 Rb8 14. Ke3 Ra8 15. Kd4 Rb8 16. Kc4 Ra8 17. Kb3 Kd7 18. Ka3 Ke6 19. Kb3 Kd5 20. Ka3 Kc5 21. Kb3 Kb6 22. Ka3 Ka6 23. Nf3 Kb6 24. Nd4 Nf6 25. Kb3 Ng4 26. Ka3 Ne5 27. Kb3 Nf3 28. gxf3 Ka6 29. Nb5 Kb6 30. Nd6 Ka6 31. Ne4 Kb6 32. Nf6 gxf6 33. Ka3 Bf5 34. Kb3 Be4 35. fxe4 Rd8 36. Ka3 Rd5 37. exd5 Ka6 38. d6 Kb6 39. d7 Rg6 40. Kb3 Bh6 41. Ka3 Be3 42. fxe3 Rg4 43. Kb3 Rd4 44. exd4 Ka6 45. d5 Kb6 46. d6 Qd3 47. exd3 Ka6 48. d4+ Kb6 49. d5 Ka5 50. Bf4 Kb6 51. Be5 fxe5 52. Rd1 Ka5 53. Rd4 exd4 54. Ka3 d3 55. Kb3 d2 56. Rg3 Kb6 57. Bh3 Ka6 58. Be6 fxe6 59. Ka3 e5 60. Rd3 Kb6 61. Rd4 exd4 62. Kb3 d3 63. Ka3 e6 64. Kb3 e5 65. Qf4 Ka6 66. Qd4 exd4
+final FEN (en_passant='legal'): 8/pppP4/k1pP4/3P3p/3p3P/1KPp4/PPPp4/8 w - - 0 67
+final FEN (en_passant='fen')  : 8/pppP4/k1pP4/3P3p/3p3P/1KPp4/PPPp4/8 w - - 0 67
+stored FEN in proof_games.json: 8/pppP4/k1pP4/3P3p/3p3P/1KPp4/PPPp4/8 w - - 0 1 | first 4 fields match: True
+max repetition count: 1 | max halfmove clock: 38
+captures W/B: 7 7 | pawn captures W/B: 7 7 | promotions W/B: 0 0 | men on board: 18
+status valid: True | property holds: True | W pawns a-d=7, B pawns a-d=7, men=18
+====================================================================================================
+game: tenply_ep
+plies: 10 (all legal)
+SAN: 1. d4 e5 2. Nf3 Nc6 3. Ng1 e4 4. Nf3 Ne5 5. dxe5 d5
+final FEN (en_passant='legal'): r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6 0 6
+final FEN (en_passant='fen')  : r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6 0 6
+max repetition count: 1 | max halfmove clock: 3
+captures W/B: 1 0 | pawn captures W/B: 1 0 | promotions W/B: 0 0 | men on board: 31
+status valid: True | property holds: True | has_legal_en_passant=True, legal EP moves=['exd6']
+====================================================================================================
+SUMMARY
+contrast_5a_wBh8_bPg7	13	rnbqkbnB/ppppppp1/5r2/8/8/5P2/PPPPP1p1/RNBQKBNR b KQq - 0 7	True
+counterexample_5b_all8_rank7_rank2	159	1r3b1r/PPPPPPPP/8/k7/8/K7/pppppppp/R1B2B2 b - - 0 80	True
+sharpness_5b_0cap_4perColour	16	rnbqkbnr/pppp4/8/PPPP4/4pppp/8/4PPPP/RNBQKBNR w KQkq - 0 9	True
+counterexample_5b_6white_dfile	67	5b1r/p2P2kp/3P1pp1/3P4/3P4/3P1N2/3P2PP/RNBQKB1R b KQ - 0 34	True
+counterexample_5b_7perColour_queenside	132	8/pppP4/k1pP4/3P3p/3p3P/1KPp4/PPPp4/8 w - - 0 67	True
+tenply_ep	10	r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6 0 6	True

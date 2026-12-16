@@ -1,0 +1,5 @@
+# stage-1 status tokens (7th field) over the pilot's finished s1/c*.s1.txt files, read-only, Fri Dec  4 18:08:14 AUSEDT 2026
+files: 51
+ 136455 illegal:
+ 287470 unknown:
+lines containing ' fail': 0

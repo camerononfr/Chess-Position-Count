@@ -1,0 +1,17 @@
+=== SPEC_R.md REAL 8x8 CHESS SLICE DP-WALK & REJECTION VERIFICATION (COMPUTED) ===
+
+1. SLICE A1 (Real 8x8 case 000, s_k=a1, wK=h8, wP=1, bP=0, wR=1, WTM u flip):
+   |R_0A_slice| = 5,666 (2,833 WTM x 2), |R_2_slice| = 4,566 (incl. 21 pawn-blocked a-file WTM boards!)
+   Exact bijection & roundtrip failures on R_0A_slice: 0 (m_R == 1)
+   R_2 rejection sampling from R_0A (N=50,000 accepted): p_acc obs=0.80600 vs exact=0.80586
+   50-bin R_2 Pearson chi2 = 40.420 (df=49, p = 0.8039) -> PASS
+   Theorem 2.3 (Exact-|R_2| Option 1 vs R_0A Option 2 at identical CPU N_prop=2000, 10k reps):
+     Option 1 (exact |R_2|) RelVar : theory=6.204555e-04, emp=6.220972e-04
+     Option 2 (exact |R_0A|) RelVar: theory=7.409111e-04, emp=7.384594e-04
+     Exact reduction (Opt2 - Opt1) : theory=1.204555e-04, emp=1.163622e-04 (ratio=0.8424 vs theory 0.8374)
+
+2. SLICE B (Real 8x8 EP Branch L/R Disjointness, ep=d6, wP=2, bP=1, WTM u flip):
+   Branch L (WTM)=44, Branch R (WTM)=43, Total=174 == BF=174 (both-capturer c5+e5 WTM boards=1)
+   Exact m_R == 1 bijection=True, roundtrip fails=0 -> PASS
+
+ALL SPEC_R.md 8x8 SLICE TESTS PASSED.

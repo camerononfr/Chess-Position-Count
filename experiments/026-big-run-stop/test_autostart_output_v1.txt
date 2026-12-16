@@ -1,0 +1,31 @@
+﻿test start: 2026-12-05T09:32:40.4382630+11:00
+
+=== Part A: temporary task in stand-in mode
+registered: \ChessPositions big run - autostart TEST; state Ready
+action: C:\WINDOWS\System32\conhost.exe --headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\start_big_background.ps1" -LogFile "D:\tools\tmp\s6\autostart_test.log" -StandIn
+trigger: at logon of JAMES\eljay, delay PT1M; principal eljay Interactive Limited
+settings: time limit PT10M, multiple instances IgnoreNew, on batteries: start True, keep True
+stand-in pid from the task's log: 9520
+stand-in: cmd.exe session 1 in-job False parent WmiPrvSE.exe
+  child: conhost.exe pid 35712 main-window 0
+  child: PING.EXE pid 22288 main-window 0
+task finished: state Ready, last run 12/05/2026 09:32:42, result 0x0
+stand-in still running after the task finished: True
+Windows Terminal events since the task started: 0
+task log:
+  2026-12-05 09:32:43 Stand-in started (cmd pid 9520). Command: cmd.exe /c ping -n 8 127.0.0.1 >nul
+temporary task removed: True
+
+=== Part B: the real task, started on demand while the run is going
+run python pids before: 24480, 29436
+registered: \ChessPositions big run - resume at sign-in; state Ready
+action: C:\WINDOWS\System32\conhost.exe --headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\start_big_background.ps1" -LogFile "D:\tools\runs\big9e8_autostart.log"
+trigger: at logon of JAMES\eljay, delay PT1M; principal eljay Interactive Limited
+settings: time limit PT10M, multiple instances IgnoreNew, on batteries: start True, keep True
+task finished: state Ready, last run 12/05/2026 09:32:49, result 0x0
+new log lines:
+  2026-12-05 09:32:50 The big run is already running (python pid 24480, 29436). Nothing started.
+run python pids after: 24480, 29436; unchanged: True
+Windows Terminal events since the task started: 0
+texel workers: 12
+test end: 2026-12-05T09:32:52.3596837+11:00

@@ -1,0 +1,326 @@
+diff -ru --strip-trailing-cr "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgame.cpp" texel-patched/lib/texelutillib/pg/proofgame.cpp
+--- "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgame.cpp"	2026-12-03 17:33:58.983460600 +1100
++++ texel-patched/lib/texelutillib/pg/proofgame.cpp	2026-12-03 20:53:55.690920400 +1100
+@@ -32,6 +32,7 @@
+ 
+ #include <iostream>
+ #include <climits>
++#include <cstdlib>
+ #include <functional>
+ #include <mutex>
+ 
+@@ -91,6 +92,14 @@
+     }
+ }
+ 
++// SESSION-2B PATCH: if env TEXEL_PATCH_EP is set, reverse move generation in
++// computeLastMoves also generates predecessors carrying an en passant square.
++static bool
++patchAllEpSquares() {
++    static const bool v = std::getenv("TEXEL_PATCH_EP") != nullptr;
++    return v;
++}
++
+ static void
+ resetMoveCnt(Position& pos) {
+     pos.setFullMoveCounter(1);
+@@ -146,7 +155,7 @@
+             break;
+ 
+         std::vector<UnMove> unMoves;
+-        RevMoveGen::genMoves(goalPos, unMoves, false);
++        RevMoveGen::genMoves(goalPos, unMoves, patchAllEpSquares());
+ 
+         auto canAnalyze = [](const Position& pos) {
+             return BitBoard::bitCount(pos.occupiedBB()) >= 25; // Hack to avoid expensive endgame positions
+@@ -177,7 +186,7 @@
+                     continue;
+                 } else {
+                     std::vector<UnMove> unMoves2;
+-                    RevMoveGen::genMoves(tmpPos, unMoves2, false);
++                    RevMoveGen::genMoves(tmpPos, unMoves2, patchAllEpSquares());
+                     valid = !unMoves2.empty();
+                 }
+             }
+diff -ru --strip-trailing-cr "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgamefilter.cpp" texel-patched/lib/texelutillib/pg/proofgamefilter.cpp
+--- "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgamefilter.cpp"	2026-12-03 17:33:58.984460400 +1100
++++ texel-patched/lib/texelutillib/pg/proofgamefilter.cpp	2026-12-03 20:53:55.783447200 +1100
+@@ -34,6 +34,7 @@
+ #include <iomanip>
+ #include <fstream>
+ #include <string>
++#include <cstdlib>
+ #include <climits>
+ #include <mutex>
+ 
+@@ -276,7 +277,8 @@
+         if (minCost == INT_MAX) {
+             setIllegal("Other");
+         } else {
+-            ProofGame pg(TextIO::startPosFEN, line.fen, true, {}, true, log);
++            // SESSION-2B PATCH: env TEXEL_PATCH_NFI disables useNonForcedIrreversible here.
++            ProofGame pg(TextIO::startPosFEN, line.fen, true, {}, std::getenv("TEXEL_PATCH_NFI") == nullptr, log);
+             ProofGame::Result result;
+             auto opts = ProofGame::Options().setSmallCache(true).setMaxNodes(2);
+             minCost = pg.search(opts, result);
+diff -ru --strip-trailing-cr "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofkernel.cpp" texel-patched/lib/texelutillib/pg/proofkernel.cpp
+--- "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofkernel.cpp"	2026-12-03 17:33:58.985468300 +1100
++++ texel-patched/lib/texelutillib/pg/proofkernel.cpp	2026-12-03 22:43:02.431502100 +1100
+@@ -24,6 +24,9 @@
+  */
+ 
+ #include "proofkernel.hpp"
++#include <cstdlib>
++#include <atomic>
++#include <cstdio>
+ #include "extproofkernel.hpp"
+ #include "textio.hpp"
+ #include "stloutput.hpp"
+@@ -384,8 +387,43 @@
+         }
+         whiteProm = std::min(whiteProm, maxWhiteProm);
+         blackProm = std::min(blackProm, maxBlackProm);
++        // SESSION-2B PATCH: env TEXEL_PATCH_PROM: when the best promotion split is not unique,
++        // allow each colour its maximum over all offsets instead of marking the state -1
++        // (a deliberate over-estimate, so it can only make the kernel search accept more).
++        static const bool patchProm = std::getenv("TEXEL_PATCH_PROM") != nullptr;
++        int maxWp = 0, maxBp = 0;
++        if (!uniqueBest) {
++            for (int offs = 0; offs + goalPawns <= pawns; offs++) {
++                int wp, bp;
++                computePromotions(offs, wp, bp);
++                maxWp = std::max(maxWp, wp);
++                maxBp = std::max(maxBp, bp);
++            }
++            maxWp = std::min(maxWp, maxWhiteProm);
++            maxBp = std::min(maxBp, maxBlackProm);
++        }
++        {
++            int no = 0;
++            for (int offs = 0; offs + goalPawns <= pawns; offs++) {
++                int wp, bp;
++                computePromotions(offs, wp, bp);
++                if (wp >= 0 && bp >= 0 && no < 8) {
++                    result.optW[data][no] = std::min(wp, maxWhiteProm);
++                    result.optB[data][no] = std::min(bp, maxBlackProm);
++                    no++;
++                }
++            }
++            result.nOpt[data] = no;
++        }
++        result.nPromMax[WHITE][data] = uniqueBest ? whiteProm : maxWp;
++        result.nPromMax[BLACK][data] = uniqueBest ? blackProm : maxBp;
++        if (!uniqueBest && patchProm) {
++            result.nProm[WHITE][data] = maxWp;
++            result.nProm[BLACK][data] = maxBp;
++        } else {
+         result.nProm[WHITE][data] = uniqueBest ? whiteProm : -1;
+         result.nProm[BLACK][data] = uniqueBest ? blackProm : -1;
++        }
+         result.complete[data] = isComplete;
+     }
+     return result;
+@@ -483,8 +521,114 @@
+     canRQProm[(int)c] = pRookQueen;
+ }
+ 
++// SESSION-2B instrumentation (TEXEL_PATCH_PROM_STATS): counts goal tests that meet a tied column.
++namespace {
++std::atomic<unsigned long long> statTiedLeaves{0}, statMaxAccept{0}, statExactAccept{0};
++struct PromStatsReporter {
++    ~PromStatsReporter() {
++        if (std::getenv("TEXEL_PATCH_PROM_STATS"))
++            std::fprintf(stderr, "PROM_STATS tiedLeaves=%llu maxAccept=%llu exactAccept=%llu\n",
++                         statTiedLeaves.load(), statMaxAccept.load(), statExactAccept.load());
++    }
++} promStatsReporter;
++}
++
++bool
++ProofKernel::isGoalExact() const {
++    static const bool stats = std::getenv("TEXEL_PATCH_PROM_STATS") != nullptr;
++    bool res = isGoalExact2(false);
++    if (stats) {
++        bool anyTied = false;
++        for (int i = 0; i < 8; i++)
++            if ((columns[i].nPromRaw(WHITE) < 0 || columns[i].nPromRaw(BLACK) < 0) &&
++                columns[i].nPromOptions() > 1)
++                anyTied = true;
++        if (anyTied) {
++            statTiedLeaves++;
++            if (isGoalExact2(true))
++                statMaxAccept++;
++            if (res)
++                statExactAccept++;
++        }
++    }
++    return res;
++}
++
++bool
++ProofKernel::isGoalExact2(bool useMax) const {
++    // SESSION-2B PATCH (TEXEL_PATCH_PROM_EXACT): same test as isGoal, but a column with
++    // nProm == -1 is not rejected outright; instead every offset that matches the goal is
++    // tried, as the unique-best case already does with its single dominating offset.
++    bool tied[8];
++    int nOpt[8], idx[8];
++    for (int i = 0; i < 8; i++) {
++        idx[i] = 0;
++        tied[i] = columns[i].nPromRaw(WHITE) < 0 || columns[i].nPromRaw(BLACK) < 0;
++        nOpt[i] = tied[i] ? columns[i].nPromOptions() : 1;
++        if (nOpt[i] == 0)
++            return false;
++    }
++    while (true) {
++        bool ok = true;
++        for (int ci = 0; ci < 2 && ok; ci++) {
++            PieceColor c = static_cast<PieceColor>(ci);
++            int promNeeded = 0;
++            promNeeded += std::max(0, -excessCnt[c][QUEEN]);
++            promNeeded += std::max(0, -excessCnt[c][ROOK]);
++            promNeeded += std::max(0, -excessCnt[c][KNIGHT]);
++            int promNeededDark = 0, promNeededLight = 0;
++            for (int i = 0; i < 8; i++) {
++                if (columns[i].bishopPromotionRequired(c)) {
++                    if (columns[i].promotionSquareType(c) == SquareColor::DARK)
++                        promNeededDark++;
++                    else
++                        promNeededLight++;
++                }
++            }
++            promNeededDark = std::max(promNeededDark, -excessCnt[c][DARK_BISHOP]);
++            promNeededLight = std::max(promNeededLight, -excessCnt[c][LIGHT_BISHOP]);
++            promNeeded += promNeededDark + promNeededLight;
++
++            int promAvail = 0, promAvailDark = 0, promAvailLight = 0;
++            for (int i = 0; i < 8 && ok; i++) {
++                int nProm = tied[i] ? (useMax ? columns[i].nPromMaxVal(c, false)
++                                              : columns[i].promOption(c, idx[i], false))
++                                    : columns[i].nAllowedPromotions(c, false);
++                if (nProm < 0) { ok = false; break; }
++                promAvail += nProm;
++                nProm = tied[i] ? (useMax ? columns[i].nPromMaxVal(c, true)
++                                          : columns[i].promOption(c, idx[i], true))
++                                : columns[i].nAllowedPromotions(c, true);
++                if (nProm == 0 && columns[i].bishopPromotionRequired(c)) { ok = false; break; }
++                if (columns[i].promotionSquareType(c) == SquareColor::DARK)
++                    promAvailDark += nProm;
++                else
++                    promAvailLight += nProm;
++            }
++            if (ok && (promAvail < promNeeded ||
++                       promAvailDark < promNeededDark ||
++                       promAvailLight < promNeededLight))
++                ok = false;
++        }
++        if (ok)
++            return true;
++        if (useMax)
++            return false;
++        int i = 0;
++        for (; i < 8; i++) {
++            if (++idx[i] < nOpt[i])
++                break;
++            idx[i] = 0;
++        }
++        if (i == 8)
++            return false;
++    }
++}
++
+ bool
+ ProofKernel::isGoal() const {
++    if (texelPatchPromExact())
++        return isGoalExact();
+     for (int ci = 0; ci < 2; ci++) {
+         PieceColor c = static_cast<PieceColor>(ci);
+         int promNeeded = 0;
+@@ -734,7 +878,7 @@
+                     continue;
+                 PieceColor oc = otherColor(c);
+                 for (int promFile = 0; promFile < 8; promFile++) {
+-                    if (columns[promFile].nAllowedPromotions(oc, false) <= 0)
++                    if (columns[promFile].nAllowedPromotionsGen(oc) <= 0)
+                         continue;
+                     int fromIdxDelta = (promFile == x && c == WHITE) ? -1 : 0;
+                     for (int toIdx = 0; toIdx <= oColNp; toIdx++) {
+diff -ru --strip-trailing-cr "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofkernel.hpp" texel-patched/lib/texelutillib/pg/proofkernel.hpp
+--- "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofkernel.hpp"	2026-12-03 17:33:58.985468300 +1100
++++ texel-patched/lib/texelutillib/pg/proofkernel.hpp	2026-12-03 22:42:33.951607400 +1100
+@@ -31,6 +31,7 @@
+ #include "random.hpp"
+ #include "chessError.hpp"
+ #include <array>
++#include <cstdlib>
+ 
+ class ProofKernelTest;
+ 
+@@ -224,6 +225,19 @@
+          *  leaving the goal position pawns in place. Return -1 if goal position
+          *  pawns are not in place even with no promotions. */
+         int nAllowedPromotions(PieceColor c, bool toBishop) const;
++        /** SESSION-2B: value used by genMoves (pawn takes promoted piece). */
++        int nAllowedPromotionsGen(PieceColor c) const;
++        /** SESSION-2B: raw nProm value and the per-offset promotion options. */
++        int nPromRaw(PieceColor c) const { return goalData->nProm[c][data]; }
++        int nPromOptions() const { return goalData->nOpt[data]; }
++        int nPromMaxVal(PieceColor c, bool toBishop) const {
++            int v = goalData->nPromMax[c][data];
++            return toBishop ? std::min<int>(v, bishopPromLimit[c]) : v;
++        }
++        int promOption(PieceColor c, int i, bool toBishop) const {
++            int v = (c == WHITE) ? goalData->optW[data][i] : goalData->optB[data][i];
++            return toBishop ? std::min<int>(v, bishopPromLimit[c]) : v;
++        }
+         /** True if bishop promotion required on this file. */
+         bool bishopPromotionRequired(PieceColor c) const;
+         /** True if pawn column can be turned into the goal pawn pattern
+@@ -253,6 +267,10 @@
+     private:
+         struct GoalData {
+             std::array<S8,nPawnConfigs> nProm[2];   // [color][pawnPattern]
++            std::array<S8,nPawnConfigs> nPromMax[2]; // SESSION-2B: per-colour max over offsets
++            // SESSION-2B: (white, black) promotions for each offset that matches the goal
++            std::array<std::array<S8,8>,nPawnConfigs> optW, optB;
++            std::array<U8,nPawnConfigs> nOpt;
+             std::array<bool,nPawnConfigs> complete; // [pawnPattern]
+         };
+         struct GoalDataCache {
+@@ -336,6 +354,9 @@
+ 
+     /** Return true if current state is a goal state. */
+     bool isGoal() const;
++    /** SESSION-2B: isGoal that tries each offset of a column whose best split is not unique. */
++    bool isGoalExact() const;
++    bool isGoalExact2(bool useMax) const;
+ 
+     /** Return false if it is known to not be possible to reach a goal state from this state. */
+     bool goalPossible() const;
+@@ -601,9 +622,26 @@
+     return promSquare[c];
+ }
+ 
++// SESSION-2B PATCH: TEXEL_PATCH_PROM_GOAL / TEXEL_PATCH_PROM_GEN apply the permissive
++// promotion count (nPromMax) to only one of the two places that read it.
++inline bool texelPatchPromGoal() {
++    static const bool v = std::getenv("TEXEL_PATCH_PROM_GOAL") != nullptr; return v;
++}
++inline bool texelPatchPromExact() {
++    static const bool v = std::getenv("TEXEL_PATCH_PROM_EXACT") != nullptr; return v;
++}
++inline bool texelPatchPromGen() {
++    static const bool v = std::getenv("TEXEL_PATCH_PROM_GEN") != nullptr; return v;
++}
++
++inline int
++ProofKernel::PawnColumn::nAllowedPromotionsGen(PieceColor c) const {
++    return texelPatchPromGen() ? goalData->nPromMax[c][data] : goalData->nProm[c][data];
++}
++
+ inline int
+ ProofKernel::PawnColumn::nAllowedPromotions(PieceColor c, bool toBishop) const {
+-    S8 ret = goalData->nProm[c][data];
++    S8 ret = texelPatchPromGoal() ? goalData->nPromMax[c][data] : goalData->nProm[c][data];
+     return toBishop ? std::min(ret, bishopPromLimit[c]) : ret;
+ }
+ 

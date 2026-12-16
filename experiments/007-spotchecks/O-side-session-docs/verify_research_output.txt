@@ -1,0 +1,43 @@
+﻿=== 1. Primary 2025-2026 Source Spot-Checks (Live Read-Only APIs) ===
+[PASS] arXiv Atom API HTTP 200
+  arXiv 2604.07907v1: Capture-Quiet Decomposition: A Verification Theorem for Chess Endgame Tablebases | pub=2026-04-09 upd=2026-04-09 | authors=['Alexander Pavlov']
+  arXiv 2608.14762v1: The maximum length of a chess game under the 2023 FIDE Laws | pub=2026-08-14 upd=2026-08-14 | authors=['Junyeop Yim']
+  arXiv 2604.06189v2: High-Precision Estimation of the State-Space Complexity of Shogi via the Monte Carlo Method | pub=2026-02-24 upd=2026-10-03 | authors=['Sotaro Ishii', 'Tetsuro Tanaka']
+  arXiv 2610.39341v1: RetroChessBench: A Benchmark for Reconstructing and Proving Chess Histories | pub=2026-10-29 upd=2026-10-29 | authors=['Tidor-Vlad Pricope']
+  arXiv 2112.09386v2: An upper bound for the number of chess diagrams without promotion | pub=2021-12-17 upd=2025-01-16 | authors=['Daniel Gourion']
+[PASS] Ishii & Tanaka 2604.06189v2 verified (Oct 2026 v2)
+[PASS] Pavlov 2604.07907v1 Capture-Quiet Decomposition verified
+[PASS] Pricope 2610.39341v1 RetroChessBench verified
+[PASS] Yim 2608.14762v1 max chess game length verified
+[PASS] Gourion 2112.09386v2 updated 2025-01-16 verified
+[PASS] Ishii & Tanaka v2 HTML directly contains 6.5500, 0.0031, 40,491,613
+[PASS] ICGA Journal 2025-2026 Crossref items = 26 (expected 26)
+[PASS] ICGA 2025-2026 chess-counting/retrograde hits = []
+[PASS] OEIS A083276 stops at a(11)=726155461002 (12 terms)
+[PASS] OEIS A318266 stops at 8 men=38176306877748245
+[PASS] OpenAlex W7225594107 verified: Reconstructing Plausible Game Histories via Legal-Projected Reverse Generation: A Shogi Case Study
+
+=== 2. Local Texel Code & 17_illegal.txt Audit ===
+[PASS] proofgamefilter.cpp:299 has 8*(1ULL<<30): auto res = pk.findProofKernel(kernel, extKernel, 8 * (1ULL << 30));
+[PASS] ProofKernel::ABORT throws NotImplementedError('aborted')
+[PASS] doc/17_illegal.txt has 17 lines
+  [NOTE] 17_illegal.txt lines explicitly citing proof kernel: 14/17; lines without kernel mention: [4, 5, 11]
+
+=== 3. Clean-Room Verification of 5-Zone Formula + 2-Ray Distant Checkers + DP State Sizes ===
+[PASS] 12/12 fresh random 5-zone placement tests match brute force exactly
+[PASS] 2-ray same-type (Q+Q) Bonferroni-2 check exact match: 240
+[PASS] 2-ray mixed-type (R+Bc) Bonferroni-2 check exact match: 156
+  [COMPUTED] Central king e4 8-file DP: 285 (opp,wp,bp) triples, max (p1,p2,p3,pc) tuples = 1990, total states = 229866
+[PASS] DP state-count check: 285 triples, max 1990 <= 3800
+[PASS] 32-man pawns-at-home parity-filtered cap = 28,627,830
+[PASS] 32-man exact parity WTM (14,315,382) + BTM (14,312,448) == 28,627,830
+
+=== 4. Independent 1M / Alternate-Stride 200k / Pre-S1 Thinning Check ===
+  [KEY FINDING] Multiplicity thinning pre-S1 vs HT 1/m (1M):
+    Var(thin)/Var(HT) = 1.00987 (+0.99% variance per raw draw -> HT wins per raw draw)
+    Cost(thin)/Cost(HT) @ 35ms = 0.97854 (-2.15% Stage-1 calls saved)
+    Total Phase-1 CPU*Var ratio = 0.98820 (1.18% NET CPU SAVING for pre-S1 thinning!)
+[PASS] Alt-stride 200k Bonf-2 = 0.61126 -> ~1.2405e+45 (researcher: 0.61326 -> 1.2445e45)
+[PASS] Alt-stride 200k 3-CV R^2=0.35499 (1.550x), Oracle R^2=0.35863 (researcher: 0.35571 / 0.35913)
+
+Automated check failures: 0

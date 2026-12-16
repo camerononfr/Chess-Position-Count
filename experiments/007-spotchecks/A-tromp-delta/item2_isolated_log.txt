@@ -1,0 +1,3 @@
+cmd: python -I item2_isolated.py item2_items.json crashpred 40 2 item2_isolated_crashpred.jsonl ; start Thu Dec  3 21:05:16 AUSEDT 2026
+done 354
+end Thu Dec  3 21:09:31 AUSEDT 2026

@@ -1,0 +1,27 @@
+Chunks finished per time window on 7 Dec, from D:\tools\runs\big9e8\progress.log (read-only; run 2026-12-07 20:31:54).
+Side session 3 (LOG.md) ran 16:10-20:25 with <= 2 threads at BelowNormal.
+2026-12-07 07:28:00 -> 2026-12-07 14:58:00: 95 chunks
+2026-12-07 14:58:00 -> 2026-12-07 16:10:00: 16 chunks
+2026-12-07 16:10:00 -> 2026-12-07 20:25:00: 33 chunks
+Per hour of finish (mean stage-1 thread-s per chunk; includes capped batches such as c000637 = 8654):
+  00:00 5 chunks, mean thread-s 4089
+  01:00 17 chunks, mean thread-s 3490
+  02:00 1 chunks, mean thread-s 3054
+  03:00 18 chunks, mean thread-s 3731
+  04:00 10 chunks, mean thread-s 3453
+  05:00 12 chunks, mean thread-s 3486
+  06:00 16 chunks, mean thread-s 3717
+  07:00 13 chunks, mean thread-s 3113
+  08:00 10 chunks, mean thread-s 3513
+  09:00 13 chunks, mean thread-s 4019
+  10:00 12 chunks, mean thread-s 3694
+  11:00 8 chunks, mean thread-s 3604
+  12:00 18 chunks, mean thread-s 3082
+  13:00 13 chunks, mean thread-s 3400
+  14:00 14 chunks, mean thread-s 2987
+  15:00 14 chunks, mean thread-s 3218
+  16:00 10 chunks, mean thread-s 3663
+  17:00 8 chunks, mean thread-s 4331
+  18:00 15 chunks, mean thread-s 3746
+  19:00 2 chunks, mean thread-s 3742
+  20:00 10 chunks, mean thread-s 4518

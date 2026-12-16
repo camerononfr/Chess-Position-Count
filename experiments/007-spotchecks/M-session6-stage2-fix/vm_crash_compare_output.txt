@@ -1,0 +1,9 @@
+A: 231 files; B: 231 files
+only in A (0): []
+only in B (0): []
+byte-identical by kind: {'gen/.fen': 4, 'gen/.tsv': 4, 'results/.tsv': 1, 'results/.txt': 1, 's1/.txt': 4, 's2/.txt': 42, 's2/out00': 21, 's2/out01': 21, 's2/out02': 21, 's2/out03': 11, 's2/out04': 6, 's2/out05': 4, 's2/out06': 4, 's2/out07': 4, 's2/out08': 4, 's2/out09': 3, 's2/out10': 2, 's2/out11': 2, 's2/out12': 2, 's2/out13': 2, 's2/out14': 2, 's2/out15': 2, 's2/out16': 2, 's2/out17': 2, 's2/out18': 2, 's2/out19': 1, 's2/.tsv': 1, 's2/.json': 1}
+different only in timing/logs: {'config.json/.json (same apart from timing)': 1, 'gen/.stats (same apart from timing)': 4, 'progress.json/.json (timing/log)': 1, 'progress.log/.log (timing/log)': 1, 'results/.json (same apart from timing)': 1, 'results/.txt (same apart from timing)': 1, 's1/.json (same apart from timing)': 4, 's2/.json (same apart from timing)': 21, 's2/.txt (timing/log)': 21}
+REAL differences (0): []
+leftover temporary files in B: []
+stage-2 pass files common to A and B: 118, identical: 118
+RESULT: PASS (files only in one run listed above)

@@ -1,0 +1,30 @@
+KQvKQ   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=0 btm=0 total=0
+KQvKQ candidates=0  dead at depth 2=0
+KRvKR   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=7246 btm=7246 total=14492
+KRvKR candidates=14492  dead at depth 2=0
+KBvKB   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=872 btm=872 total=1744
+KBvKB candidates=1744  dead at depth 2=0
+KNvKN   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=0 btm=0 total=0
+KNvKN candidates=0  dead at depth 2=0
+KQvKR   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=6150 btm=24 total=6174
+KQvKR candidates=6174  dead at depth 2=0
+KRvKQ   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=24 btm=6150 total=6174
+KRvKQ candidates=6174  dead at depth 2=0
+KQvKN   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=0 btm=42 total=42
+KQvKN candidates=42  dead at depth 2=0
+KNvKQ   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=42 btm=0 total=42
+KNvKQ candidates=42  dead at depth 2=0
+KQvKB   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=816 btm=70 total=886
+KQvKB candidates=886  dead at depth 2=0
+KBvKQ   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=70 btm=816 total=886
+KBvKQ candidates=886  dead at depth 2=0
+KRvKN   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=0 btm=8178 total=8178
+KRvKN candidates=8178  dead at depth 2=0
+KNvKR   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=8178 btm=0 total=8178
+KNvKR candidates=8178  dead at depth 2=0
+KBvKN   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=140 btm=866 total=1006
+KBvKN candidates=1006  dead at depth 2=0
+KNvKB   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=866 btm=140 total=1006
+KNvKB candidates=1006  dead at depth 2=0
+KBvKR   pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=8146 btm=870 total=9016
+KBvKR candidates=9016  dead at depth 2=20

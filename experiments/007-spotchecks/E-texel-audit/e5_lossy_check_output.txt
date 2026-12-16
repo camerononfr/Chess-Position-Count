@@ -1,0 +1,2 @@
+988 ('ep', 'no-legal-ep', 'pseudo-ep') e.g. 1Qbb2k1/P1B1p2b/qN6/nr1bR1pP/qRn5/p2nB2K/BN1r4/8 w - g6 0 1
+total 988

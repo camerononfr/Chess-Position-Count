@@ -1,0 +1,16 @@
+=== PART 1: Exhaustive 7^8 = 5,764,801 Mode A Minimized DFA Check ===
+checked=5764801 mismatches=0 layer_sizes=[1, 7, 9, 17, 28, 33, 41, 45, 7] dist=[1, 129, 6543, 151272, 1434492, 3579660, 592704] elapsed=20.867s
+
+=== PART 2: Small-Board Exhaustive Brute-Force vs Formulation 1 (Signed IE) & Formulation 2 (Direct k0+k1) ===
+[PASS] T1_3x3_overlap_ray_trunc_d2 (3x3 s_k=a1 s_K=c3 k_fix=0): {'R0': 138122, 'R0B': 124760, 'R0A': 1302, 'R0AB': 1277, 'R1': 117680, 'R1B': 105862, 'R2': 1146, 'R3': 1121}
+[PASS] T2_4x3_knight_jump_opp_color (4x3 s_k=a1 s_K=c2 k_fix=0): {'R0': 59221, 'R0B': 52481, 'R0A': 80, 'R0AB': 80, 'R1': 46560, 'R1B': 40432, 'R2': 72, 'R3': 72}
+[PASS] T3a_4x4_ray_trunc_d3_disjoint (4x4 s_k=a1 s_K=d4 k_fix=0): {'R0': 215665, 'R0B': 213302, 'R0A': 121, 'R0AB': 121, 'R1': 173302, 'R1B': 171165, 'R2': 111, 'R3': 111}
+[PASS] T3b_4x4_two_Wpawn_overlap (4x4 s_k=a4 s_K=c2 k_fix=0): {'R0': 217868, 'R0B': 198321, 'R0A': 118, 'R0AB': 118, 'R1': 183940, 'R1B': 165897, 'R2': 110, 'R3': 110}
+[PASS] T4a_4x4_fixed_rook_kfix1 (4x4 s_k=a4 s_K=d3 k_fix=1): {'R0': 5282, 'R0B': 4265, 'R0A': 1, 'R0AB': 1}
+[PASS] T4b_4x4_fixed_rook_diag_kfix0 (4x4 s_k=a4 s_K=c3 k_fix=0): {'R0': 5383, 'R0B': 5260, 'R0A': 1, 'R0AB': 1}
+[PASS] T5a_4x4_fixed_ep_pawn_kfix1 (4x4 s_k=a4 s_K=b2 k_fix=1): {'R0': 2888, 'R0B': 1944, 'R0A': 1, 'R0AB': 1}
+[PASS] T5b_4x4_ep_branchR_sK_on_nowpawn (4x4 s_k=d1 s_K=b3 k_fix=0): {'R0': 2820, 'R0B': 2733, 'R0A': 1, 'R0AB': 1}
+[PASS] T6_4x4_multiray_S3_nonzero (4x4 s_k=a1 s_K=c4 k_fix=0): {'R0': 215728, 'R0B': 209084, 'R0A': 121, 'R0AB': 121, 'R1': 166575, 'R1B': 160599, 'R2': 109, 'R3': 109}
+All 9/9 small-board brute-force tests PASSED in 204.48s!
+
+Saved JSON to D:\tools\tmp\045\v_exact\ref_dfa_small.json

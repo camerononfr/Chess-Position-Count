@@ -1,0 +1,13 @@
+Tromp Texel.out.94903+95544 non-blank lines: 190448 {'legal:': 112754, 'illegal:': 77693, 'ab,cd,ef,gh.': 1} blank/odd lines: []
+legal: 112754 distinct 112754 | illegal: 77693 distinct 77693 | illegal: manual: 23
+illegal second-token histogram: [('No', 67565), ('Other', 9117), ('Lossy', 988), ('manual', 12), ('manual,', 11)]
+
+tromp_legal.orig.out.gz lines: 112754 Counter({'unknown:': 112754})
+  FEN list == Tromp legal: list (same order): True | as sets: True
+tromp_illegal.both.out.gz lines: 77693 Counter({'illegal:': 77670, 'unknown:': 23})
+  FEN list == Tromp illegal: list (same order): True | as sets: True
+  non-illegal verdicts: Counter({'unknown:': 23})
+  non-illegal set == Tromp 'illegal: manual' set: True 23 23
+  flipped23.orig.out: 23 Counter({'unknown:': 23}) set == manual: True
+tromp_legal.fen: 112754 lines sha256 8a6d7d6e74f94a724689ea39d525f8a1ee984f512e1a103bf88ac21ddbbf3008
+tromp_illegal.fen: 77693 lines sha256 2b165425116a881d58c6ce4825c49774f25fa2ef7b76320857fba6433dbe663e

@@ -1,0 +1,23 @@
+=== PART 1: SMALL-BOARD EXHAUSTIVE BRUTE-FORCE TESTS (10 CASES) ===
+[PASS] 3x3 overlap+rays: bf_off=158, bf_on=158 (W-on-y == Z-on-y == BF)
+[PASS] 3x4 knight-jump+rays: bf_off=68520, bf_on=51920 (W-on-y == Z-on-y == BF)
+[PASS] 3x4 dK=2 ray-block: bf_off=5760, bf_on=2672 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 dK=3 ray-trunc+W-overlap: bf_off=11520, bf_on=9152 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 fixed-rook k_fix=1: bf_off=14640, bf_on=4896 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 fixed-rook diag k_fix=0: bf_off=6384, bf_on=3734 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 fixed-EP k_fix=1: bf_off=1740, bf_on=426 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 Branch-R no_wpawn + ModeA: bf_off=0, bf_on=0 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 rays + ModeA + 2bp: bf_off=5520, bf_on=4334 (W-on-y == Z-on-y == BF)
+[PASS] 4x3 L-R mirror of Case 9: bf_off=5520, bf_on=4334 (W-on-y == Z-on-y == BF)
+
+=== PART 2: C++20 TWOKING_COUNTER INTERNAL UNIT TESTS ===
+=== RUNNING INTERNAL UNIT TESTS ===
+[PASS] u256 / s256 / u512 / s512 arithmetic
+[PASS] Mode A 45-state DFA verified exhaustively on all 7^8 = 5,764,801 strings + L-R reversal
+[PASS] Stage 2 Factorized Contraction matched direct textbook kernel on 7/7 configs (no_ma & with_ma)
+[PASS] Dual y-side equivalence (every QCell identical: W-on-y == Z-on-y on (a1,h8), (a1,a3), (a1,b3), (e8,e1) KQkq)
+[PASS] SpilledPFull 81-way streaming matched in-RAM p_full cell-for-cell on (a1, a3) (N_pts=48)
+[PASS] Milestone 2 mini-gate: (KQ,kq,noEP) --b2 off matched 044 R_0 & R_0A digit-for-digit!
+=== ALL INTERNAL UNIT TESTS PASSED ===
+
+ALL VERIFY_UNIT_045 TESTS PASSED!

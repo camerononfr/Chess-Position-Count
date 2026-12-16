@@ -1,0 +1,55 @@
+=== PART 1: INDEPENDENT CONSTRUCTIVE SHARP-BOUNDARY LEGAL GAMES & ILLEGAL CONTROLS ===
+  [LEGAL WITNESS PASS] dblchk_knight_close_plus_queen_far   plies=15 k_loc=1 k_all=2 fen4=rnbqkbnr/1pp2ppp/3N4/3P4/3P1p2/p7/PPP1Q1PP/R1B1KBNR b KQkq -
+  [LEGAL WITNESS PASS] dblchk_adj_bishop_plus_far_rook      plies=17 k_loc=1 k_all=2 fen4=r1bqkb1r/1p3Bpp/p1p4n/8/8/5N2/PPPP1PPP/RNBQR1K1 b kq -
+  [LEGAL WITNESS PASS] dblchk_close_pawn_plus_far_rook      plies=15 k_loc=1 k_all=2 fen4=r1bqkb1r/1pn2Ppp/p1p4n/8/2B5/5N2/PPPP1PPP/RNBQR1K1 b kq -
+  [LEGAL WITNESS PASS] dblchk_promo_Q_close_plus_far_rook   plies=19 k_loc=1 k_all=2 fen4=rnbqkQ1r/1pp3pp/8/8/p1B5/5p2/PPP2PPP/RNBQR1K1 b kq -
+  [LEGAL WITNESS PASS] dblchk_promo_R_close_plus_far_rook   plies=19 k_loc=1 k_all=2 fen4=rnbqkR1r/1pp3pp/8/8/p1B5/5p2/PPP2PPP/RNBQR1K1 b kq -
+  [LEGAL WITNESS PASS] dblchk_promo_B_close_plus_far_queen  plies=27 k_loc=1 k_all=2 fen4=rn3B1r/Q5kp/b4pp1/2p5/2P5/1P4P1/4PP1P/1NB1KBNR b K -
+  [LEGAL WITNESS PASS] dblchk_promo_N_close_plus_far_queen  plies=27 k_loc=1 k_all=2 fen4=rn2Nb1r/Q5kp/b4pp1/2p5/2P5/1P4P1/4PP1P/1NB1KBNR b K -
+  [LEGAL WITNESS PASS] dblchk_ep_close_pawn_plus_far_rook   plies=27 k_loc=1 k_all=2 fen4=rn1q1bnr/pp2k1pp/5P2/2p5/8/2N2N2/PP3PPP/R1B1R1K1 b - -
+  [LEGAL WITNESS PASS] dblchk_ep_double_discovered_far_far  plies=17 k_loc=0 k_all=2 fen4=rnbq1bnr/1pp3pp/3Pkp2/p7/2Bp4/5N2/PPP2PPP/RNBQR1K1 b - -
+  [LEGAL WITNESS PASS] ep_fixed_pawn_checks_stm_king_WTM    plies=12 k_loc=1 k_all=1 fen4=rnbqkbnr/2pp1ppp/1p6/3Pp3/3K4/p3P3/PPP2PPP/RNBQ1BNR w kq e6
+  [LEGAL WITNESS PASS] ep_fixed_pawn_checks_stm_king_BTM    plies=13 k_loc=1 k_all=1 fen4=rnbq1bnr/ppp2ppp/P3p3/3k4/1P1pP3/8/2PP1PPP/RNBQKBNR b KQ e3
+  [LEGAL WITNESS PASS] castling_OO_check_k_loc_0            plies=13 k_loc=0 k_all=1 fen4=rnbq1b1r/pppp2pp/5kn1/8/4P3/7N/PPPPB1PP/RNBQ1RK1 b - -
+  [LEGAL WITNESS PASS] castling_OOO_check_k_loc_0           plies=13 k_loc=0 k_all=1 fen4=rnb3nr/pppk1ppp/8/4b3/8/2N1B3/PPP1PPPP/2KR1BNR b - -
+  [LEGAL WITNESS PASS] unmoved_castle_rook_far_disc_check   plies=14 k_loc=0 k_all=1 fen4=rn1qkb1r/pbpppp2/1p6/8/6nK/5P2/PPPPP1P1/RNBQ1BNR w kq -
+  [LEGAL WITNESS PASS] unmoved_castle_rook_plus_close_N_dbl plies=14 k_loc=1 k_all=2 fen4=rn1qkb1r/pbpppp2/1p6/5n2/7K/5P2/PPPPP1P1/RNBQ1BNR w kq -
+  [CONTROL PASS]       two_pawns_p+p                        k_loc=2 (expected 2) fen4=4k3/8/8/2p1p3/3K4/8/8/8 w - -
+  [CONTROL PASS]       pawn_plus_knight_p+n                 k_loc=2 (expected 2) fen4=4k3/8/2n5/2p5/3K4/8/8/8 w - -
+  [CONTROL PASS]       pawn_plus_adjQ_p+q                   k_loc=2 (expected 2) fen4=4k3/8/8/2pq4/3K4/8/8/8 w - -
+  [CONTROL PASS]       two_knights_n+n                      k_loc=2 (expected 2) fen4=4k3/8/2n1n3/8/3K4/8/8/8 w - -
+  [CONTROL PASS]       knight_plus_adjR_n+r                 k_loc=2 (expected 2) fen4=4k3/8/2n5/3r4/3K4/8/8/8 w - -
+  [CONTROL PASS]       adjR_plus_adjB_r+b                   k_loc=2 (expected 2) fen4=4k3/8/8/2br4/3K4/8/8/8 w - -
+  [CONTROL PASS]       fixed_castle_rh8+n                   k_loc=2 (expected 2) fen4=4k2r/7K/5n2/8/8/8/8/8 w k -
+  [CONTROL PASS]       fixed_castle_ra8+p                   k_loc=1 (expected 1) fen4=r3k3/K1p5/8/8/8/8/8/8 w q -
+  [CONTROL PASS]       fixed_castle_ra8+b                   k_loc=2 (expected 2) fen4=r3k3/K7/1b6/8/8/8/8/8 w q -
+  [CONTROL PASS]       fixed_ep_pawn_plus_n                 k_loc=2 (expected 2) fen4=4k3/8/2n5/3Pp3/3K4/8/8/8 w - e6
+  [CONTROL PASS]       non_attacking_adj_all0               k_loc=0 (expected 0) fen4=4k3/8/8/2rbr3/2pKp3/2rpr3/8/8 w - -
+  [CONTROL PASS]       BTM_two_pawns_P+P                    k_loc=2 (expected 2) fen4=8/8/8/3k4/2P1P3/8/8/4K3 b - -
+  [CONTROL PASS]       BTM_fixed_castle_Rh1+N               k_loc=2 (expected 2) fen4=8/8/8/8/8/5N2/7k/4K2R b K -
+  [CONTROL PASS]       triple_local_p+n+q                   k_loc=3 (expected 3) fen4=4k3/8/2n5/2pq4/3K4/8/8/8 w - -
+
+=== PART 2: INDEPENDENT ADVERSARIAL BIASED LEGAL-GAME FUZZER ===
+  Strategy check_storm      seed=2026120901 games=350 plies= 40430 dbl_checks=  13 ep_pawn_checks=  7
+  Strategy king_swarm       seed=2026120902 games=350 plies= 36140 dbl_checks=  37 ep_pawn_checks=  9
+  Strategy promo_ep_chaos   seed=2026120903 games=350 plies= 38065 dbl_checks=  20 ep_pawn_checks=  0
+  Strategy castle_attack    seed=2026120904 games=300 plies= 35264 dbl_checks=   3 ep_pawn_checks=  3
+  Strategy deep_random_mix  seed=2026120905 games=300 plies= 39785 dbl_checks=  10 ep_pawn_checks=  1
+
+FUZZER_SUMMARY elapsed=102.06s
+  total_legal_plies        = 189684 (WTM=94749, BTM=94935)
+  fen_and_flip_checked     = 37879
+  eval_mismatches          = 0
+  flip_invariance_mismatch = 0
+  COUNTEREXAMPLES (k>=2)   = 0
+  k_loc histogram          = {0: 174104, 1: 15580}
+  k_all histogram          = {0: 169562, 1: 20039, 2: 83}
+  double_check k_loc split = {0: 2, 1: 81}
+  move_type totals         = {'castle': 369, 'ep_capture': 658, 'king_move': 58654, 'pawn_capture': 8063, 'pawn_double_push': 12391, 'pawn_push': 22942, 'piece_capture': 20422, 'piece_quiet': 63659, 'promo_B': 603, 'promo_N': 613, 'promo_Q': 671, 'promo_R': 639}
+  k_loc==1 by move_type    = {'ep_capture': 17, 'pawn_capture': 486, 'pawn_double_push': 290, 'pawn_push': 2123, 'piece_capture': 3284, 'piece_quiet': 8986, 'promo_B': 43, 'promo_N': 93, 'promo_Q': 168, 'promo_R': 90}
+  k_loc==1 by attacker     = {'diag:b': 2450, 'diag:q': 1475, 'knight:n': 4166, 'orth:q': 1538, 'orth:r': 3035, 'pawn:p': 2916}
+  legal_ep_positions       = 875
+  ep_fixed_pawn_checks     = 20
+  unmoved_castle_rook_far  = 6
+  unmoved_castle_rook_close= 0
+ALL_CHECKS_PASS

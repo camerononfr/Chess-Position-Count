@@ -1,0 +1,57 @@
+=== 1. Snapshot D:\tools\runs\pilot1e7 before tests (read-only audit) ===
+  pilot1e7 entries snapshotted: 223
+
+=== 2. End-to-end CLI run on pilot1e7 with full C23 settled manifest ===
+  PASS automatic baseline matches C21 digit-for-digit: [4.763805e+44, 4.835884e+44]
+  PASS settled primary matches C23 digit-for-digit: L=4.823004e+44, SE=6.3016e+41, CI=[4.810653e+44, 4.835355e+44]
+  PASS exact rational sums A1, A2, I1, I2 match V-K1 REPORT.md identically
+
+=== 3. Partial settlement check (23 legal + #13 kept unknown -> C23 auto-only) ===
+  PASS partial settlement matches C23 auto-only digit-for-digit: [4.810653e+44, 4.835884e+44]
+
+=== 4. Proof format coverage (UCI & PGN replay) ===
+  PASS UCI and PGN proof-game replay produce identical C23 estimate
+
+=== 5. Fault-injection battery (all MUST be refused) ===
+  PASS fault-injection [illegal verified=false]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verified must be boolean true, got False
+  PASS fault-injection [illegal missing verified]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verified must be boolean true, got None
+  PASS fault-injection [illegal missing verifier]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): missing non-empty 'verifier'
+  PASS fault-injection [illegal self-verified]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): self-verification forbidden (verifier == prover == 'session-5-lead')
+  PASS fault-injection [illegal bad verifier_verdict]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verifier_verdict='UNKNOWN' not in ['CONFIRMED', 'PASS', 'PROVEN ILLEGAL', 'PROVEN_ILLEGAL', 'VERIFIED']
+  PASS fault-injection [illegal missing certificate file]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): certificate_path does not exist or is empty: C:\Users\eljay\Music\Chess Positions\experiments\022-pilot-unknowns\DOES_NOT_EXIST.md
+  PASS fault-injection [illegal certificate sha256 mismatch]: refused -> Certificate SHA-256 mismatch for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): got 3949acba0c1c7dadefcb3c06ea0d80d238061b66abad0665490392ec448f3691, expected 0000000000000000000000000000000000000000000000000000000000000000
+  PASS fault-injection [illegal certificate inside raw run dir]: refused -> Illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): certificate_path D:\tools\runs\pilot1e7\results\s2_results.txt points inside raw run directory D:\tools\runs\pilot1e7 (C25: Stage-2 texelutil output is NEVER a valid illegality proof)
+  PASS fault-injection [illegal missing verifier_report_path]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verifier_report_path does not exist or is empty: C:\Users\eljay\Music\Chess Positions\experiments\nonexistent_report.md
+  PASS fault-injection [illegal whitespace-only .md cert]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): certificate_path is whitespace-only: C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\ws_cert.md
+  PASS fault-injection [illegal whitespace-only verifier_report_path]: refused -> Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verifier_report_path is whitespace-only: C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\ws_report.md
+  PASS fault-injection [SAN null move --]: refused -> Null move rejected at ply 2: '--'
+  PASS fault-injection [SAN null move Z0]: refused -> Null move rejected at ply 2: 'Z0'
+  PASS fault-injection [SAN null move 0000]: refused -> Null move rejected at ply 2: '0000'
+  PASS fault-injection [SAN null move @@@@]: refused -> Null move rejected at ply 2: '@@@@'
+  PASS fault-injection [UCI null move 0000]: refused -> Null move rejected at ply 2: '0000'
+  PASS fault-injection [PGN null move --]: refused -> Null move token rejected in PGN: '--'
+  PASS fault-injection [wrong target FEN (valid legal game to another position)]: refused -> SAN replay target FEN mismatch: reached 'r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -', expected '1R1N4/1R3q2/R2b2qQ/B3nB1q/2qnb2P/qr4rK/QBrqkq1N/8 w - -'
+  PASS fault-injection [PGN custom [FEN]/[SetUp] cheat]: refused -> PGN proof must start from standard initial position S_0 (no [FEN]/[SetUp] tag): 1R1N4/1R3q2/R2b2qQ/B3nB1q/2qnb2P/qr4rK/QBrqkq1N/8 w - -
+  PASS fault-injection [FEN not in Stage-2 unknowns]: refused -> entries[0] FEN 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -' is NOT among automatic Stage-2 unknowns of D:\tools\runs\pilot1e7
+  PASS fault-injection [duplicate FEN in manifest]: refused -> entries[24] duplicate FEN in manifest: '1R1N4/1R3q2/R2b2qQ/B3nB1q/2qnb2P/qr4rK/QBrqkq1N/8 w - -'
+  PASS fault-injection [wrong run_seed in manifest]: refused -> Manifest run_seed=99999999 mismatches run config seed=20261204
+  PASS fault-injection [override already-legal Stage-2 position]: refused -> entries[24] FEN '2n1r3/qQQ3b1/q5qR/bRR3k1/KBn1prN1/3rP2Q/2Q1n1b1/1N3bN1 b - -' is already automatically legal in D:\tools\runs\pilot1e7; settled manifest must contain only automatic Stage-2 unknowns
+  PASS live cert039-v1 JSON certificate (experiments/039-hard-pos-certifier/certificates_18.json) accepted for #13
+  PASS JSON certificate (verdict=ILLEGAL, matching FEN) accepted and verified
+  PASS fault-injection [JSON certificate with verdict=UNKNOWN]: refused -> JSON certificate C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\cert_unk.json has verdict='UNKNOWN', expected 'ILLEGAL'
+  PASS fault-injection [JSON certificate with wrong FEN]: refused -> JSON certificate C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\cert_wrongfen.json FEN mismatch: '8/8/8/8/8/8/8/K6k w - -' != '4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -'
+  PASS fault-injection [JSON certificate empty object {}]: refused -> Unrecognized JSON certificate schema at C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\cert_empty_obj.json: must contain 'verdict'+'fen' or a 'certificates'/'results'/'entries' list marking '4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -' ILLEGAL
+  PASS fault-injection [JSON certificate empty list []]: refused -> JSON certificate list C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\cert_empty_list.json contains no ILLEGAL entry matching '4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -'
+  PASS fault-injection [JSON certificate missing FEN]: refused -> JSON certificate C:\Users\eljay\AppData\Local\Temp\tmp47cvxtbr\cert_nofen.json missing target FEN field ('fen'/'fen4')
+  PASS fault-injection [self-referential manifest as certificate_path]: refused -> Illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): certificate_path cannot be the manifest itself
+  PASS fault-injection [certificate_path == verifier_report_path]: refused -> Illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verifier_report_path cannot be the same file as certificate_path
+  PASS synthetic C25 + --replay-all test: untrusted Stage-2 illegal ignored & null-move proof in s2_results.txt downgraded to unknown
+  PASS fault-injection [CLI unverified illegal]: CLI exited rc=1 -> SETTLEMENT ERROR: Unverified illegal entry refused for entries[21] (4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -): verified must be boolean true, got False
+  PASS fault-injection [CLI SAN null move --]: CLI exited rc=1 -> SETTLEMENT ERROR: Null move rejected at ply 2: '--'
+  PASS fault-injection [CLI wrong target FEN]: CLI exited rc=1 -> SETTLEMENT ERROR: SAN replay target FEN mismatch: reached 'r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq -', expected '1R1N4/1R3q2/R2b2qQ/B3nB1q/2qnb2P/qr4rK/QBrqkq1N/8 w - -'
+  PASS fault-injection [write inside raw outdir]: refused rc=2 -> ERROR: --out-txt (D:\tools\runs\pilot1e7\should_not_exist.txt) must NOT write inside raw run directory D:\tools\runs\pilot1e7
+
+=== 6. Post-test read-only verification of D:\tools\runs\pilot1e7 ===
+  PASS pilot1e7 100% untouched (223 entries, identical sizes and mtimes).
+
+ALL TESTS PASSED.

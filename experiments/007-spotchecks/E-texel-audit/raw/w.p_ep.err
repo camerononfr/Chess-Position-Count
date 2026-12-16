@@ -1,0 +1,401 @@
+Finding proof kernel for r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1
+min cost: 33 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00469637
+Checking move: f6f7 (-, kq, d6, 0)
+kernel: [ wxDB, wxPf1, wxQ, wxLB, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:6 csp:1 cspNodes:16
+Checking move: d7d5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Checking move: b6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: c6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: d6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: e1d1 (Q, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wPe0xNd1, wPd1xNe0 ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:8 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00115204
+Checking move: e1d1 (R, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+Move rejected by recursive proof game search
+Checking move: e1d1 (B, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:0 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00160885
+min cost: 31 queue: 0 nodes: 0 time: 1.90735e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00208449
+Forced last move: d7d5 (-, kq, -, 0)
+New goalPos: r3k2r/ppppp1pp/4NPP1/2K1P3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1
+Checking move: b6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: c6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: d6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: e1d1 (Q, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wPe0xNd1, wPd1xNe0 ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:8 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 2.38419e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00176024
+Checking move: e1d1 (R, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+Move rejected by recursive proof game search
+Checking move: e1d1 (B, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:0 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00150895
+min cost: 31 queue: 0 nodes: 0 time: 1.19209e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00157285
+Checking move: f6f7 (-, kq, -, 0)
+kernel: [ wxDB, wxPf1, wxQ, wxLB, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:6 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Forced last move: f6f7 (-, kq, d6, 0)
+New goalPos: r3k2r/ppp1p1pp/4NPP1/2KpP3/8/8/PPPP3P/R1BQ1BNR w kq d6 0 1
+Checking move: d7d5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Checking move: b6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: c6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: d6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: e1d1 (Q, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wPe0xNd1, wPd1xNe0 ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:8 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 1.90735e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00140786
+Checking move: e1d1 (R, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+Move rejected by recursive proof game search
+Checking move: e1d1 (B, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 1.66893e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:0 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00142741
+min cost: 31 queue: 0 nodes: 0 time: 1.43051e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00144267
+Forced last move: d7d5 (-, kq, -, 0)
+New goalPos: r3k2r/ppppp1pp/4NPP1/2K1P3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1
+Checking move: b6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: c6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: d6c5 (-, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wxQ, wxN, wxN ]
+nVars:16 nConstr:0
+CSP nodes: 16
+found:2 nodes:5 csp:1 cspNodes:16
+Move rejected by recursive proof game search
+Checking move: e1d1 (Q, kq, -, 0)
+kernel: [ wxLB, wxDB, wxPf1, wPe0xNd1, wPd1xNe0 ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:8 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 1.90735e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.0018301
+Checking move: e1d1 (R, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+Move rejected by recursive proof game search
+Checking move: e1d1 (B, kq, -, 0)
+kernel: [ wxLB, wxDB, wPe0xQf2, wPf0xNe0, wxN ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:66 csp:1 cspNodes:23
+min cost: 34 queue: 0 nodes: 0 time: 1.43051e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:-1 r:0 bd:-1 bl:0 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00176144
+Only irreversible moves possible, assuming move: e1d1 (Q, kq, -, 0)
+New goalPos: r3k2r/ppppp1pp/4NPP1/2K1P3/8/8/PPPP3P/R1BqQBNR w kq - 0 1
+min cost: 34 queue: 0 nodes: 0 time: 1.43051e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:-1 n:-2 p:-1 sp:1
+nodes: 2 time: 0.00170708
+kernel: [ wxLB, wxDB, wxPf1, wPe0xNd1, wPd1xNe0 ]
+nVars:23 nConstr:15
+CSP nodes: 23
+found:2 nodes:8 csp:1 cspNodes:23
+Finding proof kernel for r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+min cost: 47 queue: 0 nodes: 0 time: 1.19209e-06
+Q:-1 R:0 Bd:-1 Bl:-1 N:0 P:-2 sP:2
+q:0 r:0 bd:0 bl:0 n:-2 p:-2 sp:2
+nodes: 2 time: 0.00609303
+Checking move: e6f7 (Q, kq, -, 0)
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bPa0xLBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bPa0xLBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bPa0xLBbQ ]
+nVars:40 nConstr:50
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bxLB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBaQ, bxLB ]
+nVars:38 nConstr:47
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBa0, bPa0xDBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBa0, bPa0xDBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBa0, bxDB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bPa0xLBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bPa0xLBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bPa0xLBbQ ]
+nVars:40 nConstr:50
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bxLB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBa0, bPa0xDBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBa0, bPa0xDBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBa0, bxDB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBbQ ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBdQ ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bxLB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBcQ, bxLB ]
+nVars:38 nConstr:47
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBc0, bPc0xDBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBc0, bPc0xDBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBc0, bxDB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBbQ ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBdQ ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bxLB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBc0, bPc0xDBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBc0, bPc0xDBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBc0, bxDB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bxDB, bxLB ]
+nVars:37 nConstr:45
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bxLB, bxDB ]
+nVars:37 nConstr:45
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb1, bPb0xDBa0, bPa0xLBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb1, bPb0xDBa0, bPa0xLBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb1, bPb0xDBa0, bPa0xLBbQ ]
+nVars:40 nConstr:50
+CSP nodes: 40
+found:2 nodes:622 csp:37 cspNodes:40
+Forced last move: b7b6 (-, kq, -, 0)
+New goalPos: r1NqkbNr/Rppppqpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+min cost: 45 queue: 0 nodes: 0 time: 1.90735e-06
+Q:-1 R:0 Bd:-1 Bl:-1 N:0 P:-2 sP:2
+q:1 r:0 bd:0 bl:0 n:-2 p:-2 sp:1
+nodes: 2 time: 0.0028708
+Checking move: e6f7 (R, kq, -, 0)
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bPa0xLBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bPa0xLBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bPa0xLBbR ]
+nVars:40 nConstr:50
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBa0, bxLB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBaR, bxLB ]
+nVars:38 nConstr:47
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBa0, bPa0xDBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBa0, bPa0xDBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBa0, bxDB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bPa0xLBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bPa0xLBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bPa0xLBbR ]
+nVars:40 nConstr:50
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBa0, bxLB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBa0, bPa0xDBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBa0, bPa0xDBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBa0, bxDB ]
+nVars:39 nConstr:49
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBbR ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bPc0xLBdR ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBc0, bxLB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xDBcR, bxLB ]
+nVars:38 nConstr:47
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBc0, bPc0xDBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBc0, bPc0xDBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb0xLBc0, bxDB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBbR ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bPc0xLBdR ]
+nVars:41 nConstr:53
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xDBc0, bxLB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBc0, bPc0xDBb0 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBc0, bPc0xDBb1 ]
+nVars:43 nConstr:57
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bPb1xLBc0, bxDB ]
+nVars:40 nConstr:51
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bxDB, bxLB ]
+nVars:37 nConstr:45
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb0, bxLB, bxDB ]
+nVars:37 nConstr:45
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb1, bPb0xDBa0, bPa0xLBb0 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb1, bPb0xDBa0, bPa0xLBb1 ]
+nVars:42 nConstr:54
+kernel: [ bPb1xPa0, bPa0xPb0, wPe0xPf1, wPc0xNd1, wPd1xNe0, bPa0xQb1, bPb0xDBa0, bPa0xLBbR ]
+nVars:40 nConstr:50
+CSP nodes: 40
+found:2 nodes:623 csp:37 cspNodes:40
+Forced last move: b7b6 (-, kq, -, 0)
+New goalPos: r1NqkbNr/Rpppprpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+min cost: 45 queue: 0 nodes: 0 time: 2.14577e-06
+Q:-1 R:0 Bd:-1 Bl:-1 N:0 P:-2 sP:2
+q:0 r:1 bd:0 bl:0 n:-2 p:-2 sp:1
+nodes: 2 time: 0.00323582
+Only irreversible moves possible, assuming move: e6f7 (Q, kq, -, 0)
+New goalPos: r1NqkbNr/R1pppqpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 0 1
+Forced last move: b7b6 (-, kq, -, 0)
+New goalPos: r1NqkbNr/Rppppqpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+min cost: 45 queue: 0 nodes: 0 time: 2.14577e-06
+Q:-1 R:0 Bd:-1 Bl:-1 N:0 P:-2 sP:2
+q:1 r:0 bd:0 bl:0 n:-2 p:-2 sp:1
+nodes: 2 time: 0.00273418

@@ -1,0 +1,612 @@
+{
+ "draws": 900000000,
+ "rank_rejections": 277546146,
+ "rule_first_match": {
+  "survivor": 74872441,
+  "adjK": 92437971,
+  "ntmChk": 598312133,
+  "tm3": 26919136,
+  "budTrapped": 71845357,
+  "cornerB": 1003822,
+  "epBad": 628874,
+  "pawnCap": 3651698,
+  "trompDbl": 24014383,
+  "retro1": 6314185
+ },
+ "survivors": 74872441,
+ "stage1_illegal": 24071370,
+ "candidates": 50801071,
+ "pi": 0.001,
+ "stage2_selected": 50823,
+ "stage2_outcomes": {
+  "legal": 50760,
+  "illegal": 0,
+  "unknown": 63
+ },
+ "replay_failures": [],
+ "unknowns": [
+  {
+   "chunk": 30,
+   "draw": 471876,
+   "fen": "B3b2K/3RQb1N/bQp4b/1b4b1/1P1B1PNB/b1q4n/nP3P2/k1q5 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPg1xPh0 wPc0xRb1 bxPd0 wPe0xRf1 bPf2xRe0 extKernel: wPa2-a4"
+  },
+  {
+   "chunk": 34,
+   "draw": 64094,
+   "fen": "2QqbK2/2B1R3/1b1rq1R1/4n1rp/1P1p1QN1/b2N2NQ/1P2Rq2/n1NB2k1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPc1xPd0 wPe0xPf1 wPh0xPg1 extKernel: wPa2-a3 bPb7-b4 wPa3xb4"
+  },
+  {
+   "chunk": 61,
+   "draw": 712253,
+   "fen": "Bb1N4/r2Q3q/1q2NR1B/8/3P3R/bPN2R1K/rNPP1P1p/1bkqb3 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPc1 wPe0xPd1 wPg0xPf1 wPa0xNb1 wPh0xNg1 extKernel: wPb2-b4 bPc7-c5"
+  },
+  {
+   "chunk": 77,
+   "draw": 512675,
+   "fen": "BQ2qk1K/1P6/RNr5/1p2R1Q1/1P1rnrBP/nN3p1Q/1q1b3B/2nB2R1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 wPf0xPe1 wPg0xPh1 wPa0xLBb2 extKernel: wPc2-c4 bPd7-d5 wPc4xd5"
+  },
+  {
+   "chunk": 88,
+   "draw": 255951,
+   "fen": "rBQnrq1R/2rbq1b1/pQp2R2/2Pp1p2/N2R1PP1/k4P1B/N3K1P1/8 w - -",
+   "m_cpr": 2,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPe1xPd0 wPh0xPg1 wPe0xNf0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5"
+  },
+  {
+   "chunk": 88,
+   "draw": 271732,
+   "fen": "3k1b1r/Bb1Nbb2/1p1r1R2/5n2/1PNq3Q/PK1N1PP1/2nNpP1R/1b5N b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 wPe0xPf1 wPh0xPg1 bPa1xLBb0 extKernel: wPc2-c4 bPd7-d5 wPc4xd5"
+  },
+  {
+   "chunk": 106,
+   "draw": 890575,
+   "fen": "1b1rq2N/PKb1p3/2RNk3/2Pr4/1r1Bb2P/1P1pq2q/BpP1PR2/1n6 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPd0xPc1 bPh1xPg0 wPf0xNg2 bPa1xQb0 bPb2xRa0 extKernel: wPd2-d4 bPc7-c5"
+  },
+  {
+   "chunk": 110,
+   "draw": 815064,
+   "fen": "3NK3/kn4NQ/r1n1b3/2N1B2r/BbnN2b1/1P5r/bPPp1PR1/1qR4n w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPc1xPd0 wPe0xPf1 bPg1xPh0 extKernel: bPb7-b3 wPa2xb3 bPc7-c5"
+  },
+  {
+   "chunk": 113,
+   "draw": 221385,
+   "fen": "4B3/1p1q4/BKP1p2k/1PN2R2/1qq1bRR1/1Nnrq1Rq/3R1b2/r1q2n2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPc1xPd0 wPe0xPf1 bPg1xPh0 bPa1xQb0 bPb0xDBa0 extKernel: bPc7-c5 wPd2-d4"
+  },
+  {
+   "chunk": 118,
+   "draw": 152336,
+   "fen": "B2N1N1b/2Bp2R1/4p1qb/QKR1p1nB/2R3n1/6PQ/Pr1b1P1R/k7 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPa1 bPf1xPe0 wPc0xPb0 wPd0xQc1 wPg0xLBf1 wPh0xRg1 extKernel: wPb2-b4"
+  },
+  {
+   "chunk": 140,
+   "draw": 844361,
+   "fen": "3q1R2/8/npr1N1N1/3PNk1q/BpqpR3/1R3Np1/QKpP1BP1/1n1Rb3 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPe0xPf1 wPc0xRd2 wPh0xLBg2 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 186,
+   "draw": 258946,
+   "fen": "2n1k1q1/2RqPp2/4p1rN/q1Q4P/2QNRP1K/np1qQ3/B2bQ3/1B2B3 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPc1xPb0 wPg0xPh1 wPd0xRe2 wPe0xLBd1 extKernel: wPa2-a4 bPb7-b5"
+  },
+  {
+   "chunk": 220,
+   "draw": 501080,
+   "fen": "7R/1p2pPqR/NBpp4/2BnB2R/1bP1Pr2/b1N4b/nQNQ2k1/1K4n1 b - -",
+   "m_cpr": 2,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPa1 wPg0xPf1 wPd0xRc2 bPh1xLBg0 extKernel: wPb2-b4 bPa7-a5 wPb4xa5"
+  },
+  {
+   "chunk": 227,
+   "draw": 797469,
+   "fen": "R4KN1/1kn4R/2pRn2q/2Q2Rp1/bP1Q2r1/bB6/pP1q2NB/3BqQr1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 wPc0xPd1 bPe1xPf0 wPg0xPh1 extKernel: wPa2-a3 bPb7-b4 wPa3xb4"
+  },
+  {
+   "chunk": 239,
+   "draw": 835889,
+   "fen": "1kBn4/bp2p1n1/b3bn2/1P2b1B1/2PBQQ2/4r2R/b1KrN3/2R1bnQq w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPc1xPd0 bPf1xPe0 bPh1xPg0 bPa1xNb0 extKernel: bPc7-c5 wPd2-d4 bPc5xd4"
+  },
+  {
+   "chunk": 271,
+   "draw": 268817,
+   "fen": "2R1BB2/N2q1qNR/4nRBK/r1b1N3/4p1P1/2B3nb/R3nkPr/1RQ1q3 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 wPd0xPc1 wPe0xPf1 wPh0xPg1 extKernel: wPa2-a4 bPb7-b5 wPa4xb5"
+  },
+  {
+   "chunk": 277,
+   "draw": 384007,
+   "fen": "RRK2q2/2ppb3/1pB2B1b/B2N1qB1/1r6/kBB1B1QP/2Q5/2Nbr2B w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPa1 wPe0xPf1 wPg0xPh1 wPc0xNb1 wPd0xNe1 extKernel: wPb2-b4 bPa7-a5"
+  },
+  {
+   "chunk": 279,
+   "draw": 905519,
+   "fen": "RB1rnR2/1p2q2B/b1q3p1/1P2R1nr/2P2p2/k1r1BP2/1N1P1K2/b3r1Qn w - -",
+   "m_cpr": 2,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPd1xPe0 wPg0xPh1 bPa1xQb0 bPc1xNb0 extKernel: bPd7-d5 wPe2-e4 bPd5xe4"
+  },
+  {
+   "chunk": 280,
+   "draw": 617612,
+   "fen": "BbBq1BR1/PP1R3n/3r3n/1p1N1NRK/p2p4/q1P2Q2/Q2P2R1/4k1r1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPe0xPf1 wPh0xPg1 wxPc1 wPa0xQb2 wPb0xLBa1 extKernel: wPe2-e4 bPf7-f5"
+  },
+  {
+   "chunk": 282,
+   "draw": 766252,
+   "fen": "6k1/Bpp4N/1p3nr1/4q1RB/4R1bb/qrPN2qQ/BN1r1P2/KBn4n w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPd0xPe1 bPf1xPe0 bPg1xPh0 extKernel: wPb2-b6 bPa7xb6 wPd2-d4"
+  },
+  {
+   "chunk": 326,
+   "draw": 884975,
+   "fen": "1KRQ3q/n2N2p1/1npQp3/3N4/NP1Q4/np4Rk/b1P2pRB/3N1BQ1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPe0xPd1 wPg0xPh1 wPf0xRe1 wPa0xRb2 wPb0xDBa1 extKernel: wPe2-e4 bPd7-d5"
+  },
+  {
+   "chunk": 338,
+   "draw": 994615,
+   "fen": "5r2/2BQ3n/2B2PR1/b1P1rB2/2Bp1NBq/K1n3P1/6p1/R1QbkN1B b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 wPd0xPc1 wPb0xPa0 wPf0xPe1 wPg0xPf0 wPh0xQg1 extKernel: wPa2-a4"
+  },
+  {
+   "chunk": 341,
+   "draw": 941685,
+   "fen": "5BB1/bpbk1Pbb/B1R1n1B1/1Pp1q2N/3N1p2/3N1RnK/1n4P1/1b1Q4 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPd1xPc0 wPh0xPg1 bPa1xQb0 wPe0xRf2 wPf0xRe1 extKernel: bPd7-d5 wPc2-c4"
+  },
+  {
+   "chunk": 343,
+   "draw": 687418,
+   "fen": "3n1kBB/R1bBbqp1/P3q1bp/2B1p3/2b2b2/1R3n2/KRrPP1BP/8 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPa1 bPc1xQb0 bPd1xNc0 bPf1xNg0 wPg1xRh2 extKernel: wPb2-b4 bPa7-a5"
+  },
+  {
+   "chunk": 350,
+   "draw": 562389,
+   "fen": "1bb2q2/6p1/BPPkp1nB/2r3qb/n3R3/4QbPq/1Q1N1PrB/K3N2q w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPc1xPd0 bPf1xPe0 bPh1xRg0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5"
+  },
+  {
+   "chunk": 375,
+   "draw": 133305,
+   "fen": "4r3/2Qbn1p1/p1Q2nPB/3b1np1/PK1Q1N1R/3BNr2/1p2q3/kQr2r2 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPc1xPb0 bPd1xPc0 bPe1xPf0 wPd0xDBc1 bPh1xRg0 extKernel: bPc7-c5 wPb2-b4"
+  },
+  {
+   "chunk": 375,
+   "draw": 823789,
+   "fen": "3N4/NpP3Q1/bK1Nppn1/1PRk1b1N/bbq1rPqP/3p1n2/R1Q5/3B4 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPc1xPd0 wPg0xPh1 bPa1xDBb0 wPe0xRd2 extKernel: bPc7-c5 wPd2-d4 bPc5xd4"
+  },
+  {
+   "chunk": 393,
+   "draw": 524272,
+   "fen": "brN3k1/N2q4/b1n3p1/2bb4/B5RN/n2NrNP1/rp2P1p1/2BN1RKN w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPc0xPd1 wPf0xPe1 bPh1xQg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 423,
+   "draw": 898300,
+   "fen": "b4n2/K2qN3/4rqq1/1b2prk1/BB1N1N1n/2nP2P1/3B1PPn/4bQb1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPb1xPa0 bPd1xPc0 wPh0xPg1 bPe1xRd0 bPf1xRe0 extKernel: bPb7-b5 wPa2-a4"
+  },
+  {
+   "chunk": 426,
+   "draw": 817648,
+   "fen": "KR2b3/bP6/RQNn2b1/3R3q/1p1B1kR1/B2q1rbn/BP4QP/2NBn3 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 wPf0xPe1 wPg0xPh1 wPa0xRb2 extKernel: wPc2-c4 bPd7-d5 wPc4xd5"
+  },
+  {
+   "chunk": 433,
+   "draw": 251858,
+   "fen": "k7/rbr1QNPp/6nr/p1Pq4/rPK2B2/b5Qb/1P3bP1/1R1NR3 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPc1xPd0 wPe0xPf1 bPg1xPf0 bPd0xLBc0 wPh0xNg1 extKernel: wPa2-a3"
+  },
+  {
+   "chunk": 438,
+   "draw": 12199,
+   "fen": "r5Q1/Bp1R4/b1n3Bb/1p1K1Q1b/R4RnR/3N3R/Pk1rn2q/1bb1N1r1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPc0xPd1 bPe1xPf0 bPg1xPh0 extKernel: bPa7-a6 wPb2-b5 bPa6xb5"
+  },
+  {
+   "chunk": 447,
+   "draw": 836980,
+   "fen": "2R1r1N1/1pPb3P/B6q/QpN5/qB2B3/Nq1PK3/1kP2R1r/bq5N w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPf0xPe1 wPg0xPh1 wPd0xPc1 wPa0xNbN wPe0xNd1 extKernel: bPa7-a6"
+  },
+  {
+   "chunk": 462,
+   "draw": 910285,
+   "fen": "5nNn/7K/1bb3Nn/4QnRN/1pk1n2R/BnN1p3/RP1B1B1N/4Q1q1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 wPe0xPf1 wPa0xRb2 wPg0xRf0 bPh1xLBg0 extKernel: wPc2-c4 bPd7-d5"
+  },
+  {
+   "chunk": 464,
+   "draw": 479091,
+   "fen": "qb1NQ3/1b3p2/R1bn3B/1b1b3Q/1kBr1K2/2pQBQN1/2p2R1P/r3nq2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 wPg0xPh1 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 477,
+   "draw": 900384,
+   "fen": "1RN1R3/1q1pn1rQ/rr1P3Q/Kb4p1/N3b2B/PP2p3/Bp5k/b2N3q w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPe0xPf1 bPh1xPg0 wPc0xNb2 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 481,
+   "draw": 578306,
+   "fen": "K1R4n/BPp1k3/1p1n2R1/1PQ3qp/4Np1N/3r1n1r/3Q1NpP/1BR2BQ1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 wPf0xPe1 wPa0xLBb2 wPg0xDBf1 extKernel: wPc2-c4 bPd7-d5 wPc4xd5"
+  },
+  {
+   "chunk": 488,
+   "draw": 189424,
+   "fen": "B2B2q1/1PNP4/Kp3q2/4Pn2/1N1RQ1Rb/1P1r1N1P/2kn1qR1/1rrnR3 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 wPf0xPe1 wPg0xPh1 wPa0xLBb2 extKernel: wPc2-c4 bPd7-d5 wPc4xd5"
+  },
+  {
+   "chunk": 494,
+   "draw": 104278,
+   "fen": "nrrn2NB/6Pn/1Q1Nb1p1/4bq2/N7/1K1NrBPk/1NR2n1r/3Rqq2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 wPh0xQg2 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 500,
+   "draw": 591511,
+   "fen": "K2Qq1N1/N7/2p1bbb1/1p2nbqP/BR1p4/RPRR3b/BN6/N1k2n2 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPe1xPf0 wPg0xPh1 bPa1xDBb0 wPc0xRb3 wPd0xRc1 extKernel: bPe7-e5 wPf2-f4"
+  },
+  {
+   "chunk": 513,
+   "draw": 29667,
+   "fen": "B1B2N2/1Kb1npp1/2R1brpk/2pnb1B1/2Q1q3/1NB2nb1/2qr3N/B6R b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPb1xPa0 bPd1xPc0 bPe1xPf0 bPh1xPg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4"
+  },
+  {
+   "chunk": 517,
+   "draw": 782983,
+   "fen": "3b1q2/1RR4R/1P1N2R1/1P1n2n1/bRP3nK/Np1Bk1rb/3Q3R/2b1b2q b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPe0xPf1 bPg1xPh0 wPa0xPb1 bPc1xDBb0 wPd0xRc0 extKernel: wPe2-e4 bPf7-f5"
+  },
+  {
+   "chunk": 522,
+   "draw": 668163,
+   "fen": "b2N3R/1Pk1b2K/rp3p2/1n2NB1R/3Qb2N/2p1Pr1N/RrN4R/q5R1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPf0xPe1 wPg0xPh1 wPc0xPb1 bPa1xDBb0 wPd0xNc1 extKernel: wPf2-f4 bPe7-e5"
+  },
+  {
+   "chunk": 528,
+   "draw": 166826,
+   "fen": "knqQ2B1/1r4pN/1BQ2rPB/pbp1K1p1/N1b1r1Q1/2R1B3/2P1r3/3n2q1 w - -",
+   "m_cpr": 2,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPb1xPa0 bPd1xPe0 wPf0xDBe2 bPh1xRg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4"
+  },
+  {
+   "chunk": 550,
+   "draw": 901248,
+   "fen": "5qrB/7k/2r5/npp3p1/1Pn1K1Pp/2PRQRpR/2pb1P2/1qB3Br w - -",
+   "m_cpr": 3,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xLBb2 bPd1xLBc0 bPe1xNd0 bPf1xNg0 bxPh0 extKernel: wPa2-a6 bPb7-b6"
+  },
+  {
+   "chunk": 565,
+   "draw": 935250,
+   "fen": "r1N4K/3Q2nB/R2bn2p/4nr1b/3k1R1R/2n1NP1N/nPQNRp1P/6B1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 wPc0xPd1 wPf0xPe1 wPg0xQf1 extKernel: wPa2-a4 bPb7-b5 wPa4xb5"
+  },
+  {
+   "chunk": 572,
+   "draw": 973225,
+   "fen": "5n1B/pn2rRb1/P5kb/Q1RNq1B1/4nBPp/1RN1Q2b/N1p3PK/7r w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPc1 wPe0xPf1 wPh0xPg1 bPd1xLBc0 extKernel: wPb2-b4 bPc7-c5 wPb4xc5"
+  },
+  {
+   "chunk": 583,
+   "draw": 733384,
+   "fen": "4b3/nBP3QN/pbPkpq2/3r4/Pn1BRbp1/nr4P1/1rB2P2/4b2K b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPc1 bPe1xPd0 bPf1xQe0 bPb0xRa0 bPh1xNg0 extKernel: wPb2-b4 bPc7-c5"
+  },
+  {
+   "chunk": 587,
+   "draw": 532185,
+   "fen": "b5kq/8/2bQ1B2/N2NB1r1/bp2RnP1/NP3rnB/1Rq2nP1/nQ3K1Q w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 bPe1xPf0 wPh0xPg1 wPa0xDBb2 extKernel: wPc2-c4 bPd7-d5 wPc4xd5"
+  },
+  {
+   "chunk": 610,
+   "draw": 641235,
+   "fen": "B3r1Bq/K3Bbk1/3pNRb1/2r3B1/2Pq2p1/1P2R1bb/1NN3Pn/Q3r2b b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 bPc1xPd0 bPe1xPf0 wPh0xNg2 extKernel: wPa2-a4 bPb7-b5 wPa4xb5"
+  },
+  {
+   "chunk": 635,
+   "draw": 643208,
+   "fen": "BB2qRQN/1B1r4/2qRn2b/3N1B2/3QQrq1/pP1Q1q2/k1KRRn2/7b w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 wPc0xPd1 wPe0xPf1 wPh0xPg1 extKernel: wPa2-a4 bPb7-b5 wPa4xb5"
+  },
+  {
+   "chunk": 662,
+   "draw": 642458,
+   "fen": "3B4/1K3pp1/1pP1r2B/3q1RP1/Nn3pB1/1Q1Q1PpN/b5r1/N1k2qrB w - -",
+   "m_cpr": 2,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPa1 bPe1xQf1 bPh1xRg0 wPc0xNb1 wPd0xDBc1 extKernel: wPb2-b4 bPa7-a5"
+  },
+  {
+   "chunk": 690,
+   "draw": 675149,
+   "fen": "1Q1RN3/qr4R1/1p2r2N/p2N3p/2r3P1/PRRn3B/3bQkP1/1Rb4K b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPc1 wPc0xPd1 wPe0xPf1 wPc0xLBb1 bPg1xDBf0 wPh0xNg1 extKernel: wPb2-b4"
+  },
+  {
+   "chunk": 697,
+   "draw": 240988,
+   "fen": "1K1bQ3/Rr1q2q1/1k3n2/n1pbN1B1/P6q/2P1n1Q1/1qRQQnN1/r2q1r2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 bPd1xPe0 bPf1xPg0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 729,
+   "draw": 360129,
+   "fen": "2RN2n1/1Q3N2/4N1K1/b2br1p1/1Rb2p1k/B1R1rP2/3r1pBP/2B1bQB1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPa0xPb1 wPg0xPh1 bPe1xQf0 wPc0xQb0 wPd0xNc1 extKernel: wPa2-a4 bPb7-b5"
+  },
+  {
+   "chunk": 762,
+   "draw": 511802,
+   "fen": "kqqQN3/1p6/B1Q5/1P3NB1/1b3qq1/r2bB1n1/NqB1PP2/Q1nK3n w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPc0xPd1 bPa1xRb0 wPg0xPf1 bPe1xRd0 wPh0xRg1 extKernel: wPc2-c4 bPd7-d5"
+  },
+  {
+   "chunk": 806,
+   "draw": 806751,
+   "fen": "2Q2q2/1rqp1pn1/RpqQ4/1P1PP3/r1PB2p1/1q1R3b/kN3bP1/N1KQ4 w - -",
+   "m_cpr": 3,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPe1xPf0 wPa0xQb2 bPc1xLBb0 wPh0xNg2 extKernel: bPe7-e5 wPf2-f4 bPe5xf4"
+  },
+  {
+   "chunk": 808,
+   "draw": 654530,
+   "fen": "k1qb1Rn1/Q1n1bp1N/P3Q1Pq/2p5/3QR1r1/rB3B2/4KbB1/2R1NR2 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPb0xPa1 wPc0xPd1 wPf0xPg1 wPe0xLBd0 bPh1xDBg0 extKernel: wPb2-b4 bPa7-a5"
+  },
+  {
+   "chunk": 824,
+   "draw": 690382,
+   "fen": "3NBq2/1P1rRbn1/4n3/1n2qpQk/Bn5N/3P2P1/nR3Pb1/1rBK1n1N b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 bPd1xPe0 wPh0xPg1 wPc0xDBb2 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 827,
+   "draw": 978042,
+   "fen": "2r1bbr1/R1n4Q/6n1/N1bRq1P1/3QQPp1/1p3R1B/k4NPn/Bnn1K3 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPa1xPb0 wPc0xPd1 bPf1xPe0 wPh0xQg2 extKernel: bPa7-a5 wPb2-b4 bPa5xb4"
+  },
+  {
+   "chunk": 837,
+   "draw": 412395,
+   "fen": "3b4/bp2p2R/B1Qp4/1Pq1P1B1/Kn2r1q1/R4pnP/RB1nqP2/RN3k2 b - -",
+   "m_cpr": 3,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPh1xPg0 bPa1xNb0 wPc0xRd2 wPd0xLBc1 extKernel: bPh7-h5 wPg2-g4 bPh5xg4"
+  },
+  {
+   "chunk": 877,
+   "draw": 660151,
+   "fen": "1b2Br2/2p1rpB1/2p1p1RQ/2Pprn1q/K1k2N2/1n2RBB1/3P4/1R4NB w - d6",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: wPh0xPg1 wPa0xLBb0 bPb2xQc1 wPf0xQe2 bxPe0 extKernel: wPh2-h4 bPg7-g5"
+  },
+  {
+   "chunk": 880,
+   "draw": 397974,
+   "fen": "1k2B3/rn6/pbB2N1b/QqQNR1b1/3Bb1R1/nbP1n2B/PP1Kn3/1b6 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown",
+   "texel_info": "unknown: kernel: bPb1xPc0 bPe1xPf0 wPh0xPg1 wPd0xRc2 extKernel: bPb7-b5 wPc2-c4 bPb5xc4"
+  }
+ ],
+ "estimate_m_cpr_plus_B_omit": {
+  "low": {
+   "T": 49728908.58571429,
+   "L_without_correction": 4.821888016433565e+44,
+   "L": 4.8219544164335654e+44,
+   "SE": 9.843390614579936e+40,
+   "SE_phase1": 6.6135177529066e+40,
+   "SE_phase2": 7.290128786461155e+40,
+   "SE_correction": 8.8e+38,
+   "CI95": [
+    4.820025147309314e+44,
+    4.823883685557817e+44
+   ],
+   "rel_var_per_draw": 16.930637710901863
+  },
+  "high": {
+   "T": 49787408.58571429,
+   "L_without_correction": 4.8275603799939915e+44,
+   "L": 4.827626779993992e+44,
+   "SE": 6.617664131576664e+40,
+   "SE_phase1": 6.617079004995808e+40,
+   "SE_phase2": 0.0,
+   "SE_correction": 8.8e+38,
+   "CI95": [
+    4.826329741647794e+44,
+    4.82892381834019e+44
+   ],
+   "rel_var_per_draw": 16.909069945867177
+  },
+  "interval95": [
+   4.820025147309314e+44,
+   4.82892381834019e+44
+  ]
+ },
+ "estimate_tromp_convention_m_full_plus_B": {
+  "low": {
+   "T": 49728768.06904762,
+   "L_without_correction": 4.8218743914486136e+44,
+   "L": 4.821956191448613e+44,
+   "SE": 9.843418395211327e+40,
+   "SE_phase1": 6.613504666967065e+40,
+   "SE_phase2": 7.290128786461155e+40,
+   "SE_correction": 9.2e+38,
+   "CI95": [
+    4.820026916879458e+44,
+    4.823885466017769e+44
+   ],
+   "rel_var_per_draw": 16.930666391089765
+  },
+  "high": {
+   "T": 49787268.06904762,
+   "L_without_correction": 4.82754675500904e+44,
+   "L": 4.82762855500904e+44,
+   "SE": 6.617705454877492e+40,
+   "SE_phase1": 6.617065927396773e+40,
+   "SE_phase2": 0.0,
+   "SE_correction": 9.2e+38,
+   "CI95": [
+    4.826331508563623e+44,
+    4.828925601454456e+44
+   ],
+   "rel_var_per_draw": 16.909098555877833
+  },
+  "interval95": [
+   4.820026916879458e+44,
+   4.828925601454456e+44
+  ]
+ },
+ "timing": {
+  "gen_thread_seconds": 18652.831,
+  "stage1_thread_seconds": 3316940.222,
+  "stage2_thread_seconds": 1986560.8147118092,
+  "retry_thread_seconds": 328572.1111693382,
+  "fallback_thread_seconds": 39221.43631649017
+ },
+ "osterlund": {
+  "L": 4.823692e+44,
+  "SE": 1.974e+41
+ }
+}

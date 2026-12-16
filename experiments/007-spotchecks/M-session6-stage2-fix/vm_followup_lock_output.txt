@@ -1,0 +1,12 @@
+holder (default): inheritable False | tree: ['5228 python.exe parent=26712', '25092 PING.EXE parent=5228', '26712 python.exe parent=29552']
+L1 second runner: rc 1; another runner is already working on D:/tools/tmp/vm/lock/out (it holds D:/tools/tmp/vm/lock/out\runner.lock). Nothing was changed. To watch it use status.cmd; ; config.json written: False
+L2 status while locked: rc 0 (last line: '}'); read-only lock attr: None rc 0
+   try_acquire while held: REFUSED
+L3 killed only the interpreter 5228 (no /T); ping 25092 alive: True; launcher alive: False; new process: ACQUIRED
+holder (inherit): inheritable True | tree: ['27120 python.exe parent=29552', '28656 PING.EXE parent=29228', '29228 python.exe parent=27120']
+   try_acquire while held: REFUSED
+L4 killed only the interpreter; ping (with the inherited handle) alive: True; new process: ACQUIRED
+L5 killed only the venv launcher 36336: interpreter 31412 alive: False; ping alive: True; new process: ACQUIRED
+L6 stop copy: stdout 'stopping runner pid 4036 and everything it started' stderr ''; launcher/interpreter/ping all gone: True; new process: ACQUIRED
+RESULTS: {'L1': True, 'L2': True, 'L3': True, 'L4 (informative)': 'ACQUIRED', 'L5 (informative)': 'interpreter alive False, lock ACQUIRED', 'L6': True}
+RESULT: PASS

@@ -1,0 +1,2 @@
+legal population 112754 sampled 3000 first idx [54, 82, 144, 154, 188]
+illegal population 77693 sampled 3000 first idx [80, 106, 113, 171, 175]

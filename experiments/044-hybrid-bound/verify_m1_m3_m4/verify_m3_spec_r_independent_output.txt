@@ -1,0 +1,12 @@
+=== @verifier-audit CLEAN-ROOM MILESTONE 3 SPEC_R.md VERIFICATION (COMPUTED) ===
+1. Real 8x8 Tight-Capture Slice A2 (s_k=b5, c=1, minopp=7, active Mode A + O>=7 + K_far==0):
+   |R_0|=59,318 > |R_0A|=39,212 (Mode A pruned 20,106) > |R_2|=31,008 (K_far pruned 8,204)
+   Exact bijection & roundtrip failures across all 39,212 ranks: 0 -> PASS
+   R_2 rejection walk (40,000 draws): p_acc obs=0.79327 vs exact=0.79078, Eq.(2.4) z_acc=+1.375
+   40-bin R_2 uniformity chi2_39 = 36.938 (p = 0.5644) -> PASS
+2. Pilot10 surv.tsv col[3]=m_cpr vs col[4]=m_head & Mode A audit (83,053 survivors):
+   col[3]!=col[4] on 0 rows; d1_rem_frac(m_cpr)=0.81653752 vs (m_head)=0.81653752 (rel_diff=0.00e+00)
+   029 bench_stage1_1500.tsv Mode A: rej=278/1500, time_ratio=1.0922x, pf_us=251.77 us -> PASS
+3. Theorem 2.3 Eq.(2.3) DP-speed-invariant P0 ratio = 0.709564 (-29.04%) verified across all c_DP=10..1000 us!
+   Central speedups verified: 3c=4.00x, 4-Opt2=4.56x, 4-R1=4.54x, 4c0=2.75x, 4c=4.72x, 4d=5.60x -> PASS
+ALL MILESTONE 3 SPEC_R.md SPECIALIZATION CHECKS PASSED.

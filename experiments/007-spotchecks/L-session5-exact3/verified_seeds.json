@@ -1,0 +1,1646 @@
+[
+  {
+    "kind": "castling_seed",
+    "tag": "castling_K",
+    "fen": "Q7/8/1k6/8/8/8/8/4K2R w K -",
+    "plies": 60
+  },
+  {
+    "kind": "castling_seed",
+    "tag": "castling_Q",
+    "fen": "7Q/8/6k1/8/8/8/8/R3K3 w Q -",
+    "plies": 66
+  },
+  {
+    "kind": "castling_seed",
+    "tag": "castling_k",
+    "fen": "4k2r/8/8/8/8/1K6/8/q7 b k -",
+    "plies": 61
+  },
+  {
+    "kind": "castling_seed",
+    "tag": "castling_q",
+    "fen": "r3k3/8/8/8/8/6K1/8/7q b q -",
+    "plies": 93
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_01",
+    "fen": "4k3/8/8/8/8/8/P7/4K3 w - -",
+    "plies": 70
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_02",
+    "fen": "4k3/p7/8/8/8/8/8/4K3 w - -",
+    "plies": 64
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_03",
+    "fen": "4k3/8/8/8/8/8/1P6/4K3 w - -",
+    "plies": 58
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_04",
+    "fen": "4k3/1p6/8/8/8/8/8/4K3 w - -",
+    "plies": 66
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_05",
+    "fen": "4k3/8/8/8/8/8/2P5/4K3 w - -",
+    "plies": 70
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_06",
+    "fen": "4k3/2p5/8/8/8/8/8/4K3 w - -",
+    "plies": 68
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_07",
+    "fen": "4k3/8/8/8/8/8/3P4/4K3 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_08",
+    "fen": "4k3/3p4/8/8/8/8/8/4K3 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_09",
+    "fen": "4k3/8/8/8/8/8/4P3/4K3 w - -",
+    "plies": 96
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_10",
+    "fen": "4k3/4p3/8/8/8/8/8/4K3 w - -",
+    "plies": 70
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_11",
+    "fen": "4k3/8/8/8/8/8/5P2/4K3 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_12",
+    "fen": "4k3/5p2/8/8/8/8/8/4K3 w - -",
+    "plies": 70
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_13",
+    "fen": "4k3/8/8/8/8/8/6P1/4K3 w - -",
+    "plies": 90
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_14",
+    "fen": "4k3/6p1/8/8/8/8/8/4K3 w - -",
+    "plies": 86
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_15",
+    "fen": "4k3/8/8/8/8/8/7P/4K3 w - -",
+    "plies": 64
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_16",
+    "fen": "4k3/7p/8/8/8/8/8/4K3 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_17",
+    "fen": "4k3/8/8/8/3Q4/8/8/4K3 w - -",
+    "plies": 94
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_18",
+    "fen": "4k3/8/8/8/3R4/8/8/4K3 w - -",
+    "plies": 62
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_19",
+    "fen": "4k3/8/8/8/3N4/8/8/4K3 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_20",
+    "fen": "4k3/8/8/8/3B4/8/8/4K3 w - -",
+    "plies": 66
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_21",
+    "fen": "4k3/8/8/8/2B5/8/8/4K3 w - -",
+    "plies": 188
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_22",
+    "fen": "4k3/8/8/8/3q4/8/8/4K3 w - -",
+    "plies": 108
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_23",
+    "fen": "4k3/8/8/8/3r4/8/8/4K3 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_24",
+    "fen": "4k3/8/8/8/3n4/8/8/4K3 w - -",
+    "plies": 68
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_25",
+    "fen": "4k3/8/8/8/3b4/8/8/4K3 w - -",
+    "plies": 64
+  },
+  {
+    "kind": "nc_seed",
+    "tag": "nc_26",
+    "fen": "4k3/8/8/8/2b5/8/8/4K3 w - -",
+    "plies": 72
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_001",
+    "fen": "8/8/8/8/8/8/1K6/1R1k4 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_002",
+    "fen": "8/8/8/8/k7/8/RK6/8 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_003",
+    "fen": "8/8/8/8/8/8/2K5/k1R5 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_004",
+    "fen": "8/8/8/8/8/8/2K5/2R1k3 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_005",
+    "fen": "8/8/8/8/8/8/3K4/1k1R4 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_006",
+    "fen": "8/8/8/8/8/8/3K4/3R1k2 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_007",
+    "fen": "8/8/8/8/8/8/4K3/2k1R3 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_008",
+    "fen": "8/8/8/8/8/8/4K3/4R1k1 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_009",
+    "fen": "8/8/8/8/8/8/5K2/3k1R2 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_010",
+    "fen": "8/8/8/8/8/8/5K2/5R1k b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_011",
+    "fen": "8/8/8/8/8/8/6K1/4k1R1 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_012",
+    "fen": "8/8/8/8/7k/8/6KR/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_013",
+    "fen": "8/8/8/8/8/RK6/8/k7 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_014",
+    "fen": "8/8/8/k7/8/RK6/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_015",
+    "fen": "8/8/8/8/8/6KR/8/7k b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_016",
+    "fen": "8/8/8/7k/8/6KR/8/8 b - -",
+    "plies": 65
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_017",
+    "fen": "8/8/8/8/RK6/8/k7/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_018",
+    "fen": "8/8/k7/8/RK6/8/8/8 b - -",
+    "plies": 67
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_019",
+    "fen": "8/8/8/8/6KR/8/7k/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_020",
+    "fen": "8/8/7k/8/6KR/8/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_021",
+    "fen": "8/8/8/RK6/8/k7/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_022",
+    "fen": "8/k7/8/RK6/8/8/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_023",
+    "fen": "8/8/8/6KR/8/7k/8/8 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_024",
+    "fen": "8/7k/8/6KR/8/8/8/8 b - -",
+    "plies": 67
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_025",
+    "fen": "8/8/RK6/8/k7/8/8/8 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_026",
+    "fen": "k7/8/RK6/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_027",
+    "fen": "8/8/6KR/8/7k/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_028",
+    "fen": "7k/8/6KR/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_029",
+    "fen": "8/RK6/8/k7/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_030",
+    "fen": "1R1k4/1K6/8/8/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_031",
+    "fen": "k1R5/2K5/8/8/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_032",
+    "fen": "2R1k3/2K5/8/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_033",
+    "fen": "1k1R4/3K4/8/8/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_034",
+    "fen": "3R1k2/3K4/8/8/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_035",
+    "fen": "2k1R3/4K3/8/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_036",
+    "fen": "4R1k1/4K3/8/8/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_037",
+    "fen": "3k1R2/5K2/8/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_038",
+    "fen": "5R1k/5K2/8/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_039",
+    "fen": "8/6KR/8/7k/8/8/8/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_040",
+    "fen": "4k1R1/6K1/8/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_041",
+    "fen": "8/8/8/8/8/8/2k5/K1r5 w - -",
+    "plies": 88
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_042",
+    "fen": "8/8/8/8/8/rk6/8/K7 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_043",
+    "fen": "8/8/8/8/8/8/3k4/1K1r4 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_044",
+    "fen": "8/8/8/8/8/8/4k3/2K1r3 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_045",
+    "fen": "8/8/8/8/8/8/1k6/1r1K4 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_046",
+    "fen": "8/8/8/8/8/8/5k2/3K1r2 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_047",
+    "fen": "8/8/8/8/8/8/2k5/2r1K3 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_048",
+    "fen": "8/8/8/8/8/8/6k1/4K1r1 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_049",
+    "fen": "8/8/8/8/8/8/3k4/3r1K2 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_050",
+    "fen": "8/8/8/8/8/8/4k3/4r1K1 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_051",
+    "fen": "8/8/8/8/8/8/5k2/5r1K w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_052",
+    "fen": "8/8/8/8/8/6kr/8/7K w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_053",
+    "fen": "8/8/8/8/rk6/8/K7/8 w - -",
+    "plies": 72
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_054",
+    "fen": "8/8/8/8/6kr/8/7K/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_055",
+    "fen": "8/8/8/rk6/8/K7/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_056",
+    "fen": "8/8/8/6kr/8/7K/8/8 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_057",
+    "fen": "8/8/8/8/K7/8/rk6/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_058",
+    "fen": "8/8/rk6/8/K7/8/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_059",
+    "fen": "8/8/8/8/7K/8/6kr/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_060",
+    "fen": "8/8/6kr/8/7K/8/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_061",
+    "fen": "8/8/8/K7/8/rk6/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_062",
+    "fen": "8/rk6/8/K7/8/8/8/8 w - -",
+    "plies": 72
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_063",
+    "fen": "8/8/8/7K/8/6kr/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_064",
+    "fen": "8/6kr/8/7K/8/8/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_065",
+    "fen": "8/8/K7/8/rk6/8/8/8 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_066",
+    "fen": "8/8/7K/8/6kr/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_067",
+    "fen": "8/K7/8/rk6/8/8/8/8 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_068",
+    "fen": "8/7K/8/6kr/8/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_069",
+    "fen": "K7/8/rk6/8/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_070",
+    "fen": "K1r5/2k5/8/8/8/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_071",
+    "fen": "1K1r4/3k4/8/8/8/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_072",
+    "fen": "2K1r3/4k3/8/8/8/8/8/8 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_073",
+    "fen": "1r1K4/1k6/8/8/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_074",
+    "fen": "3K1r2/5k2/8/8/8/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_075",
+    "fen": "2r1K3/2k5/8/8/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_076",
+    "fen": "4K1r1/6k1/8/8/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_077",
+    "fen": "3r1K2/3k4/8/8/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_078",
+    "fen": "4r1K1/4k3/8/8/8/8/8/8 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_079",
+    "fen": "7K/8/6kr/8/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_080",
+    "fen": "5r1K/5k2/8/8/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_081",
+    "fen": "8/8/8/8/3k4/8/1K6/B7 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_082",
+    "fen": "8/8/8/8/4k3/8/6K1/7B b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_083",
+    "fen": "B7/K7/2k5/8/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_084",
+    "fen": "7B/7K/5k2/8/8/8/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_085",
+    "fen": "8/8/8/8/8/2K5/k7/b7 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_086",
+    "fen": "8/8/8/8/8/5K2/7k/7b w - -",
+    "plies": 104
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_087",
+    "fen": "b7/1k6/8/3K4/8/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_088",
+    "fen": "7b/6k1/8/4K3/8/8/8/8 w - -",
+    "plies": 88
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_089",
+    "fen": "8/8/8/8/1k6/P7/K7/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_090",
+    "fen": "8/8/8/8/k7/1P6/1K6/8 b - -",
+    "plies": 87
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_091",
+    "fen": "8/8/8/8/2k5/1P6/1K6/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_092",
+    "fen": "8/8/8/8/1k6/2P5/2K5/8 b - -",
+    "plies": 65
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_093",
+    "fen": "8/8/8/8/3k4/2P5/2K5/8 b - -",
+    "plies": 65
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_094",
+    "fen": "8/8/8/8/2k5/3P4/3K4/8 b - -",
+    "plies": 65
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_095",
+    "fen": "8/8/8/8/4k3/3P4/3K4/8 b - -",
+    "plies": 61
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_096",
+    "fen": "8/8/8/8/3k4/4P3/4K3/8 b - -",
+    "plies": 87
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_097",
+    "fen": "8/8/8/8/5k2/4P3/4K3/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_098",
+    "fen": "8/8/8/8/4k3/5P2/5K2/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_099",
+    "fen": "8/8/8/8/6k1/5P2/5K2/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_100",
+    "fen": "8/8/8/8/5k2/6P1/6K1/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_101",
+    "fen": "8/8/8/8/7k/6P1/6K1/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_102",
+    "fen": "8/8/8/8/6k1/7P/7K/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_103",
+    "fen": "8/8/8/1k6/P7/K7/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_104",
+    "fen": "8/8/8/k7/1P6/1K6/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_105",
+    "fen": "8/8/8/2k5/1P6/1K6/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_106",
+    "fen": "8/8/8/1k6/2P5/2K5/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_107",
+    "fen": "8/8/8/3k4/2P5/2K5/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_108",
+    "fen": "8/8/8/2k5/3P4/3K4/8/8 b - -",
+    "plies": 67
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_109",
+    "fen": "8/8/8/4k3/3P4/3K4/8/8 b - -",
+    "plies": 63
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_110",
+    "fen": "8/8/8/3k4/4P3/4K3/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_111",
+    "fen": "8/8/8/5k2/4P3/4K3/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_112",
+    "fen": "8/8/8/4k3/5P2/5K2/8/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_113",
+    "fen": "8/8/8/6k1/5P2/5K2/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_114",
+    "fen": "8/8/8/5k2/6P1/6K1/8/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_115",
+    "fen": "8/8/8/7k/6P1/6K1/8/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_116",
+    "fen": "8/8/8/6k1/7P/7K/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_117",
+    "fen": "8/8/1k6/P7/K7/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_118",
+    "fen": "8/8/k7/1P6/1K6/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_119",
+    "fen": "8/8/2k5/1P6/1K6/8/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_120",
+    "fen": "8/8/1k6/2P5/2K5/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_121",
+    "fen": "8/8/3k4/2P5/2K5/8/8/8 b - -",
+    "plies": 67
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_122",
+    "fen": "8/8/2k5/3P4/3K4/8/8/8 b - -",
+    "plies": 65
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_123",
+    "fen": "8/8/4k3/3P4/3K4/8/8/8 b - -",
+    "plies": 61
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_124",
+    "fen": "8/8/3k4/4P3/4K3/8/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_125",
+    "fen": "8/8/5k2/4P3/4K3/8/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_126",
+    "fen": "8/8/4k3/5P2/5K2/8/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_127",
+    "fen": "8/8/6k1/5P2/5K2/8/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_128",
+    "fen": "8/8/5k2/6P1/6K1/8/8/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_129",
+    "fen": "8/8/7k/6P1/6K1/8/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_130",
+    "fen": "8/8/6k1/7P/7K/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_131",
+    "fen": "8/1k6/P7/K7/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_132",
+    "fen": "8/k7/1P6/1K6/8/8/8/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_133",
+    "fen": "8/2k5/1P6/1K6/8/8/8/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_134",
+    "fen": "8/1k6/2P5/2K5/8/8/8/8 b - -",
+    "plies": 75
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_135",
+    "fen": "8/3k4/2P5/2K5/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_136",
+    "fen": "8/2k5/3P4/3K4/8/8/8/8 b - -",
+    "plies": 65
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_137",
+    "fen": "8/4k3/3P4/3K4/8/8/8/8 b - -",
+    "plies": 63
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_138",
+    "fen": "8/3k4/4P3/4K3/8/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_139",
+    "fen": "8/5k2/4P3/4K3/8/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_140",
+    "fen": "8/4k3/5P2/5K2/8/8/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_141",
+    "fen": "8/6k1/5P2/5K2/8/8/8/8 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_142",
+    "fen": "8/5k2/6P1/6K1/8/8/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_143",
+    "fen": "8/7k/6P1/6K1/8/8/8/8 b - -",
+    "plies": 79
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_144",
+    "fen": "8/6k1/7P/7K/8/8/8/8 b - -",
+    "plies": 73
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_145",
+    "fen": "1k6/P7/K7/8/8/8/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_146",
+    "fen": "k7/1P6/1K6/8/8/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_147",
+    "fen": "2k5/1P6/1K6/8/8/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_148",
+    "fen": "1k6/2P5/2K5/8/8/8/8/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_149",
+    "fen": "3k4/2P5/2K5/8/8/8/8/8 b - -",
+    "plies": 71
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_150",
+    "fen": "2k5/3P4/3K4/8/8/8/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_151",
+    "fen": "4k3/3P4/3K4/8/8/8/8/8 b - -",
+    "plies": 69
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_152",
+    "fen": "3k4/4P3/4K3/8/8/8/8/8 b - -",
+    "plies": 87
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_153",
+    "fen": "5k2/4P3/4K3/8/8/8/8/8 b - -",
+    "plies": 87
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_154",
+    "fen": "4k3/5P2/5K2/8/8/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_155",
+    "fen": "6k1/5P2/5K2/8/8/8/8/8 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_156",
+    "fen": "5k2/6P1/6K1/8/8/8/8/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_157",
+    "fen": "7k/6P1/6K1/8/8/8/8/8 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_158",
+    "fen": "6k1/7P/7K/8/8/8/8/8 b - -",
+    "plies": 77
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_159",
+    "fen": "8/8/8/8/8/1k6/1p6/K7 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_160",
+    "fen": "8/8/8/8/8/k7/p7/1K6 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_161",
+    "fen": "8/8/8/8/8/2k5/2p5/1K6 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_162",
+    "fen": "8/8/8/8/8/1k6/1p6/2K5 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_163",
+    "fen": "8/8/8/8/8/3k4/3p4/2K5 w - -",
+    "plies": 96
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_164",
+    "fen": "8/8/8/8/8/2k5/2p5/3K4 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_165",
+    "fen": "8/8/8/8/8/4k3/4p3/3K4 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_166",
+    "fen": "8/8/8/8/8/3k4/3p4/4K3 w - -",
+    "plies": 94
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_167",
+    "fen": "8/8/8/8/8/5k2/5p2/4K3 w - -",
+    "plies": 114
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_168",
+    "fen": "8/8/8/8/8/4k3/4p3/5K2 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_169",
+    "fen": "8/8/8/8/8/6k1/6p1/5K2 w - -",
+    "plies": 86
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_170",
+    "fen": "8/8/8/8/8/5k2/5p2/6K1 w - -",
+    "plies": 116
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_171",
+    "fen": "8/8/8/8/8/7k/7p/6K1 w - -",
+    "plies": 100
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_172",
+    "fen": "8/8/8/8/8/6k1/6p1/7K w - -",
+    "plies": 90
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_173",
+    "fen": "8/8/8/8/1k6/1p6/K7/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_174",
+    "fen": "8/8/8/8/k7/p7/1K6/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_175",
+    "fen": "8/8/8/8/2k5/2p5/1K6/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_176",
+    "fen": "8/8/8/8/1k6/1p6/2K5/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_177",
+    "fen": "8/8/8/8/3k4/3p4/2K5/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_178",
+    "fen": "8/8/8/8/2k5/2p5/3K4/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_179",
+    "fen": "8/8/8/8/4k3/4p3/3K4/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_180",
+    "fen": "8/8/8/8/3k4/3p4/4K3/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_181",
+    "fen": "8/8/8/8/5k2/5p2/4K3/8 w - -",
+    "plies": 114
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_182",
+    "fen": "8/8/8/8/4k3/4p3/5K2/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_183",
+    "fen": "8/8/8/8/6k1/6p1/5K2/8 w - -",
+    "plies": 86
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_184",
+    "fen": "8/8/8/8/5k2/5p2/6K1/8 w - -",
+    "plies": 116
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_185",
+    "fen": "8/8/8/8/7k/7p/6K1/8 w - -",
+    "plies": 98
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_186",
+    "fen": "8/8/8/8/6k1/6p1/7K/8 w - -",
+    "plies": 90
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_187",
+    "fen": "8/8/8/1k6/1p6/K7/8/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_188",
+    "fen": "8/8/8/k7/p7/1K6/8/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_189",
+    "fen": "8/8/8/2k5/2p5/1K6/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_190",
+    "fen": "8/8/8/1k6/1p6/2K5/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_191",
+    "fen": "8/8/8/3k4/3p4/2K5/8/8 w - -",
+    "plies": 94
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_192",
+    "fen": "8/8/8/2k5/2p5/3K4/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_193",
+    "fen": "8/8/8/4k3/4p3/3K4/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_194",
+    "fen": "8/8/8/3k4/3p4/4K3/8/8 w - -",
+    "plies": 90
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_195",
+    "fen": "8/8/8/5k2/5p2/4K3/8/8 w - -",
+    "plies": 114
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_196",
+    "fen": "8/8/8/4k3/4p3/5K2/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_197",
+    "fen": "8/8/8/6k1/6p1/5K2/8/8 w - -",
+    "plies": 88
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_198",
+    "fen": "8/8/8/5k2/5p2/6K1/8/8 w - -",
+    "plies": 114
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_199",
+    "fen": "8/8/8/7k/7p/6K1/8/8 w - -",
+    "plies": 96
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_200",
+    "fen": "8/8/8/6k1/6p1/7K/8/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_201",
+    "fen": "8/8/1k6/1p6/K7/8/8/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_202",
+    "fen": "8/8/k7/p7/1K6/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_203",
+    "fen": "8/8/2k5/2p5/1K6/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_204",
+    "fen": "8/8/1k6/1p6/2K5/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_205",
+    "fen": "8/8/3k4/3p4/2K5/8/8/8 w - -",
+    "plies": 90
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_206",
+    "fen": "8/8/2k5/2p5/3K4/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_207",
+    "fen": "8/8/4k3/4p3/3K4/8/8/8 w - -",
+    "plies": 80
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_208",
+    "fen": "8/8/3k4/3p4/4K3/8/8/8 w - -",
+    "plies": 86
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_209",
+    "fen": "8/8/5k2/5p2/4K3/8/8/8 w - -",
+    "plies": 116
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_210",
+    "fen": "8/8/4k3/4p3/5K2/8/8/8 w - -",
+    "plies": 76
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_211",
+    "fen": "8/8/6k1/6p1/5K2/8/8/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_212",
+    "fen": "8/8/5k2/5p2/6K1/8/8/8 w - -",
+    "plies": 116
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_213",
+    "fen": "8/8/7k/7p/6K1/8/8/8 w - -",
+    "plies": 96
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_214",
+    "fen": "8/8/6k1/6p1/7K/8/8/8 w - -",
+    "plies": 88
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_215",
+    "fen": "8/1k6/1p6/K7/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_216",
+    "fen": "8/k7/p7/1K6/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_217",
+    "fen": "8/2k5/2p5/1K6/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_218",
+    "fen": "8/1k6/1p6/2K5/8/8/8/8 w - -",
+    "plies": 82
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_219",
+    "fen": "8/3k4/3p4/2K5/8/8/8/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_220",
+    "fen": "8/2k5/2p5/3K4/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_221",
+    "fen": "8/4k3/4p3/3K4/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_222",
+    "fen": "8/3k4/3p4/4K3/8/8/8/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_223",
+    "fen": "8/5k2/5p2/4K3/8/8/8/8 w - -",
+    "plies": 116
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_224",
+    "fen": "8/4k3/4p3/5K2/8/8/8/8 w - -",
+    "plies": 74
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_225",
+    "fen": "8/6k1/6p1/5K2/8/8/8/8 w - -",
+    "plies": 88
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_226",
+    "fen": "8/5k2/5p2/6K1/8/8/8/8 w - -",
+    "plies": 120
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_227",
+    "fen": "8/7k/7p/6K1/8/8/8/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_direct",
+    "tag": "gap_228",
+    "fen": "8/6k1/6p1/7K/8/8/8/8 w - -",
+    "plies": 92
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_01",
+    "fen": "k7/P7/K7/8/8/8/8/8 w - -",
+    "plies": 70
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_02",
+    "fen": "1k6/1P6/1K6/8/8/8/8/8 w - -",
+    "plies": 86
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_03",
+    "fen": "2k5/2P5/2K5/8/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_04",
+    "fen": "3k4/3P4/3K4/8/8/8/8/8 w - -",
+    "plies": 70
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_05",
+    "fen": "4k3/4P3/4K3/8/8/8/8/8 w - -",
+    "plies": 88
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_06",
+    "fen": "5k2/5P2/5K2/8/8/8/8/8 w - -",
+    "plies": 86
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_07",
+    "fen": "6k1/6P1/6K1/8/8/8/8/8 w - -",
+    "plies": 84
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_08",
+    "fen": "7k/7P/7K/8/8/8/8/8 w - -",
+    "plies": 78
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_09",
+    "fen": "8/8/8/8/8/k7/p7/K7 b - -",
+    "plies": 81
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_10",
+    "fen": "8/8/8/8/8/1k6/1p6/1K6 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_11",
+    "fen": "8/8/8/8/8/2k5/2p5/2K5 b - -",
+    "plies": 85
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_12",
+    "fen": "8/8/8/8/8/3k4/3p4/3K4 b - -",
+    "plies": 97
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_13",
+    "fen": "8/8/8/8/8/4k3/4p3/4K3 b - -",
+    "plies": 83
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_14",
+    "fen": "8/8/8/8/8/5k2/5p2/5K2 b - -",
+    "plies": 115
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_15",
+    "fen": "8/8/8/8/8/6k1/6p1/6K1 b - -",
+    "plies": 87
+  },
+  {
+    "kind": "gap_kpk_otm1",
+    "tag": "gap_kpk_16",
+    "fen": "8/8/8/8/8/7k/7p/7K b - -",
+    "plies": 101
+  }
+]

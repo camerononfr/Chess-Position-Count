@@ -1,0 +1,4 @@
+legal positions with proof games: 113466
+  T >= colour LB >= Tromp LB violated: 0
+  multiplicity 0 with true promotion counts (premise counterexamples): 0
+  distribution of (T_w + T_b) - (colour LB_w + LB_b): {0: 106332, 1: 6764, 2: 361, 3: 8, 4: 1}

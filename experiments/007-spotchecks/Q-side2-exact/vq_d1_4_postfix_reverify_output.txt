@@ -1,0 +1,52 @@
+﻿=== V-Q Post-Fix Final Arch A Re-Verification (Layers 5 / 6b / 7 + 100% Set Identity) ===
+=== V-Q Layer 7: Complete Partition, Manifest, & Cross-Architecture Reconciliation ===
+[7a] Repo hygiene: 0 .exe files in experiments/035-exact-4man-count/ -> PASS
+[7b] Manifest SHA-256 integrity: 70/70 files verified byte-for-byte -> PASS
+[7c] Family reconciliation: 30/30 exact match between V-Q Arch A and 035
+[7d] Castling family reconciliation: 10/10 exact match (Arch A un-reduced vs 035)
+=== V-Q Layer 7: Programmatic Partition & Cumulative Reconciliation ===
+
+Lippold Tables 1-2 Monotonicity Check (28/28 cells):
+  KRRvK  WTM:  4,162,128 <=  4,162,592 <=  4,162,592 (OK) | BTM:  6,510,920 <=  6,622,923 <=  6,830,292 (OK)
+  KBBvK  WTM:  5,080,312 <=  5,080,698 <=  5,082,028 (OK) | BTM:  6,630,400 <=  6,706,698 <=  6,830,292 (OK)
+  KBNvK  WTM: 10,872,944 <= 10,873,122 <= 10,875,504 (OK) | BTM: 13,466,524 <= 13,497,314 <= 13,660,584 (OK)
+  KQvKQ  WTM:  8,878,012 <=  8,952,564 <=  8,952,608 (OK) | BTM:  8,878,012 <=  8,952,564 <=  8,952,608 (OK)
+  KQvKR  WTM:  8,895,928 <=  8,951,178 <=  8,952,608 (OK) | BTM: 10,705,980 <= 10,780,662 <= 10,780,728 (OK)
+  KQvKB  WTM:  8,863,300 <=  8,920,640 <=  8,952,608 (OK) | BTM: 11,757,240 <= 11,832,394 <= 11,832,464 (OK)
+  KQvKN  WTM:  8,933,584 <=  8,952,454 <=  8,952,608 (OK) | BTM: 12,460,580 <= 12,535,186 <= 12,535,256 (OK)
+  KRvKR  WTM: 10,721,992 <= 10,778,926 <= 10,780,728 (OK) | BTM: 10,721,992 <= 10,778,926 <= 10,780,728 (OK)
+  KRvKB  WTM: 10,679,648 <= 10,742,454 <= 10,780,728 (OK) | BTM: 11,770,960 <= 11,830,688 <= 11,832,464 (OK)
+  KRvKN  WTM: 10,761,560 <= 10,780,534 <= 10,780,728 (OK) | BTM: 12,474,888 <= 12,533,205 <= 12,535,256 (OK)
+  KQvKP  WTM:  6,585,860 <=  6,710,646 <=  6,741,936 (OK) | BTM:  9,907,840 <=  9,962,946 <=  9,963,008 (OK)
+  KRvKP  WTM:  7,918,224 <=  8,062,440 <=  8,100,040 (OK) | BTM:  9,915,582 <=  9,961,810 <=  9,963,008 (OK)
+  KBvKP  WTM:  8,693,526 <=  8,849,898 <=  8,891,360 (OK) | BTM:  9,875,444 <=  9,926,990 <=  9,963,008 (OK)
+  KNvKP  WTM:  9,202,602 <=  9,364,626 <=  9,408,532 (OK) | BTM:  9,948,212 <=  9,962,780 <=  9,963,008 (OK)
+
+Cumulative Reconciliation:
+  |S_4|        = 1,035,488,528
+  |R_4| = D1(4)= 1,027,108,846 (WTM=513,554,423, BTM=513,554,423)
+  |U_4|        = 8,379,682 (NC=8,310,320, C=66,522, EP=2,840)
+  |R_4|+|U_4|  = 1,035,488,528 == |S_4| (EXACT)
+  D1(2)        = 7,224
+  D1(3)        = 3,888,250
+  D1(4)        = 1,027,108,846
+  D1(<= 4)     = 1,031,004,320
+
+Comparing against @exact4 summary: c:\Users\eljay\Music\Chess Positions\experiments\035-exact-4man-count\solve4_summary.json
+  (Loaded keys: ['architecture', 'psi_asymmetric_full', 'nc_static_full', 'nc_pass1_full', 'nc_reached_full', 'nc_u_c1_full', 'nc_u_1_full', 'nc_u_2plus_full', 'nc_gap_final_full', 'ep_static_full', 'ep_reached_full', 'ep_u1_full', 'ep_u2_full', 'ep_gap_final_full', 'families', 'lippold_monotonicity_cells_pass', 'castling_static_full', 'castling_reached_full', 'castling_u_stm_full', 'castling_u1_full', 'castling_u2_full', 'castling_gap_final_full', 'castling_by_family', 'castling_by_mask', 'grand_static_S4', 'grand_D1_4', 'grand_U_4', 'grand_GAP_final', 'D1_2', 'D1_3', 'D1_le_4'])
+
+LAYER 7 RECONCILIATION PASS
+LAYER 7 FULL VERDICT: PASS (0 discrepancies, 0.53 s)
+[PF-1] V-Q repo hygiene: 0 .exe files in experiments/007-spotchecks/Q-side2-exact/ -> PASS
+[PF-2] retro_taxonomy.txt exact sum = 8,379,682 (== U_4 = 8,379,682; + D1(4) = 1,035,488,528) -> PASS
+[PF-3] 100% Arch A NC Unreached Set Identity (6.20 s):
+       |VQ Arch A| == |035 Arch A| == 4,155,160 (= 8,310,320 full; 4,137,088 U_1 + 13,306 U_C1 + 4,766 U_2+)
+       |VQ \ 035| = 0, |035 \ VQ| = 0; 13,306/13,306 U_C1 & 2/2 depth-3 U_3 re-verified -> EXACT PASS!
+[PF-4] EP Arch A exact set identity (1,420/1,420 == 2,840/2) & psi_asymmetry_40.tsv (20/20 pairs == 40 full) -> PASS!
+[PF-5] C++ zero-filter 1-ply retro on 100% of updated Arch A U_1 (4,137,088/4,137,088):
+=== V-Q Layer 5/6 C++ Retro Audit (unreach, threads=2) ===
+File: D:\tools\tmp\vq_exact\postfix_u1_archA_4137088.txt
+Checked: 4137088 | Failures: 0 | Elapsed: 13.19 s
+[PF-6] Layer 6b (Arch A Phi-only, ZERO Psi folding) on 99,998 legal transitions: 0 false U_1 (7.98 s) -> PASS!
+
+=== ALL POST-FIX ARCH A CHECKS PASSED WITH 0 DISCREPANCIES (28.01 s) ===

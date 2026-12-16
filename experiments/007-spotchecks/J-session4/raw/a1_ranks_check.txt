@@ -1,0 +1,25 @@
+N = 8726713169886222032347729969256422370854716254; bits = 153; exact rejection probability 1 - N/2^153 = 0.235704390
+seed 20261204 chunk 0 n 20000: cprgen 20000 ranks, 6320 rejections, CRLF=False; python 20000 ranks, 6320 rejections; identical=True; max rank < N: True
+    rejection rate 0.240122 (expected 0.235704, SE 0.002616, z = +1.69)
+seed 20261204 chunk 1 n 20000: cprgen 20000 ranks, 6262 rejections, CRLF=False; python 20000 ranks, 6262 rejections; identical=True; max rank < N: True
+    rejection rate 0.238443 (expected 0.235704, SE 0.002619, z = +1.05)
+seed 20261204 chunk 99 n 20000: cprgen 20000 ranks, 6242 rejections, CRLF=False; python 20000 ranks, 6242 rejections; identical=True; max rank < N: True
+    rejection rate 0.237863 (expected 0.235704, SE 0.002620, z = +0.82)
+seed 20261204 chunk 57 n 5000: cprgen 5000 ranks, 1511 rejections, CRLF=False; python 5000 ranks, 1511 rejections; identical=True; max rank < N: True
+    rejection rate 0.232069 (expected 0.235704, SE 0.005260, z = -0.69)
+seed 20261204 chunk 1000 n 2000: cprgen 2000 ranks, 618 rejections, CRLF=False; python 2000 ranks, 618 rejections; identical=True; max rank < N: True
+    rejection rate 0.236058 (expected 0.235704, SE 0.008295, z = +0.04)
+seed 777 chunk 0 n 5000: cprgen 5000 ranks, 1557 rejections, CRLF=False; python 5000 ranks, 1557 rejections; identical=True; max rank < N: True
+    rejection rate 0.237456 (expected 0.235704, SE 0.005242, z = +0.33)
+seed 777 chunk 37 n 5000: cprgen 5000 ranks, 1545 rejections, CRLF=False; python 5000 ranks, 1545 rejections; identical=True; max rank < N: True
+    rejection rate 0.236058 (expected 0.235704, SE 0.005246, z = +0.07)
+seed 0 chunk 0 n 5000: cprgen 5000 ranks, 1515 rejections, CRLF=False; python 5000 ranks, 1515 rejections; identical=True; max rank < N: True
+    rejection rate 0.232540 (expected 0.235704, SE 0.005258, z = -0.60)
+seed 1 chunk 3 n 5000: cprgen 5000 ranks, 1606 rejections, CRLF=False; python 5000 ranks, 1606 rejections; identical=True; max rank < N: True
+    rejection rate 0.243112 (expected 0.235704, SE 0.005222, z = +1.42)
+seed 18446744073709551615 chunk 2 n 5000: cprgen 5000 ranks, 1545 rejections, CRLF=False; python 5000 ranks, 1545 rejections; identical=True; max rank < N: True
+    rejection rate 0.236058 (expected 0.235704, SE 0.005246, z = +0.07)
+seed 20261204 chunk 7 n 1000000: cprgen 1000000 ranks, 308810 rejections, CRLF=False; python 1000000 ranks, 308810 rejections; identical=True; max rank < N: True
+    rejection rate 0.235947 (expected 0.235704, SE 0.000371, z = +0.65)
+pooled: 337531 rejections in 1429531 attempts = 0.236113; expected 0.235704; z = +1.15
+ALL IDENTICAL: True

@@ -1,0 +1,14 @@
+﻿Processes beside the big run (read-only listing, 2026-12-09 07:45:17); runner = 29404/36688; texel workers and colab-mcp excluded.
+pid 27488 python.exe parent 23528 powershell.exe started 12/9/2026 5:50:39 AM cpu-s 0 priority BelowNormal affinity 0x2
+   "D:\tools\venv\Scripts\python.exe" -B -I "c:\Users\eljay\Music\Chess Positions\experiments\044-hybrid-bound\verify_m2\clean_m2_unit_and_ref.py"
+pid 27256 python.exe parent 27488 python.exe started 12/9/2026 5:50:40 AM cpu-s 5772 priority BelowNormal affinity 0x2
+   "D:\tools\python\cpython-3.12-windows-x86_64-none\python.exe" -B -I "c:\Users\eljay\Music\Chess Positions\experiments\044-hybrid-bound\verify_m2\clean_m2_unit_and_ref.py"
+pid 40760 hybrid_counter.exe parent 37584 powershell.exe started 12/9/2026 6:41:17 AM cpu-s 1705 priority BelowNormal affinity 0x1
+   "D:\tools\builds\hybrid044\hybrid_counter.exe" --d1 --mode exact_ntm_modea --scope case000
+
+experiments folders 04x:
+  040-post-run-checklist  (newest file 12/7/2026 8:19:57 PM)
+  041-lower-bound  (newest file 12/9/2026 2:12:52 AM)
+  041-review-c36-c37  (newest file 12/7/2026 10:42:42 PM)
+  043-phase1-interim  (newest file 12/8/2026 10:09:27 PM)
+  044-hybrid-bound  (newest file 12/9/2026 6:41:16 AM)

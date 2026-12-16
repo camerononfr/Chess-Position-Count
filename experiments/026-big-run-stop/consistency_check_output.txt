@@ -1,0 +1,16 @@
+﻿done chunks: 73; finished before the stop: 68 (0..67); after the resume: 5 [68, 69, 70, 71, 72]
+
+reference (chunks finished before the stop): mean, sd, min, max
+  survivors            83167.0882  222.7830 82519.0000 83740.0000
+  candidates           56425.3235  186.6966 55820.0000 56951.0000
+  illegal              26741.7647  145.5956 26489.0000 27079.0000
+  candidate_fraction       0.6785    0.0015     0.6758     0.6823
+
+resumed chunks: value (z-score against the reference); checks
+  c000068: survivors 83038 (-0.58), candidates 56215 (-1.13), illegal 26823 (+0.56), candidate_fraction 0.6770 (-1.01); draws 10^6 True; s1 lines = survivors = generator count, same FENs in order True; statuses sum True; finished 2026-12-05 09:24:23
+  c000069: survivors 82983 (-0.83), candidates 56188 (-1.27), illegal 26795 (+0.37), candidate_fraction 0.6771 (-0.93); draws 10^6 True; s1 lines = survivors = generator count, same FENs in order True; statuses sum True; finished 2026-12-05 09:25:06
+  c000070: survivors 83596 (+1.93), candidates 56692 (+1.43), illegal 26904 (+1.11), candidate_fraction 0.6782 (-0.20); draws 10^6 True; s1 lines = survivors = generator count, same FENs in order True; statuses sum True; finished 2026-12-05 09:25:50
+  c000071: survivors 83033 (-0.60), candidates 56409 (-0.09), illegal 26624 (-0.81), candidate_fraction 0.6794 (+0.62); draws 10^6 True; s1 lines = survivors = generator count, same FENs in order True; statuses sum True; finished 2026-12-05 09:26:39
+  c000072: survivors 83666 (+2.24), candidates 56660 (+1.26), illegal 27006 (+1.81), candidate_fraction 0.6772 (-0.85); draws 10^6 True; s1 lines = survivors = generator count, same FENs in order True; statuses sum True; finished 2026-12-05 09:27:22
+
+problems: none

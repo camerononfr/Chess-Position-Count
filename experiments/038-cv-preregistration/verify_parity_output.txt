@@ -1,0 +1,44 @@
+[1/5] Testing pure-Python math helpers (Student-t, chi2_4)...
+  t_  1,0.975 = 12.7062047362 (ref 12.7062047364, err=1.61e-10) PASS
+  t_ 10,0.975 = 2.2281388520 (ref 2.2281388520, err=4.13e-11) PASS
+  t_ 99,0.975 = 1.9842169516 (ref 1.9842169515, err=8.26e-11) PASS
+  t_899,0.975 = 1.9626062693 (ref 1.9626062693, err=9.98e-12) PASS
+  chi2_4 survival at 9.487729 = 0.050000000000 PASS
+
+[2/5] Testing row-by-row C++ (cv_scan eval-fens) vs Python (eval_cv4_py) parity...
+  C++ eval-fens: EVAL_FENS_COMPLETE n=15655
+  Verified 15,655 distinct FENs (pilot_s2=2851, ep=7348, cstl=537, wtm=8109, btm=7546)
+  Coverage: nz(Z0..Z3)=(3723,323,68,1285), m_cpr>1=957, m_bc!=m_cpr=5328, m_bc==0=5066, m_bc>m_cpr=38
+  Max |z_cpp - z_py| = 0.000e+00, 0 integer mismatches -> PASS
+
+[3/5] Testing numeric parity of cv_scan.exe against calib_scan.exe and 036 ground truth...
+  Pilot 1e7 (all 100 chunks individually vs 18-feat calib_scan): max rel diff = 2.211e-16 PASS
+  Tromp 1M (cv_scan vs 18-feat calib_scan): max rel diff = 1.562e-16 PASS
+  Tromp 1M vs 036/mc_and_legal_5b_output.txt: a2_o17_B2=1.451543e+43, mb_pass_000_B2=9.853015e+44, comb_036_B2=9.998169e+44 (exact 7-digit match) PASS
+
+[4/5] Testing end-to-end apply_cv.py on pilot1e7 (full + partial settled) & Tromp 1M...
+  Pilot full settled: primary=4.823004e+44 +- 6.3016e+41 | CV=4.825126e+44 +- 4.6429e+41 (R2=0.46107, VR=1.8555x, chunk_VR=1.9092x) PASS
+  Pilot partial settled (23 legal, 1 unk): CV interval=[4.816026e+44, 4.834735e+44], cons_margin=2.70x PASS
+  Tromp 1M OOS: primary=4.790885e+44 -> CV=4.813188e+44 +- 1.4541e+42 (R2=0.45959, VR=1.8505x) PASS
+
+[5/5] Running fault-injection battery and read-only audit on pilot1e7...
+  Fault [out-json inside outdir] refused as expected PASS
+  Fault [out-txt inside outdir] refused as expected PASS
+  Fault [unverified_illegal] refused as expected PASS
+  Fault [self_verified_illegal] refused as expected PASS
+  Fault [cert_inside_outdir] refused as expected PASS
+  Fault [null_move_san] refused as expected PASS
+  Fault [null_move_uci] refused as expected PASS
+  Fault [wrong_target_fen] refused as expected PASS
+  Fault [json_cert_empty_obj] refused as expected PASS
+  Fault [json_cert_empty_list] refused as expected PASS
+  Fault [json_cert_missing_fen] refused as expected PASS
+  Fault [json_cert_unknown_verdict] refused as expected PASS
+  Positive [cert039-v1 fen4 JSON certificate] accepted PASS
+  Lemma 3 Cond(i) counterexample check (dv2+dv1_lb=-1.812e-05 < 0) PASS
+  Fault [tampered_chunk_seed] refused as expected PASS
+  Fault [tampered_chunk_sum_w1] refused as expected PASS
+  Fault [nonzero_m_cpr_mismatches] refused as expected PASS
+  Read-only audit: 10359 files in D:\tools\runs\pilot1e7 100% untouched PASS
+
+ALL VERIFY_PARITY CHECKS PASSED.

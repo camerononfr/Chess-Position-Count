@@ -1,0 +1,15 @@
+texel verdicts on all 300: {'illegal:': 300}
+rows needing texel that texel does NOT call illegal: 0
+rows confirmed by texel only: 44
+   13  static=No Possible Last Move (1-ply retro) | texel=No possible last move
+    8  static=Illegal Opposing Pawn Budget | texel=No proof kernel
+    8  static=Illegal Promotion Budget Exceeded | texel=Other
+    5  static=Illegal Capture-Promotion Budget | texel=No proof kernel
+    4  static=Illegal Opposing Pawn Budget | texel=No possible last move
+    2  static=Illegal Opposing Pawn Budget | texel=No possible last move, all moves rejected
+    1  static=Illegal Opposing Pawn Budget | texel=Other
+    1  static=No Possible Last Move (1-ply retro) | texel=Other
+    1  static=Illegal Capture-Promotion Budget | texel=No possible last move
+    1  static=Illegal Corner Bishop (bBh8 with bPg7) | texel=Other
+idx of texel-only rows: 119 245 684 799 1488 1539 1769 1966 2022 2277 2315 2356 2408 2440 2703 3002 3016 3092 4434 4773 4909 5029 5204 5605 5985 6383 6448 6489 6598 6621 6825 6985 6991 7070 7292 7375 7499 8149 8887 8998 9135 9139 9234 9860
+python-chess-confirmed rows where texel disagrees: 0

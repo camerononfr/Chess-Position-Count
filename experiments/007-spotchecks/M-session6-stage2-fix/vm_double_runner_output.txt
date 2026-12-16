@@ -1,0 +1,33 @@
+C (single runner): rc 0, 196 s
+D1 rc 1, D2 rc 1 (212 s total)
+--- D1 console (last 6 lines):
+      File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+        result = self.fn(*self.args, **self.kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 213, in s1_batch_task
+        os.replace(tmp, out)
+    PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:/tools/tmp/vm/double/D\\s1\\tmp_c000000\\b00000.out.tmp' -> 'D:/tools/tmp/vm/double/D\
+--- D2 console (last 6 lines):
+      File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+        result = self.fn(*self.args, **self.kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 213, in s1_batch_task
+        os.replace(tmp, out)
+    PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:/tools/tmp/vm/double/D\\s1\\tmp_c000000\\b00003.out.tmp' -> 'D:/tools/tmp/vm/double/D\
+MISSING in D: s1\c000000.s1.txt
+MISSING in D: s1\c000001.s1.txt
+MISSING in D: s2\selected.tsv
+MISSING in D: s2\batches\b00000\final.txt
+MISSING in D: s2\batches\b00001\final.txt
+MISSING in D: s2\batches\b00002\final.txt
+MISSING in D: s2\batches\b00003\final.txt
+MISSING in D: s2\batches\b00004\final.txt
+MISSING in D: s2\batches\b00005\final.txt
+MISSING in D: s2\batches\b00006\final.txt
+MISSING in D: s2\batches\b00007\final.txt
+MISSING in D: s2\batches\b00008\final.txt
+MISSING in D: s2\batches\b00009\final.txt
+MISSING in D: results\s2_results.txt
+estimate.txt: not written in D
+deterministic files D vs C: 4 same, 0 different, 14 missing
+leftover tmp files in D: []

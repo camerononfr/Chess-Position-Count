@@ -1,0 +1,75 @@
+﻿check at 2026-12-06 16:10:38 (local, +11:00)
+
+== System log: shutdown and boot (2026-12-06 08:00 on)
+2026-12-06 09:23:37 id 1074: The process C:\WINDOWS\system32\winlogon.exe (JAMES) has initiated the power off of computer JAMES on behalf of user NT AUTHORITY\SYSTEM for the following reason: No title for this reason could be found Reason Code: 0x500ff Shutdown Type: power off Comment: 
+2026-12-06 08:42:02 Microsoft-Windows-Kernel-Power id 566: The system session has transitioned from 100 to 102.
+2026-12-06 09:23:37 Microsoft-Windows-Kernel-Power id 187: User-mode process attempted to change the system state by calling SetSuspendState or SetSystemPowerState APIs.
+2026-12-06 09:23:37 Microsoft-Windows-Kernel-Power id 566: The system session has transitioned from 102 to 103.
+2026-12-06 09:23:38 Microsoft-Windows-Kernel-Power id 42: The system is entering sleep.
+2026-12-06 09:23:41 Microsoft-Windows-Kernel-Power id 107: The system has resumed from sleep.
+2026-12-06 16:01:18 Microsoft-Windows-Kernel-General id 1: The system time has changed to ‎2026‎-‎12‎-‎06T05:01:18.500000000Z from ‎2026‎-‎12‎-‎05T22:23:41.236175900Z.
+2026-12-06 16:01:19 Microsoft-Windows-Kernel-Boot id 30: The firmware reported boot metrics.
+2026-12-06 16:01:19 Microsoft-Windows-Kernel-Boot id 25: The boot menu policy was 0x1.
+2026-12-06 16:01:19 Microsoft-Windows-Kernel-Boot id 27: The boot type was 0x1.
+2026-12-06 16:01:19 Microsoft-Windows-Kernel-Boot id 18: There are 0x2 boot options on this system.
+2026-12-06 16:01:19 Microsoft-Windows-Kernel-Boot id 32: The bootmgr spent 0 ms waiting for user input.
+2026-12-06 16:01:19 Microsoft-Windows-Kernel-Power id 566: The system session has transitioned from 103 to 104.
+LastBootUpTime (unchanged by a Fast Startup shutdown): 2026-12-03 16:16:18
+Fast Startup (HiberbootEnabled): 1
+
+== sign-in task
+last run 2026-12-06 16:05:37, result 0x0
+  log: 2026-12-05 09:32:50 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-05 09:33:26 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-05 09:33:47 The big run is already running (python pid 24480, 29436). Nothing started.
+  log: 2026-12-06 16:05:40 Started the big run in the background (cmd pid 10244). Command: cmd.exe /c ""C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\run_big.cmd" detached"
+logon events for this user since 15:00 (Winlogon 7001):
+  2026-12-06 16:04:37 id 7001 (user logon notification)
+
+== resumed run's processes
+cmd.exe pid 10244, parent 1796 (WmiPrvSE.exe), created 2026-12-06 16:05:40
+python.exe pid 29404, parent 10244 (cmd.exe), created 2026-12-06 16:05:41
+python.exe pid 36688, parent 29404 (python.exe), created 2026-12-06 16:05:41
+Windows Terminal events since 16:00: 6
+texelutil processes now: 1
+
+== progress.log around the stop
+  2026-12-06 08:00:13 s1 c000327: 83614 survivors, 26973 illegal, 56641 candidates, 3324 thread-s
+  2026-12-06 08:00:36 gen c000339 done in 22.5 s
+  2026-12-06 08:02:22 s1 c000328: 83024 survivors, 26495 illegal, 56529 candidates, 3058 thread-s
+  2026-12-06 08:02:43 gen c000340 done in 21.2 s
+  2026-12-06 08:06:25 s1 c000329: 82916 survivors, 26617 illegal, 56299 candidates, 2842 thread-s
+  2026-12-06 08:06:46 gen c000341 done in 21.4 s
+  2026-12-06 08:10:21 s1 c000330: 83097 survivors, 26567 illegal, 56530 candidates, 2926 thread-s
+  2026-12-06 08:10:42 gen c000342 done in 21.0 s
+  2026-12-06 08:17:40 s1 c000331: 83083 survivors, 26617 illegal, 56466 candidates, 3139 thread-s
+  2026-12-06 08:18:01 gen c000343 done in 21.3 s
+  2026-12-06 08:58:28 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000332\b00412.in failed (rc=timeout); running its 200 positions one by one
+  2026-12-06 16:05:42 start/resume: big-9e8 v2 (session 6: stage-2 fix, pi 0.001; pre-registered, do not edit after starting) seed 20261205, 900 chunks x 1000000 draws (pid 36688)
+  2026-12-06 16:05:42 code sha256: pipeline.py 10aba6507104c25c estimate.py ac5bbcfe53bc086b retro.py cd2e0096dfde08cf; binaries: cprgen 4ca56de30780cc0a texelutil 462c48c896e792bd
+  2026-12-06 16:05:43 phase 1: 568 of 900 chunks to do
+
+== chunks in flight (s1/tmp_c*): batch inputs vs finished outputs
+  tmp_c000332: 417 inputs, 416 finished; other: b00412.in.one (08:58:58), b00412.in.one.out (08:58:58), b00412.out.tmp (16:05:46)
+  tmp_c000333: 416 inputs, 416 finished
+  tmp_c000334: 418 inputs, 418 finished
+  tmp_c000335: 417 inputs, 417 finished
+  tmp_c000336: 418 inputs, 418 finished
+  tmp_c000337: 417 inputs, 417 finished
+  tmp_c000338: 418 inputs, 418 finished
+  tmp_c000339: 415 inputs, 415 finished
+  tmp_c000340: 417 inputs, 417 finished
+  tmp_c000341: 414 inputs, 414 finished
+  tmp_c000342: 417 inputs, 417 finished
+  tmp_c000343: 417 inputs, 417 finished
+done chunks: 332
+
+== addendum at 2026-12-06 16:11:06: the Windows Terminal events above, and the run's console
+16:07:17.899 id 210: Created Desktop AppX container {8C3AC309-F0DF-11F1-933B-D494A95AF301} for package Microsoft.WindowsTerminal_1.25.3131.0_
+16:07:17.899 id 211: Added process 12068 to Desktop AppX container 8c3ac309-f0df-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal
+16:07:17.938 id 211: Added process 41912 to Desktop AppX container 8c3ac309-f0df-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal
+16:07:17.950 id 211: Added process 27568 to Desktop AppX container 8c3ac309-f0df-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal
+16:07:17.972 id 211: Added process 19628 to Desktop AppX container 8c3ac309-f0df-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal
+16:07:18.623 id 217: Destroyed Desktop AppX container {8C3AC309-F0DF-11F1-933B-D494A95AF301} for package Microsoft.WindowsTerminal_1.25.3131.
+WindowsTerminal.exe / OpenConsole.exe processes now: 0
+children of the run's cmd 10244: conhost.exe 20784, python.exe 29404 (classic conhost started with the run at 16:05:40, hidden window)

@@ -1,0 +1,67 @@
+=== 1. INDEPENDENT REPLAY OF @theorist's 16 CONSTRUCTIVE EDGE GAMES ===
+  [REPLAY PASS] quiet_dblchk_btm_N_plus_Q          plies=13 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] quiet_dblchk_wtm_n_plus_q          plies=16 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] capture_dblchk_btm_Nx_plus_Q       plies=13 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] capture_dblchk_wtm_nx_plus_q       plies=16 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] prom_quiet_Q_dblchk_Rc7_f8Q        plies=37 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] prom_quiet_B_dblchk_Rc7_f8B        plies=37 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] prom_capture_R_dblchk_Rc7_fxg8R    plies=37 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] prom_quiet_N_dblchk_Rc7_f8N        plies=39 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] castling_OO_check_wtm              plies=12 k_loc=0 k_all=1 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] castling_OOO_check_wtm             plies=16 k_loc=0 k_all=1 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] ep_capture_dblchk_Re1_exd6ep       plies=17 k_loc=1 k_all=2 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] ep_capture_disc_captured_pawn      plies=23 k_loc=0 k_all=1 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] fixed_ep_pawn_check_wK_d4          plies=10 k_loc=1 k_all=1 k_fix=1 fen_match=EXACT
+  [REPLAY PASS] fixed_ep_pawn_check_wK_f4          plies=12 k_loc=1 k_all=1 k_fix=1 fen_match=EXACT
+  [REPLAY PASS] fixed_castle_Rh8_diag_wK_g7        plies=28 k_loc=0 k_all=0 k_fix=0 fen_match=EXACT
+  [REPLAY PASS] non_attacking_adjacent_pieces      plies=22 k_loc=0 k_all=0 k_fix=0 fen_match=EXACT
+REPLAY_SUMMARY: 16/16 games (348 total plies, 0 null moves) verified PASS!
+
+=== 2. INDEPENDENT CHECK OF @theorist's 24 MINIMAL CONTROLS ===
+CONTROLS_SUMMARY: 24/24 minimal k_loc=2/1 controls verified PASS!
+
+=== 3. FULL INTERMEDIATE-PLY REPLAY OF 003 PROOF GAMES + C6 WITNESS ===
+PROOF_GAME_PLIES_SUMMARY: 397/397 legal intermediate plies (003 + C6) verified PASS (0 violations)!
+
+=== 4. DIGIT-FOR-DIGIT CROSS-CHECK: @theorist vs @verifier-math C++ LEGAL AUDIT & 1M HT ===
+  [HT EXACT MATCH] R_0_all32          hits= 233274 est=1.993529e+45 se=3.6412e+42
+  [HT EXACT MATCH] R_0A_all32         hits= 190650 est=1.628665e+45 se=3.3795e+42
+  [HT EXACT MATCH] R_1_all32          hits= 141981 est=1.210992e+45 se=2.9988e+42
+  [HT EXACT MATCH] R_2_all32          hits= 115098 est=9.812718e+44 se=2.7402e+42
+  [HT EXACT MATCH] R_0B_all32         hits= 186082 est=1.588985e+45 se=3.3475e+42
+  [HT EXACT MATCH] R_0AB_all32        hits= 151731 est=1.295160e+45 se=3.0838e+42
+  [HT EXACT MATCH] R_1B_all32         hits= 113169 est=9.644266e+44 se=2.7196e+42
+  [HT EXACT MATCH] R_3_all32          hits=  91489 est=7.793339e+44 se=2.4735e+42
+  [HT EXACT MATCH] R_0B_case000       hits= 183898 est=1.570987e+45 se=3.3331e+42
+  [HT EXACT MATCH] R_0B_other31       hits=   2184 est=1.799768e+43 se=3.9075e+41
+  [HT EXACT MATCH] R_0AB_case000      hits= 150031 est=1.281173e+45 se=3.0704e+42
+  [HT EXACT MATCH] R_0AB_other31      hits=   1700 est=1.398674e+43 se=3.4432e+41
+  [HT EXACT MATCH] R_1B_case000       hits= 110985 est=9.464289e+44 se=2.6977e+42
+  [HT EXACT MATCH] R_1B_other31       hits=   2184 est=1.799768e+43 se=3.9075e+41
+  [HT EXACT MATCH] R_3_case000        hits=  89789 est=7.653471e+44 se=2.4538e+42
+  [HT EXACT MATCH] R_3_other31        hits=   1700 est=1.398674e+43 se=3.4432e+41
+  [HT EXACT MATCH] R_3_000only_comb   hits=  91886 est=7.826515e+44 se=2.4782e+42
+  [HT EXACT MATCH] R_3_all32_rays     hits=  90855 est=7.741553e+44 se=2.4662e+42
+  [HT EXACT MATCH] R2_kloc_0          hits=  48188 est=4.098478e+44 se=1.8348e+42
+  [HT EXACT MATCH] R2_kloc_1          hits=  43301 est=3.694861e+44 se=1.7477e+42
+  [HT EXACT MATCH] R2_kloc_2          hits=  18035 est=1.542129e+44 se=1.1443e+42
+  [HT EXACT MATCH] R2_kloc_3          hits=   4669 est=3.997126e+43 se=5.8665e+41
+  [HT EXACT MATCH] R2_kloc_4plus      hits=    905 est=7.753685e+42 se=2.5889e+41
+  [SLICE 2x MATCH] c000_WTM_a1_R2     hits=   3505 2*WTM_est=2.996098e+43 vs 2.996099e+43
+  [SLICE 2x MATCH] c000_WTM_a1_R0B    hits=   5191 2*WTM_est=4.433316e+43 vs 4.433316e+43
+  [SLICE 2x MATCH] c000_WTM_a1_R3     hits=   2753 2*WTM_est=2.349450e+43 vs 2.349449e+43
+  [SLICE 2x MATCH] c000_WTM_d4_R2     hits=    928 2*WTM_est=7.910766e+42 vs 7.910765e+42
+  [SLICE 2x MATCH] c000_WTM_d4_R0B    hits=   2056 2*WTM_est=1.752179e+43 vs 1.752179e+43
+  [SLICE 2x MATCH] c000_WTM_d4_R3     hits=    749 2*WTM_est=6.380682e+42 vs 6.380682e+42
+  [POOLED MATCH]   a1+h1 R3 hits=5595 | d4+e4 R3 hits=1442
+  [CORPUS EXACT]   Tromp_1M_1_Texel94903      N=  56011 kloc=(36162, 19849, 0) kfix1=4
+  [CORPUS EXACT]   Tromp_1M_2_Texel95544      N=  56743 kloc=(37003, 19740, 0) kfix1=2
+  [CORPUS EXACT]   pilot1e7_s2_results        N=   2827 kloc=(1849, 978, 0) kfix1=0
+  [CORPUS EXACT]   pilot1e7_022_pass1         N=     23 kloc=(5, 18, 0) kfix1=0
+  [CORPUS EXACT]   pilot10k_009_final         N=    569 kloc=(378, 191, 0) kfix1=0
+  [CORPUS EXACT]   pilot10k_010_newly_solved  N=      4 kloc=(1, 3, 0) kfix1=0
+  [CORPUS EXACT]   deltaU_004_C6_EP_legals    N=     89 kloc=(87, 2, 0) kfix1=2
+  [CORPUS EXACT]   Tromp_100k_LegalFENs       N= 100000 kloc=(95413, 4587, 0) kfix1=0
+  [CORPUS EXACT]   003_edge_proof_games       N=      5 kloc=(5, 0, 0) kfix1=0
+
+ALL_THEORIST_M1_RECONCILIATION_CHECKS_PASS

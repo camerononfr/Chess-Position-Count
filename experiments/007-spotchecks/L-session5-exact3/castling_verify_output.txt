@@ -1,0 +1,18 @@
+=== STEP 3: INDEPENDENT PYTHON-CHESS CASTLING VERIFICATION ===
+Static 3-man castling positions (python-chess is_valid):
+  Owner to move    : 194
+  Opponent to move : 228
+  Total            : 422
+  Counts by 4-bit mask (1=K, 2=Q, 4=k, 8=q): {1: 106, 2: 105, 4: 106, 8: 105}
+  Exact set agreement with independent C++ solver: 194/194 otm, 228/228 opp [OK]
+  python-chess 4-man BFS [castling_K]: visited 4872 4-man states
+  python-chess 4-man BFS [castling_Q]: visited 4769 4-man states
+  python-chess 4-man BFS [castling_k]: visited 4872 4-man states
+  python-chess 4-man BFS [castling_q]: visited 4769 4-man states
+
+Total 3-man castling positions reached directly in python-chess: 194 / 194
+Replayed ALL 194/194 full FIDE-legal proof games from start position! (max plies=103) [PASS]
+Distinct O-O / O-O-O castling landings into no-castling S_3: 188 (C++ had 188)
+Brute-force 1-ply predecessor check on all 228 opp-to-move castling positions: 0 predecessors found [PASS]
+Elapsed: 22.57 s
+VERDICT: PASS

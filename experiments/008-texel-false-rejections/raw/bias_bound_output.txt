@@ -1,0 +1,4 @@
+[each part one-sided 95%] cpr part <= 1.3071e+40; DeltaU part <= 3.4906e+38; total <= 1.3420e+40
+    = 0.00278% of 4.823692e44; = 3.47% of Osterlund's 95% CI half-width
+[each part 97.5% => joint 95%] cpr part <= 1.6096e+40; DeltaU part <= 4.2981e+38; total <= 1.6526e+40
+    = 0.00343% of 4.823692e44; = 4.27% of Osterlund's 95% CI half-width

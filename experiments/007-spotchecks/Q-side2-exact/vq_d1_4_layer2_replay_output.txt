@@ -1,0 +1,11 @@
+﻿=== V-Q Layer 2: 100% Independent python-chess 1.11.2 Replay ===
+[1] seeds_4man.jsonl.gz: 594 directed seeds replayed from S_0 (46,365 plies, 0 errors, 1.31 s)
+[2] hubs_5man.jsonl.gz:  1,342 hubs replayed from S_0 (95,570 plies, 322/322 exact 4-mirror groups verified, 0 errors, 2.97 s)
+[3] gap_src_certs.jsonl.gz: 782 directed castling GAP certs replayed 100% from S_0 (12,659 suffix plies, 0 errors, 1.97 s)
+[4] gap_tree_nodes.tsv.gz: 379,648 tree nodes replayed (4,454,721 plies, 0 errors, 158.45 s)
+[5] gap_tree_targets.tsv.gz: 388,013 canonical (= 1,552,052 directed) targets replayed (388,082 tail plies, total tree+tail=4,842,803 plies, 0 errors, 240.21 s)
+[6] Full from-S_0 4-mirror spot-check: 4,000 full games (1,000 random targets x 4 mirrors, 432,056 total plies, 0 errors, 13.81 s)
+[7] Exported 1,553,428 unique verified FENs -> D:\tools\tmp\vq_exact\layer2_verified_seeds.txt
+    Exported 388,013 canonical GAP_src FENs -> D:\tools\tmp\vq_exact\layer2_gap_src_canon_fens.txt
+Total Layer 2 elapsed: 419.27 s
+LAYER 2 VERDICT: PASS (0 null moves, 0 illegal plies, 0 FEN mismatches)

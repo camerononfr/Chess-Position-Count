@@ -1,0 +1,35 @@
+=== MILESTONE 2 AUTOMATED DIGIT-FOR-DIGIT CLEAN-ROOM COMPARISON (COMPUTED) ===
+Total exact 40..46-digit integer equality checks executed : 760
+Total digit discrepancies found                           : 0
+
+1. HEADLINE EXACT 45..46-DIGIT MATCHES (BUILDER == CLEAN-ROOM VERIFIER C++ == 0-DIGIT ERROR):
+   [EXACT MATCH] UR_BC_HEAD (== C16)                 = 5277601197936340248908216947114238374379880006
+   [EXACT MATCH] UR_LOCAL_HEAD (== 033 local)        = 2030499442804832780088023891810912606375283274
+   [EXACT MATCH] R_BC                                = 5199514917152395474130778019660126160708328314
+   [EXACT MATCH] R_0                                 = 1998301650993032394156371050629626045833816398
+   [EXACT MATCH] R_0A                                = 1634300578981094429826791054758765077875748618
+   [EXACT MATCH] R_1 (Flagship D1 exact NTM)         = 1215562875469655780634318851823800906663725238
+   [EXACT MATCH] R_2 (Flagship D1 exact NTM+ModeA)   = 985277214587862047462011545154379649487140090
+
+2. EXACT BENCHMARK & TARGET MARGINS (PROVEN CONTAINMENT + COMPUTED EXACT INTEGERS):
+   10^45 - |R_2|          = 14722785412137952537988454845620350512859910  (1.4723% below 10^45)
+   C35_Bonf2 - |R_2|      = 18608460165867913084314098292365632997023468  (1.8536% below C35)
+   033_local - |R_1|      = 814936567335176999453705039987111699711558036  (40.1348% below 033 local)
+   033_local - |R_2|      = 1045222228216970732626012346656532956888143184  (51.4761% below 033 local)
+   R_1 Bonf-2 overshoot eliminated (2x case000) = 16581240746898215727026983875601003782671104
+   R_2 Bonf-2 overshoot eliminated (2x case000) = 14299389865116226898323317804715965147240040
+   D1 m=1 collapse UR_BC -> R_BC                = 78086280783944774777438927454112213671551692  (-1.4796%)
+   D1 m=1 collapse UR_LOCAL -> R_0              = 32197791811800385931652841181286560541466876  (-1.5857%)
+   C34 L-R castling asymmetry (Q,kq)-(K,kq) R_0 = +72576461599253182908884412682636784 (WTM)
+   C34 L-R castling asymmetry (Q,kq)-(K,kq) R_2 = +55094148738062845125298960073727304 (WTM)
+   M3 acceptance p_acc(R_2 | R_0A)              = 0.6028739311 (1.658722 proposals/draw)
+   M3 acceptance p_acc(R_1 | R_0)               = 0.6082979889 (1.643931 proposals/draw)
+
+3. SLICE COVERAGE SUMMARY (ALL 100% DIGIT-FOR-DIGIT IDENTICAL):
+   - 5 full modes x (WTM + GRAND + 32 subcases + 18 cases) + 3 local modes x 64 case000 squares : PASS
+   - R_1 & R_2 case000 all 9 IE orders S_0..S_8 + all 18 cases + 64-square exact sums           : PASS
+   - Mode A caps=1..5 failure slices (all32, case000 U, S1, S2, EXACT, S_0..S_8 conservation)   : PASS
+   - 7 representative squares (a1,b2,a4,d4,d7,a8,d8/e8) + direct non-mirrored h1==a1 & e4==d4   : PASS
+   - 11 pure-Python arbitrary-precision Signed-IE 8x8 reference slices (incl. C34 L-R castling) : PASS
+
+VERDICT: ZERO-DIGIT DISCREPANCY ACROSS ALL 760 EXACT INTEGER CHECKS (PASS)

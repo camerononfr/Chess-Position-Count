@@ -1,0 +1,4 @@
+OK    166 plies  NrN1rQr1/qk4p1/3r1N1b/1Kb3p1/3P1N1R/1Bn3N1/1nq3bQ/4n1n1 w - -
+replayed OK: 1, failed: 0; python-chess 1.11.2
+OK    190 plies  NrN1rQr1/qk4p1/3r1N1b/1Kb3p1/3P1N1R/1Bn3N1/1nq3bQ/4n1n1 w - -
+replayed OK: 1, failed: 0; python-chess 1.11.2

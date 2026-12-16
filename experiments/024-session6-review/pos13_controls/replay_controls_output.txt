@@ -1,0 +1,4 @@
+bish_e2: replay OK (150 plies); g/h-file pawn moves: w:h4 b:g5 b:g4 w:hxg5 b:h5 b:h4 b:h3 b:h2 b:h1Q
+bish_f1: replay OK (142 plies); g/h-file pawn moves: w:h4 b:g5 b:g4 w:hxg5 b:h5 b:h4 b:h3 b:h2 b:h1Q
+bish_d1: replay OK (154 plies); g/h-file pawn moves: w:h4 b:g5 b:g4 w:hxg5 b:h5 b:h4 b:h3 b:h2 b:h1Q
+orig_h3: unknown: (no proof)  last pass out02: unknown: kernel: wPb0xPc1

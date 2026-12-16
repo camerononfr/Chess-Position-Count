@@ -1,0 +1,65 @@
+{
+  "multiplicity_floor": {
+    "q0_zero_illegals": {
+      "S_d1": 1000,
+      "S_tilde": 1053,
+      "L_true": 1000,
+      "kappa_L": 1.0300095,
+      "d1_mean": 1000.0,
+      "d1_v_theory": 0.0,
+      "d1_v_emp": 0.0,
+      "ur_mean": 999.922701375,
+      "ur_v_theory": 0.030009500000000022,
+      "ur_v_emp": 0.030182059410532862,
+      "diff_mean": 1000.0,
+      "diff_v_theory": 0.0,
+      "diff_v_emp": 0.0
+    },
+    "q005_5pct_illegals": {
+      "S_d1": 1000,
+      "S_tilde": 1053,
+      "L_true": 950,
+      "kappa_L": 1.031524838411819,
+      "d1_mean": 950.01125,
+      "d1_v_theory": 0.052631578947368425,
+      "d1_v_emp": 0.05098869928544105,
+      "ur_mean": 950.21447625,
+      "ur_v_theory": 0.08294681440443208,
+      "ur_v_emp": 0.08216091571112723,
+      "diff_mean": 950.0648972500001,
+      "diff_v_theory": 0.055567867036011076,
+      "diff_v_emp": 0.05481295895520513
+    }
+  },
+  "three_phase_mc": {
+    "L_true": 466479.99999999994,
+    "R_rep": 20000,
+    "nest_mean": 466488.08155725297,
+    "nest_rel_bias_pct": 0.001732455250613718,
+    "nest_var_theory": 660555100.7999998,
+    "nest_var_emp": 644680247.1218288,
+    "nest_var_hat_mean": 660255310.2701815,
+    "nest_var_emp_over_theory": 0.9759674042953496,
+    "nest_var_hat_over_theory": 0.9995461536373647,
+    "nest_ci95_coverage": 0.95015,
+    "diff_mean": 466541.1416666666,
+    "diff_rel_bias_pct": 0.013107028525705111,
+    "diff_var_theory": 881278204.7999998,
+    "diff_var_emp": 894548311.1677109,
+    "diff_var_emp_over_theory": 1.0150577947978672,
+    "dominance_ratio_emp": 1.387584488839881,
+    "dominance_ratio_theory": 1.3341479064088397,
+    "collapse_identity_max_err": 4.563390003332543e-20
+  },
+  "unknowns_envelope": {
+    "U_cnt": 12,
+    "L_low": 4.842599999999999e+44,
+    "se_low": 7.122492530322999e+40,
+    "L_high": 4.843799999999999e+44,
+    "se_high": 6.224406457326124e+40,
+    "env_lo": 4.841204017105029e+44,
+    "env_hi": 4.845019961257772e+44,
+    "all_subsets_contained": true,
+    "upper_cond2_safety_margin": 6.351550551382405
+  }
+}

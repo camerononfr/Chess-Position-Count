@@ -1,0 +1,1 @@
+PROM_STATS tiedLeaves=0 maxAccept=0 exactAccept=0

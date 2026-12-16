@@ -1,0 +1,4 @@
+# 25,000 ranks from 'cprgen ranks 777 0 20000' + 'cprgen ranks 777 37 5000', unranked by node_unrank.mjs (session-1 port) and cprgen unrank
+lines 25000; sha256 node 709e6d3aacbf0de0 native 709e6d3aacbf0de0
+IDENTICAL
+# gen --all for chunk 37 (5000 draws): ranks == 'ranks' mode, FENs == 'unrank' mode, survivors 389 == lines in surv.tsv

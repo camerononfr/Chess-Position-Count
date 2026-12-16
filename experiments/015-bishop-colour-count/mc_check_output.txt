@@ -1,0 +1,4 @@
+n=1000000  Tromp-rule multiplicity mismatches vs cpr num1: 0
+refined m'=0: 393349  m'>m: 1507  0<m'<m: 8053
+mean m'/m = 0.603854  SE 4.903e-4
+N' estimate = 5.269658e+45  95% CI [5.261271e+45, 5.278045e+45]

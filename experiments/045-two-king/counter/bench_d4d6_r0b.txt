@@ -1,0 +1,11 @@
+  [S1PROF pre step=0 f=0] opts=97 keys=97 L=1 dt=0.000s
+  [S1PROF pre step=1 f=6] opts=97 keys=678 L=1 dt=0.000s
+  [S1PROF pre step=2 f=7] opts=97 keys=1672 L=1 dt=0.004s
+  [S1PROF tile0 step=3 f=1] opts=191 keys=7136 L=1 tlen=16 N_pts=175 spill=1 dt=0.023s
+  [S1PROF tile0 step=4 f=3] opts=46 keys=21846 L=1 tlen=16 N_pts=175 spill=1 dt=0.034s
+  [S1PROF tile0 step=5 f=5] opts=191 keys=39217 L=1 tlen=16 N_pts=175 spill=1 dt=0.318s
+  [S1PROF tile0 step=6 f=2] opts=625 keys=420840 L=1 tlen=16 N_pts=175 spill=1 dt=2.586s
+  [S1PROF tile0 step=7 f=4] opts=625 keys=1119867 L=1 tlen=16 N_pts=175 spill=1 dt=34.449s
+  [S1PROF interp] N_pts=175 spill=1 dt=937.844s
+PAIR_NONRAY (d4,d6) (-,-,noEP) b2=1 ma=0 k_fix=0 | R0=123914941378346022082665533315929430252199 | R0A=123914941378346022082665533315929430252199 | wall s1=748.663s s2=729.136s tot=1477.798s | cpu s1=299.812s s2=210.234s tot=510.047s
+  [S2PROF nonray] slices=153 bg=19233 bg_aw=2669113 bops_no=16193869 bops_fail=0 | setup=19.794s h1=354.954s bops=20.151s h2=172.197s tbg=85.436s flush=46.135s final=3.562s (sum=702.230s)

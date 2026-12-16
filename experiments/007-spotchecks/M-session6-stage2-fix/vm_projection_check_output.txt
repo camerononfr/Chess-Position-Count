@@ -1,0 +1,19 @@
+dry run: draws 1000000, survivors/draw 0.08343, candidates/draw 0.05668, stage 1 32.0 thread-ms/survivor, sum of chunk wall 225 s -> 2.32 days for 9e8 draws at 12 threads
+pilot: draws 10000000, survivors/draw 0.08317, candidates/draw 0.05640, stage 1 48.7 thread-ms/survivor, sum of chunk wall 22310 s -> 3.52 days for 9e8 draws at 12 threads
+dry run stage 2: 276 positions, 18.4 s/position
+pilot stage 2: all 40.1 s/position; batches without an unknown 33.3 s/position (670 batches); batches with an unknown: 43, 25159 thread-s = 22% of the total
+R = E[1/m^2]/E[1/m]^2 = 1.01093; cand/draw 0.05640; Osterlund half-width 0.0802%
+phase-1 half-width for 9e8: 0.0269%
+pi 0.0005: E[n_s2] 25,381; stage 2 0.45 days at 18.4 s, 0.82 days at the pilot's clean 33.3 s
+   p=1/2851    u=  8.9: unknown-left full width 0.0974%; settled half-width 0.0355%
+   p=1/3127    u=  8.1: unknown-left full width 0.0937%; settled half-width 0.0348%
+   p=4.74/3127 u= 38.5: unknown-left full width 0.2337%; settled half-width 0.0552%
+pi 0.001: E[n_s2] 50,762; stage 2 0.90 days at 18.4 s, 1.63 days at the pilot's clean 33.3 s
+   p=1/2851    u= 17.8: unknown-left full width 0.0934%; settled half-width 0.0315%
+   p=1/3127    u= 16.2: unknown-left full width 0.0899%; settled half-width 0.0311%
+   p=4.74/3127 u= 77.0: unknown-left full width 0.2220%; settled half-width 0.0434%
+u =   9 unresolved: worst-case retries 6 x 1 x 3600 s = 6 h; fallback 1 x 48 x 300 s = 4 h; total 10 h
+u =  18 unresolved: worst-case retries 6 x 2 x 3600 s = 12 h; fallback 2 x 48 x 300 s = 8 h; total 20 h
+u =  40 unresolved: worst-case retries 6 x 4 x 3600 s = 24 h; fallback 4 x 48 x 300 s = 16 h; total 40 h
+u =  77 unresolved: worst-case retries 6 x 7 x 3600 s = 42 h; fallback 7 x 48 x 300 s = 28 h; total 70 h
+pilot retries (old method, 24 positions x 6 seeds): 169 tasks, mean 45 s, max 1456 s

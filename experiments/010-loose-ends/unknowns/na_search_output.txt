@@ -1,0 +1,4 @@
+min cost: 96 queue: 0 nodes: 0 time: 1.28746e-05
+Q:1 R:-1 Bd:0 Bl:2 N:0 P:-4 sP:1
+q:0 r:2 bd:1 bl:1 n:0 p:-6 sp:2
+nodes: 4000000 time: 1133.29

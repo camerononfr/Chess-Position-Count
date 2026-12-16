@@ -1,0 +1,17 @@
+SAME gen/c000000.surv.fen
+SAME gen/c000000.surv.tsv
+SAME gen/c000001.surv.fen
+SAME gen/c000001.surv.tsv
+SAME gen/c000002.surv.fen
+SAME gen/c000002.surv.tsv
+SAME gen/c000003.surv.fen
+SAME gen/c000003.surv.tsv
+SAME results/s2_results.txt
+SAME s1/c000000.s1.txt
+SAME s1/c000001.s1.txt
+SAME s1/c000002.s1.txt
+SAME s1/c000003.s1.txt
+SAME s2/selected.tsv
+SAME estimate.txt (timing line excluded)
+2
+DONE

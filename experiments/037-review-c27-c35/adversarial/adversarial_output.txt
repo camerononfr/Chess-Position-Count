@@ -1,0 +1,15 @@
+distinct legal positions tested: 791413
+  by number of captures (0..32): {0: 109771, 1: 85643, 2: 88863, 3: 83005, 4: 80660, 5: 76448, 6: 69757, 7: 34292, 8: 53432, 9: 27455, 10: 12424, 11: 6767, 12: 3180, 13: 2710, 14: 2349, 15: 2488, 16: 2654, 17: 3021, 18: 3022, 19: 3139, 20: 3334, 21: 3627, 22: 3960, 23: 4054, 24: 4355, 25: 4964, 26: 3917, 27: 4454, 28: 3820, 29: 2794, 30: 1054}
+pre-filter rejections (any of N1,N2,N3a,N3b,N4a,N4b): 0  {}
+
+real	0m37.801s
+user	0m0.016s
+sys	0m0.015s
+distinct positions with <=6 captures: 594147  by captures: {0: 109771, 1: 85643, 2: 88863, 3: 83005, 4: 80660, 5: 76448, 6: 69757}
+  of which with some file != 'WB': {1: 69280, 2: 83837, 3: 81631, 4: 80220, 5: 76232, 6: 69746}
+Mode B FAILS on legal positions: 0
+C16/C19 bishop-colour coverage checked on 789005 distinct no-e.p. positions (all capture counts): failures = 0
+
+real	5m55.615s
+user	0m0.015s
+sys	0m0.015s

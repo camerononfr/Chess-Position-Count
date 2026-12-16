@@ -1,0 +1,158 @@
+{
+  "sample1m_1": {
+    "fileName": "Texel.out.94903",
+    "sampleSize": 1000000,
+    "nLines": 94903,
+    "nLegal": 56011,
+    "nIllegal": 38892,
+    "nEpLegal": 179,
+    "nEpIllegal": 666,
+    "affectedLegal": [],
+    "affectedIllegal": [
+      {
+        "line": 46933,
+        "fen": "2N1B1r1/p3Np2/1Nq1pQQK/p2pP1p1/2brpb2/3P4/2knPP2/b2n4 w - d6 1 4",
+        "reason": "Other",
+        "minOpp": 1,
+        "m_full": 4,
+        "m_cpr": 3,
+        "m_delta": 1
+      },
+      {
+        "line": 47162,
+        "fen": "k2BnN2/r3p3/QR2p1P1/1N2PpBP/Q1r1p3/1KbrR3/1q1bP1B1/1b4b1 w - f6 0 2",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 1,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      },
+      {
+        "line": 47256,
+        "fen": "2k2nbN/3R3p/b5r1/Q1pP2QP/2p2nnN/bB2P2K/1RPB4/r1Bb3N w - c6 0 2",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 1,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      },
+      {
+        "line": 94580,
+        "fen": "n1Bq4/pp2n2N/PRq4R/1p3r1n/pPbbB2K/P5N1/k2Br3/1BQR1B2 b - b3 1 2",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 2,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      }
+    ],
+    "orig": {
+      "mu": 0.05489831666666693,
+      "se": 0.0002266663329270712,
+      "est": 4.790818630595865e+44,
+      "seN": 1.978052072724487e+42,
+      "hw95": 3.8769108220847985e+42
+    },
+    "cprCorrected": {
+      "mu": 0.05489831666666693,
+      "se": 0.0002266663329270712,
+      "est": 4.790818630595865e+44,
+      "seN": 1.978052072724487e+42,
+      "hw95": 3.8769108220847985e+42
+    }
+  },
+  "sample1m_2": {
+    "fileName": "Texel.out.95544",
+    "sampleSize": 1000000,
+    "nLines": 95544,
+    "nLegal": 56743,
+    "nIllegal": 38801,
+    "nEpLegal": 193,
+    "nEpIllegal": 640,
+    "affectedLegal": [],
+    "affectedIllegal": [
+      {
+        "line": 47514,
+        "fen": "q2Q1r2/1k2n2K/rn2R2B/r2pPP1Q/b3p1R1/B2PPNq1/3bB1b1/6bB w - d6 1 2",
+        "reason": "No possible last move, all moves rejected",
+        "minOpp": 1,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      },
+      {
+        "line": 47770,
+        "fen": "5n2/p3k1np/P2n1p1N/Ppr2P2/b2N1n1r/q2n3R/1BR2rP1/2b1KB1R w K b6 0 2",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 1,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      },
+      {
+        "line": 95207,
+        "fen": "NKB5/Rprp1Q1R/1PP2N1q/1b2n1b1/1PpQ1q2/B2b2q1/R1Prq3/2k5 b - b3 0 2",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 1,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      },
+      {
+        "line": 95234,
+        "fen": "3BQ1Bn/N1p3p1/P2NK2p/1p4Pb/5PpP/1pP3Br/Rb2p2N/4nk2 b - f3 2 3",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 1,
+        "m_full": 3,
+        "m_cpr": 2,
+        "m_delta": 1
+      },
+      {
+        "line": 95385,
+        "fen": "N1Q5/rp1QN1K1/2pb1B1p/2P2b1P/rPp2rR1/2rnQ3/2PP2nQ/k2R3B b - b3 1 2",
+        "reason": "Lossy FEN conversion",
+        "minOpp": 3,
+        "m_full": 2,
+        "m_cpr": 1,
+        "m_delta": 1
+      }
+    ],
+    "orig": {
+      "mu": 0.0556113166666669,
+      "se": 0.0002280354038371257,
+      "est": 4.853040095497152e+44,
+      "seN": 1.9899995618657678e+42,
+      "hw95": 3.9003274705073924e+42
+    },
+    "cprCorrected": {
+      "mu": 0.0556113166666669,
+      "se": 0.0002280354038371257,
+      "est": 4.853040095497152e+44,
+      "seN": 1.9899995618657678e+42,
+      "hw95": 3.9003274705073924e+42
+    }
+  },
+  "combined_2m": {
+    "orig": {
+      "mu": 0.05525481666666603,
+      "se": 0.00016076222689234744,
+      "est": 4.821929363046432e+44,
+      "seN": 1.4029258426416855e+42,
+      "hw95": 2.74968412455821e+42
+    },
+    "cprCorrected": {
+      "mu": 0.05525481666666603,
+      "se": 0.00016076222689234744,
+      "est": 4.821929363046432e+44,
+      "seN": 1.4029258426416855e+42,
+      "hw95": 2.74968412455821e+42
+    }
+  },
+  "delta_sample": {
+    "seed": "tromp-ep-delta-slice-10k-v1",
+    "n": 10000,
+    "illegal": 9677,
+    "survivors": 323,
+    "omitCand": 245
+  }
+}

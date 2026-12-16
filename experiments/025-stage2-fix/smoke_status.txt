@@ -1,0 +1,22 @@
+last log lines:
+  2026-12-05 00:47:36 phase 2: selected 41 candidates (pi = 0.1)
+  2026-12-05 00:47:36 phase 3 (stage 2): 11 of 11 batches to do
+  2026-12-05 00:48:47 phase 3 complete
+  2026-12-05 00:48:48 phase 5: replayed 41 proof games, 0 failed
+  2026-12-05 00:48:48 all phases complete (80 s this invocation); see results/estimate.txt
+{
+ "updated": "2026-12-05 00:49:00",
+ "chunks_done": 3,
+ "chunks_total": 3,
+ "draws_done": 9000,
+ "survivors": 707,
+ "candidates": 479,
+ "s1_thread_seconds": 10.401,
+ "first_chunk_finished": "2026-12-05 00:47:33",
+ "s2_batches_done": 11,
+ "s2_batches_total": 11,
+ "retry_tasks_done": 0,
+ "fallback_done": 0,
+ "fallback_total": 0
+}
+phase 1 complete

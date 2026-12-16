@@ -1,0 +1,28 @@
+DRY RUN (1e6 draws, seed 20261206, pi 0.005): survivors/draw 0.08343, candidates/draw 0.05668
+  stage 1: 2667 thread-s / 83435 survivors = 32.0 ms per survivor; chunk wall 225 s
+  stage 2: 276 positions in 69 batches, 5070 thread-s = 18.4 s per position; batch times (s): median 58, max 380
+  outcomes after stage 2 + retries + fallback: {'legal': 276, 'illegal': 0, 'unknown': 0}; retry tasks 0 (0 thread-s), fallback positions 0 (0 thread-s)
+PILOT: cand/draw 0.05640, E[1/m^2]/E[1/m]^2 = 1.01093, v1 = 16.9234
+
+PROJECTION for 9e+08 draws (stage-1 32.0 ms/survivor, stage-2 18.4 s/position, 12 threads; Osterlund 95% half-width 0.0802%)
+  phase-1 sampling only: +-0.0269% (2.98x narrower than Osterlund)
+  stage 1 at 40.0 ms/survivor: 2.89 days
+  stage 1 at 32.0 ms/survivor: 2.31 days
+  pi = 0.0005: E[n_s2] = 25,381; stage 2 at pilot 40.1 s: 0.98 days
+  pi = 0.0005: E[n_s2] = 25,381; stage 2 at dry run 18.4 s: 0.45 days
+     Osterlund 17/100,000           E[unresolved]    4.3 | left unknown: full width 0.0752% (2.13x narrower) | settled: +-0.0313% (2.56x)
+     pilot, new method 1/2,851      E[unresolved]    8.9 | left unknown: full width 0.0974% (1.65x narrower) | settled: +-0.0355% (2.26x)
+     pilot+dry pooled 1/3127        E[unresolved]    8.1 | left unknown: full width 0.0937% (1.71x narrower) | settled: +-0.0348% (2.30x)
+     pooled 95% upper (Poisson)     E[unresolved]   38.5 | left unknown: full width 0.2337% (0.69x narrower) | settled: +-0.0552% (1.45x)
+  pi = 0.001: E[n_s2] = 50,762; stage 2 at pilot 40.1 s: 1.96 days
+  pi = 0.001: E[n_s2] = 50,762; stage 2 at dry run 18.4 s: 0.90 days
+     Osterlund 17/100,000           E[unresolved]    8.6 | left unknown: full width 0.0731% (2.20x narrower) | settled: +-0.0292% (2.75x)
+     pilot, new method 1/2,851      E[unresolved]   17.8 | left unknown: full width 0.0934% (1.72x narrower) | settled: +-0.0315% (2.55x)
+     pilot+dry pooled 1/3127        E[unresolved]   16.2 | left unknown: full width 0.0899% (1.78x narrower) | settled: +-0.0311% (2.58x)
+     pooled 95% upper (Poisson)     E[unresolved]   77.0 | left unknown: full width 0.2220% (0.72x narrower) | settled: +-0.0434% (1.85x)
+  pi = 0.002: E[n_s2] = 101,525; stage 2 at pilot 40.1 s: 3.93 days
+  pi = 0.002: E[n_s2] = 101,525; stage 2 at dry run 18.4 s: 1.80 days
+     Osterlund 17/100,000           E[unresolved]   17.3 | left unknown: full width 0.0719% (2.23x narrower) | settled: +-0.0281% (2.86x)
+     pilot, new method 1/2,851      E[unresolved]   35.6 | left unknown: full width 0.0912% (1.76x narrower) | settled: +-0.0293% (2.74x)
+     pilot+dry pooled 1/3127        E[unresolved]   32.5 | left unknown: full width 0.0879% (1.82x narrower) | settled: +-0.0291% (2.76x)
+     pooled 95% upper (Poisson)     E[unresolved]  154.0 | left unknown: full width 0.2147% (0.75x narrower) | settled: +-0.0361% (2.22x)

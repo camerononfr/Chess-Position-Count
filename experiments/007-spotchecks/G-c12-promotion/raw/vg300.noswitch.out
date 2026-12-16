@@ -1,0 +1,300 @@
+4R3/1B2R1qp/1N1p1rn1/2k4n/K1n1r3/1bN4p/2bB1br1/2Nnb1Q1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb0xPa0 bPb0xPc0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a3 bPb4xa3 bPb7-b5 wPc2-c4 bPb5xc4
+5r2/n1kq4/nrB1r1b1/2Nn3N/bp1K2RR/2BbQQ2/n7/b1nR3r w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb0xPa0 bPd0xPc0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a3 bPb4xa3 wPc2-c3 bPd4xc3
+2Br2bn/2qb1kr1/b3rp1Q/b2B4/4Q1R1/B3q1BQ/1nn1N3/1K1n1r2 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPh1xPg0 bPb0xRa0 bPa0xNb0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 wPa2-a4 wRa1-a3 bPb4xa3 wNb1-b2 bPa3xb2
+q1rN3q/3Bp3/KR4RB/2qn1q2/6Rr/3PQ1bb/n4Np1/b2bbk2 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPf1xPe0 bPh1xPg0 bPb0xPa0 bPe0xPf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPh7-h5 wPg2-g4 bPh5xg4 wPa2-a3 bPb4xa3 wPf2-f3 bPe4xf3
+r6r/n3N1q1/2p2B1Q/kqrbKP2/p1q3Q1/N1pnN3/3Q1Nqb/b7 w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPf1xPe0 bPa0xRb0 bPg1xRf0 bPh1xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 wPb2-b4 wRa1-b3 bPa4xb3 bPg7-g5 wPf2-f5 wRh1-f4 bPg5xf4 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+3n1q1N/1nKRNRr1/7r/k1rP1QP1/1pq1n3/q3r3/5BN1/bbn3q1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPg1xPh0 bPb0xPa0 bPa0xLBb0 extKernel: bPa7-a6 wPb2-b5 bPa6xb5 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a4 bPb5xa4 wLBf1-b3 bPa4xb3
+2Bq2Rn/bNb1p1nk/1Qr5/5rn1/q3n2K/2P3PQ/r3bRn1/6nN w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xPh0 bPb0xPa0 bPa0xDBb0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a3 bPb4xa3 wDBc1-b2 bPa3xb2
+4B1q1/Rq2P3/q1NqN1r1/1pqq4/4P1B1/3Q1rrn/P1n1q1b1/4k1K1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPg1xPh0 bPb0xPc0 bPc0xRb0 bPe1xDBd0 wPf0xDBe0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPg7-g5 wPh2-h4 bPg5xh4 wPc2-c3 bPb4xc3 wRa1-b2 bPc3xb2 bPe7-e3 wDBc1-d2 bPe3xd2 wPe2-e4 bDBf8-e3 wPf2xe3
+1BbRq3/3b4/Q3N1Qp/n1b5/p1pr2r1/n1K5/1pN1Bq2/bk1NbRB1 w - - 0 1 unknown: kernel: bPd1xPc0 bPf1xPe0 bPg1xPh0 bPa1xPb0 bPb0xPa0 extKernel: bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPa7-a6 wPb2-b5 bPa6xb5 wPa2-a4 bPb5xa4
+1B1Q2K1/n1nr1B2/2b4p/1r2n1N1/1nNR1b1B/q1qRRnn1/1q1B1kr1/8 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPh1xPg0 bPg1xQh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPh7-h5 wPg2-g4 bPh5xg4 wPh2-h7 wQd1-h6 bPg7xh6
+1r5b/Rq1N1k1n/1Q3n2/1Nr2Kn1/4Bbn1/1R3R1q/2p1Bn2/1RNrbb2 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPf0xPg0 bPh1xDBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e6 wPf2-f5 bPe6xf5 wPg2-g4 bPf5xg4 bPh7-h4 wDBc1-g3 bPh4xg3
+rbRKN1k1/B5B1/q2Nq2R/r3n2p/n1p5/1qb4n/rBN3b1/1BnQ4 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPh1xPg0 bPg0xQh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g6 bPh7xg6 wPh2-h6 wQd1-h5 bPg6xh5
+1q1B2kB/Nrr5/N4b1B/bn1R2q1/N1q1pb1n/Q3p1B1/2Rn4/3bn1K1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPf1xPe0 bPh1xPg0 bPb0xLBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPh7-h5 wPg2-g4 bPh5xg4 bPb4-b3 wPa2-a3 wLBf1-a2 bPb3xa2
+1KR5/3n1b2/NbQ1qn2/kpq1p1B1/n2q4/q1Rp3r/1NBrR1b1/2B1B3 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPb0xPa0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 wPa2-a3 bPb4xa3 bPh7-h5 wPg2-g4 bPh5xg4
+br3n1B/r1p2p1R/Nqq2r1B/3qb1p1/2n4B/q1R2r2/k1K3B1/1R1Q1N2 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPb0xPa0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a3 bPb4xa3 bPh7-h5 wPg2-g4 bPh5xg4
+4rK1b/1nR4r/b2B3N/N3p2Q/b2k1n2/QBb4p/1nBBr1r1/3qR3 w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPf1xPe0 bPg1xPh0 bPa0xPb0 bPb0xPc0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPa7-a5 wPb2-b4 bPa5xb4 wPc2-c3 bPb4xc3
+1k2rn2/1q1p3r/5B2/b1q1RQ2/3nNnrB/rR3pB1/1rb2R1K/b2Q3Q w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPh1xPg0 bPe1xLBf0 bPf2xNe0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPh7-h5 wPg2-g4 bPh5xg4 bPe7-e6 wPf2-f6 wLBf1-f5 bPe6xf5 wPe2-e7 wNb1-e6 bPf7xe6
+bN1QB1n1/1N4k1/prq2p2/1Nb3n1/1q1brKb1/2BQ3r/qq6/B3QR2 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xRg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wRa1-g2 bPh3xg2
+1R3q2/b2rr2k/K3QQ1N/B2Rbn1N/1p4N1/b1p5/2bR1pQ1/1nnbr3 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPf0xPg0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wLBf1-g2 bPh3xg2
+7n/2b3N1/1k1KNp2/pb1bNRBB/1n1r4/1p1q3Q/1q1nnN1r/1n3BN1 w - - 0 1 unknown: kernel: bPc1xPd0 bPe1xPf0 bPg1xPh0 bPa1xPb0 bPb0xRa0 extKernel: bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPb2-b6 bPa7xb6 wPa2-a6 wRa1-a5 bPb6xa5
+4r1r1/bR1B1pN1/R2KQ3/8/nR1bp3/pn1r2n1/2r1q1B1/Bb1BB1kq w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPg1xPh0 bPe1xPf0 bPd0xNe0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c6 wPd2-d5 bPc6xd5 bPg7-g5 wPh2-h4 bPg5xh4 bPe7-e5 wPf2-f4 bPe5xf4 wPe2-e5 wNb1-e4 bPd5xe4
+Qnq1B3/2B4q/2p1bB1n/Br6/q5kb/3K4/1RNQ1rnB/1b1qq2N w - - 0 1 unknown: kernel: wPa0xPb1 bPd1xPc0 bPe1xPf0 bPg1xPh0 bPf0xPe0 bPa0xRb0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPe2-e3 bPf4xe3 bPa7-a5 wPb5-b6 wPb2-b5 wRa1-b4 bPa5xb4
+2b1b2r/r4rN1/K1b3B1/bnQbq3/Q1Q2NQp/3Rn3/1rq3R1/1k1b3Q w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb0xDBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a4 wDBc1-a3 bPb4xa3
+1R4Bq/1n1nR2Q/4K2n/b2r2k1/3n2p1/qq1r2Rb/Nn1nQ1B1/Rn1B4 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xDBf0 bPh1xNg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g3 wDBc1-f2 bPg3xf2 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+1q1qq1Br/KQb1b1q1/4Rq2/kB2Qb2/4NB2/2N3rp/1qN3r1/Bn2n3 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPh1xPg0 bPg0xRh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 wPh2-h4 wRa1-h3 bPg4xh3
+b1bqQ3/5Qbk/1n1R2b1/1RNrr2p/2R3N1/RK4q1/Nn2n2n/2qB1n2 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb0xDBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a4 wDBc1-a3 bPb4xa3
+3R3r/q1rQ2B1/1qbRN3/1k4Kp/4qR1n/1N1R3q/1bbb1Qn1/r2nN3 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb0xLBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPb4-b3 wPa2-a3 wLBf1-a2 bPb3xa2
+kn1N1b2/1n1NQQ1r/p3R1qr/1n2B1br/q5Qp/8/Q1R1n1b1/q3RK2 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPd0xLBc0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPd4-d3 wPc2-c3 wLBf1-c2 bPd3xc2
+3b1Nrn/2BbN3/RQbRQN2/2n3k1/2rq1nqp/n3R3/3nR1pp/K7 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPf0xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPf4-f3 wPg2-g3 wLBf1-g2 bPf3xg2
+1k1qR3/p1q5/b4pBQ/1n2n2B/Q2n4/r2Bbqr1/pn2b3/K1N1QQ1R w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPg1xDBf0 bPh1xNg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g3 wDBc1-f2 bPg3xf2 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+kN2b3/npR2Kb1/1p1p1NNQ/2B1q1r1/Q4p1n/4r2R/3nq2p/bQ1N4 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPd0xLBc0 extKernel: wPb2-b6 bPa7xb6 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPd4-d3 wPc2-c3 wLBf1-c2 bPd3xc2
+2N3RN/b3n2K/N1r1bq2/BBr2r1n/6br/bb1R4/Nb3k1N/R4r1b w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xQg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wQd1-g2 bPh3xg2
+bb2K3/2nNpRB1/1n1b2kb/3nn1r1/2Nb3R/R2r1b1n/1NN1N2q/2B5 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPf1xPe0 bPg1xQf0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f5 wQd1-f4 bPg5xf4 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+4r3/R2N2qp/1QqqbBN1/4B1q1/3KBpn1/nqNpn2r/5bB1/4k2N w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPg1xPh0 bPf1xPe0 bPe0xRf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPg7-g5 wPh2-h4 bPg5xh4 bPf7-f6 wPe2-e5 bPf6xe5 wPf2-f5 wRa1-f4 bPe5xf4
+1b5r/nq1brb1k/4R3/K1B1p3/qBB1N3/4pRQb/2b1bp2/R1B2Rn1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPh1xPg0 bPf1xPe0 bPg0xNf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPh7-h5 wPg2-g4 bPh5xg4 bPf7-f5 wPe2-e4 bPf5xe4 wPf2-f4 wNb1-f3 bPg4xf3
+6rn/q2BpNR1/3R1Bb1/r1NRK3/3N4/b4q1n/nn1pRn2/1Nbr1k2 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xPf0 bPh1xQg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h5 wPg2-g5 wQd1-g4 bPh5xg4
+kq3Q1q/1pQpq3/2Q2r2/3r2Kn/1nnRrn2/1NR1QQ2/2qb1RB1/8 w - - 0 1 unknown: kernel: wxLB bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xDBf0 bPh1xNg0 extKernel: wxc8 bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g3 wDBc1-f2 bPg3xf2 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+B1kBqbbr/7R/2qbp3/1r3b1B/pKB5/6n1/2N1B1n1/1nBQ1Bb1 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPg1xPh0 wPf0xPe1 bPd0xRc0 bPd0xNe0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPg7-g5 wPh2-h4 bPg5xh4 wPf2-f4 bPe7-e5 wPf4xe5 wPc2-c4 wRa1-c3 bPd4xc3 wPe5-e8 wPe2-e7 wNb1-e6 bPd7xe6
+2nn2Nk/1RbbQQ2/3qp2b/1n1Nn3/1RrnK2n/n7/2NNr3/N3n1Q1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xDBf0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f5 wDBc1-f4 bPg5xf4 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+3b2B1/BK1p2qN/n3nB2/N1BQ1n1N/k1q1r3/3Bp3/rb1np2p/Qb6 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xRh0 bPh2xRg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h5 wRa1-h4 bPg5xh4 bPh7-h6 wPg2-g6 wRh1-g5 bPh6xg5
+K1B1bn2/2PnR1QR/rk1B4/5Br1/r2b1q2/b1N2rN1/6N1/1nbr2rq w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4
+5B1K/2P1Bn1n/q3r1R1/3n1qrp/5n1k/nb3BRb/2N2b1N/r1qN3Q w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPh1xPg0 bPg0xQh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g6 bPh7xg6 wPh2-h6 wQd1-h5 bPg6xh5
+5R1Q/k1r1B1Kn/2nRr3/1B2n3/1N3qNn/b3n1p1/PRB2q1q/bb1b4 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPb0xPc0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPc2-c3 bPb4xc3 bPh7-h5 wPg2-g4 bPh5xg4
+3B3R/k1n2NNB/r2bnRbB/Q1n1ppN1/3q3r/b4r2/r1P1K3/b5n1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPh1xPg0 bPd0xPe0 bPe0xPf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPh7-h5 wPg2-g4 bPh5xg4 wPe2-e3 bPd4xe3 bPe3xf2
+n2rn3/1r1R1pBK/1Q1q4/R4nr1/r1N1N1Rq/P1b3pr/4p3/1bBB3k w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPh1xPg0 bPd0xPe0 bPe0xPf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPh7-h5 wPg2-g4 bPh5xg4 wPe2-e3 bPd4xe3 bPe3xf2
+2knRR2/4KB1n/1b1p2q1/qb2q1B1/2BN1q2/4P1qp/QrNp4/R3r1q1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPb0xPa0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a3 bPb4xa3 bPg7-g5 wPh2-h4 bPg5xh4
+3n3B/1P1Q1p2/3b2p1/n2q1bN1/1Kr1nRRB/RNp1n1rr/r1k3N1/7b w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPe1xPf0 bPg1xPh0 bPh1xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPg2-g7 wLBf1-g6 bPh7xg6
+b6n/Qq1B4/1Rn1P2b/1r3b2/1n1R2q1/NrN1N1k1/1Q2p1q1/b1BqK3 w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPg1xPh0 bPd0xPc0 bPe1xPf0 bPd0xQe0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPg7-g5 wPh2-h4 bPg5xh4 wPc2-c3 bPd4xc3 bPe7-e5 wPf2-f4 bPe5xf4 bPd7-d5 wPe2-e5 wQd1-e4 bPd5xe4
+Q1nN2kr/b3Q1p1/rrP2nR1/4B2p/3Q1N2/3pb1r1/3n1Bq1/2K1r2R w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPb0xLBa0 wPg0xLBf2 bxPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPb4-b3 wPa2-a3 wLBf1-a2 bPb3xa2 wPg2-g4 bPf4-f3 bPf7-f4 bLBc8-f5 wPg4xf5 bxh2
+1qq2q2/r1rrkb1q/8/2nB1rN1/1n1B1N2/bQ1r1QR1/1q2P2q/2KBR3 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4
+q2R1KBN/5Q2/rBqbrn2/1NNr3r/1kq1b2n/1pbRP3/4Qq2/2r5 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPb0xPa0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a3 bPb4xa3 bPg7-g5 wPh2-h4 bPg5xh4
+3BKq2/1R2bP2/1Q3qbr/nn1n4/2r3kr/2Rnp3/2qr1Qn1/1N2NRB1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPh1xPg0 bPb0xLBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPh7-h5 wPg2-g4 bPh5xg4 bPb4-b3 wPa2-a3 wLBf1-a2 bPb3xa2
+2K1knnb/q5Rb/2N1P1n1/Qb4R1/Q2B4/1b2n2B/2bp2bN/2r1rbB1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPh1xPg0 bPg0xQf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 wQd1-f3 bPg4xf3
+2Nr1B1r/b3n3/2bQ2b1/2B1r1r1/p2Q1q2/5Rb1/PKbnkb2/1R3rBN w - - 0 1 unknown: kernel: bPb1xPc0 bPc0xPd0 bPe1xPf0 bPf0xPg0 bPh1xLBg0 extKernel: bPb7-b5 wPc2-c4 bPb5xc4 wPd2-d3 bPc4xd3 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wLBf1-g2 bPh3xg2
+2nQnN2/b2bR1RN/1q1qPr2/1BBp3b/q1b2B1k/1pQ5/5rn1/4n2K w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPb0xPa0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a3 bPb4xa3 bPh7-h5 wPg2-g4 bPh5xg4
+R3b1r1/Rrb3nR/2pk2Br/1bnr4/2bpqN2/2PB1N1q/6Q1/1Q2K1n1 w - - 0 1 unknown: kernel: bPa1xPb0 bPe1xPd0 bPf1xPe0 bPg1xPf0 bPh1xDBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPe7-e5 wPd2-d4 bPe5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h6 wPg2-g6 wDBc1-g5 bPh6xg5
+5n2/N4q2/P1p5/rN1rknr1/Q1qq2Rb/R2Q1brn/1K2B2p/4BR1n w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPc0xPd0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPd2-d3 bPc4xd3 bPg7-g5 wPh2-h4 bPg5xh4
+1K1nb2n/1Rq5/B6n/3P2rq/N1p2rNr/R6p/nQBbB2n/n1B1k3 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPb0xPa0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a3 bPb4xa3 bPg7-g5 wPh2-h4 bPg5xh4
+1K3k1N/n2n4/1Rp2Nb1/bb1B1PQq/2n2N2/1n2B1r1/1q2brpR/1N4b1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPf1xPe0 bPc0xPd0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 wPd2-d3 bPc4xd3 bPh7-h5 wPg2-g4 bPh5xg4
+3rRn1n/Q1PQRQBR/5q2/6pp/1qn5/1r1n1nk1/2rb4/KB2N3 w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPe1xPf0 bPa0xPb0 bPf0xPg0 bPb0xNa0 wPh0xLBg2 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPa7-a5 wPb2-b4 bPa5xb4 wPg2-g3 bPf4xg3 wNb1-a3 bPb4xa3 wPh2-h5 bPg7-g5 bLBc8-g6 wPh5xg6
+r2Br3/p2knQqb/3rbpB1/7b/1p2PR2/Q1n1RNQ1/5r2/1r3RK1 w - - 0 1 unknown: kernel: bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb1xPa0 bPa0xNb0 wPb1xDBc0 extKernel: bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPb7-b6 wPa2-a5 bPb6xa5 wPb2-b5 wNb1-b4 bPa5xb4 wPb5-b6 wPc2-c8 bDBf8-c7 wPb6xc7
+Nk3n1B/3rbQpN/3bK3/2Qp4/pbb3B1/n1n4P/rb1N4/3bQR2 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPd0xRc0 wPg0xQh0 bPh2xDBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPc2-c4 wRa1-c3 bPd4xc3 wPh2-h4 bQd8-h3 wPg2xh3 bPh7-h6 wDBc1-g5 bPh6xg5
+1B1n1q2/3q4/nNr1Q2r/1nn2Qb1/bN1kPQ2/2nq3q/B4r1R/1N2Kq2 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xRg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wRa1-g2 bPh3xg2
+1QqR4/2qb1k1K/1Q3bn1/4rbR1/1BqrqrP1/N2b2n1/1NR1b3/5n1N w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPb0xLBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPb4-b3 wPa2-a3 wLBf1-a2 bPb3xa2
+r3Q1nr/1R1b1b2/kNq1B2r/1nB4P/1b6/1q3BNr/N1r1pr2/KQq5 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xPf0 bPh1xRg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h5 wPg2-g5 wRa1-g4 bPh5xg4
+2r1nB1Q/1R2qqRb/2b1NRqk/b3Nr1P/2pq4/n5K1/3n4/1QQr1b2 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPf0xPg0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wLBf1-g2 bPh3xg2
+2kq4/q1bNR3/1nb2rpR/rP6/4nn2/bKQ3r1/2nB1R2/1B2bBqQ w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xNg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wNb1-g2 bPh3xg2
+2KnQ1rb/1b3brr/1PBkNRn1/pqn1R1Q1/2nB4/2Q4n/1Br5/3n4 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xNg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wNb1-g2 bPh3xg2
+R3R1rk/nQBPQq2/1QRq1r2/1Nb2n2/p1n1bpq1/1b5n/1K2B3/3r4 w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPe1xPf0 bPg1xPh0 bPa0xNb0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPb2-b4 wNb1-b3 bPa4xb3
+2nb1Q2/1b2p3/5B1B/qpP1rRr1/3r4/1R3n2/1rknn1QN/Q1qR1r1K w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xLBf0 bPh1xNg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g6 wPf2-f6 wLBf1-f5 bPg6xf5 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+B3b1b1/4n2N/5n1p/2Q2P2/2q1Qq2/K1qQrpp1/R1Bb1nr1/1r2NNk1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPg1xPh0 bPe1xRf0 bPf2xDBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPg7-g5 wPh2-h4 bPg5xh4 bPe7-e5 wPf2-f5 wRa1-f4 bPe5xf4 bPf7-f6 wPg2-g6 wDBc1-g5 bPf6xg5
+2R2nK1/6P1/7p/3R1p1q/1Q2Qn2/1bpNrnbN/rn2qqQ1/1kBn3N w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPg1xPh0 bPb0xLBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPb4-b3 wPa2-a3 wLBf1-a2 bPb3xa2
+1qq2nQ1/N1n2n2/b2q1B1k/rB2b2P/2pr2p1/3N1N2/R3Q2p/1nKQ2r1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPh1xPg0 bPg0xRh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 wPh2-h4 wRa1-h3 bPg4xh3
+1N6/nr6/BrQrn1N1/q1Q3p1/1Q5q/4PRR1/bp1b1nnp/1kbN1K2 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPg0 bPe1xDBd0 bxPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPg2-g4 bPf5xg4 bPe7-e3 wDBc1-d2 bPe3xd2 bxh2
+7K/Nq3R1b/3k1rp1/bpn2Rb1/b2nP3/6pN/n4B1Q/N1Qrr1qQ w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wLBf1-g2 bPh3xg2
+1q1K2n1/6NB/1B1Rp1pk/2qn1P1r/4B1R1/6pb/r1Q1q1b1/n2bRQb1 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPh1xPg0 bPb0xNa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPh7-h5 wPg2-g4 bPh5xg4 wPa2-a4 wNb1-a3 bPb4xa3
+2N3R1/2r2p1R/1Nqp2rK/2BPR1pb/bQ2n3/3n2b1/1pQn4/2Nr1kr1 w - - 0 1 unknown: kernel: bPa1xPb0 bPb0xPc0 bPe1xPf0 bPg1xPh0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 wPc2-c3 bPb4xc3 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPg2-g7 wLBf1-g6 bPh7xg6
+b2q4/1QrNb1R1/B3b3/1bN3n1/1Bq2Br1/2n3r1/3n1BbP/k2K1B1q w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPe1xPf0 bPh1xPg0 bPd0xPc0 bPa0xRb0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 wPc2-c3 bPd4xc3 bPa7-a5 wPb5-b6 wPb2-b5 wRa1-b4 bPa5xb4
+kN2rr1n/2r2N2/3K2N1/Nq3qnq/QNnnR3/bqPp4/2q5/B3B3 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 wPa0xLBb2 bPg1xRf0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a4 bPb4-b3 bPb7-b4 bLBc8-b5 wPa4xb5 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+2N5/2pb1nrq/rRRQn1q1/1qpP4/2q1R3/1b2K1R1/3N3k/B3R1nr w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPg1xPh0 wPa0xDBb1 bPb2xLBa0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d6 wPc2-c5 bPd6xc5 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPa2-a3 bPb4-b3 bDBf8-b4 wPa3xb4 bPb7-b5 wLBf1-a4 bPb5xa4
+1K1k1NR1/1B1n1n2/Bq1n1rr1/q2p4/1r1qb3/Nn3q1N/1Pq1Nb2/5Q1B w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPg1xRf0 bPh1xDBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h6 wPg2-g6 wDBc1-g5 bPh6xg5
+R1rr1KB1/r2N1nn1/1n2k3/3R4/np3QNb/2n1P1qq/4bpbN/3RR3 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xDBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e6 wPf2-f5 bPe6xf5 wPg2-g4 bPf5xg4 bPh7-h4 wDBc1-g3 bPh4xg3
+3Nq1br/p2n4/2N1PK1b/2RQ4/Nb3RR1/1n4nr/ppq1k3/rN3qB1 w - - 0 1 unknown: kernel: bPd1xPc0 bPe1xPf0 bPg1xPh0 bPb1xPa0 bPc0xLBb0 extKernel: bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPb7-b5 wPa2-a4 bPb5xa4 wPb2-b4 wLBf1-b3 bPc4xb3
+1N1rb3/nP4N1/6B1/BRq1n2n/1QQNb2r/N3nb2/b2b1b2/2nknK2 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xRg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wRa1-g2 bPh3xg2
+Q3b2Q/K2bnpQ1/Pb1q3r/4b3/1n5B/2b3NN/k1r1rQ1q/BbR3n1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPg1xRf0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+rQ2nnb1/1q1rb3/P1qB1k2/Q4rNb/2q2n2/2r1pb1R/3Q1K2/Q4B1N w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4
+N3K3/5b2/pB2Q2n/2q3r1/1b1QQ1q1/1rQ2nbq/RPN2nrr/1n3kB1 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPg1xRf0 bPh1xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+rn2q1b1/k1PpQ3/3Kr2b/r1Np4/1R6/1BbQ2Q1/2pRQb2/N3n1qr w - - 0 1 unknown: kernel: bPa1xPb0 bPe1xPf0 bPh1xPg0 bPc1xPd0 bPb0xDBc0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 bPc7-c6 wPd2-d5 bPc6xd5 wPc2-c4 wDBc1-c3 bPb4xc3
+1Qbqn1k1/1Bp4p/Rq2p3/1NNn2q1/1Q6/P2r2bB/r3B3/1Kq1Bn1n w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPg1xPh0 bPe1xPd0 bPf1xRe0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPg7-g5 wPh2-h4 bPg5xh4 bPe7-e5 wPd2-d4 bPe5xd4 wPe2-e7 wRa1-e6 bPf7xe6
+8/2PrkqQK/np6/pq2nbN1/p4N1p/1rb3RR/BQq3qN/2b3N1 w - - 0 1 unknown: kernel: bPe1xPf0 bPg1xPh0 bPb1xPa0 bPc1xPb0 bPd1xDBc0 extKernel: bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPb7-b5 wPa2-a4 bPb5xa4 wPb2-b6 bPc7xb6 bPd7-d6 wPc2-c6 wDBc1-c5 bPd6xc5
+4nB2/1Nk5/1nNN1n2/n1R1Pn1r/2p2K1p/N1R1bp1r/p1p3Q1/3b1qQ1 w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPe1xPf0 bPg1xPh0 bPa0xLBb0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 wPb2-b4 wLBf1-b3 bPa4xb3
+3r1r2/2Bq1Bnb/br3q2/K3B2P/Bbr1kpr1/3n1RR1/N5N1/r2B3b w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPh1xPg0 bPf1xPe0 bPe0xQf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPh7-h5 wPg2-g4 bPh5xg4 bPf7-f6 wPe2-e5 bPf6xe5 wPf2-f5 wQd1-f4 bPe5xf4
+r2nRRrB/1bp5/4p2P/1b2p1rR/4k1B1/N1p5/Rq1bK1N1/4nn1B w - - 0 1 unknown: kernel: wPa0xPb1 bPd1xPc0 bPf1xPe0 bPa0xPb0 bPg1xPf0 bPh1xQg0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f6 wPe2-e5 bPf6xe5 bPa7-a5 wPb2-b4 bPa5xb4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h5 wPg2-g5 wQd1-g4 bPh5xg4
+N4R2/b4n2/1P1Np2B/R1b4n/KB2p1p1/1R1bB1k1/3bnnr1/1nRq3r w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPf1xPe0 bPg1xQf0 bPh1xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f5 wQd1-f4 bPg5xf4 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+4N1q1/4rb1b/pnNRbQ2/rqrPQb2/1K1b2Q1/1n2b3/4Q2B/k2nQ3 w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPe1xPf0 bPg1xRf0 bPh1xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+1BN2nr1/3kn3/r3q1Qr/1r1bn1qQ/KN2Pb2/Nn1Q1pR1/4qb2/1Q6 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xRf0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+1Q2Rb2/1rprQ1p1/1N5P/Bb3bQK/n1R2qpR/1Rqb2b1/3n3r/2k5 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPh1xPg0 bPe1xLBd0 bPf1xNe0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPh7-h5 wPg2-g4 bPh5xg4 bPe7-e6 wPd2-d6 wLBf1-d5 bPe6xd5 bPf7-f5 wPe2-e5 wNb1-e4 bPf5xe4
+Kb2BqBB/n1QR4/2P2rR1/1kb2bb1/1pp5/1rrqR2p/n3Bq2/6B1 w - - 0 1 unknown: kernel: bPa1xPb0 bPf1xPe0 bPg1xPh0 bPc1xNb0 bPd1xNc0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPc7-c4 wNb1-b3 bPc4xb3 bPd7-d5 wPc2-c5 wNg1-c4 bPd5xc4
+4R1Q1/1KQ5/1b1rqbQ1/3q1br1/r2bp3/n1Q2Nn1/R5P1/N1nk2bQ w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPf1xPe0 bPg1xPh0 bPd0xDBc0 bPd0xLBc0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 wPc2-c4 wDBc1-c3 bPd4xc3 bPd7-d3 wLBf1-c2 bPd3xc2
+1kNQ4/1b2KnnN/r3N2B/B1p2n2/q1PQ1N2/3rQ3/1r3r1b/4qq1r w - - 0 1 unknown: kernel: wPa0xPb1 bPd1xPe0 bPe0xPf0 bPa0xRb0 bPg1xRf0 bPh1xLBg0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPd7-d5 wPe2-e4 bPd5xe4 wPf2-f3 bPe4xf3 bPa7-a5 wPb5-b6 wPb2-b5 wRa1-b4 bPa5xb4 bPg7-g3 wRh1-f2 bPg3xf2 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+nb2Q2Q/3p1n1N/4B2B/3NN3/4r2k/rnb3N1/qP1nbnK1/q1r3rB w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPg1xRf0 bPh1xRg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wRh1-g4 bPh5xg4
+1Nb2rnB/1r3q2/N2Bp1qp/2B1bn1n/4P2k/b1Q1n3/1N1B1n2/Q1Kq4 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPf1xRe0 bPh1xLBg0 bPg2xRh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f4 wPe2-e4 wRa1-e3 bPf4xe3 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4 wPh2-h7 wRh1-h6 bPg7xh6
+BQ6/4B1KN/1bbbr1n1/2Qq2N1/2p2bbb/1p5N/1Pr3Qq/Nqnk4 w - - 0 1 unknown: kernel: bPd1xPc0 bPe1xPf0 bPh1xPg0 bPa1xRb1 bPb1xRa0 extKernel: bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 bPh5xg4 bPa7-a5 wRa1-b4 bPa5xb4 wPa2-a4 wRh1-a3 bPb4xa3
+Q1N3N1/1r6/2k1Bq1b/nN1ppQ2/4r1p1/P5nq/bn3Nbr/BK2Q2b w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xRf0 bPh1xRg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f5 wRa1-f4 bPg5xf4 bPh7-h5 wPg2-g5 wRh1-g4 bPh5xg4
+2bNRrkn/3NR3/N1n1q2p/2N5/2b2n2/1Kpn3P/QpQp1bbQ/7r w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPg1xPf0 bPe1xDBd0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPg7-g5 wPf2-f4 bPg5xf4 bPe7-e5 wPd2-d5 wDBc1-d4 bPe5xd4
+4B1q1/r1p1R1B1/1B2Q2q/2PQ2n1/1pQ2bp1/2R1pbpB/Kn2r2p/1n4k1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPe0 bPf1xPg0 bPg0xNh0 bPh2xNg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPe2-e4 bPd5xe4 bPf7-f5 wPg2-g4 bPf5xg4 wPh2-h4 wNb1-h3 bPg4xh3 bPh7-h5 wNg1-g4 bPh5xg4
+Nn3N2/2bR3N/b1N2Q1q/1Nrp1bq1/1n3r1N/1n1p1r1n/1R2P3/K4k1b w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xDBf0 bPh1xLBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g3 wDBc1-f2 bPg3xf2 bPh7-h5 wPg2-g5 wLBf1-g4 bPh5xg4
+R1n2r2/1nNB4/qrBq1BB1/1Rb2b1b/1prR2nR/1P1p3n/k3K3/1b6 w - - 0 1 unknown: kernel: bPc1xPd0 bPf1xPe0 bPg1xPh0 bPa1xNb0 extKernel: bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPa7-a3 wPb2-b3 wNb1-b2 bPa3xb2
+2Kn1q2/5r1p/Bb1b4/B1N1N1pn/B2Np3/NB1qqPk1/2r1R3/4r1nb w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPe0 bPg1xPh0 bPc1xQb0 bPf1xRg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPe2-e4 bPd5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPc7-c4 wQd1-b3 bPc4xb3 bPf7-f6 wPg2-g6 wRa1-g5 bPf6xg5
+br2q2b/2n1rpq1/4PkB1/8/RQn1Q3/Q3K1Qn/1rQ1n3/B1rBr3 w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPe1xPf0 bPa0xRb0 bPg1xNf0 bPh1xNg0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPa7-a5 wPb5-b6 wPb2-b5 wRa1-b4 bPa5xb4 bPg7-g4 wNb1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wNg1-g4 bPh5xg4
+4B1K1/nP2qr2/7r/2Q2bb1/Q1BqQ3/Q1qq2bk/2r1r1n1/Q2RQ1q1 w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPe1xRd0 bPf1xDBe0 bPg1xNf0 bPh1xNg0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e4 wRa1-d3 bPe4xd3 bPf7-f6 wPe2-e6 wDBc1-e5 bPf6xe5 bPg7-g5 wPf2-f5 wNb1-f4 bPg5xf4 bPh7-h5 wPg2-g5 wNg1-g4 bPh5xg4
+1R1Bbk2/4b3/Prb2n1N/qR6/5rrP/1B1qb1Nr/2N1Q3/1Kn1nn1r w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPb0xPc0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPc2-c3 bPb4xc3 bPh7-h5 wPg2-g4 bPh5xg4
+3N2nr/1Q2B1qr/3K2Nq/nNP2q2/Rrn2b2/R4nPB/2qb1b2/2kb4 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPb0xPa0 bPg1xPh0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 wPa2-a3 bPb4xa3 bPg7-g5 wPh2-h4 bPg5xh4
+B1k2qnn/q1brP3/1R3qbr/1bQ2rp1/P5K1/1R6/2p1qqN1/R4NB1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPc0xPd0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPd2-d3 bPc4xd3 bPh7-h5 wPg2-g4 bPh5xg4
+nk2br2/N1p2Np1/1n1B2K1/b2BR2r/2rNP3/1R5P/b1q1bb1n/1Q1b4 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPb0xPa0 bPh1xPg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 wPa2-a3 bPb4xa3 bPh7-h5 wPg2-g4 bPh5xg4
+1b1R4/rP3Q1q/3p1q2/3Bn1R1/b1r2P1p/K6q/1r1Bk2n/N1rrB1R1 w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPf1xPe0 bPg1xPh0 bPd0xPc0 bPa0xNb0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 wPc2-c3 bPd4xc3 bPa7-a5 wPb5-b6 wPb2-b5 wNb1-b4 bPa5xb4
+n1r3k1/1rQ2n2/B3KPN1/3Br3/1P1r1bb1/qb2N2p/4r2b/NBn2b1R w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPf1xPe0 bPg1xRh0 bPh2xDBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h5 wRa1-h4 bPg5xh4 bPh7-h6 wPg2-g6 wDBc1-g5 bPh6xg5
+2bKqbB1/2Pn1Q2/nq3n2/2b2R1b/1P4B1/2r5/R3Q3/BN1nnn1k w - - 0 1 unknown: kernel: wPa0xPb1 bPc1xPd0 bPe1xPf0 bPg1xPh0 bPa0xPb0 bPb0xNa0 wPe0xRd2 extKernel: wPa2-a3 bPb7-b4 wPa3xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPa7-a4 wPb2-b3 bPa4xb3 wNb1-a2 bPb3xa2 wPe2-e4 bPd4-d3 bPd7-d4 bRa8-d5 wPe4xd5
+r2Q1r2/p1p2B1k/2Pnn3/1R5b/B3bQ2/RnRb2bK/rr2NP2/5q2 w - - 0 1 unknown: kernel: wPa0xPb1 bPd1xPe0 bPg1xPh0 bPf1xQe0 bPe0xDBd0 bPd0xNc0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 wPe2-e6 bPd7xe6 bPg7-g5 wPh2-h4 bPg5xh4 bPf7-f6 wQd1-e5 bPf6xe5 wPd2-d5 wDBc1-d4 bPe5xd4 wPc2-c4 wNb1-c3 bPd4xc3
+rB5n/qkP5/2np1N1B/7p/r1pQbB1p/N2Q4/2q3P1/q1br2RK w - - 0 1 unknown: kernel: wPa0xPb1 bPe1xPf0 bPg1xPh0 bPa0xPb0 bPd1xLBc0 bPc2xRd0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c5 wLBf1-c4 bPd5xc4 wPd2-d7 wRa1-d6 bPc7xd6
+B1k1b3/2N3K1/1q4qn/1Nr3b1/QP1rb3/3qR1Rn/2r1P3/Rnr1qb1Q w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xDBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e6 wPf2-f5 bPe6xf5 wPg2-g4 bPf5xg4 bPh7-h4 wDBc1-g3 bPh4xg3
+5N1n/3b1RbK/P2r4/4q2q/1k4bq/q2P1Q1r/p1bnB1rQ/1q1B1BR1 w - - 0 1 unknown: kernel: bPd1xPc0 bPe1xPf0 bPg1xPh0 bPa1xDBb0 bPb2xNa0 extKernel: bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g5 wPh2-h4 bPg5xh4 bPa7-a5 wPb2-b5 wDBc1-b4 bPa5xb4 bPb7-b6 wPa2-a6 wNb1-a5 bPb6xa5
+1bB1rB2/b3R3/rP3bKN/b1Bn4/k1bqp1P1/2bn3Q/r3r3/1q2Q1R1 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPf1xPe0 bPg1xPf0 bPh1xNg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h4 wPg2-g4 wNb1-g3 bPh4xg3
+B2r1Rnr/2R5/Q1Pqqb2/Prq1Bb2/1k1npN2/r7/1p3KQ1/b3qB2 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPf1xPe0 bPg1xPf0 bPh1xNg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+2r1k3/KRbNp3/1P1q4/1Q3B2/q2BbQ1P/R1p1q1n1/1qnr2B1/1r2b1b1 w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPf1xPe0 bPg1xPf0 bPh1xNg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f4 bPg5xf4 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+4RN2/1nkb1P1p/4r1r1/K1pPb1qb/1nb3r1/Rq1Q4/1n3B1p/N1Q1Q3 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPf1xPe0 bPg1xPh0 bPc0xLBb0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 wLBf1-b3 bPc4xb3
+3q2K1/2R1Nn1p/b1b5/2bBBp1q/1qNBp2b/3P1RP1/1N4r1/q2rk1n1 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPg1xPh0 bPf1xPe0 bPe0xQf0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPg7-g5 wPh2-h4 bPg5xh4 wPe2-e6 bPf7xe6 wPf2-f6 wQd1-f5 bPe6xf5
+nQ1NbKn1/N4rr1/BPp2P2/1b1R2r1/1qbnNr1N/8/n3R3/1kbn4 w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPf1xPe0 bPg1xPh0 bPa0xDBb0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPa4-a3 wPb2-b3 wDBc1-b2 bPa3xb2
+Nr1R1b2/n1B5/p4Rp1/1q3nb1/1RNq2K1/QP1b4/2r1Pkn1/1r1R2rr w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPf0xPg0 bPh1xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 wPg2-g3 bPf4xg3 bPh7-h3 wLBf1-g2 bPh3xg2
+1rn4B/2NP3P/2K1nBb1/1bQ1rR2/3q1bb1/q3N3/p3pNp1/rbN3k1 w - - 0 1 unknown: kernel: bPb1xPa0 bPh1xPg0 bPe1xPf0 bPc1xRb0 bPd1xLBe0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPh7-h5 wPg2-g4 bPh5xg4 bPe7-e5 wPf2-f4 bPe5xf4 bPc7-c5 wPb2-b5 wRa1-b4 bPc5xb4 bPd7-d5 wPe2-e5 wLBf1-e4 bPd5xe4
+q1N1NnR1/2N1r2k/p4Kbn/2b1pP2/2bNR1p1/BPnb3n/4pQ2/1r6 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPf1xPe0 bPg1xPh0 bPh0xLBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g6 wPh2-h5 bPg6xh5 wPg2-g5 wLBf1-g4 bPh5xg4
+K2N3q/P2pn3/q2k1bq1/R1p2P2/2B2rR1/5B1r/BbN2qnr/1bB5 w - - 0 1 unknown: kernel: bPa1xPb0 wPe0xPf1 bPg1xPh0 bPc1xPd0 bPb0xQa0 bPb0xRc0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 wPe2-e4 bPf7-f5 wPe4xf5 bPg7-g5 wPh2-h4 bPg5xh4 bPc7-c5 wPd2-d4 bPc5xd4 wPa2-a4 wQd1-a3 bPb4xa3 bPb7-b6 wPc2-c6 wRa1-c5 bPb6xc5
+nk1BN1b1/8/1n2R1p1/Bb5K/p2rp2R/1Pnq1PN1/2qq2r1/2r1BB2 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPd0xPe0 bPh1xPg0 wPc0xDBb1 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 wPe2-e3 bPd4xe3 bPh7-h5 wPg2-g4 bPh5xg4 wPc2-c3 bDBf8-b4 wPc3xb4
+1b1BbBK1/4p1Pp/1R3rr1/pN1qn2N/2B1b3/b1qn4/B2P1qk1/2R4b w - - 0 1 unknown: kernel: bPb1xPa0 bPf1xPe0 bPg1xPh0 bPc1xPb0 bPd1xQc0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPh2-h4 bPg5xh4 bPc7-c5 wPb2-b4 bPc5xb4 bPd7-d5 wPc2-c5 wQd1-c4 bPd5xc4
+BRqrQ1q1/P1Rr4/1n2n2k/2q1PQb1/b3R2r/Nb6/q3KQqq/r7 w - - 0 1 unknown: kernel: bPa1xPb0 bPc1xPd0 bPe1xPf0 bPg1xDBf0 bPh1xNg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g3 wDBc1-f2 bPg3xf2 bPh7-h5 wPg2-g5 wNb1-g4 bPh5xg4
+Br1q3B/1B3q2/1q1rbNp1/b3K3/n1Q5/kq1r2bP/2q1PR1b/1B2B3 w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPh1xPg0 bPe1xNd0 wPf0xNe1 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPh7-h5 wPg2-g4 bPh5xg4 bPe7-e5 wPd2-d5 wNb1-d4 bPe5xd4 wPf2-f4 bNb8-e5 wPf4xe5
+BQ4n1/3P1N2/1q1bN1r1/p5Pk/rN1r2R1/r6b/n1pnnKn1/2NN3n w - - 0 1 unknown: kernel: bPb1xPa0 bPd1xPc0 bPe1xPf0 bPg1xRf0 bPh1xDBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wRa1-f3 bPg4xf3 bPh7-h4 wPg2-g4 wDBc1-g3 bPh4xg3
+1Q1K1n1q/2R1r2p/2P1nN2/2b1R2b/1Nb3Np/2Q1p1pk/2P1r3/q2q2Q1 w - - 0 1 unknown: kernel: bPa1xPb0 wPd0xPc1 bPf1xPe0 bPg1xPh0 bPe0xLBf0 bPf0xDBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 wPd2-d4 bPc7-c5 wPd4xc5 wPe2-e6 bPf7xe6 bPg7-g5 wPh2-h4 bPg5xh4 wPf2-f6 wLBf1-f5 bPe6xf5 bPf5-f4 wPg2-g4 wDBc1-g3 bPf4xg3
+3n1b2/1nQ2q1n/5QR1/r1Pbrr1Q/2b1k3/pB2Pq2/KR1b4/BrR3q1 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPe1xPf0 bPg1xNf0 bPh1xNg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wNb1-f3 bPg4xf3 bPh7-h5 wPg2-g5 wNg1-g4 bPh5xg4
+4NnbK/3N4/2b2P2/nRqkNrbr/Qq4rr/1P1n4/2Br3q/Qb4N1 w - - 0 1 unknown: kernel: bPb1xPa0 bPc1xPd0 bPf1xPe0 bPg1xRf0 bPh1xDBg0 extKernel: bPb7-b5 wPa2-a4 bPb5xa4 bPc7-c5 wPd2-d4 bPc5xd4 bPf7-f5 wPe2-e4 bPf5xe4 bPg7-g5 wPf2-f5 wRa1-f4 bPg5xf4 bPh7-h6 wPg2-g6 wDBc1-g5 bPh6xg5
+2q4q/1p4QB/2nr1p2/2Q4P/4rk1r/2nRqqbn/3NQPbB/1Q1K3n w - - 0 1 unknown: kernel: bPa1xPb0 bPb0xPc0 bPd1xPe0 bPg1xRh0 bPh2xNg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 wPc2-c3 bPb4xc3 bPd7-d5 wPe2-e4 bPd5xe4 bPg7-g5 wPh2-h5 wRa1-h4 bPg5xh4 bPh7-h6 wPg2-g6 wNb1-g5 bPh6xg5
+1b3QB1/1p1b4/r2QN1R1/2QPnbn1/4k2P/1Kp5/5nqp/1NrQbr1b w - - 0 1 unknown: kernel: bPa1xPb0 bPd1xPc0 bPe1xPf0 bPg1xRh0 bPh2xDBg0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 bPd7-d5 wPc2-c4 bPd5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPg7-g4 wPh2-h4 wRa1-h3 bPg4xh3 bPh7-h6 wPg2-g6 wDBc1-g5 bPh6xg5
+BB1r4/2r1Nkqp/1n1q4/4b3/2brn2P/1B1rKB2/PnR1B2N/1b3q2 w - - 0 1 unknown: kernel: bPa1xPb0 bPb0xPc0 wPd0xPe1 bPg1xPf0 bPb0xQa1 bPa1xRb0 extKernel: bPa7-a5 wPb2-b4 bPa5xb4 wPc2-c3 bPb4xc3 wPd2-d4 bPe7-e5 wPd4xe5 bPg7-g5 wPf2-f4 bPg5xf4 bPb7-b5 wQd1-a4 bPb5xa4 wRa1-b3 bPa4xb3
+3rB1K1/n2pqR1b/kn1b2b1/N2p1P1r/Qr3n1N/2n2p2/6Q1/b2R2Q1 w - - 0 1 illegal: No possible last move
+3n4/R1rn2bP/bQ6/1rRq3P/Nq3r2/P4K1p/3r1pnB/2N1bn1k w - - 0 1 illegal: Other
+1r1bR3/2PQp3/3Q2Pb/2b1nQpr/RK1n4/2Pp1b2/4qk1n/1R1r3r w - - 0 1 illegal: Other
+1qr2q2/Bk3q2/1B4p1/B4b1R/1b1n4/N1b1N3/NK1p2rq/1QBR1nrq w - - 0 1 illegal: No possible last move
+Q6q/4pb1R/p1qBrR2/3pbq1K/3nr1nB/1RQ4b/2R2b2/1NN1nk2 w - - 0 1 illegal: No possible last move
+2b2R1Q/5Qn1/1pR1np2/qQ4rR/K1Nq2Bp/N1qpr3/2p2p1b/2k2N2 w - - 0 1 illegal: No possible last move, all moves rejected
+1nBn2n1/1r3q1b/rN1b1RN1/b1Np1Q2/1bN2N2/1pKn2k1/pR3r2/R7 w - - 0 1 illegal: No possible last move, all moves rejected
+b3r1nb/nNB2q2/1p4kB/1n5b/2R1N3/1q3B2/3KbRN1/2r1bRBn w - - 0 1 illegal: No possible last move
+4r1N1/6K1/1P3p1b/1p1B1r2/Q2nn1R1/bqR2pBN/1p3pb1/knQn3Q w - - 0 1 illegal: No proof kernel
+Nqrq2K1/3rnr2/n2b1qb1/2R3N1/Pk1N2b1/1r1n3R/7Q/1NB1b1Br w - - 0 1 illegal: No possible last move
+8/1prBp2r/1qr1Bbbn/1rqR2p1/BP1R1KQ1/1NN5/4B1bk/5bn1 w - - 0 1 illegal: Other
+nQ1R1B1r/3P3n/1pb1N2b/1K2B2n/1p2N2k/1pN4r/pp2p2R/3q1q1N w - - 0 1 illegal: Other
+2Rbb1n1/rQ1Np1p1/1B1q4/3n2kn/P1K5/p6Q/bq3qBn/1B2Q2R w - - 0 1 illegal: Other
+1bQN1n1r/3q3B/4b1RQ/Kq1rbPq1/3bqR1R/2bn2Q1/kp4N1/2q5 w - - 0 1 illegal: No possible last move
+4NB2/b1b4n/r4Q2/NR2r3/bKQ2r1q/1qppQ2n/3r1P1k/qrN2R2 w - - 0 1 illegal: No possible last move, all moves rejected
+5N1b/3Q1b2/P3bRb1/1p1rq1Qp/1knnp2K/p3NbQB/bN5r/6B1 w - - 0 1 illegal: No proof kernel
+2K1Nq1R/N2nP1N1/2rR1r2/Qq1B3n/2r4b/nb1nkN2/3b4/2b1bRq1 w - - 0 1 illegal: No possible last move, all moves rejected
+2k1bq1q/7n/N3R1rb/1Q1rR1B1/b1n1n1pr/6pP/N1KnR3/NqN5 w - - 0 1 illegal: No possible last move
+n4Qbq/PR3NK1/4Q2r/1n1b1r1q/Qn2n2R/5Q2/b1nb3n/kB2q2B w - - 0 1 illegal: No possible last move
+2q1R2Q/pb1qqkb1/2r2n1K/3rnR2/1p3NR1/1nBnQ3/R2rbP2/4N3 w - - 0 1 illegal: No possible last move, all moves rejected
+n1R1r3/1n1Q1nBk/1P1N4/2r2bb1/1B1R1nbp/Q3q2p/2K3Rn/2R3bq w - - 0 1 illegal: No possible last move
+N1b4q/Kq1Rb1p1/2QBnBBk/2b3qb/2bP2r1/1R3B1q/2n2p2/5Qr1 w - - 0 1 illegal: No possible last move
+1n3Nb1/3Pb2B/b1k1q3/2p1p1nN/R1N3nr/1B1qq1Nr/4RN2/K2q1r2 w - - 0 1 illegal: No possible last move, all moves rejected
+qNR3b1/R6P/1Br1qp2/Bk5q/N3brr1/4bR2/1N1b1Kn1/2n1Rb1b w - - 0 1 illegal: No possible last move, all moves rejected
+1b6/2BrR1RN/r1P2rpp/pB1p4/1n4rR/1bRq2r1/3q4/3kBNKn w - - 0 1 illegal: No possible last move, all moves rejected
+4Rn1b/1rn2nR1/1k1qrQ2/3bP3/1prq2Q1/2B1rBr1/1nK3rR/B5Q1 w - - 0 1 illegal: No possible last move
+k1qn4/5Q2/b2N3R/bnb4q/1nr1KR1P/2R2r2/r1bN2R1/1n1R1qNq w - - 0 1 illegal: No possible last move
+5q1r/4kqN1/1Np2bQn/N2rb1K1/2n1P1n1/1bq5/N1p1R1p1/1QNR1b2 w - - 0 1 illegal: No possible last move
+n2R1b1q/N1n1qq1b/5N2/kp4Q1/b2RKp1r/1Q2PQ1n/3R1q1p/2r2Q2 w - - 0 1 illegal: No possible last move
+r2r1q2/rN3R1N/p5P1/1nbrNRrb/8/R2p2Pr/q2q3k/1nQB1K2 w - - 0 1 illegal: Other
+B1nNRN1n/2nBr2n/1bb1q1rr/1NQ1b3/5bbq/8/PP3K1Q/k2b4 w - - 0 1 illegal: No proof kernel
+n7/bkPr2R1/r1q1bP2/4p3/1qbR3N/N1Qbq3/2nKbq2/BR2qQ2 w - - 0 1 illegal: No possible last move
+QnB3qk/8/qq1b3P/2nb3K/2B1Q1r1/1NRpN1r1/1p5P/b2bbrQ1 w - - 0 1 illegal: Other
+1r3k1q/N1bpq2n/2b1r1r1/b3N1pp/2P2B2/2B2QKq/n1P2Q2/2Qq2R1 w - - 0 1 illegal: Other
+B2bBQb1/p2brR1K/2bP2P1/2b4R/N3rQ1n/p1p5/3r3p/kq1n3B w - - 0 1 illegal: No possible last move
+1rk1r1bR/2N3qb/RBN1bB2/2r1R1P1/2bNn1P1/1n2r2r/3q4/b3b1K1 w - - 0 1 illegal: Other
+4rq1n/3k4/2p2B2/b3pR1q/p1NPbBP1/1bb4r/n1nN2R1/3Nr1BK w - - 0 1 illegal: No possible last move, all moves rejected
+1R6/qBrb1QNk/B2bB1rb/bn6/N3P1bP/5b2/qnbb2Kb/2B5 w - - 0 1 illegal: No proof kernel
+1B1nq2R/q3n3/1pnqrRQ1/4N1p1/PR5K/n1nb4/1b3Pk1/r2R1N1n w - - 0 1 illegal: No possible last move, all moves rejected
+8/2BK1p1n/PBrb1Nb1/1b1b2rP/3p1QBB/1k1p3b/Rq1qR3/3n3n w - - 0 1 illegal: No proof kernel
+3r3n/1p3p2/1RbR1BbQ/K6N/P3Rn2/pp1pb1b1/3RP2q/3Rq1rk w - - 0 1 illegal: No proof kernel
+1bb5/p4PRr/1b2KPrn/2nNb1R1/5N2/2NQpknQ/1b1Rq1n1/2n5 w - - 0 1 illegal: Other
+B1b1q1Bb/1KP1k1b1/5pQQ/2bRp3/r7/2Rq3r/3nBPnb/1Q2r2b w - - 0 1 illegal: No proof kernel
+2r1bNk1/1Q1q2p1/PPqpr3/n2BrRnQ/R5b1/4b1p1/R1n4K/R6b w - - 0 1 illegal: No possible last move, all moves rejected
+6n1/p1Rr1Rb1/1n1R1rb1/2q4q/2QRPnrk/1K1B1Qp1/1r2PnpB/8 w - - 0 1 illegal: Other
+R2r3N/2P3b1/R1q2Q1B/n1bNqnK1/bqPb1r1P/2b1b3/2k1nB2/6n1 w - - 0 1 illegal: Other
+1Qq1r2N/6R1/4Pb1b/Rb1PPbrK/Bp2n2n/B2k4/3q3r/q1qn3N w - - 0 1 illegal: Other
+b7/P2R1B2/B1rbrnbb/2PKn1b1/1q4kB/N4N2/1P1p1nr1/2n3qQ w - - 0 1 illegal: No proof kernel
+q1B2KRq/1n4nP/2QNbp2/n7/rb4rn/NBr2P2/b1qN1P2/4k2b w - - 0 1 illegal: Other
+1K1nqN2/1N1p3r/2P3p1/4bn1b/2PB2pQ/1Br1pPRr/1k4n1/2n1N2b w - - 0 1 illegal: Other
+6q1/q2Rp2R/nP5K/Q1p1Q3/1r2qq1b/2BPrNr1/bP4k1/n1bn3N w - - 0 1 illegal: Other
+2NqbR2/bP2q2k/1Bqq2rP/1b5n/Bn1r3p/1p1P4/q2KQq1R/6Q1 w - - 0 1 illegal: No proof kernel
+1B2r3/1K2PR1R/Np1BP2b/6n1/1Brrn2p/1rqn1brp/2P3N1/kn6 w - - 0 1 illegal: Other
+K1B2R2/1pbNn2n/qP1q2P1/nB4bQ/1r1b4/2P1bQ2/1qr1B1r1/4kb2 w - - 0 1 illegal: Other
+rq1qN1k1/2r1Rr2/Q1BP4/bbn1P3/3P1N1p/1qb1b2K/1b2Q3/N1qn4 w - - 0 1 illegal: Other
+q3bn2/r1P1Q1Q1/2Q1bpb1/2b1qBk1/KP1npN1q/4q3/R1P4p/3R3r w - - 0 1 illegal: Other
+6r1/2bn1pb1/3qN1nN/4k1Pq/bq6/QR1Qr1r1/N1P1R1Pr/K2b3q w - - 0 1 illegal: Other
+2N1nq2/3q1n1b/8/3rb1K1/NPR2Pb1/3RrPNB/N2b2qq/r1n2qk1 w - - 0 1 illegal: Other
+1r1N1rq1/1R2NBp1/3bQ1P1/3Pn1Nq/4n1P1/P1pkb2q/K4n2/bb4n1 w - - 0 1 illegal: Other
+1Q1Kn3/R4n2/2rP1bq1/1N2PPbb/q1pb1P1B/1n4nr/2k3bp/Q6R w - - 0 1 illegal: Other
+3N3n/n1Br1r1N/3p3R/Pn1PB3/4P2n/pn6/1brkP3/1Kn1qBbb w - - 0 1 illegal: Other
+n1q1bn2/4Q1Pk/1N2p1R1/r1bP1N2/4pbrb/1pbKp3/P2p1P2/5R1R w - - 0 1 illegal: No possible last move, all moves rejected
+7K/3RRP2/2q4q/2PPNp1b/bQpqqP2/1rn1P1qp/1nNk1br1/8 w - - 0 1 illegal: Other
+2N1nb1q/npq3b1/2NPP3/3pQ3/r4R1P/Ppp1K1P1/1R2r1b1/1rq1k3 w - - 0 1 illegal: No extended proof kernel
+rr1B1nR1/qPr1P3/3B3p/bk2P3/1p3r2/5p2/qP2P1qP/1Bb3nK w - - 0 1 illegal: Other
+1k2rB2/1B1pQ3/6N1/3r1qp1/1pn2bR1/2RK1b1N/p3QpNr/2Q2Br1 w - - 0 1 illegal: No possible last move
+n2Qr3/R1r3N1/1K1Qb3/3B3r/1Nq1b1R1/bkb1Q2n/bq2rB1b/2B2Rb1 w - - 0 1 illegal: No possible last move
+1N1rb3/b4k1r/5b1q/n1q1n1R1/2qp2r1/4QRr1/1N1Nq1BK/B1B1Qr1Q w - - 0 1 illegal: No possible last move, all moves rejected
+Qn1bqb1n/3Bq2N/b5KR/1b2R1p1/3kBQ1R/B1rrN2p/4b1q1/6Qr w - - 0 1 illegal: No proof kernel
+B3qb2/QR6/1BN2R1r/1q1N4/nQ1bb2q/B4brR/N2n2pp/k1rnK3 w - - 0 1 illegal: No proof kernel
+K3R3/2NNpk2/1q2b3/qp4n1/4n1n1/r1n2BbR/2B2NpB/Qnr1Q1Rb w - - 0 1 illegal: No possible last move, all moves rejected
+qbkq3N/p1qn3R/1p1r3p/RQ1N1n1K/2Q4q/3Q4/bB4n1/bRBB2r1 w - - 0 1 illegal: No proof kernel
+3n1KNb/4p1N1/R2r2n1/B2p2N1/3b1q1R/5BnN/k2qBQ1n/Nnn2r2 w - - 0 1 illegal: No possible last move
+qq2rB1b/1p1NnB1q/1p4nn/4NkrQ/1B1R4/KR4Rq/1B1r3q/3B4 w - - 0 1 illegal: No possible last move, all moves rejected
+B2RNbN1/1p2pbQ1/3BRb2/1R1K1b1N/N3r1r1/2b2k2/qb4p1/1N1r1n2 w - - 0 1 illegal: No possible last move
+1rn5/Q1bnkp1r/r2R4/B3B2B/1R2N1br/K1B1pR1q/5qr1/Br2N2q w - - 0 1 illegal: No proof kernel
+3n1Bq1/rqb1bNNN/1BB1r3/2R2K2/N2q1q2/1kb3p1/N2p2bn/Q1R2r2 w - - 0 1 illegal: No possible last move, all moves rejected
+b1R2R2/n1B3pp/2N5/1Nk1q2B/r1qqQ2n/3qr2K/b2bn3/1nB2RBB w - - 0 1 illegal: No proof kernel
+B1rR1rkq/Nrp1Qq2/5n2/1N1rR1b1/R2b1K1p/qN1b3b/1B1R4/2nR4 w - - 0 1 illegal: No possible last move, all moves rejected
+2KBR2r/r4k2/Rnb1rn1n/q2N4/4pnBQ/RRppb3/8/2Nr1nBR w - - 0 1 illegal: No proof kernel
+Bq2Q2B/1r3R2/1R2r2b/2k1B3/r1p1R1n1/bB2N2p/nbKpNnB1/6nb w - - 0 1 illegal: No proof kernel
+RB4Nn/R1pR2p1/B3bp1n/pN2q1R1/2n3rq/4Qr1k/2B2q2/bR1bK3 w - - 0 1 illegal: No possible last move, all moves rejected
+2N1Q1R1/2K1pBp1/B3r1r1/bnNp1b2/b1B1p3/Bn1b1R1N/6rk/R6b w - - 0 1 illegal: Other
+1r2K3/2pbbN1r/r5bN/r1R3b1/k4bn1/4bQB1/B1q1Bb1R/Nn1B2R1 w - - 0 1 illegal: No proof kernel
+2Rrk3/3rNqn1/Bpq3q1/4K3/p1N5/RrQR1r1b/3bB2B/qNBnn3 w - - 0 1 illegal: No proof kernel
+NBR3b1/n1rr1B1n/5b2/K3pp2/RRp1b1QB/rN2Nq1q/2Nq4/5q1k w - - 0 1 illegal: No proof kernel
+1b1R1N2/1n2K1pb/4RN1r/B3bN1B/2pQp1q1/2nqB3/n4pRb/kr4N1 w - - 0 1 illegal: No proof kernel
+1n1q4/2Rr4/1Kr1Q2N/2N2N1B/N2bQ1q1/Bnbr2q1/qq2N1r1/1R2b2k w - - 0 1 illegal: No possible last move, all moves rejected
+rN3nQ1/1K3R1R/5bNp/R2BRrr1/b2n1ppB/rn1p3k/1Q2qR2/3r4 w - - 0 1 illegal: No proof kernel
+b4bn1/2bN2RR/1RpbR2q/bp4B1/q1Q2NrB/2p2Kp1/4QrN1/2k5 w - - 0 1 illegal: No possible last move, all moves rejected
+2Kb1R2/rbp2p1n/q1B1Q1Qr/7B/4R1r1/p1p4k/r1NNN2N/1q3q1R w - - 0 1 illegal: No possible last move, all moves rejected
+qB3Q2/1n2b1r1/BB1pRqb1/1BrRp1K1/1q6/k6b/r2n1Qb1/1R1NnN2 w - - 0 1 illegal: No possible last move, all moves rejected
+2kb4/1n1qp1r1/1RK2BN1/1Q2NB1p/RN1b4/1nN1n1B1/3b4/r2bnbQn w - - 0 1 illegal: No possible last move, all moves rejected
+B1rQq3/n3q2R/2B3kN/b1pR2n1/1q1n4/1qN2q2/bprqQ3/BK3N1N w - - 0 1 illegal: No possible last move
+qR1BBbQ1/1r1pN1rB/2b3b1/N1NNK3/r2b3r/3R2p1/3n1Q2/q1nk2n1 w - - 0 1 illegal: No possible last move, all moves rejected
+n1R1r1r1/1k3bNn/1p1q1rQQ/p1R1N1N1/1br3rp/1q2n1B1/4BK2/1NQ5 w - - 0 1 illegal: No proof kernel
+1kBr1BQK/2pp1Qn1/1N6/4qn2/Nn1rn3/R2pq3/bbQB2Qr/1R2b3 w - - 0 1 illegal: No proof kernel
+Q1N2qK1/nn1BRR1p/NB2p2b/BR5b/rB1nq1bp/2b5/n1rQ4/1k6 w - - 0 1 illegal: No possible last move, all moves rejected
+1r1Rq1Qb/3N3q/1npK2Rp/3QQ1Nn/R1pp1B2/3B3R/1b3kqr/3b1n2 w - - 0 1 illegal: No proof kernel
+b4R2/1qr1pBQ1/3R1npr/Q3K1B1/3bRp1R/nr2p2N/k5BN/rb1n4 w - - 0 1 illegal: No proof kernel
+2kBQnr1/1r1n4/p1B1q2r/1Q1R1p2/pR4b1/1p2N2K/1N1n1Rrb/1R3q1N w - - 0 1 illegal: No proof kernel
+1rN1n1QK/n1kN1Rp1/1rB1R3/1p1qp1r1/1B1BQq1b/3bp3/3R3B/1b1b4 w - - 0 1 illegal: No proof kernel
+1RNqNnk1/p2R1r2/4B1qq/p1n1Q2p/QB1N1bQ1/p1r3b1/2NK4/1b4q1 w - - 0 1 illegal: No proof kernel
+b1N3nb/1Q2ppb1/pn1b1k1r/bB1RN3/3p1K1q/BN6/6Qr/1R1Q2Qb w - - 0 1 illegal: No proof kernel
+Nb2r2K/B1n1RRn1/1bBrBq2/1qrBr1N1/qB3r2/1b6/1B5k/Q4q1b w - - 0 1 illegal: No possible last move, all moves rejected
+2k1B1Rb/R2NRB2/1p6/4q3/Rq1n2rQ/1Nq2KBr/2qb2nb/1brB3q w - - 0 1 illegal: No possible last move
+4q3/B1K2R2/1bN2nnB/2n5/B1rB1RQ1/2r2Nn1/qNN1k1pq/r1q3bb w - - 0 1 illegal: No possible last move, all moves rejected
+2bk1b1r/r2N1b2/QN1R1nq1/2b1KRB1/b2p1qNp/4bNp1/B1n3RR/8 w - - 0 1 illegal: No possible last move
+BN6/BN1pqN2/Knp1RnQb/5rnN/p1k2B2/5qR1/2rq1Bb1/1nq5 w - - 0 1 illegal: No proof kernel
+b1k2B2/K1B5/1R2q1Nb/pnN1qN2/1pn2pr1/5BB1/1q4pr/n1Q1NqR1 w - - 0 1 illegal: No proof kernel
+QRq3Q1/3Q2b1/Q7/1Qb1k2b/QR4nN/rnq1b3/1Br2q2/1r1bB1Kn w - - 0 1 illegal: No possible last move, all moves rejected
+NK1B1N2/Rp1q1r1q/B2p4/B1R5/p2p1BR1/4rk2/nBr3b1/q1nn3B w - - 0 1 illegal: No proof kernel
+R3BrR1/5bpK/2N3Rq/n3rr2/2brNQ1p/qk2Nb2/q1Nb4/R5Q1 w - - 0 1 illegal: No proof kernel
+1n2N3/1b1p1r1N/3qR3/2qN1k2/2p1rp2/1BRn2KN/1r1rRR2/2Qb2nQ w - - 0 1 illegal: No possible last move, all moves rejected
+RK1B3N/P2B1r1q/1Nq2bb1/pn4N1/4brqk/2bR4/1p2n3/r1rQ1RB1 w - - 0 1 illegal: No proof kernel
+r6R/r4n1B/3k2n1/1B1qr1n1/R4q1N/1n3bPn/1Rq1Q1Nr/3Q2BK w - - 0 1 illegal: No possible last move
+2r2KN1/5RPN/1p2QR1b/pBbBb2p/2Q3QB/r5qn/1kp1n1p1/8 w - - 0 1 illegal: No possible last move
+n2b4/2B3bP/1n1K2QR/1Q2N3/RN1B2np/1rq1Q3/q2rn3/r2krn1R w - - 0 1 illegal: No proof kernel
+7n/1k2n1bQ/b3b1B1/n1RRKr1N/B3p3/5N2/1PbrRrq1/B1r1q1Q1 w - - 0 1 illegal: Other
+5b1R/3n4/nN1R1bQb/1k1Pbb2/n1R2Bp1/B7/N1q1N1rq/K1qQ1b2 w - - 0 1 illegal: No possible last move
+1qK1NQB1/p1bN1q2/1p3n2/QBqR2b1/R4P2/r1b5/p1R1b3/2brk2N w - - 0 1 illegal: No possible last move, all moves rejected
+B5r1/BK3N1b/rq1qp2p/P4R1Q/1q1r1b2/1Rn5/pQRQb2b/1N4k1 w - - 0 1 illegal: No possible last move, all moves rejected
+7K/2ppk1q1/2bn1qb1/2pBr3/pPnn1b2/1RQ5/NR1N3Q/2B1b1RB w - - 0 1 illegal: No possible last move, all moves rejected
+b5r1/2R1Q3/2rn2n1/1N6/1kBNq1Qb/R2qq3/b1rqnrPq/Q2R1KB1 w - - 0 1 illegal: No possible last move, all moves rejected
+1n2nnq1/3r1R2/kn1NR2Q/qrKb4/3QP3/NbN2B2/2bb2B1/1br3Bb w - - 0 1 illegal: No possible last move, all moves rejected
+nKQq1r1n/bP5Q/1BQRb3/1q3n1q/k1r2NN1/r3Nq1n/b2bR3/7B w - - 0 1 illegal: No possible last move
+2B2Q1n/QPqn4/6qB/Npn1k1nN/R3n1b1/2rq4/1qR2bNK/Q4qr1 w - - 0 1 illegal: No proof kernel
+2Q3rr/1q2b2R/p1B1q1r1/1NB2Qq1/1B1b1nKb/1r1P2nN/2R2Qr1/kb6 w - - 0 1 illegal: No possible last move, all moves rejected
+n3Q1n1/BP6/3nnrQ1/2R3nB/Qp1b1r2/r1Rr2qb/kB2NN1K/1qq5 w - - 0 1 illegal: No proof kernel
+1B4K1/b1rq2q1/n5B1/1nkbR3/QR1pr1N1/R2q1Qb1/1r3q1P/bN2Nn2 w - - 0 1 illegal: No possible last move
+nBB1K3/1NrNrR1n/b1kr2Q1/bR6/1q1q1br1/7n/1p4Pp/r1B2RQ1 w - - 0 1 illegal: No possible last move, all moves rejected
+K2Nq2q/2qk2q1/QqbprR1r/2b3QB/1N4Pr/Bn2N3/1b1Q2pR/3n4 w - - 0 1 illegal: No proof kernel
+2Qn1n2/3b3R/r6p/2b3Q1/N2QRr1B/qk2Nnb1/1Pprq1BR/2K1r1q1 w - - 0 1 illegal: No possible last move, all moves rejected
+1NN1BB2/4R2P/1br1n1NQ/nq3Q2/1pQ1r1rq/kb2K1bb/q2n1R1p/8 w - - 0 1 illegal: No proof kernel
+QBK2N2/3N1Rq1/3q1RPb/1q1r3q/Bp3q1n/pqk4q/Qn3rR1/3bN3 w - - 0 1 illegal: No proof kernel
+2QrBr2/R1Qr3p/1B1n4/1N3q2/KR1b2nQ/1N2P1pn/1nb1B1nk/3r1q2 w - - 0 1 illegal: No proof kernel
+2nqnb2/Bp1rQN2/3r1B2/pN1n1rr1/Pk1B1R2/rN1b4/1q6/QKR4n w - - 0 1 illegal: No possible last move
+n7/2bQ1r1R/1Prp1n2/Rnp1q3/1Qb1b1B1/B4nRK/1N1Nq2N/2k2qb1 w - - 0 1 illegal: No proof kernel
+n1RR3r/qqQB1Q2/pb3Pn1/2K4b/1nRrN1rk/3bB1n1/1pB5/4N2b w - - 0 1 illegal: No possible last move, all moves rejected
+nrBb1K1r/1rpR1NN1/6qB/kPQ1n3/2bp3R/2b4R/7B/3nbrqQ w - - 0 1 illegal: No proof kernel
+3K2q1/bk4B1/4QP1r/rrr3n1/rR1p1pnB/1B2n1N1/N3Q1b1/1nr3RN w - - 0 1 illegal: No proof kernel
+k4r1b/2B1bq2/bRnPn1N1/1Q4r1/B6r/1nq1Q2p/1R1Qpp1K/1q1N3N w - - 0 1 illegal: No proof kernel
+k1NQnK1Q/2Br3b/BrN3B1/b1P5/1q1Rp2p/1rpb4/rR2nn2/5rN1 w - - 0 1 illegal: No proof kernel
+rRBn2rr/p1N3RP/prn1QK2/1Q1NQ3/p2b3k/2R2q2/1Bb1b2r/n7 w - - 0 1 illegal: No proof kernel
+2Q4n/1p2b1b1/2Nn1B1K/1rn1p1PR/Q1q2np1/1bnB3R/Nkq2r2/1B3Q2 w - - 0 1 illegal: No possible last move, all moves rejected
+2rb4/4k1pR/3q3R/1R1n1BPn/1b1Qqr2/Kb3r1r/Qp1p2qN/B2Q3N w - - 0 1 illegal: No possible last move, all moves rejected
+2qBR2n/BB1QQbpn/1r4r1/p1Nqq3/n7/pK1Pbb1R/1bR5/1kN5 w - - 0 1 illegal: No possible last move
+5nBr/3Bb1pQ/2Rp1q1B/bnpQ3P/1kr1b3/R1rR2K1/q2bn1N1/4N3 w - - 0 1 illegal: No proof kernel
+bQn1nb2/N2p1B1r/n2qn2K/2kpq3/5RrN/3p4/3PQRNq/1BbQ4 w - - 0 1 illegal: No proof kernel
+N7/2qp2Q1/1q1pBp2/Kbq1N3/1n1b1rNP/R1Q2bnn/b2R1r2/Bk1B4 w - - 0 1 illegal: No possible last move, all moves rejected
+b1nrQ3/1BP2R2/1nK3Q1/R5pb/1q2R2N/4b2p/1pNnk1B1/1qrq1bB1 w - - 0 1 illegal: No proof kernel
+B2n1RNR/4Q3/1q1b1q1N/1p1KB2b/p1B1q1p1/5q2/1PqnqQr1/1kr4R w - - 0 1 illegal: No possible last move, all moves rejected
+Nr1k1KbB/R1nN1Qp1/1N1b1p2/2q3r1/1b2b3/3P3b/1pBQn3/nn4RQ w - - 0 1 illegal: No possible last move, all moves rejected
+2kr3r/3NnK2/2r2nn1/1pBR1Bq1/n1P3B1/1p5N/1p2Qb1R/Qbr2R1b w - - 0 1 illegal: No proof kernel
+1K1Br3/2qp2Rn/bBNr3r/1k1Ppqn1/5Qp1/1n4nR/Qb2NN2/rQ6 w - - 0 1 illegal: No possible last move
+5n2/1npB1B1b/1rn2k1B/4r2P/5pp1/RQ1n2r1/1bN2rQ1/q1NNKRq1 w - - 0 1 illegal: No possible last move
+1K6/1Pb3r1/pRBnRR1n/2q4n/1p1B2N1/n2NQp1b/qbk5/br2QQ2 w - - 0 1 illegal: No proof kernel

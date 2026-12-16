@@ -1,0 +1,8 @@
+Mode A (minK <= caps, caps <= 4):
+  Raw layer sizes (f=0..8):       [1, 7, 28, 42, 58, 84, 108, 117, 127]
+  Minimized DFA sizes (f=0..8):   [1, 7, 9, 17, 28, 33, 40, 38, 6]  (max=40, outputs=6)
+  Output values: [0, 1, 2, 3, 4, 5]
+Mode B ((wMiss, bMiss) split, wM+bM <= 4):
+  Raw layer sizes (f=0..8):       [1, 7, 39, 77, 221, 282, 615, 1015, 1517]
+  Minimized DFA sizes (f=0..8):   [1, 7, 11, 33, 88, 179, 388, 588, 46]  (max=588, outputs=46)
+Cross-check vs naive O(8^2) interval DP: 50,000/50,000 EXACT MATCHES (Mode A & Mode B) in 6.12s

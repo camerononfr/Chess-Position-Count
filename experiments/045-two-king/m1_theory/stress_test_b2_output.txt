@@ -1,0 +1,62 @@
+python-chess version: 1.11.2
+=== PART 1: CONSTRUCTIVE SHARP-BOUNDARY LEGAL GAMES FROM S_0 (0 NULL MOVES) ===
+  [PASS] quiet_dblchk_btm_N_plus_Q          plies=13 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | rn1qkbnr/1ppb1ppp/3N4/p7/8/8/PPPPQPPP/R1B1KBNR b KQkq -
+  [PASS] quiet_dblchk_wtm_n_plus_q          plies=16 stm=w k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | r3kbnr/pppbqppp/8/8/P6P/5nP1/1PPP1P2/RNBQKBNR w KQkq -
+  [PASS] capture_dblchk_btm_Nx_plus_Q       plies=13 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | rn1qkb1r/1ppb1ppp/p4N2/8/8/8/PPPPQPPP/R1B1KBNR b KQkq -
+  [PASS] capture_dblchk_wtm_nx_plus_q       plies=16 stm=w k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | r3kbnr/pppbqppp/8/8/P6P/5n2/1PPP1PP1/RNBQKB1R w KQkq -
+  [PASS] prom_quiet_Q_dblchk_Rc7_f8Q        plies=37 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | r2q1Q1r/ppR3kp/3b1p2/2p4P/2n3P1/2N5/PP3P2/4K1NR b K -
+  [PASS] prom_quiet_B_dblchk_Rc7_f8B        plies=37 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | r2q1B1r/ppR3kp/3b1p2/2p4P/2n3P1/2N5/PP3P2/4K1NR b K -
+  [PASS] prom_capture_R_dblchk_Rc7_fxg8R    plies=37 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | r2q1bR1/ppR3kp/5p2/2p4P/2n3P1/2N5/PP3P2/4K1NR b K -
+  [PASS] prom_quiet_N_dblchk_Rc7_f8N        plies=39 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | r2q1N1r/ppR4k/3b1p1p/2p4P/2n3P1/P1N5/1P3P2/4K1NR b K -
+  [PASS] castling_OO_check_wtm              plies=12 stm=w k_loc=0 k_tot=1 k_fix=0 ep=-  R3=True | rn1q1rk1/pppb2pp/7n/2b5/8/5K2/PPPP1PPP/RNBQ1BNR w - -
+  [PASS] castling_OOO_check_wtm             plies=16 stm=w k_loc=0 k_tot=1 k_fix=0 ep=-  R3=True | 2kr1b1r/ppp2ppp/n3bn2/8/3Kp3/8/PPP2PPP/RNB2BNR w - -
+  [PASS] ep_capture_dblchk_Re1_exd6ep       plies=17 stm=b k_loc=1 k_tot=2 k_fix=0 ep=-  R3=True | 1nbq1bnr/1pp1kppp/r2P4/8/p2p4/P2B1N2/1PP2PPP/RNBQR1K1 b - -
+  [PASS] ep_capture_disc_captured_pawn      plies=23 stm=b k_loc=0 k_tot=1 k_fix=0 ep=-  R3=True | rn1q1bnr/2p1p1pp/p1bP1p2/R5k1/1P6/2N1P3/3P1PPP/2BQKBNR b K -
+  [PASS] fixed_ep_pawn_check_wK_d4          plies=10 stm=w k_loc=1 k_tot=1 k_fix=1 ep=e6 R3=True | rnbqkbnr/1ppp1ppp/8/3Pp3/3K4/p7/PPP1PPPP/RNBQ1BNR w kq e6
+  [PASS] fixed_ep_pawn_check_wK_f4          plies=12 stm=w k_loc=1 k_tot=1 k_fix=1 ep=e6 R3=True | rnbqkbnr/1ppp1ppp/8/3Pp3/4PK2/8/PpP2PPP/RNBQ1BNR w kq e6
+  [PASS] fixed_castle_Rh8_diag_wK_g7        plies=28 stm=w k_loc=0 k_tot=0 k_fix=0 ep=-  R3=True | rq1nk2r/ppp1ppKP/2bp1np1/8/8/2P2N1B/P1PPPP1P/RNBQ1R2 w kq -
+  [PASS] non_attacking_adjacent_pieces      plies=22 stm=w k_loc=0 k_tot=0 k_fix=0 ep=-  R3=True | 1nb1k1nr/1pp1pp1p/3q2p1/p2rb2P/P3K3/3p1P2/1PP3P1/RNBQ1BNR w k -
+PART 1 SUMMARY: 16/16 constructive boundary games replayed strictly from S_0 (0 null moves): ALL PASS!
+
+=== PART 2: MINIMAL ILLEGAL k_loc == 2 TWEAKS COVERING ALL ATTACKER PAIRS ===
+  [PASS] wtm_p_plus_p                   k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_p_plus_n                   k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_p_plus_adj_orth_r          k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_p_plus_adj_orth_q          k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_p_plus_adj_diag_b          k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_p_plus_adj_diag_q          k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_n_plus_n                   k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_n_plus_adj_orth            k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_n_plus_adj_diag            k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_adj_orth_plus_orth         k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_adj_orth_plus_diag         k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_adj_diag_plus_diag         k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] wtm_fixed_Rh8_h7_plus_n        k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] wtm_fixed_Rh8_g8_plus_q        k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] wtm_fixed_Ra8_a7_plus_b        k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] wtm_fixed_Ra8_b8_plus_n        k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] wtm_fixed_EP_d4_plus_p         k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] wtm_fixed_EP_f4_plus_n         k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] wtm_fixed_EP_d4_alone_PASS     k_loc=1 k_fix=1 R_2=True R_3=True
+  [PASS] wtm_fixed_Rh8_h7_alone_PASS    k_loc=1 k_fix=1 R_2=True R_3=True
+  [PASS] btm_P_plus_P                   k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] btm_N_plus_R                   k_loc=2 k_fix=0 R_2=True R_3=False
+  [PASS] btm_fixed_EP_d5_plus_N         k_loc=2 k_fix=1 R_2=True R_3=False
+  [PASS] btm_fixed_Rh1_h2_plus_Q        k_loc=2 k_fix=1 R_2=True R_3=False
+PART 2 SUMMARY: 24/24 minimal k_loc=2/1 controls PASS!
+
+=== PART 3: BIASED ADVERSARIAL LEGAL-GAME FUZZER (TRYING HARD TO BREAK B2) ===
+Seeds:                [20260451, 20260452, 20260453, 20260454, 20260455, 20260456]
+Total games:          1,500
+Total legal plies:    165,476 (WTM=82,682, BTM=82,794)
+k_loc histogram:      k_loc=0: 147,015 | k_loc=1: 18,461 | k_loc>=2: 0
+Legal double checks:  57 (of which 1-close+1-distant k_loc==1: 55)
+EP-right plies:       430 (of which k_fix==1 EP pawn check: 40)
+Special moves made:   EP_captures=250, Castles=450, Proms(Q/R/B/N)=246/253/208/192
+B2 VIOLATIONS:        0
+FLIP MISMATCHES:      0
+R_3 FALSE EXCLUSIONS: 0
+Elapsed:              282.27s
+PART 3 SUMMARY: 0 B2 VIOLATIONS, 0 FLIP MISMATCHES, 0 R_3 FALSE EXCLUSIONS � PASS!
+
+=== ALL STRESS TESTS PASSED ===

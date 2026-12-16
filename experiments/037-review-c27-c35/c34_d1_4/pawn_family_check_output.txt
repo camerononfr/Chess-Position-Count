@@ -1,0 +1,4 @@
+KQvKP: listed (canonical) = 31352, with flips = 62704; listed positions where my code DOES find a predecessor: 0
+KQvKP: random sample of 100000 statically legal positions (seed 20261207): 176 in the list; disagreements: 0
+KPvKP: listed (canonical) = 34480, with flips = 68960; listed positions where my code DOES find a predecessor: 0
+KPvKP: random sample of 100000 statically legal positions (seed 20261208): 467 in the list; disagreements: 0

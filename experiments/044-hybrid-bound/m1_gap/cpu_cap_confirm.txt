@@ -1,0 +1,23 @@
+﻿[2026-12-08 23:42:54.910 +11:00] PID=30112 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\gap_decomp.py
+[2026-12-08 23:48:18.287 +11:00] PID=1716 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\audit_proofkernel.py
+[2026-12-08 23:48:18.821 +11:00] ChildPID=41816 ParentPID=1716 Name=python PriorityClass=BelowNormal ProcessorAffinity=2
+[2026-12-08 23:50:34.911 +11:00] PID=1716 ExitCode=-1 Out=experiments\044-hybrid-bound\m1_gap\audit_proofkernel_output.txt
+[2026-12-08 23:51:16.378 +11:00] PID=8080 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\audit_proofkernel.py
+[2026-12-08 23:51:16.918 +11:00] ChildPID=39412 ParentPID=8080 Name=python PriorityClass=BelowNormal ProcessorAffinity=2
+[2026-12-09 00:07:21.742 +11:00] PID=8080 ExitCode=-1 Out=experiments\044-hybrid-bound\m1_gap\audit_proofkernel_output.txt
+[2026-12-09 00:08:00.575 +11:00] PID=42912 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\audit_proofkernel.py
+[2026-12-09 00:08:01.115 +11:00] ChildPID=15552 ParentPID=42912 Name=python PriorityClass=BelowNormal ProcessorAffinity=2
+[2026-12-09 00:08:31.747 +11:00] PID=42912 ExitCode=1 Out=experiments\044-hybrid-bound\m1_gap\audit_proofkernel_output.txt
+[2026-12-09 00:10:04.544 +11:00] PID=37904 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\audit_proofkernel.py
+[2026-12-09 00:10:22.240 +11:00] PID=37904 ExitCode=0 Out=experiments\044-hybrid-bound\m1_gap\audit_proofkernel_output.txt
+[2026-12-09 00:11:59.238 +11:00] PID=9444 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\audit_proofkernel.py
+[2026-12-09 00:12:00.391 +11:00] ChildPID=14916 ParentPID=9444 Name=python PriorityClass=BelowNormal ProcessorAffinity=2
+[2026-12-09 00:12:15.545 +11:00] PID=9444 ExitCode=0 Out=experiments\044-hybrid-bound\m1_gap\audit_proofkernel_output.txt
+[2026-12-09 00:13:00.197 +11:00] PID=8200 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\audit_proofkernel.py
+[2026-12-09 00:13:00.756 +11:00] ChildPID=25904 ParentPID=8200 Name=python PriorityClass=BelowNormal ProcessorAffinity=2
+[2026-12-09 00:13:14.404 +11:00] PID=8200 ExitCode=0 Out=experiments\044-hybrid-bound\m1_gap\audit_proofkernel_output.txt
+[2026-12-09 00:13:37.272 +11:00] PID=16140 Name=texelutil PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\builds\texel-patched\texelutil.exe -j 1 proofgame -f < texel_cap_check_in.fen
+[2026-12-09 00:13:38.794 +11:00] PID=16140 ExitCode=0 Lines=60
+[2026-12-09 00:58:32.975 +11:00] PID=16388 Name=python PriorityClass=BelowNormal ProcessorAffinity=2 Cmd=D:\tools\venv\Scripts\python.exe -B -I experiments\044-hybrid-bound\m1_gap\gap_decomp.py
+[2026-12-09 00:58:34.088 +11:00] ChildPID=23316 ParentPID=16388 Name=python PriorityClass=BelowNormal ProcessorAffinity=2
+[2026-12-09 01:01:40.332 +11:00] PID=16388 ExitCode=0 Out=experiments\044-hybrid-bound\m1_gap\gap_decomp_output.txt

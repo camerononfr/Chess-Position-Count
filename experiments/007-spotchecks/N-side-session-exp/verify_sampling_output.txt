@@ -1,0 +1,49 @@
+=== 1. INDEPENDENT CPR COMBINATORIAL TABLE CHECK ===
+  [PASS] Clean-room exact cpr table built in 4.43s.
+  [PASS] Total N, all 18 WTM cases, caps, pawns, caps_pawns match cpr_exact_strata.json digit-for-digit.
+
+=== 2. INDEPENDENT PART 1: OPTIMAL PI, MINIMAX CLOSED-FORM & AUTOMATIC-ONLY ===
+  Osterlund: L=4.823692e+44, SD=1.974300e+41, +-95%=0.08022%, a/(a+b)=0.98985
+  Pilot: p_s=0.0831706, p_c=0.0564026, mu1_c=0.979973, mu2_c=0.970843, kappa_c=1.010929
+  Pilot timings: gen=20.87us, s1_raw=48.72ms, s2_clean=33.31s (2679), s2+ret=42.81s
+  Dry timings:   gen=9.47us, s1=31.97ms, s2=18.37s (276)
+  [PASS] Dry-run idle (fixed S2): closed-form pi_mm=0.001238 (+6.09%), pi*_set=0.000978, pi*_auto(GS)=0.000652
+  [PASS] Central (40ms S1, clean 33.3s S2): closed-form pi_mm=0.001016 (+6.48%), pi*_set=0.000812, pi*_auto(GS)=0.000535
+  [PASS] Pilot overall (40ms S1, 42.8s S2+ret): closed-form pi_mm=0.000891 (+6.69%), pi*_set=0.000718, pi*_auto(GS)=0.000469
+
+=== 3. INDEPENDENT 1M CHECK: m_BC, NAIVE REJECTION BIAS SIGN, EXACT p_s_BC, CONTROL VARIATES ===
+  Streamed 1M in 18.57s.
+  v1_cpr=17.0473 (author 17.0473), v1_BC=9.9240 (author 9.9240)
+  gamma = N_BC(cpr)/N_cpr = 0.604684, P(budC=0) = 0.606651
+  [FINDING - SIGN BUG] True naive rejection bias (N_BC/N)/P(budC=0) - 1 = -0.3243% (matches math.md -0.324%!)
+                       Author README.md & part3_4_output printed INVERTED ratio P(budC=0)/(N_BC/N) - 1 = +0.3253%!
+  [CHECK - EXACT p_s_BC] On 1M: E[m_BC_cpr/m_cpr | S=1] = 0.995175 -> exact p_s_BC / (p_s/gamma) = 0.995175
+    (Exact zero-gen-cost P1 CPU ratio using exact p_s_BC = 0.95809 vs approx 0.96273)
+  [CHECK - h_BC full vs cpr] positions with m_BC_full != m_BC_cpr: 28; mean(h_full)=0.603854, mean(h_cpr)=0.603832 (gamma=0.604684)
+    R^2(h_full)=0.038419, R^2(h_cpr)=0.038423 (author reported 0.038419)
+
+=== 4. INDEPENDENT PILOT 10M, 3-PHASE, AND STAGE-2 VERIFICATION ===
+  Streamed Pilot 10M in 6.79s.
+  Survivor moments: mu1_s=0.978191, mu2_s=0.968436, kappa_s=1.012099 (author 0.978191, 0.968436, 1.012099)
+  [FINDING - 3P 1/m RATIO FORMULA] v_ratio1 author (v1 - v0_w) = 5.76078, EXACT delta-method = 5.74464 (diff = -0.01614)
+    Central P0+1 speedup: author=2.5552x vs exact=2.5619x; Total speedup: author=1.8109x vs exact=1.8136x
+  [PASS] Pilot 10M caps cost-weighted Opt CPU ratio = 0.9721 (author 0.9721)
+  [PASS] 3P caps_pawns (H=39): vr_prop=0.7622, vr_ney=0.7210, OOS 5M->5M=0.7246 (author 0.7622, 0.7210, 0.7246)
+  Stage-2 pawns candidate bin moments (omega, E[1/m^2]):
+    le3 : omega=0.508390, mu2=0.999992
+    4-5 : omega=0.353787, mu2=0.982410
+    6-7 : omega=0.118709, mu2=0.868134
+    ge8 : omega=0.019114, mu2=0.619334
+  [FINDING - STAGE-2 mu2 OMISSION IN part5]
+    WITHOUT mu2 (part5): raw_all41=0.6737, EB_all41=0.6776, OOS ost->cpr=0.7406 (E[hard]=1.25x), OOS cpr->ost=0.6601 (E[hard]=1.08x)
+    WITH    mu2 (exact): raw_all41=0.6968 (part2b=0.6968), EB_all41=0.7009, OOS ost->cpr=0.7720 (E[hard]=1.25x), OOS cpr->ost=0.6758 (E[hard]=1.07x)
+
+  [PASS] Thinning: RB var ratio=1.009960, P1 CPU ratio=0.987996 (author 0.987996), S2 ratio=0.989189 (author 0.989189)
+
+=== 5. INDEPENDENT CHECK OF README L193 POOLING ARITHMETIC ===
+  [FINDING - README L193] Central 4d 3P+P1+S2: K=3.7477 -> exact w_Ost (eq CPU saved)=6.65% (README L193 says +8.8% Central / +4.9% Dry-run!)
+    exact CI gain=+3.50% (README says +3.4% / +2.4%), pooled +-95%=0.0207% (3.88x vs Ost)
+    Total speedup vs baseline (pi=0.001): without mu2=2.448x, WITH mu2=2.406x
+  [FINDING - README L193] Dry-run 4d 3P+P1+S2: K=4.4855 -> exact w_Ost (eq CPU saved)=4.73% (README L193 says +8.8% Central / +4.9% Dry-run!)
+    exact CI gain=+2.45% (README says +3.4% / +2.4%), pooled +-95%=0.0175% (4.60x vs Ost)
+    Total speedup vs baseline (pi=0.001): without mu2=2.491x, WITH mu2=2.453x

@@ -1,0 +1,15 @@
+=== @verifier-audit INDEPENDENT SYNTHETIC FEN PERTURBATION TESTS (COMPUTED) ===
+  [Test 1] Non-pawn piece-square permutations (including STM flip): 12/12 PASS->unknown (identical kernel='wPa0xNb1 wxN bxN'), 12/12 FAIL->'No proof kernel' -> PASS
+  [Test 2] Bishop square-colour swap: 8wP (c1->b1)=unknown:->'Other', 1-sq shift (f4->e4)=unknown:->'No proof kernel' -> PASS
+  [Test 3A] Same-dark-colour Bc1 -> Bd4 behind b2,d2: unknown: -> 'illegal: No proof kernel forced: bxDB' -> PASS
+  [Test 3B] e8 blockedByKing canRQProm (proofkernel.cpp:87-96): Qa4+'k'='No proof kernel', Qa4+'-'='unknown:', Qd8+'k'='unknown:' -> PASS
+  [Test 3C] Sealed Qa1/Rd1 behind rank-2 pawns: 32-man='illegal: Other', 31-man='illegal: Other'
+  [Test 4] ExtProofKernel (wPa x bDB onto b2+b3 vs b2+b4): 3/3 non-pawn perms = 'No extended proof kernel', slide b3->b4 = 'unknown:' -> PASS
+  [Test 5] Castling mask perturbation: h8-rook ('k'='No proof kernel' vs '-'='unknown:'), d8-Q-prom ('k'='No proof kernel' vs '-'='unknown:') -> PASS
+  [Test 6] 2x2 (TEXEL_PATCH_EP x TEXEL_PATCH_NFI) matrix on C9 & C10 witnesses:
+    EP=0_NFI=0: C9='illegal: No possible last move, ' | C10='illegal: No proof kernel forced: wxLB'
+    EP=0_NFI=1: C9='illegal: No possible last move, ' | C10='unknown: kernel: bPb1xPa0 bPa0xPb0 wPe0xPf'
+    EP=1_NFI=0: C9='unknown: kernel: wxLB wxDB wxPf1' | C10='illegal: No proof kernel forced: wxLB'
+    EP=1_NFI=1: C9='unknown: kernel: wxLB wxDB wxPf1' | C10='unknown: kernel: bPb1xPa0 bPa0xPb0 wPe0xPf'
+
+ALL 6 SYNTHETIC TEXEL PERTURBATION FAMILIES PASSED.

@@ -1,0 +1,86 @@
+Finding proof kernel for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 80 queue: 0 nodes: 0 time: 1.19209e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00447416
+min cost: 80 queue: 0 nodes: 0 time: 9.53674e-07
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00272489
+kernel: [ wPb0xPc1, wPh0xRg2, wPd0xNc0, bxPe0 ]
+nVars:28 nConstr:25
+CSP nodes: 28
+found:2 nodes:6271 csp:1 cspNodes:28
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPb2-b3, wPb3-b4, bPc7-c6, bPc6-c5, wPb4xc5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bRa8-g5, wPh4xg5, wPd2-d3, wPd3-d4, wPc5-c6, wPc6-c7, wPc2-c3, wPc3-c4, wPc4-c5, wPc5-c6, bNb8-c5, wPd4xc5, bxe2 ]
+nodes: 4456 new extKernel: [ wPb2-b3, wPb3-b4, bPc7-c6, bPc6-c5, wPb4xc5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBc8-a6, bLBa6xe2, bLBe2-g4, bLBg4-h3, bPg5-g4, bNb8-a6, bPb7-b6, bRa8-b8, bRb8-b7, bRb7-c7, bRc7-c6, bRc6-g6, bRg6-g5, wPh4xg5, wPd2-d3, wPd3-d4, wPc5-c6, wPc6-c7, wPc2-c3, wPc3-c4, wPc4-c5, wPc5-c6, bNa6-c5, wPd4xc5 ]
+min cost: 22 queue: 0 nodes: 0 time: 3.33786e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-1 p:-1 sp:1
+bound: 6 -w 1:5 queue: 287 nodes: 17 time: 0.00456142
+c4 g5 d4 c5 dxc5 b5 h4 Nc6 b4 Ne5 c6 Ng4 c5 Bb7 c7 Bd5
+min cost: 24 queue: 332 nodes: 19 time: 0.00501513
+min cost: 26 queue: 437 nodes: 24 time: 0.00565648
+min cost: 28 queue: 514 nodes: 28 time: 0.00612092
+min cost: 30 queue: 762 nodes: 37 time: 0.00749874
+min cost: 32 queue: 1552 nodes: 71 time: 0.0117402
+bound: 4 -w 1:5 queue: 1670 nodes: 77 time: 0.0133493
+c4 g5 d4 c5 dxc5 b5 h4 Nc6 b4 Ne5 c6 Ng4 c5 Bb7 c7 Bd5 e3 Be6 e4 N4f6 e5 Bh3 e6 Ne4 c6 Nc5 bxc5 g4
+min cost: 34 queue: 1669 nodes: 77 time: 0.0135565
+bound: 3 -w 1:5 queue: 1718 nodes: 80 time: 0.0139174
+c4 g5 d4 c5 dxc5 b5 h4 Nc6 b4 Ne5 c6 Ng4 c5 Bb7 c7 Bd5 e3 Be6 e4 N4f6 e5 Bh3 e6 Ne4 c6 Nc5 bxc5 g4 Qd4 Rb8 Qd1
+min cost: 36 queue: 1755 nodes: 82 time: 0.0143349
+min cost: 38 queue: 3195 nodes: 232 time: 0.0251729
+bound: 2 -w 1:5 queue: 8463 nodes: 795 time: 0.0570312
+c4 g5 d4 c5 dxc5 b5 h4 Nc6 b4 Ne5 c6 Ng4 c5 Bb7 c7 Bd5 e3 Be6 e4 N4f6 e5 Bh3 e6 Ne4 c6 Nc5 bxc5 g4 Qd3 Nh6 Qc2 Rg8 Qd1 Rg5 hxg5 Ng8
+min cost: 40 queue: 8462 nodes: 795 time: 0.0571661
+bound: 1 -w 1:5 queue: 8501 nodes: 798 time: 0.0573075
+c4 g5 d4 c5 dxc5 b5 h4 Nc6 b4 Ne5 c6 Ng4 c5 Bb7 c7 Bd5 e3 Be6 e4 N4f6 e5 Bh3 e6 Ne4 c6 Nc5 bxc5 g4 Qd3 Nh6 Qc2 Rg8 Qd1 Rg5 hxg5 Ng8 Na3 Rb8 Nb1
+min cost: 42 queue: 8528 nodes: 800 time: 0.0575092
+min cost: 44 queue: 9831 nodes: 938 time: 0.0633428
+min cost: 46 queue: 19165 nodes: 2135 time: 0.127452
+nodes: 5000 time: 0.270252
+min cost: 56 queue: 0 nodes: 0 time: 4.29153e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:0 bd:0 bl:0 n:0 p:0 sp:0
+bound: 9 -w 1:5 queue: 156 nodes: 9 time: 0.00307202
+c4 g5 d4 c5 dxc5 b5 h4 Nc6 b4 Ne5 c6 Ng4 c5 Bb7 c7 Bd5 e3 Be6 e4 N4f6 e5 Bh3 e6 Ne4 c6 Nc5 bxc5 g4 Qd3 Nh6 Qc2 Rg8 Qd1 Rg5 hxg5 Ng8 Na3 Rb8 Nb1 Nh6 Be3 Qc8 Qa4 Bg7 Qe4 Kf8 Qa4
+min cost: 58 queue: 574 nodes: 36 time: 0.0063405
+min cost: 60 queue: 8556 nodes: 644 time: 0.0523629
+nodes: 1250 time: 0.0956399
+min cost: 22 queue: 0 nodes: 0 time: 4.29153e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-1 p:-1 sp:1
+bound: 14 -w 1:5 queue: 121 nodes: 9 time: 0.00211048
+h4 c5 b4 g5 bxc5 b5 e4 Bb7
+min cost: 24 queue: 185 nodes: 12 time: 0.00288129
+bound: 4 -w 1:5 queue: 492 nodes: 32 time: 0.00661278
+h4 c5 b4 g5 bxc5 b6 c6 Ba6 c7 Bxe2 c4 b5 d4 Bg4 d5 Bh3 c5 Nc6 dxc6 g4
+min cost: 26 queue: 491 nodes: 32 time: 0.00670385
+bound: 3 -w 1:5 queue: 532 nodes: 35 time: 0.00706935
+h4 c5 b4 g5 bxc5 b6 c6 Ba6 c7 Bxe2 c4 b5 d4 Bg4 d5 Bh3 c5 Nc6 dxc6 g4 Qa4 Rc8 Qd1
+min cost: 28 queue: 567 nodes: 37 time: 0.00744295
+min cost: 30 queue: 2027 nodes: 187 time: 0.0180697
+nodes: 625 time: 0.0348337
+min cost: 20 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:0 bd:0 bl:0 n:0 p:-1 sp:1
+bound: 1 -w 1:5 queue: 334 nodes: 21 time: 0.00326109
+e4 c5 h4 g5 b4 b5 bxc5 Bb7 e5 Bd5 e6 Bxe6 Rh3 Na6 Qe2 Rb8 Rh1 Bh3 Qd1
+20 -w 1:5 queue: 333 nodes: 22 time: 0.00340366
+e4 c5 h4 g5 b4 b5 bxc5 Bb7 e5 Bd5 e6 Bxe6 Rh3 Na6 Qe2 Rb8 Rh1 Bh3 Qd1 g4
+nodes: 22 time: 0.00348258
+min cost: 16 queue: 0 nodes: 0 time: 4.76837e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:-1 bd:0 bl:0 n:-1 p:0 sp:0
+bound: 1 -w 1:5 queue: 350 nodes: 19 time: 0.00342464
+d4 Nh6 c4 Bg7 d5 Rb6 d6 Nc7 dxc7 Rg6 c6 Rg5 hxg5 Bf8 c5
+16 -w 1:5 queue: 349 nodes: 20 time: 0.00353193
+d4 Nh6 c4 Bg7 d5 Rb6 d6 Nc7 dxc7 Rg6 c6 Rg5 hxg5 Bf8 c5 Ng8
+nodes: 20 time: 0.00360775
+Path solution: -w 1:5 nodes: 5000 len: 36
+Finding proof game for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 65571 queue: 0 nodes: 0 time: 3.57628e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-3 sP:0
+q:1 r:0 bd:0 bl:1 n:0 p:-2 sp:0
+nodes: 1 time: 0.000374556

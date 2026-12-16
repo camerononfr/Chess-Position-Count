@@ -1,0 +1,5 @@
+seed=20261207 games=1500 positions=200205
+seed=20261208 games=1500 positions=206994
+seed=20261209 games=1500 positions=201798
+seed=20261210 games=1500 positions=206328
+815325 /d/tools/tmp/r037_games_all.fen

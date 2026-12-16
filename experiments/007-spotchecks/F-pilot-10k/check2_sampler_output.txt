@@ -1,0 +1,5 @@
+N=8726713169886222032347729969256422370854716254 2^160 div N = 167 counters used=10017 rejections=17
+tsv rows=10000 rank mismatches vs independent sampler: 0
+distinct ranks: 10000
+texel-legal rows: 569
+selection seed=2026120361: 30 legal + 120 random (random part contains 10 further legal rows) = 150 ranks

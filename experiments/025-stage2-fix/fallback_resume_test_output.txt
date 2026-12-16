@@ -1,0 +1,9 @@
+1468d23a289fa02d: removed final + p001 (tried 2 of 2)
+455f593d98425a9b: removed final + p003 (tried 4 of 5)
+45b43cc99018d00b: removed final + p047 (tried 48 of 140)
+2026-12-05 03:12:37 phase 4b: one-ply predecessor fallback on 3 unresolved positions
+2026-12-05 03:12:51 phase 4b: fallback found 1 proofs (each is replayed again in phase 5)
+1468d23a289fa02d: SAME  unknown
+455f593d98425a9b: SAME  legal
+45b43cc99018d00b: SAME  unknown
+RESULT: PASS

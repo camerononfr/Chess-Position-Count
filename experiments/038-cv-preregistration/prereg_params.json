@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "model_id": "C3_p0_3f_B2o17_4f",
+  "frozen_date": "2026-12-07",
+  "blinding": {
+    "big9e8_contact": "NONE (100% blind pre-registration before inspecting big9e8)",
+    "training_data": "D:/tools/runs/pilot1e7 (10,000,000 cprgen draws, seed 20261204) + experiments/022-pilot-unknowns settled verdicts (2,850 legal, 1 proven illegal #13, 0 unknown)",
+    "external_oos_validation_data": "external/ChessPositionRanking/sortedRnd1mFENs + Texel.out.94903 (1,000,000 draws; kept out of beta_0 fit due to C18 Haskell random-1.1 survivor-rate shift)"
+  },
+  "N_cpr_int_str": "8726713169886222032347729969256422370854716254",
+  "B_omit": 6.64e+39,
+  "SE_B_omit": 8.8e+38,
+  "B_total_tromp": 8.18e+39,
+  "SE_B_total_tromp": 9.2e+38,
+  "z_95": 1.959964,
+  "osterlund": {
+    "L": 4.823692e+44,
+    "SE": 1.974e+41
+  },
+  "features": [
+    {
+      "index": 0,
+      "name": "Z_U_pass_000",
+      "definition": "w_BC * 1[case000 & !adjK & !localNTM & !(wM+bM<=4 & ModeB_fail)]",
+      "numerator_int_str": "1627575682522443056726284719288336598675229176",
+      "mu_exact_float": 0.18650500490136576,
+      "beta_0": 0.4874595872018072,
+      "source": "033/out_bonf2_case000.txt:GRAND_U - 036/out_modeb_{le3,eq4}.txt:sum(GRAND_U_FAIL) = 036/combine_and_verify_5b_output.txt:CASE000_PASS_GRAND U"
+    },
+    {
+      "index": 1,
+      "name": "Z_S1_pass_000",
+      "definition": "w_BC * 1[case000 & !adjK & !localNTM & !(wM+bM<=4 & ModeB_fail)] * K_far",
+      "numerator_int_str": "788403279363047624523985893904632669601059104",
+      "mu_exact_float": 0.0903436682305128,
+      "beta_0": -0.46627890893786567,
+      "source": "033/out_bonf2_case000.txt:GRAND_S1 - 036/out_modeb_{le3,eq4}.txt:sum(GRAND_S1_FAIL) = 036/combine_and_verify_5b_output.txt:CASE000_PASS_GRAND S1"
+    },
+    {
+      "index": 2,
+      "name": "Z_S2_pass_000",
+      "definition": "w_BC * 1[case000 & !adjK & !localNTM & !(wM+bM<=4 & ModeB_fail)] * C(K_far, 2)",
+      "numerator_int_str": "150338265847711896828145711242981575470259752",
+      "mu_exact_float": 0.017227364177213125,
+      "beta_0": 0.3559919189940091,
+      "source": "033/out_bonf2_case000.txt:GRAND_S2 - 036/out_modeb_{le3,eq4}.txt:sum(GRAND_S2_FAIL) = 036/combine_and_verify_5b_output.txt:CASE000_PASS_GRAND S2"
+    },
+    {
+      "index": 3,
+      "name": "Z_B2_o17",
+      "definition": "w_BC * 1[!case000 & !adjK & !localNTM] * (1 - K_far + C(K_far, 2))",
+      "numerator_int_str": "14180549449819990136849927053263798140528814",
+      "mu_exact_float": 0.0016249588102372424,
+      "beta_0": 0.13025565674302284,
+      "source": "036/out_a2_{castling15,ep16}.txt:2*sum(A2_SUB_CPR B2) = 036/combine_and_verify_5b_output.txt:2*A2_OTHER17_CPR_WTM B2"
+    }
+  ],
+  "predicted_performance": {
+    "r2_pilot_in_sample": 0.4610684582538922,
+    "r2_pilot_10fold_oos": 0.4611655958470483,
+    "vr_phase1_10fold_oos": 1.8558577408805237,
+    "se_ratio_phase1_10fold_oos": 0.7340534068805564,
+    "r2_oos_pilot_to_1m": 0.4595946848854312,
+    "r2_oos_1m_to_pilot": 0.46106300875889095,
+    "cov_zz_condition_number": 132.41987226501715,
+    "beta_1m_reference": [
+      0.4859675601159828,
+      -0.4648120265885858,
+      0.35613618563454424,
+      0.1314955171668572
+    ],
+    "beta_pilot_w1_reference": [
+      0.4875185675774866,
+      -0.46633533207168054,
+      0.35603499659814825,
+      0.1302556320831042
+    ],
+    "beta_pooled_11m_reference": [
+      0.48732434900036165,
+      -0.4661455933654744,
+      0.3560050496392301,
+      0.13037113396337388
+    ]
+  },
+  "diagnostic_gates": {
+    "marginal_z_warn": 3.0,
+    "marginal_z_fail": 4.0,
+    "chi2_df": 4,
+    "chi2_p_warn": 0.005,
+    "chi2_p_fail": 0.0001
+  }
+}

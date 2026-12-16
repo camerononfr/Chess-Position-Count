@@ -1,0 +1,251 @@
+{
+  "total_count": 3,
+  "incomplete_results": false,
+  "items": [
+    {
+      "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/927",
+      "repository_url": "https://api.github.com/repos/tromp/ChessPositionRanking",
+      "labels_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/927/labels{/name}",
+      "comments_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/927/comments",
+      "events_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/927/events",
+      "html_url": "https://github.com/tromp/ChessPositionRanking/issues/927",
+      "id": 5121445435,
+      "node_id": "I_kwDOFxhxh88AAAABMUMOOw",
+      "number": 927,
+      "title": "Legal en-passant position has no urposition preimage",
+      "user": {
+        "login": "MichaelSpece",
+        "id": 5764673,
+        "node_id": "MDQ6VXNlcjU3NjQ2NzM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5764673?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MichaelSpece",
+        "html_url": "https://github.com/MichaelSpece",
+        "followers_url": "https://api.github.com/users/MichaelSpece/followers",
+        "following_url": "https://api.github.com/users/MichaelSpece/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MichaelSpece/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MichaelSpece/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MichaelSpece/subscriptions",
+        "organizations_url": "https://api.github.com/users/MichaelSpece/orgs",
+        "repos_url": "https://api.github.com/users/MichaelSpece/repos",
+        "events_url": "https://api.github.com/users/MichaelSpece/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MichaelSpece/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "labels": [
+
+      ],
+      "state": "open",
+      "locked": false,
+      "assignees": [
+
+      ],
+      "milestone": null,
+      "comments": 5,
+      "created_at": "2026-08-11T14:49:13Z",
+      "updated_at": "2026-09-29T16:20:44Z",
+      "closed_at": null,
+      "assignee": null,
+      "author_association": "NONE",
+      "issue_field_values": [
+
+      ],
+      "type": null,
+      "status": null,
+      "active_lock_reason": null,
+      "sub_issues_summary": {
+        "total": 0,
+        "completed": 0,
+        "percent_completed": 0
+      },
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "total_blocked_by": 0,
+        "blocking": 0,
+        "total_blocking": 0
+      },
+      "body": "## Summary\n\nThe legal en-passant position below has no preimage in the urposition ranking at commit [`e6fc7cde775a0586f905ed4fa0387bae47997ffd`](https://github.com/tromp/ChessPositionRanking/commit/e6fc7cde775a0586f905ed4fa0387bae47997ffd). Running `cpr rank` on it fails in `unplaceOpp`.\n\nI am filing this as a claim under the README's $256 bounty for a legal but unrankable position.\n\n## Reachability\n\nThe position is reached by the legal game\n\n```text\n1. c4 c5 2. Nf3 a6 3. Nd4 cxd4 4. c5 d5\n```\n\nIts ordinary FEN is\n\n```text\nrnbqkbnr/1p2pppp/p7/2Pp4/3p4/8/PP1PPPPP/RNBQKB1R w KQkq d6 0 5\n```\n\nIn particular, `3...cxd4` captures the white knight, and `4...d5` advances the black pawn two squares, leaving `d6` as a valid en-passant target for the pawn on `c5`.\n\n## Reproduction\n\nFor `cpr`, the converter's equivalent-urposition choice list has one element, so the final two fields are `0 1`:\n\n```console\n$ printf '%s\\n' 'rnbqkbnr/1p2pppp/p7/2Pp4/3p4/8/PP1PPPPP/RNBQKB1R w KQkq d6 0 1' | src/cpr rank\ncpr: Chess/Position/Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp\n```\n\n## Why there is no global preimage\n\nAll eight pawns remain for each side and exactly one non-pawn has been captured. The material guard therefore sets `minOpp = 7`.\n\n[`mkOpps`](https://github.com/tromp/ChessPositionRanking/blob/e6fc7cde775a0586f905ed4fa0387bae47997ffd/src/Chess/Position.hs#L117-L120) finds opposed files `a`, `b`, `d`, `e`, `f`, `g`, and `h`. On the `d`-file the pawn-only sequence is\n\n```text\nblack d5, black d4, white d2,\n```\n\nso its unique consecutive black-white pair is `(d4,d2)`, not `(d5,d2)`.\n\nThe en-passant branch of [`opposeRanking`](https://github.com/tromp/ChessPositionRanking/blob/e6fc7cde775a0586f905ed4fa0387bae47997ffd/src/Chess/Position/Ranking.hs#L357-L399) removes both the capturer file `c` and target-pawn file `d` from ordinary opposed-pair placement. This leaves only the six files `a`, `b`, `e`, `f`, `g`, and `h`.\n\nThere are then only two possibilities:\n\n1. With no special en-passant-file pair, the code must place seven opposed-file witnesses in those six remaining files. The relevant `mopps 7 s 6` count is zero.\n2. A special pair on the `d`-file must use the fixed pawn on `d5`. The candidates ending on `d4` or `d3` put a white pawn on the wrong square. The candidate `(d5,d2)` has the right endpoint, but [`oppDiagram`](https://github.com/tromp/ChessPositionRanking/blob/e6fc7cde775a0586f905ed4fa0387bae47997ffd/src/Chess/Position/Ranking.hs#L154-L163) marks the intervening `d4` and `d3` squares pawn-free, so it cannot reproduce the black pawn actually on `d4`. A special pair on `c` would introduce a black pawn absent from that file.\n\nThus none of the en-passant opposition branches can reconstruct the diagram. The local [`urChoices`](https://github.com/tromp/ChessPositionRanking/blob/e6fc7cde775a0586f905ed4fa0387bae47997ffd/src/Chess/Position/Ranking.hs#L80-L95) calculation nevertheless sees the actual `(d4,d2)` pair and reports one equivalent annotation. That local/global mismatch is why conversion accepts `0 1` before the composed ranker reaches an impossible `unplaceOpp` state.\n\n## Expected behavior\n\nEvery reachable position should have at least one urposition preimage, and `cpr rank` should return an integer rank for this position.\n",
+      "reactions": {
+        "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/927/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "timeline_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/927/timeline",
+      "performed_via_github_app": null,
+      "state_reason": null,
+      "pinned_comment": null,
+      "score": 1.0
+    },
+    {
+      "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/929",
+      "repository_url": "https://api.github.com/repos/tromp/ChessPositionRanking",
+      "labels_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/929/labels{/name}",
+      "comments_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/929/comments",
+      "events_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/929/events",
+      "html_url": "https://github.com/tromp/ChessPositionRanking/pull/929",
+      "id": 5125888273,
+      "node_id": "PR_kwDOFxhxh879zJq-",
+      "number": 929,
+      "title": "fix: prevent overcounting in urChoices for en-passant positions",
+      "user": {
+        "login": "iQodeIT",
+        "id": 162815903,
+        "node_id": "U_kgDOCbRfnw",
+        "avatar_url": "https://avatars.githubusercontent.com/u/162815903?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/iQodeIT",
+        "html_url": "https://github.com/iQodeIT",
+        "followers_url": "https://api.github.com/users/iQodeIT/followers",
+        "following_url": "https://api.github.com/users/iQodeIT/following{/other_user}",
+        "gists_url": "https://api.github.com/users/iQodeIT/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/iQodeIT/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/iQodeIT/subscriptions",
+        "organizations_url": "https://api.github.com/users/iQodeIT/orgs",
+        "repos_url": "https://api.github.com/users/iQodeIT/repos",
+        "events_url": "https://api.github.com/users/iQodeIT/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/iQodeIT/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "labels": [
+
+      ],
+      "state": "open",
+      "locked": false,
+      "assignees": [
+
+      ],
+      "milestone": null,
+      "comments": 1,
+      "created_at": "2026-08-12T00:30:58Z",
+      "updated_at": "2026-08-13T01:22:59Z",
+      "closed_at": null,
+      "assignee": null,
+      "author_association": "NONE",
+      "issue_field_values": [
+
+      ],
+      "type": null,
+      "active_lock_reason": null,
+      "draft": false,
+      "pull_request": {
+        "url": "https://api.github.com/repos/tromp/ChessPositionRanking/pulls/929",
+        "html_url": "https://github.com/tromp/ChessPositionRanking/pull/929",
+        "diff_url": "https://github.com/tromp/ChessPositionRanking/pull/929.diff",
+        "patch_url": "https://github.com/tromp/ChessPositionRanking/pull/929.patch",
+        "merged_at": null
+      },
+      "body": "The urChoices function was incorrectly including opposed pairs from the en-passant files in the ordinary opposed-pair selection, leading to inflated multiplicity counts. This fix ensures that en-passant files are excluded from the ordinary selection and handled according to the en-passant constraints, matching the logic in opposeRanking.",
+      "reactions": {
+        "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/929/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "timeline_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/929/timeline",
+      "performed_via_github_app": null,
+      "state_reason": null,
+      "score": 1.0
+    },
+    {
+      "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/928",
+      "repository_url": "https://api.github.com/repos/tromp/ChessPositionRanking",
+      "labels_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/928/labels{/name}",
+      "comments_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/928/comments",
+      "events_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/928/events",
+      "html_url": "https://github.com/tromp/ChessPositionRanking/issues/928",
+      "id": 5125581114,
+      "node_id": "I_kwDOFxhxh88AAAABMYIpOg",
+      "number": 928,
+      "title": "Rankable en-passant position reports multiplicity 7 instead of 1",
+      "user": {
+        "login": "MichaelSpece",
+        "id": 5764673,
+        "node_id": "MDQ6VXNlcjU3NjQ2NzM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5764673?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MichaelSpece",
+        "html_url": "https://github.com/MichaelSpece",
+        "followers_url": "https://api.github.com/users/MichaelSpece/followers",
+        "following_url": "https://api.github.com/users/MichaelSpece/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MichaelSpece/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MichaelSpece/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MichaelSpece/subscriptions",
+        "organizations_url": "https://api.github.com/users/MichaelSpece/orgs",
+        "repos_url": "https://api.github.com/users/MichaelSpece/repos",
+        "events_url": "https://api.github.com/users/MichaelSpece/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MichaelSpece/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "labels": [
+
+      ],
+      "state": "open",
+      "locked": false,
+      "assignees": [
+
+      ],
+      "milestone": null,
+      "comments": 2,
+      "created_at": "2026-08-11T23:36:46Z",
+      "updated_at": "2026-09-09T18:35:26Z",
+      "closed_at": null,
+      "assignee": null,
+      "author_association": "NONE",
+      "issue_field_values": [
+
+      ],
+      "type": null,
+      "status": null,
+      "active_lock_reason": null,
+      "sub_issues_summary": {
+        "total": 0,
+        "completed": 0,
+        "percent_completed": 0
+      },
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "total_blocked_by": 0,
+        "blocking": 0,
+        "total_blocking": 0
+      },
+      "body": "## Summary\n\nAt commit\n[`e6fc7cd`](https://github.com/tromp/ChessPositionRanking/commit/e6fc7cde775a0586f905ed4fa0387bae47997ffd),\nthe reachable en-passant position below has exactly one urposition preimage,\nbut `urChoices` and `cpr unrank` report multiplicity seven.\n\nI am filing this as a separate claim under the README's $128 bounty for a\nrankable position for which unranking reports the wrong multiplicity.  It is a\nsecond consequence of the same canonical en-passant-pair mismatch reported in\n[#927](https://github.com/tromp/ChessPositionRanking/issues/927).\n\nI recognize that you requested a few days to investigate #927, and no immediate\nresponse is requested here.  I am filing now because the README separately\ndescribes a first-to-file $128 category for rankable positions with incorrectly\nreported multiplicity.\n\n## Reachability\n\nThe position is reached by the legal game\n\n```text\n1. c4 c5 2. Nf3 Qa5 3. Nd4 cxd4 4. Qa4 Qxa4 5. c5 d5\n```\n\nIts ordinary FEN is\n\n```text\nrnb1kbnr/pp2pppp/8/2Pp4/q2p4/8/PP1PPPPP/RNB1KB1R w KQkq d6 0 6\n```\n\nThe captures remove the white knight and queen while leaving all sixteen pawns.\nThe final `5...d5` leaves `d6` as a valid en-passant target for the pawn on\n`c5`.\n\n## Converter-reported multiplicity\n\nThe material guard sets `minOpp = 6`.  The seven opposed files are `a`, `b`,\n`d`, `e`, `f`, `g`, and `h`, each with one consecutive black-white pawn pair.\nThe d-file's pair is `(d4,d2)`.  With one eligible en-passant capturer,\n`urChoices` therefore reports\n\n```text\nbinom(7,6) = 7\n```\n\nequivalent annotations.  In the Haskell list order, local rank `2` is the\nchoice omitting the d-file.  Its modified FEN is\n\n```text\nrnb1kbnr/pp2pppp/8/2Pp4/q2p4/8/PP1PPPPP/RNB1KB1R w KQkq d6 2 7\n```\n\n## Reproduction\n\n```console\n$ printf '%s\\n' 'rnb1kbnr/pp2pppp/8/2Pp4/q2p4/8/PP1PPPPP/RNB1KB1R w KQkq d6 2 7' | src/cpr rank\n4363356584929715826103678165113065649322854083\n\n$ printf '%s\\n' '4363356584929715826103678165113065649322854083' | src/cpr unrank\nrnb1kbnr/pp2pppp/8/2Pp4/q2p4/8/PP1PPPPP/RNB1KB1R w KQkq d6 2 7\n```\n\nThus the position is rankable and unranking explicitly reports multiplicity\nseven.\n\n## Why the actual multiplicity is one\n\nThe en-passant branch of `opposeRanking` removes target file `d` and capturer\nfile `c` from ordinary opposed-pair placement.  The branch with no special pair\nthen selects the unique pairs on all six remaining opposed files\n`a,b,e,f,g,h`.  This reconstructs the position exactly once and is local rank\n`2` above.\n\nNo special-file branch supplies another preimage.  A special d-file pair must\ninvolve the fixed pawn on `d5`.  Pairing it with `d4` or `d3` puts the white\npawn on the wrong square, while `(d5,d2)` marks intervening squares `d4` and\n`d3` pawn-free and therefore excludes the actual black pawn on `d4`.  A special\nc-file pair introduces a black pawn absent from that file.\n\nConsequently, the six local choices containing `(d4,d2)` have no global\nencoding, while the sole choice omitting d has one.  The true global-preimage\ncount is therefore\n\n\\[\nm_{\\mathrm{global}}=1\\binom{6}{6}=1\\ne7=m_{\\mathrm{local}}.\n\\]\n\nThe first factor is the one admissible branch with no special en-passant-file\npair; the binomial coefficient chooses all six of the six remaining ordinary\nopposed files.\n\nThis is the same defect as #927 at a different material threshold.  In #927,\n`minOpp = 7`, so the defective d-file witness is indispensable and the position\nhas no preimage.  Here the second non-pawn capture lowers `minOpp` to six without\naltering the pawn geometry, allowing exactly the one annotation that omits d to\nsurvive.\n\n## Expected behavior\n\nThe multiplicity emitted by `cpr unrank` should equal the number of urposition\npreimages of the resulting ordinary position.  For this position that number is\none.",
+      "reactions": {
+        "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/928/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "timeline_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/928/timeline",
+      "performed_via_github_app": null,
+      "state_reason": null,
+      "pinned_comment": null,
+      "score": 1.0
+    }
+  ],
+  "search_type": "lexical"
+}

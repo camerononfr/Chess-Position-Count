@@ -1,0 +1,3 @@
+Checklist AST check: 19 PowerShell blocks, 11 embedded Python scripts parsed cleanly via ast.parse, 0 SYNC-PENDING markers.
+Live cert039-v1 (post-V-S certificates_18.json) validation for #13: PASS.
+PowerShell Parser check on 19 blocks: total errors = 0

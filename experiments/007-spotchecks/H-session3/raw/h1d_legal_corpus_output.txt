@@ -1,0 +1,12 @@
+C:/Users/eljay/Music/Chess Positions/external/ChessPositionRanking/Texel.out.94903: 56011 legal lines
+C:/Users/eljay/Music/Chess Positions/external/ChessPositionRanking/Texel.out.95544: 56743 legal lines
+C:/Users/eljay/Music/Chess Positions/experiments/002-pilot-pipeline/texel_79_out.txt: 50 legal lines
+C:/Users/eljay/Music/Chess Positions/experiments/009-pilot-10k/texel_final_out.txt: 569 legal lines
+C:/Users/eljay/Music/Chess Positions/experiments/010-loose-ends/unknowns/round1_seed1_final.txt: 3 legal lines
+C:/Users/eljay/Music/Chess Positions/experiments/010-loose-ends/unknowns/round2_seed5_final.txt: 1 legal lines
+C:/Users/eljay/Music/Chess Positions/experiments/004-tromp-ep-bug/delta_10k_texel_out.txt: 89 legal lines
+total legal lines 113466, distinct positions 113466, with e.p. square 462
+  m(colour,head) = 0 on 0 lines
+  m(colour,cpr) = 0 on 64 lines
+  m(tromp,head) = 0 on 0 lines
+  m(tromp,cpr) = 0 on 57 lines

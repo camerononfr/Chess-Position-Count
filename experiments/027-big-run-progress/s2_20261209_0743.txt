@@ -1,0 +1,102 @@
+﻿stage-2 check at 2026-12-09 07:43:05 (local time); outdir D:\tools\runs\big9e8
+progress.log: 2026-12-08 19:49:11 phase 2: selected 50823 candidates (pi = 0.001)
+progress.log: 2026-12-08 20:01:36 phase 3 (stage 2): 12706 of 12706 batches to do
+later phase/stage-2 lines in progress.log:
+  2026-12-08 20:44:24 stage 2: 50 of 12706 batches done
+  2026-12-08 21:09:06 stage 2: 100 of 12706 batches done
+  2026-12-08 21:09:06 stage 2: 150 of 12706 batches done
+  2026-12-08 21:09:07 stage 2: 200 of 12706 batches done
+  2026-12-08 21:09:19 stage 2: 250 of 12706 batches done
+  2026-12-08 21:23:48 stage 2: 300 of 12706 batches done
+  2026-12-08 21:23:48 stage 2: 350 of 12706 batches done
+  2026-12-08 21:59:07 stage 2: 400 of 12706 batches done
+  2026-12-08 22:06:18 stage 2: 450 of 12706 batches done
+  2026-12-08 22:18:57 stage 2: 500 of 12706 batches done
+  2026-12-08 22:47:32 stage 2: 550 of 12706 batches done
+  2026-12-08 22:58:06 stage 2: 600 of 12706 batches done
+  2026-12-08 23:11:05 stage 2: 650 of 12706 batches done
+  2026-12-08 23:11:05 stage 2: 700 of 12706 batches done
+  2026-12-08 23:39:52 stage 2: 750 of 12706 batches done
+  2026-12-09 00:24:57 stage 2: 800 of 12706 batches done
+  2026-12-09 00:24:57 stage 2: 850 of 12706 batches done
+  2026-12-09 00:24:58 stage 2: 900 of 12706 batches done
+  2026-12-09 00:42:32 stage 2: 950 of 12706 batches done
+  2026-12-09 00:42:32 stage 2: 1000 of 12706 batches done
+  2026-12-09 01:27:56 stage 2: 1050 of 12706 batches done
+  2026-12-09 01:48:06 stage 2: 1100 of 12706 batches done
+  2026-12-09 01:48:07 stage 2: 1150 of 12706 batches done
+  2026-12-09 02:01:14 stage 2: 1200 of 12706 batches done
+  2026-12-09 02:01:14 stage 2: 1250 of 12706 batches done
+  2026-12-09 02:25:05 stage 2: 1300 of 12706 batches done
+  2026-12-09 02:25:10 stage 2: 1350 of 12706 batches done
+  2026-12-09 03:02:08 stage 2: 1400 of 12706 batches done
+  2026-12-09 03:05:29 stage 2: 1450 of 12706 batches done
+  2026-12-09 03:05:30 stage 2: 1500 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1550 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1600 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1650 of 12706 batches done
+  2026-12-09 04:11:12 stage 2: 1700 of 12706 batches done
+  2026-12-09 04:11:12 stage 2: 1750 of 12706 batches done
+  2026-12-09 04:32:22 stage 2: 1800 of 12706 batches done
+  2026-12-09 04:51:45 stage 2: 1850 of 12706 batches done
+  2026-12-09 04:54:12 stage 2: 1900 of 12706 batches done
+  2026-12-09 04:54:13 stage 2: 1950 of 12706 batches done
+  2026-12-09 05:04:03 stage 2: 2000 of 12706 batches done
+  2026-12-09 05:43:30 stage 2: 2050 of 12706 batches done
+  2026-12-09 05:43:30 stage 2: 2100 of 12706 batches done
+  2026-12-09 05:43:31 stage 2: 2150 of 12706 batches done
+  2026-12-09 06:07:27 stage 2: 2200 of 12706 batches done
+  2026-12-09 06:07:27 stage 2: 2250 of 12706 batches done
+  2026-12-09 06:07:28 stage 2: 2300 of 12706 batches done
+  2026-12-09 06:07:28 stage 2: 2350 of 12706 batches done
+  2026-12-09 06:33:03 stage 2: 2400 of 12706 batches done
+  2026-12-09 06:41:40 stage 2: 2450 of 12706 batches done
+  2026-12-09 07:04:42 stage 2: 2500 of 12706 batches done
+  2026-12-09 07:06:59 stage 2: 2550 of 12706 batches done
+  2026-12-09 07:25:43 stage 2: 2600 of 12706 batches done
+  2026-12-09 07:25:44 stage 2: 2650 of 12706 batches done
+  2026-12-09 07:25:44 stage 2: 2700 of 12706 batches done
+  2026-12-09 07:39:34 stage 2: 2750 of 12706 batches done
+
+batches finished: 2832 of 12706 (22.3%); positions in them: 11328
+rc values: 0 x2832
+batch seconds (finished batches only, so biased low while long batches run): mean 177.2, median 87.5, max 3,923.9; per position 44.3
+rates and the stage-2 end they imply (ESTIMATED: assumes the rate stays as it was in the window):
+  since stage 2 started (Tue 20:01): 2832 batches in 11.69 h = 242 batches/h -> stage 2 ends ~Fri 2026-12-11 00:28 (40.8 h)
+  last 6 h: 1602 batches in 6.00 h = 267 batches/h -> stage 2 ends ~Thu 2026-12-10 20:41 (37.0 h)
+  last 3 h: 836 batches in 3.00 h = 279 batches/h -> stage 2 ends ~Thu 2026-12-10 19:09 (35.4 h)
+  last 1 h: 288 batches in 1.00 h = 288 batches/h -> stage 2 ends ~Thu 2026-12-10 18:00 (34.3 h)
+finished batches per hour:
+  12-08 20:00  267
+  12-08 21:00  229
+  12-08 22:00  200
+  12-08 23:00  180
+  12-09 00:00  237
+  12-09 01:00  186
+  12-09 02:00  234
+  12-09 03:00  260
+  12-09 04:00  276
+  12-09 05:00  296
+  12-09 06:00  263
+  12-09 07:00  204
+
+batches running now (have outputs, no meta.json): 12
+  b02773: running about 15 min (first output 07:27:56), 11 files
+  b02775: running about 14 min (first output 07:28:57), 17 files
+  b02801: running about 8 min (first output 07:35:07), 15 files
+  b02804: running about 7 min (first output 07:35:43), 14 files
+  b02825: running about 4 min (first output 07:39:34), 10 files
+  b02833: running about 2 min (first output 07:41:08), 6 files
+  b02838: running about 0 min (first output 07:42:40), 4 files
+  b02839: running about 0 min (first output 07:42:49), 4 files
+  b02840: running about 0 min (first output 07:42:54), 4 files
+  b02841: running about 0 min (first output 07:43:20), 4 files
+  b02843: running about -1 min (first output 07:43:35), 4 files
+  b02844: running about -1 min (first output 07:43:41), 4 files
+longest finished batches:
+  b01073: 3,924 s, n = 4, rc 0, finished 01:48:06
+  b00050: 3,732 s, n = 4, rc 0, finished 21:09:06
+  b00793: 3,566 s, n = 4, rc 0, finished 00:24:57
+  b01523: 3,556 s, n = 4, rc 0, finished 03:52:59
+  b01036: 3,253 s, n = 4, rc 0, finished 01:27:56
+check end: 2026-12-09 07:43:55

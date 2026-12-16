@@ -1,0 +1,20 @@
+=== F_{uncond} EXACT 12-VARIABLE BIGINT DP & CROSS-CHECKS ===
+Timestamp UTC: 2026-12-08T14:47:31Z
+Python: 3.12.16 | python-chess: 1.11.2
+Priority: BELOW_NORMAL_PRIORITY_CLASS (0x00004000) | Threads: 1 | Seed: 42041
+
+Pair (a1, g1): base_rmin=6196582599135158085, upw=56623738992408790, upb=53138827659341450, net=6086820032483407845, 4flag_match=True (7.54s)
+Pair (a1, h1): base_rmin=5175697347850678531, upw=44687975369878648, upb=44687975369878648, net=5086321397110921235, 4flag_match=True (7.55s)
+Pair (b1, g1): base_rmin=7338332002401450531, upw=66780550442148685, upb=66780550442148685, net=7204770901517153161, 4flag_match=True (7.65s)
+Pair (b1, h1): base_rmin=6196582599135158085, upw=53138827659341450, upb=56623738992408790, net=6086820032483407845, 4flag_match=True (7.64s)
+
+Total 4-pair base_rmin (1x): 24907194548522445232
+Total 4-pair upw=221231092463777573, upb=221231092463777573
+Total 4-pair NET (1x excl K+K): 24464732363594890086
+Total 8-pair NET (1x excl K+K): 48929464727189780172
+Total 8-pair NET (2x incl 16 K+K): 97858929454379560360 (9.785893e+19)
+Total 16-pair direct sum (1x excl K+K): 97858929454379560344 (== 4 * tot_net_4: True)
+Total 16-pair NET (2x incl 32 K+K): 195717858908759120720 (1.957179e+20)
+3x3 Brute-Force Cross-Check: {'board': '3x3_a1_c1_T_r1_r2', 'bf_base': 12575, 'bf_upw': 0, 'bf_upb': 0, 'bf_net': 12575, 'dp_match': True}
+Monte Carlo (N=50000, seed=42041) Cross-Check: hits=24766 (49.5320%), est=1.473611e+19 +/- 5.618899e+18, exact=2.446473e+19, z=-1.731
+Elapsed: 104.42s

@@ -1,0 +1,24 @@
+=== MILESTONE 3 EXACT UNIFORM DP-WALK SAMPLER VERIFICATION (COMPUTED) ===
+
+1. EXHAUSTIVE TOY 5-LAYER CHESS DP BIJECTION TEST (3x4 board, 5 zones, BC, O>=minopp, DFA, castling, WTM u Phi(WTM))
+   DP total_wtm = 34,080, DP total_all = 68,160
+   Brute-force |R_toy| = 68,160  -> EXACT MATCH: True
+   Exhaustive unrank(0..|R|-1): |image| = 68,160 (m_R(x) == 1 identically: True)
+   Exact set identity image == BruteForce: True
+   Exact inverse rank(unrank(r)) == r on ALL 68,160 ranks: failures = 0
+   Disjointness |R_WTM|=34,080, |R_BTM|=34,080, |R_WTM n R_BTM|=0 -> PASS
+
+2. EMPIRICAL UNIFORMITY TEST ON TOY R (N=20,000 draws across 4 jumped xoshiro256** chunks)
+   100-bucket Pearson chi2 = 83.959 (df=99, p = 0.8601)
+   WTM=9,991 (49.955%), BTM=10,009 (50.045%)
+   Rejection rate: observed=0.92405 vs exact theoretical=0.92300
+
+3. ADVERSARIAL MODULUS TEST (S = 2^8 + 1 = 257, N=51,400 draws)
+   257-cell Pearson chi2 = 260.980 (df=256, p = 0.4020)
+   Rejection rate: observed=0.99665 vs exact theoretical=0.99222
+
+4. REAL 150-BIT CHESS-SCALE REJECTION SAMPLING TEST (S=1003885674753729960546325643446745282484163558, bits=150, N=32,000)
+   64-bin Pearson chi2 = 90.516 (df=63, p = 0.0132)
+   Rejection rate: observed=0.42137 vs exact theoretical=0.42172 (expected calls/draw = 1.42172 < 2)
+
+ALL DP-WALK SAMPLER TESTS PASSED (100% exact bijection, m_R == 1, uniform chi2).

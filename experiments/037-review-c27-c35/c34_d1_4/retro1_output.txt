@@ -1,0 +1,16 @@
+family KQvKQ (white Q, black Q): static wtm=8952608 btm=8952608 total=17905216 | no-1ply-predecessor wtm=44 btm=44 total=88
+family KNvKN (white N, black N): static wtm=12535256 btm=12535256 total=25070512 | no-1ply-predecessor wtm=228 btm=228 total=456
+family KRvKR (white R, black R): static wtm=10780728 btm=10780728 total=21561456 | no-1ply-predecessor wtm=1802 btm=1802 total=3604
+family KBvKB (white B, black B): static wtm=11832464 btm=11832464 total=23664928 | no-1ply-predecessor wtm=42336 btm=42336 total=84672
+family KQvKN (white Q, black N): static wtm=8952608 btm=12535256 total=21487864 | no-1ply-predecessor wtm=154 btm=70 total=224
+family KNvKQ (white N, black Q): static wtm=12535256 btm=8952608 total=21487864 | no-1ply-predecessor wtm=70 btm=154 total=224
+family KRvKN (white R, black N): static wtm=10780728 btm=12535256 total=23315984 | no-1ply-predecessor wtm=194 btm=2051 total=2245
+family KNvKR (white N, black R): static wtm=12535256 btm=10780728 total=23315984 | no-1ply-predecessor wtm=2051 btm=194 total=2245
+family KQvKR (white Q, black R): static wtm=8952608 btm=10780728 total=19733336 | no-1ply-predecessor wtm=1430 btm=66 total=1496
+family KRvKQ (white R, black Q): static wtm=10780728 btm=8952608 total=19733336 | no-1ply-predecessor wtm=66 btm=1430 total=1496
+family KBvKN (white B, black N): static wtm=11832464 btm=12535256 total=24367720 | no-1ply-predecessor wtm=200 btm=44968 total=45168
+family KNvKB (white N, black B): static wtm=12535256 btm=11832464 total=24367720 | no-1ply-predecessor wtm=44968 btm=200 total=45168
+family KRvKB (white R, black B): static wtm=10780728 btm=11832464 total=22613192 | no-1ply-predecessor wtm=38274 btm=1756 total=40030
+family KBvKR (white B, black R): static wtm=11832464 btm=10780728 total=22613192 | no-1ply-predecessor wtm=1756 btm=38274 total=40030
+family KQvKB (white Q, black B): static wtm=8952608 btm=11832464 total=20785072 | no-1ply-predecessor wtm=31968 btm=70 total=32038
+family KBvKQ (white B, black Q): static wtm=11832464 btm=8952608 total=20785072 | no-1ply-predecessor wtm=70 btm=31968 total=32038

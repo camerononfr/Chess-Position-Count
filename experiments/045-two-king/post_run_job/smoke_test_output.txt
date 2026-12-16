@@ -1,0 +1,91 @@
+=== SMOKE TEST PASS 1 (FRESH 3 REAL SHARDS, -Threads 1 -UseCappedSlot A) ===  
+[run_full_045] Mode=smoke Threads=1 Pending=3/3 CkptDir=D:\tools\tmp\045\smoke_ckpt
+[run_full_045] (Capped Slot A) Running sub_KQ_kq_noEP_s000of001 ...
+{
+  "unit_kind": "subcase_shard",
+  "wc": "KQ",
+  "bc": "kq",
+  "fixp": 0,
+  "shard_id": 0,
+  "total_shards": 1,
+  "symmetry_weight": 1,
+  "ray_on": false,
+  "b2_on": true,
+  "ma_on": true,
+  "n_eval_pairs": 1,
+  "wtm_raw_no_ma": "1229895247128215426712696501907284805",
+  "wtm_raw_with_ma": "1032357955207117887514791244552821133",
+  "wtm_weighted_no_ma": "1229895247128215426712696501907284805",
+  "wtm_weighted_with_ma": "1032357955207117887514791244552821133",
+  "stage1_wall_sec": 62.406,
+  "stage2_wall_sec": 174.737,
+  "cpu_sec": 97.500
+}
+[2026-12-10 07:42:47.250 +11:00] [Slot A] [postjob_sub_KQ_kq_noEP_s000of001] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=38780 Name=twoking_counter elapsed=237.287s
+[run_full_045] (Capped Slot A) Running sub_K_kq_noEP_s000of001 ...
+{
+  "unit_kind": "subcase_shard",
+  "wc": "K",
+  "bc": "kq",
+  "fixp": 0,
+  "shard_id": 0,
+  "total_shards": 1,
+  "symmetry_weight": 1,
+  "ray_on": false,
+  "b2_on": true,
+  "ma_on": true,
+  "n_eval_pairs": 1,
+  "wtm_raw_no_ma": "29958890798290464978788227394309386802",
+  "wtm_raw_with_ma": "24798495159687042009163795233604328291",
+  "wtm_weighted_no_ma": "29958890798290464978788227394309386802",
+  "wtm_weighted_with_ma": "24798495159687042009163795233604328291",
+  "stage1_wall_sec": 64.852,
+  "stage2_wall_sec": 195.128,
+  "cpu_sec": 108.078
+}
+[2026-12-10 07:47:07.595 +11:00] [Slot A] [postjob_sub_K_kq_noEP_s000of001] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=41596 Name=twoking_counter elapsed=260.096s
+[run_full_045] (Capped Slot A) Running case000_s059of1806 ...
+{
+  "unit_kind": "case000_shard",
+  "wc": "-",
+  "bc": "-",
+  "fixp": 0,
+  "shard_id": 59,
+  "total_shards": 1806,
+  "symmetry_weight": 2,
+  "ray_on": true,
+  "b2_on": true,
+  "ma_on": true,
+  "n_eval_pairs": 1,
+  "wtm_raw_no_ma": "317745678015982982353020956049629338439537",
+  "wtm_raw_with_ma": "255949204669811173563344593812681774414620",
+  "wtm_weighted_no_ma": "635491356031965964706041912099258676879074",
+  "wtm_weighted_with_ma": "511898409339622347126689187625363548829240",
+  "S_raw_no_ma": ["485113225696852714205205303777922836623686", "189724529493150133254775726182293991562834", "23252363476300649912647114891684400463382", "895381664020248510055736437683907084697", "0", "0", "0", "0", "0"],
+  "S_raw_with_ma": ["393291115720982864543230697062629710562570", "156012725038145437383344404716301404467889", "19431325863917041371780958997527281246349", "760511876943294968322657531173812926410", "0", "0", "0", "0", "0"],
+  "stage1_wall_sec": 129.626,
+  "stage2_wall_sec": 2039.640,
+  "cpu_sec": 615.734
+}
+[2026-12-10 08:23:17.177 +11:00] [Slot A] [postjob_case000_s059of1806] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=16332 Name=twoking_counter elapsed=2169.511s
+[run_full_045] Running merge_045.py ...
+=== MERGE_045 [smoke] complete=True (3/3) ===
+  2x R_0B         = 1940515280359501694181632216959483779837958
+  2x R_0AB        = 1573216124590161246492716145423475156549128
+  2x R_1B         = 1271045089636022766772894826046309787101362
+  2x R_3          = 1023848480385474482573171732423683411957328
+  Wrote experiments\045-two-king\post_run_job\smoke_merged.json
+[2026-12-10 08:23:19.057 +11:00] [Slot A] [postjob_merge_smoke] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=31064 Name=python elapsed=1.666s
+[run_full_045] COMPLETE.
+  
+=== SMOKE TEST PASS 2 (ATOMIC RESUME-SKIP CHECK, Pending=0/3) ===  
+[run_full_045] Mode=smoke Threads=1 Pending=0/3 CkptDir=D:\tools\tmp\045\smoke_ckpt
+[run_full_045] Running merge_045.py ...
+=== MERGE_045 [smoke] complete=True (3/3) ===
+  2x R_0B         = 1940515280359501694181632216959483779837958
+  2x R_0AB        = 1573216124590161246492716145423475156549128
+  2x R_1B         = 1271045089636022766772894826046309787101362
+  2x R_3          = 1023848480385474482573171732423683411957328
+  Wrote experiments\045-two-king\post_run_job\smoke_merged.json
+[2026-12-10 08:23:22.751 +11:00] [Slot A] [postjob_merge_smoke] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=19372 Name=python elapsed=1.909s
+[run_full_045] COMPLETE.

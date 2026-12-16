@@ -1,0 +1,29 @@
+# A.4: cprgen mults vs num1 (cprgen unrank field 6) and vs Node round-trip count (a4_mcpr_node.mjs)
+# fresh set: seed 31415926 chunks 0 and 12345, 25,000 ranks each (vj_sampler.py), unranked by cprgen
+fresh50k: lines 50000 ep 367 m_full!=num1 0 m_cpr!=m_full 0 of which ep 0 m_cpr==0 0
+# e.p.-enriched set: the 4,366 e.p. positions among 600,000 ranks of seed 31415926 chunk 777
+ep set: lines 4366 m_full!=num1 0 m_cpr!=m_full 10 m_cpr==0 0
+ep set vs node: lines 4366 cprgen m_full != node num1: 0 cprgen m_cpr != node round-trip count: 0 lines with some num0 failing in node rank: 10
+# the 10 e.p. positions with m_cpr != m_full (cprgen: FEN, m_full, m_cpr; node: num1, round-trips, failures)
+R1B1kr1B/1qp5/2P2R1N/npKN1N1b/1PpP2b1/1b2rBbP/n3q3/7r b - d3 1 2 2 1 2 1 k0:unplaceOpp_failed
+2R1nB2/b1p1bQ1n/5K1q/QNPpk2N/B2pP3/4qn1b/q2P4/1q1r2Br w - d6 1 2 2 1 2 1 k0:unplaceOpp_failed
+1B4Rb/prN5/qq5B/P2qR2Q/pPqK1Q2/P1N2n1N/N1Q2R2/2nk3r b - b3 1 2 2 1 2 1 k0:unplaceOpp_failed
+1R4k1/pR4nK/QRp3p1/1Pq1qpP1/1QrBbPpb/4N1q1/4r3/1n1Q3B b - f3 1 2 2 1 2 1 k0:unplaceOpp_failed
+K1n1q3/3Rk1nR/Npqb1n2/1P1R3Q/1pPp4/4q2P/4PBBr/1rnb3R b - c3 1 2 2 1 2 1 k0:unplaceOpp_failed
+1k3R2/BBp1pr2/bP2Pp1b/qnPpP2n/5b2/R2PQQ2/1p2K2p/B5Q1 w - d6 0 2 2 1 2 1 k1:unplaceOpp_failed
+3R3n/P1p1N1nN/2B3q1/1QP2B2/pPpP1q2/3rr1p1/r2KkB1n/2n3bR b - b3 0 2 2 1 2 1 k1:unplaceOpp_failed
+4n1b1/1r1rb1NR/k4p2/1BR1PP2/3ppPRr/Q1N1K3/2n1P1rP/r2q1n2 b - f3 1 2 2 1 2 1 k0:unplaceOpp_failed
+1R1R2k1/1B1B1Qnr/3q1b2/1PpB2p1/1p2p1K1/rPPp2B1/NNrQ3n/7n w - c6 0 2 2 1 2 1 k1:unplaceOpp_failed
+3B2Rk/p1PP3p/b2N1q2/P1QNn3/pP3r2/6r1/P1Kp1N1b/1qqR1n1Q b - b3 1 2 2 1 2 1 k0:unplaceOpp_failed
+fresh50k first 10000 vs node: lines 10000 cprgen m_full != node num1: 0 cprgen m_cpr != node round-trip count: 0 lines with some failing num0: 0
+# num1 histogram of the fresh 10000 (count, num1)
+   9731 1
+    215 2
+     51 3
+      3 4
+# e.p. set num1 histogram
+   3955 1
+    314 2
+     81 3
+      8 4
+      8 6

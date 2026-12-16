@@ -1,0 +1,336 @@
+{
+ "P_binding": 2494549,
+ "P_tight": 1181675,
+ "allmoves_cat": {},
+ "allmoves_checked": 0,
+ "allmoves_maxdec": {},
+ "cat": {
+  "PxP": 1709764,
+  "PxPiece": 119813,
+  "PxPiece=prom": 9412,
+  "PxPiece=prom(under)": 28236,
+  "castle": 8397,
+  "ep": 266,
+  "piece": 8807741,
+  "piecexP": 529489,
+  "piecexPiece": 61536,
+  "push1": 1003456,
+  "push2": 164560,
+  "push=prom": 551,
+  "push=prom(under)": 1653
+ },
+ "cat_dec_eq_allowed": {
+  "PxP": 960806,
+  "PxPiece": 20689,
+  "ep": 75
+ },
+ "cat_maxdec": {
+  "PxP": 2,
+  "PxPiece": 1,
+  "PxPiece=prom": 0,
+  "PxPiece=prom(under)": 0,
+  "castle": 0,
+  "ep": 2,
+  "piece": 0,
+  "piecexP": 1,
+  "piecexPiece": 0,
+  "push1": 0,
+  "push2": 0,
+  "push=prom": 0,
+  "push=prom(under)": 0
+ },
+ "dec_hist": {
+  "-1": 6085,
+  "0": 10913744,
+  "1": 564164,
+  "2": 960881
+ },
+ "ep_positions": 4839,
+ "ep_tight": 1783,
+ "examples": [],
+ "final_tight_games": 0,
+ "first_seed": 4000000,
+ "games": 0,
+ "games_with_prom": 0,
+ "mode": "seeds",
+ "n_games": 300,
+ "plies": 12444874,
+ "proms_W+B_max": 0,
+ "seconds": 1222.3,
+ "seeds": [
+  {
+   "B": 0,
+   "O": 4,
+   "W": 0,
+   "c": 2,
+   "depth": 4,
+   "fen": "rnb2bnr/ppqp1k2/8/2p1pPpP/P5p1/2P2P2/1P1P4/RNBQKBNR w KQ g6 0 9",
+   "info": {
+    "ep": 2,
+    "key": [
+     2,
+     0,
+     1,
+     -32
+    ],
+    "minopp": 4,
+    "prom": 0,
+    "pxp": 1,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "c2c3 c7c5 h2h4 e7e5 g2g4 d8c7 a2a4 h7h5 f2f3 h5g4 e2e4 f7f5 e4f5 e8f7 h4h5 g7g5",
+   "nlegal": 32,
+   "q": 2,
+   "tag": "ep-game4000115-ply16"
+  },
+  {
+   "B": 0,
+   "O": 3,
+   "W": 0,
+   "c": 4,
+   "depth": 4,
+   "fen": "rnbqkbnr/8/7p/ppP1P1p1/P1pPp1PP/8/4K3/RNBQ1BNR b kq d3 0 11",
+   "info": {
+    "ep": 2,
+    "key": [
+     2,
+     -3,
+     2,
+     -37
+    ],
+    "minopp": 0,
+    "prom": 0,
+    "pxp": 2,
+    "slack1": 3,
+    "slackP": 3
+   },
+   "moves": "c2c4 d7d5 f2f4 f7f5 g2g4 e7e5 a2a4 b7b5 b2b4 h7h6 h2h4 c7c5 e2e4 g7g5 b4c5 f5e4 f4e5 a7a5 e1e2 d5c4 d2d4",
+   "nlegal": 37,
+   "q": 4,
+   "tag": "ep-game4000273-ply21"
+  },
+  {
+   "B": 0,
+   "O": 3,
+   "W": 0,
+   "c": 5,
+   "depth": 4,
+   "fen": "r1b1k1nr/p4p1p/n2q4/1PpPp1p1/p7/N4pP1/2P3BP/R2QK1NR w KQkq c6 0 12",
+   "info": {
+    "ep": 2,
+    "key": [
+     2,
+     -3,
+     0,
+     -30
+    ],
+    "minopp": 0,
+    "prom": 0,
+    "pxp": 0,
+    "slack1": 3,
+    "slackP": 3
+   },
+   "moves": "g2g3 e7e5 a2a4 d7d5 b2b4 b8a6 d2d4 b7b5 e2e4 b5a4 c1a3 d5e4 f2f4 e4f3 b4b5 f8a3 b1a3 g7g5 d4d5 d8d6 f1g2 c7c5",
+   "nlegal": 30,
+   "q": 3,
+   "tag": "ep-game4000017-ply22"
+  },
+  {
+   "B": 0,
+   "O": 6,
+   "W": 0,
+   "c": 1,
+   "depth": 4,
+   "fen": "r1bqkbnr/p3p1P1/n7/1pp2p1p/PP5P/2PpP3/3P2P1/RNBQKBNR w KQkq - 0 12",
+   "info": {
+    "ep": 0,
+    "key": [
+     1,
+     1,
+     0,
+     0,
+     16,
+     -34
+    ],
+    "minopp": 6,
+    "prom": 16,
+    "pxp": 2,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "f2f4 b7b5 f4f5 d7d6 h2h4 h7h6 a2a3 g7g5 f5g6 b8a6 b2b3 h6h5 e2e3 f7f5 b3b4 c7c5 c2c3 d6d5 a3a4 d5d4 g6g7 d4d3",
+   "nlegal": 34,
+   "q": 1,
+   "tag": "prom-game4000160-ply22"
+  },
+  {
+   "B": 0,
+   "O": 4,
+   "W": 0,
+   "c": 2,
+   "depth": 4,
+   "fen": "rnb1kbnr/5qP1/8/pp1ppp1p/PpP1P1P1/7N/3PQ2P/RNB1KB1R w KQkq - 1 12",
+   "info": {
+    "ep": 0,
+    "key": [
+     1,
+     1,
+     0,
+     0,
+     16,
+     -39
+    ],
+    "minopp": 4,
+    "prom": 16,
+    "pxp": 7,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "f2f4 e7e5 a2a4 h7h5 f4f5 d7d5 g2g4 g7g5 f5g6 b7b5 c2c4 a7a5 b2b4 f7f5 e2e4 c7c5 d1e2 d8f6 g1h3 c5b4 g6g7 f6f7",
+   "nlegal": 39,
+   "q": 2,
+   "tag": "prom-game4000003-ply22"
+  },
+  {
+   "B": 0,
+   "O": 6,
+   "W": 0,
+   "c": 1,
+   "depth": 3,
+   "fen": "rnbqkbnr/4P3/8/pppp1ppp/2P1P1PP/8/PP3P2/RNBQKBNR w KQkq - 0 9",
+   "info": {
+    "ep": 0,
+    "key": [
+     1,
+     1,
+     0,
+     0,
+     16,
+     -49
+    ],
+    "minopp": 6,
+    "prom": 16,
+    "pxp": 7,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "d2d4 g7g5 g2g4 c7c5 c2c4 h7h5 e2e4 b7b5 d4d5 e7e5 d5e6 a7a5 h2h4 d7d5 e6e7 f7f5",
+   "nlegal": 49,
+   "q": 1,
+   "tag": "prom-game4000103-ply16"
+  },
+  {
+   "B": 0,
+   "O": 6,
+   "W": 0,
+   "c": 1,
+   "depth": 4,
+   "fen": "rnbqkbn1/7r/8/1ppppppp/PpPPPPPP/8/3N4/RNBQKB1R w KQq - 0 11",
+   "info": {
+    "ep": 0,
+    "key": [
+     0,
+     12,
+     0,
+     -34
+    ],
+    "minopp": 6,
+    "prom": 0,
+    "pxp": 12,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "a2a4 h7h5 b2b4 g7g5 e2e4 e7e5 c2c4 b7b5 h2h4 f7f5 d2d4 d7d5 g2g4 h8h7 g1f3 a7a5 f3d2 c7c5 f2f4 a5b4",
+   "nlegal": 34,
+   "q": 1,
+   "tag": "pxp-game4000158-ply20"
+  },
+  {
+   "B": 0,
+   "O": 6,
+   "W": 0,
+   "c": 1,
+   "depth": 4,
+   "fen": "rnbqkbnr/8/8/1ppppppp/PpPPPPPP/8/3B4/RN1QKBNR w KQkq - 0 10",
+   "info": {
+    "ep": 0,
+    "key": [
+     0,
+     12,
+     0,
+     -37
+    ],
+    "minopp": 6,
+    "prom": 0,
+    "pxp": 12,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "g2g4 h7h5 b2b4 f7f5 c2c4 a7a5 d2d4 b7b5 e2e4 e7e5 f2f4 d7d5 a2a4 c7c5 h2h4 g7g5 c1d2 a5b4",
+   "nlegal": 37,
+   "q": 1,
+   "tag": "pxp-game4000058-ply18"
+  },
+  {
+   "B": 0,
+   "O": 7,
+   "W": 0,
+   "c": 1,
+   "depth": 3,
+   "fen": "rn2kbnr/pP6/6p1/1pppppqp/1PP1PPPP/3P3R/8/RNBQKBN1 w Qkq - 1 14",
+   "info": {
+    "ep": 0,
+    "key": [
+     1,
+     16,
+     -46
+    ],
+    "minopp": 7,
+    "prom": 8,
+    "pxp": 8,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "a2a4 e7e6 e2e3 d8e7 g2g4 e6e5 h2h4 h7h5 f2f4 b7b6 e3e4 f7f5 b2b4 c7c5 d2d3 g7g6 h1h3 d7d6 c2c4 c8b7 a4a5 b6b5 a5a6 d6d5 a6b7 e7g5",
+   "nlegal": 46,
+   "q": 0,
+   "tag": "Ptight-game4000248-ply26"
+  },
+  {
+   "B": 0,
+   "O": 2,
+   "W": 0,
+   "c": 3,
+   "depth": 3,
+   "fen": "1n1qkbnr/3b3P/2r5/1pp1pppP/2pPPP2/1p5N/P7/RNBQKBR1 w Qk - 1 16",
+   "info": {
+    "ep": 0,
+    "key": [
+     1,
+     14,
+     -42
+    ],
+    "minopp": 2,
+    "prom": 8,
+    "pxp": 6,
+    "slack1": 0,
+    "slackP": 0
+   },
+   "moves": "g2g4 b7b5 f2f4 a7a5 h2h4 e7e6 g4g5 e6e5 d2d4 c7c5 c2c4 h7h5 g5h6 a5a4 b2b4 a4b3 b1a3 d7d5 a3b1 a8a6 e2e4 f7f5 g1h3 d5c4 h1g1 g7g5 h4h5 c8d7 h6h7 a6c6",
+   "nlegal": 42,
+   "q": 3,
+   "tag": "Ptight-game4000034-ply30"
+  }
+ ],
+ "table_filtered": 0,
+ "tight_L1g_c>0": 1192462,
+ "viol_L1": 0,
+ "viol_L1g": 0,
+ "viol_L2": 0,
+ "viol_LBcover": 0,
+ "viol_LBvalid": 0,
+ "viol_P": 0,
+ "viol_cons": 0,
+ "viol_minopp_identity": 0
+}

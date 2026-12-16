@@ -1,0 +1,51 @@
+﻿Loaded verified seeds: 5-man castling=86, 4-man castling=802, 4-man NC=1552540, 4-man EP=0
+[Stage 1] 5-man castling BFS visited 5989420 5-man states -> seeded 84412 4-man castling states
+[Stage 1] 4-man castling reached = 159794 (WTM=79897, BTM=79897); emitted 1357046 landings into NC
+  [Arch A L2] KPPvK  static=   7438086  reached=   7401170 (W=  3612954 B=  3788216)  unreach=  36916  LR_diff=0
+  [Arch A L2] KPvKP  static=  14872176  reached=  14803216 (W=  7401608 B=  7401608)  unreach=  68960  LR_diff=0
+  [Arch A L1] KRPvK  static=  18126636  reached=  18035493 (W=  7876516 B= 10158977)  unreach=  91143  LR_diff=1
+  [Arch A L1] KQPvK  static=  16796858  reached=  16684722 (W=  6546936 B= 10137786)  unreach= 112136  LR_diff=0
+  [Arch A L1] KBPvK  static=  18882694  reached=  18763826 (W=  8625144 B= 10138682)  unreach= 118868  LR_diff=0
+  [Arch A L1] KNPvK  static=  19398914  reached=  19327994 (W=  9148168 B= 10179826)  unreach=  70920  LR_diff=0
+  [Arch A L1] KRvKP  static=  18063048  reached=  18024250 (W=  8062440 B=  9961810)  unreach=  38798  LR_diff=0
+  [Arch A L1] KQvKP  static=  16704944  reached=  16673592 (W=  6710646 B=  9962946)  unreach=  31352  LR_diff=0
+  [Arch A L1] KBvKP  static=  18854368  reached=  18776888 (W=  8849898 B=  9926990)  unreach=  77480  LR_diff=0
+  [Arch A L1] KNvKP  static=  19371540  reached=  19327406 (W=  9364626 B=  9962780)  unreach=  44134  LR_diff=0
+  [Arch A L0] KQQvK  static=   9658852  reached=   8961678 (W=  2827964 B=  6133714)  unreach= 697174  LR_diff=0
+  [Arch A L0] KQRvK  static=  20571880  reached=  19829227 (W=  6911072 B= 12918155)  unreach= 742653  LR_diff=1
+  [Arch A L0] KQBvK  static=  21359016  reached=  20813850 (W=  7697014 B= 13116836)  unreach= 545166  LR_diff=0
+  [Arch A L0] KRRvK  static=  10992884  reached=  10785515 (W=  4162592 B=  6622923)  unreach= 207369  LR_diff=1
+  [Arch A L0] KQNvK  static=  21905880  reached=  21586576 (W=  8244360 B= 13342216)  unreach= 319304  LR_diff=0
+  [Arch A L0] KRNvK  static=  23565632  reached=  23370910 (W=  9903780 B= 13467130)  unreach= 194722  LR_diff=0
+  [Arch A L0] KRBvK  static=  23027424  reached=  22737026 (W=  9364822 B= 13372204)  unreach= 290398  LR_diff=0
+  [Arch A L0] KBBvK  static=  11912320  reached=  11787396 (W=  5080698 B=  6706698)  unreach= 124924  LR_diff=0
+  [Arch A L0] KNNvK  static=  12579944  reached=  12534004 (W=  5748640 B=  6785364)  unreach=  45940  LR_diff=0
+  [Arch A L0] KBNvK  static=  24536088  reached=  24370436 (W= 10873122 B= 13497314)  unreach= 165652  LR_diff=0
+  [Arch A L0] KQvKR  static=  19733336  reached=  19731840 (W=  8951178 B= 10780662)  unreach=   1496  LR_diff=0
+  [Arch A L0] KQvKQ  static=  17905216  reached=  17905128 (W=  8952564 B=  8952564)  unreach=     88  LR_diff=0
+  [Arch A L0] KQvKB  static=  20785072  reached=  20753034 (W=  8920640 B= 11832394)  unreach=  32038  LR_diff=0
+  [Arch A L0] KQvKN  static=  21487864  reached=  21487640 (W=  8952454 B= 12535186)  unreach=    224  LR_diff=0
+  [Arch A L0] KRvKR  static=  21561456  reached=  21557852 (W= 10778926 B= 10778926)  unreach=   3604  LR_diff=0
+  [Arch A L0] KRvKB  static=  22613192  reached=  22573142 (W= 10742454 B= 11830688)  unreach=  40050  LR_diff=0
+  [Arch A L0] KRvKN  static=  23315984  reached=  23313739 (W= 10780534 B= 12533205)  unreach=   2245  LR_diff=1
+  [Arch A L0] KBvKB  static=  23664928  reached=  23580256 (W= 11790128 B= 11790128)  unreach=  84672  LR_diff=0
+  [Arch A L0] KBvKN  static=  24367720  reached=  24322552 (W= 11832264 B= 12490288)  unreach=  45168  LR_diff=0
+  [Arch A L0] KNvKN  static=  25070512  reached=  25070056 (W= 12535028 B= 12535028)  unreach=    456  LR_diff=0
+
+=== V-Q Layer 3 Arch A Summary ===
+NC static:       1035174640 (expected 1,035,174,640)
+NC reached:      1026864320 | NC unreached: 8310320
+Castling reach:  159794 | Castling unreach: 66522 (of 226,316)
+EP static:       87572 | EP reached: 84732 (W=42366 B=42366) | EP unreach: 2840
+TOTAL D1(4):     1027108846 (WTM=513554423, BTM=513554423)
+TOTAL D1(<=4):   1031004320 (= 7,224 + 3,888,250 + D1(4))
+
+=== V-Q Layer 3 Full Un-Reduced (Zero-Symmetry) 5-Family Cross-Check ===
+  [Unred] KPvKP: exact match (14803216 reached, 84732 EP)
+  [Unred] KRPvK (inv): WTM=10158977 (ref BTM=10158977), BTM=7876516 (ref WTM=7876516) -> EXACT
+  [Unred] KBPvK (inv): WTM=10138682 (ref BTM=10138682), BTM=8625144 (ref WTM=8625144) -> EXACT
+  [Unred] KNPvK (inv): WTM=10179826 (ref BTM=10179826), BTM=9148168 (ref WTM=9148168) -> EXACT
+  [Unred] KRvKP (inv): WTM=9961810 (ref BTM=9961810), BTM=8062440 (ref WTM=8062440) -> EXACT
+  [Unred] KRRvK (inv): WTM=6622923 (ref BTM=6622923), BTM=4162592 (ref WTM=4162592) -> EXACT
+  [Unred] KBNvK (inv): WTM=13497314 (ref BTM=13497314), BTM=10873122 (ref WTM=10873122) -> EXACT
+Total elapsed: 136.39 s

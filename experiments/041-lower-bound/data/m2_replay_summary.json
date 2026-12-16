@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-12-07T21:28:33Z",
+    "python_version": "3.12.16",
+    "python_chess_version": "1.11.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "priority_class": "BELOW_NORMAL_PRIORITY_CLASS (0x00004000)",
+    "threads": 1,
+    "seed": 42041,
+    "elapsed_sec": 328.13
+  },
+  "phase1_unit_tests": {
+    "passed": 21,
+    "total": 21,
+    "failed": 0
+  },
+  "samplers": {
+    "F0": {
+      "raw_draws": 254,
+      "accepted": 250,
+      "acceptance_rate": 0.9843,
+      "tot_net_1x": "56604971550788468484"
+    },
+    "F2": {
+      "raw_draws": 400,
+      "accepted_total": 321,
+      "used": 250,
+      "acceptance_rate": 0.8025,
+      "rejections": {
+        "Sigma_bad": 50,
+        "B_trap_k04": 21,
+        "B_frag": 3,
+        "B_move": 5
+      }
+    },
+    "F2+": {
+      "raw_draws": 650,
+      "accepted_total": 504,
+      "used": 250,
+      "acceptance_rate": 0.7754,
+      "rejections": {
+        "B_plus_no_valid_F2_pred": 72,
+        "Sigma_bad": 74
+      }
+    }
+  },
+  "replay_by_family": {
+    "F0": {
+      "total": 275,
+      "uniform": 250,
+      "adversarial": 25,
+      "passed": 275,
+      "failed": 0,
+      "min_plies": 241,
+      "max_plies": 959,
+      "mean_plies": 531.44,
+      "mean_p1_plies": 437.7,
+      "mean_p2_plies": 93.74,
+      "elapsed_sec": 52.15
+    },
+    "F2": {
+      "total": 290,
+      "uniform": 250,
+      "adversarial": 40,
+      "passed": 290,
+      "failed": 0,
+      "min_plies": 242,
+      "max_plies": 1328,
+      "mean_plies": 1057.81,
+      "mean_p1_plies": 850.54,
+      "mean_p2_plies": 207.28,
+      "elapsed_sec": 130.89
+    },
+    "F2+": {
+      "total": 280,
+      "uniform": 250,
+      "adversarial": 30,
+      "passed": 280,
+      "failed": 0,
+      "min_plies": 865,
+      "max_plies": 1331,
+      "mean_plies": 1080.35,
+      "mean_p1_plies": 873.85,
+      "mean_p2_plies": 206.5,
+      "elapsed_sec": 128.77
+    }
+  },
+  "totals": {
+    "positions_verified": 845,
+    "failures": 0,
+    "total_plies_replayed": 755411
+  }
+}

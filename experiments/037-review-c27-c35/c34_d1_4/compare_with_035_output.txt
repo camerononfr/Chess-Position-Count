@@ -1,0 +1,39 @@
+MATCH    KQvKQ static (both colours): mine=17905216 035=17905216
+MATCH    KQvKQ 1-ply unreachable: mine=88 035=88
+MATCH    KQvKQ reached = static - U_1 (U_2+ = 0): mine=17905128 035=17905128
+MATCH    KRvKR static (both colours): mine=21561456 035=21561456
+MATCH    KRvKR 1-ply unreachable: mine=3604 035=3604
+MATCH    KRvKR reached = static - U_1 (U_2+ = 0): mine=21557852 035=21557852
+MATCH    KBvKB static (both colours): mine=23664928 035=23664928
+MATCH    KBvKB 1-ply unreachable: mine=84672 035=84672
+MATCH    KBvKB reached = static - U_1 (U_2+ = 0): mine=23580256 035=23580256
+MATCH    KNvKN static (both colours): mine=25070512 035=25070512
+MATCH    KNvKN 1-ply unreachable: mine=456 035=456
+MATCH    KNvKN reached = static - U_1 (U_2+ = 0): mine=25070056 035=25070056
+MATCH    KQvKR static (both colours): mine=39466672 035=39466672
+MATCH    KQvKR 1-ply unreachable: mine=2992 035=2992
+MATCH    KQvKR reached = static - U_1 (U_2+ = 0): mine=39463680 035=39463680
+MATCH    KQvKB static (both colours): mine=41570144 035=41570144
+MATCH    KQvKB 1-ply unreachable: mine=64076 035=64076
+MATCH    KQvKB reached = static - U_1 (U_2+ = 0): mine=41506068 035=41506068
+MATCH    KQvKN static (both colours): mine=42975728 035=42975728
+MATCH    KQvKN 1-ply unreachable: mine=448 035=448
+MATCH    KQvKN reached = static - U_1 (U_2+ = 0): mine=42975280 035=42975280
+MATCH    KRvKB static (both colours): mine=45226384 035=45226384
+MATCH    KRvKB 1-ply unreachable: mine=80060 035=80060
+MATCH    KRvKN static (both colours): mine=46631968 035=46631968
+MATCH    KRvKN 1-ply unreachable: mine=4490 035=4490
+MATCH    KRvKN reached = static - U_1 (U_2+ = 0): mine=46627478 035=46627478
+MATCH    KBvKN static (both colours): mine=48735440 035=48735440
+MATCH    KBvKN 1-ply unreachable: mine=90336 035=90336
+MATCH    KBvKN reached = static - U_1 (U_2+ = 0): mine=48645104 035=48645104
+MATCH    KRvKB depth-2 unreachable (x2 colour mirror): mine=40 035=40
+MATCH    KRvKB reached = static - U_1 - U_2: mine=45146284 035=45146284
+MATCH    e.p. static: mine=87572 035=87572
+MATCH    e.p. pre-push illegal (U_1 EP): mine=2840 035=2840
+MATCH    e.p. reachable (static - U_1; 035: 0 deeper): mine=84732 035=84732
+MATCH    castling static: mine=226316 035=226316
+MATCH    castling STM theorem: mine=58140 035=58140
+MATCH    castling 1-ply unreachable: mine=8382 035=8382
+MATCH    castling reachable (035: 0 deeper): mine=159794 035=159794
+compared 38 integers: 38 match, 0 mismatch

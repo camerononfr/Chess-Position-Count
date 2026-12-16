@@ -1,0 +1,8 @@
+=== bounds5b_counter UNIT TESTS (only_test=0) ===
+  [PASS] Test 1: White/BlackArmy + TableV5_wb 2D partition exact (nf=4, dq=1) [10.204s]
+  [PASS] Test 2: A2 FAR_DP + DeferredDot exact 44-digit match on 033 a1 U/S1/S2/B2 [220.934s]
+  [PASS] Test 3: Mode B conservation PASS + FAIL == ALL exact on a1 & d4 ((1,3) & (2,2)) [8.133s]
+  [PASS] Test 4: Mode B exact L-R mirror invariance a1 == h1 (incl. ck=0<->1) [1.496s]
+  [PASS] Test 5: EP L-R mirror (wf=0,bf=1,a1)==(wf=7,bf=6,h1) exact head & cpr [168.409s]
+  [PASS] Test 6: Castling (K,k,noEP) e8 U exact 39-digit match + Bonf-2 valid [42.009s]
+ALL 6/6 UNIT TESTS PASSED in 451.902s!

@@ -1,0 +1,104 @@
+20/100 chunks, 4000 games, 649402 plies, viol L1 0 L1g 0 P 0, 124s
+40/100 chunks, 8000 games, 1291952 plies, viol L1 0 L1g 0 P 0, 261s
+60/100 chunks, 12000 games, 1936660 plies, viol L1 0 L1g 0 P 0, 409s
+80/100 chunks, 16000 games, 2568352 plies, viol L1 0 L1g 0 P 0, 563s
+100/100 chunks, 20000 games, 3205777 plies, viol L1 0 L1g 0 P 0, 654s
+{
+ "P_binding": 431478,
+ "P_tight": 322549,
+ "allmoves_cat": {
+  "PxP": 1727005,
+  "PxPiece": 270099,
+  "PxPiece=prom": 44341,
+  "PxPiece=prom(under)": 133023,
+  "castle": 29405,
+  "ep": 23654,
+  "piece": 59787953,
+  "piecexP": 2702738,
+  "piecexPiece": 1951516,
+  "push1": 5481986,
+  "push2": 1763659,
+  "push=prom": 88632,
+  "push=prom(under)": 265896
+ },
+ "allmoves_checked": 74269907,
+ "allmoves_maxdec": {
+  "PxP": 2,
+  "PxPiece": 1,
+  "PxPiece=prom": 0,
+  "PxPiece=prom(under)": 0,
+  "castle": 0,
+  "ep": 2,
+  "piece": 0,
+  "piecexP": 1,
+  "piecexPiece": 0,
+  "push1": 0,
+  "push2": 0,
+  "push=prom": 0,
+  "push=prom(under)": 0
+ },
+ "cat": {
+  "PxP": 104092,
+  "PxPiece": 69931,
+  "PxPiece=prom": 6274,
+  "PxPiece=prom(under)": 19111,
+  "castle": 2104,
+  "ep": 22777,
+  "piece": 2055134,
+  "piecexP": 83131,
+  "piecexPiece": 201331,
+  "push1": 295370,
+  "push2": 275565,
+  "push=prom": 17859,
+  "push=prom(under)": 53098
+ },
+ "cat_dec_eq_allowed": {
+  "PxP": 49440,
+  "PxPiece": 11832,
+  "ep": 2966
+ },
+ "cat_maxdec": {
+  "PxP": 2,
+  "PxPiece": 1,
+  "PxPiece=prom": 0,
+  "PxPiece=prom(under)": 0,
+  "castle": 0,
+  "ep": 2,
+  "piece": 0,
+  "piecexP": 1,
+  "piecexPiece": 0,
+  "push1": 0,
+  "push2": 0,
+  "push=prom": 0,
+  "push=prom(under)": 0
+ },
+ "dec_hist": {
+  "-1": 4197,
+  "0": 3092602,
+  "1": 56572,
+  "2": 52406
+ },
+ "ep_positions": 22783,
+ "ep_tight": 9568,
+ "final_tight_games": 6,
+ "first_seed": 3000000,
+ "games": 20000,
+ "games_with_prom": 19059,
+ "mode": "allmoves",
+ "ngames_requested": 20000,
+ "plies": 3205777,
+ "proms_W+B_max": 14,
+ "python_chess": "1.11.2",
+ "seconds": 654.4,
+ "table_filtered": 0,
+ "tight_L1g_c>0": 102969,
+ "viol_L1": 0,
+ "viol_L1g": 0,
+ "viol_L2": 0,
+ "viol_LBcover": 0,
+ "viol_LBvalid": 0,
+ "viol_P": 0,
+ "viol_cons": 0,
+ "viol_minopp_identity": 0
+}
+examples: 0

@@ -1,0 +1,4 @@
+cmd: python -I item2_batch.py unrank item2_batch1 ; start Thu Dec  3 21:34:37 AUSEDT 2026
+unrank: inputs=95 outputs=95 exit=0 secs=1306.1
+same_position: 95 / 95  same_k: 95  distinct ranks: 95
+end Thu Dec  3 21:56:24 AUSEDT 2026

@@ -1,0 +1,36 @@
+=== M1 EXACT COUNTING & 4-WAY VALIDATION SUITE ===
+Timestamp UTC: 2026-12-07T12:58:32Z
+Python: 3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]
+g++: g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+OS/CPU: Windows-11-10.0.26300-SP0 | Intel64 Family 6 Model 151 Stepping 5, GenuineIntel
+Priority: BELOW_NORMAL_PRIORITY_CLASS (0x00004000) | Threads: 1 | Seed: 42041
+
+[Build] D:\tools\winlibs\mingw64\bin\g++.exe -O3 -std=c++17 -march=native -static -Wall -Wextra c:\Users\eljay\Music\Chess Positions\experiments\041-lower-bound\src\count_dp.cpp -o D:\tools\builds\041-lower-bound\count_dp.exe
+[Build] OK (0 errors)
+
+[Check 1] Small-Board Brute-Force Exact Match...
+  6-sq (nw<=3,nb<=3,S<=4): C++=37240 == Py=37240 (DIFF=0)
+  6-sq (full Sigma):       C++=233280 == Py=233280 (DIFF=0)
+  8-sq (nw<=3,nb<=3,S<=4): C++=138428 == Py=138428 (DIFF=0)
+  Active monotone-pruned DP states: 373320
+
+[Check 2] unapply_square Round-Trip & Ray-Removal Forward-DP Match...
+  {"roundtrip_tests": 12, "roundtrip_bit_diffs": 0, "ray_fwd_bit_diffs": 0} -> PASS (0 bit diffs)
+
+[Check 3] D4 & D4xZ2 Orbit Symmetry Consistency (10 random orbits each + sum=2684)...
+  {"conn_pairs": 2684, "d4_orbits": 342, "sum_d4": 2684, "d4z2_orbits": 185, "sum_d4z2": 2684, "d4z2_members_checked": 132, "d4z2_mismatches": 0, "d4_members_checked": 80, "d4_mismatches": 0} -> PASS (0 mismatches)
+
+[Tier 0] Running tier0_count.py...
+  Tier 0 proven D1 positions: 111085386832178079148 (1.110854e+20) in 191.202s
+
+[DP Run] Running count_dp.exe --run-all (streaming stderr progress)...
+  [DP Run] Completed in 2428.57s
+
+[Check 4] Independent Python Importance-Sampling MC (N=1,000,000 draws, seed=42041)...
+  U_relaxed (1x)      : Exact=1.122727e+41 | MC=1.124542e+41 +/- 5.788e+38 (hits=164618/1000000, z=+0.31, diff=+0.162%)
+  U_+valid (2x)       : Exact=3.443769e+41 | MC=3.475573e+41 +/- 2.195e+39 (hits=134008/1000000, z=+1.45, diff=+0.924%)
+  Orbit (a1, h8) 1x   : Exact=9.212594e+37 | MC=9.223311e+37 +/- 4.361e+35 (hits=163198/1000000, z=+0.25, diff=+0.116%)
+  Orbit (e1, e8) 1x   : Exact=7.630650e+37 | MC=7.640700e+37 +/- 3.338e+35 (hits=168537/1000000, z=+0.30, diff=+0.132%)
+  Orbit (b1, d1) 1x   : Exact=7.443442e+37 | MC=7.402126e+37 +/- 3.740e+35 (hits=165407/1000000, z=-1.10, diff=-0.555%)
+
+Total pipeline elapsed: 3159.99s

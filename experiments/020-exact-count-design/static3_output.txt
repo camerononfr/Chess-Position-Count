@@ -1,0 +1,15 @@
+k=2: 3612 king placements x 2 sides to move = 7224
+  KQ (white owns it) vs K: owner to move 144508, opponent to move 223944
+  KQ (black owns it) vs K: owner to move 144508, opponent to move 223944
+  KR (white owns it) vs K: owner to move 175168, opponent to move 223944
+  KR (black owns it) vs K: owner to move 175168, opponent to move 223944
+  KB (white owns it) vs K: owner to move 193284, opponent to move 223944
+  KB (black owns it) vs K: owner to move 193284, opponent to move 223944
+  KN (white owns it) vs K: owner to move 205496, opponent to move 223944
+  KN (black owns it) vs K: owner to move 205496, opponent to move 223944
+  KP (white owns it) vs K: owner to move 163328, opponent to move 168024
+  KP (black owns it) vs K: owner to move 163328, opponent to move 168024
+k=3 static total (no castling): 3891168
+  of which a pawn on its own 2nd rank gives check (unreachable): 1552
+  castling-right KR vs K (White has the right), white to move: 97
+  castling-right KR vs K (White has the right), black to move: 114

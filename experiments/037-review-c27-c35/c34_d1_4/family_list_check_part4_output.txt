@@ -1,0 +1,12 @@
+KQBvK: (a) restricted to a seeded random sample of 60000 of the 544548 canonical listed positions
+KQBvK: listed (canonical) = 544548, with flips = 1089096; listed positions where my code DOES find a predecessor: 0
+KQBvK: random sample of 50000 statically legal positions (seed 20261250): 1231 in the list; disagreements: 0
+KQNvK: (a) restricted to a seeded random sample of 60000 of the 319168 canonical listed positions
+KQNvK: listed (canonical) = 319168, with flips = 638336; listed positions where my code DOES find a predecessor: 0
+KQNvK: random sample of 50000 statically legal positions (seed 20261251): 692 in the list; disagreements: 0
+KRBvK: (a) restricted to a seeded random sample of 60000 of the 289292 canonical listed positions
+KRBvK: listed (canonical) = 289292, with flips = 578584; listed positions where my code DOES find a predecessor: 0
+KRBvK: random sample of 50000 statically legal positions (seed 20261252): 634 in the list; disagreements: 0
+KRNvK: (a) restricted to a seeded random sample of 60000 of the 194366 canonical listed positions
+KRNvK: listed (canonical) = 194366, with flips = 388732; listed positions where my code DOES find a predecessor: 0
+KRNvK: random sample of 50000 statically legal positions (seed 20261253): 404 in the list; disagreements: 0

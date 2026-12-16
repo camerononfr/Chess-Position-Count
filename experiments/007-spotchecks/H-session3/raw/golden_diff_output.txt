@@ -1,0 +1,18 @@
+testRnd100Ranks          vs sortedRnd100Ranks        [randomRs (expected to differ: random-1.3.1 vs 1.1)]: DIFFERENT (100 differing line positions); lines 100/100; sha256(LF) 21114921623fc489 / e8f16820398027ab
+testRnd1kRanks           vs sortedRnd1kRanks         [randomRs (expected to differ: random-1.3.1 vs 1.1)]: DIFFERENT (1000 differing line positions); lines 1000/1000; sha256(LF) 6d229674c646cb18 / d77a41c992c9d4f0
+testRnd10kRanks          vs sortedRnd10kRanks        [randomRs (expected to differ: random-1.3.1 vs 1.1)]: DIFFERENT (10000 differing line positions); lines 10000/10000; sha256(LF) e94a48ecfde727d2 / 3f785bf3a167600e
+testRnd100FENs           vs sortedRnd100FENs         [cpr unrank]: IDENTICAL; lines 100/100; sha256(LF) 2760204f3d8ed435 / 2760204f3d8ed435
+testRnd100FENsRanked     vs sortedRnd100Ranks        [cpr rank]: IDENTICAL; lines 100/100; sha256(LF) e8f16820398027ab / e8f16820398027ab
+testRnd1kFENs            vs sortedRnd1kFENs          [cpr unrank]: IDENTICAL; lines 1000/1000; sha256(LF) 3dae695f13837559 / 3dae695f13837559
+testRnd1kFENsRanked      vs sortedRnd1kRanks         [cpr rank]: IDENTICAL; lines 1000/1000; sha256(LF) d77a41c992c9d4f0 / d77a41c992c9d4f0
+testRnd10kFENs           vs sortedRnd10kFENs         [cpr unrank]: IDENTICAL; lines 10000/10000; sha256(LF) 4fff66959de22c46 / 4fff66959de22c46
+testRnd10kFENsRanked     vs sortedRnd10kRanks        [cpr rank]: IDENTICAL; lines 10000/10000; sha256(LF) 3f785bf3a167600e / 3f785bf3a167600e
+testRnd100kFENs          vs sortedRnd100kFENs        [cpr unrank]: IDENTICAL; lines 100000/100000; sha256(LF) 8b411f5f9e220b1c / 8b411f5f9e220b1c
+testRnd100kFENsRanked    vs sortedRnd100kRanks       [cpr rank]: IDENTICAL; lines 100000/100000; sha256(LF) 96b2a1857983086d / 96b2a1857983086d
+testRnd1mFENs            vs sortedRnd1mFENs          [cpr unrank]: DIFFERENT (1000001 differing line positions); output has 0/1000000 lines; all complete lines present match; lines 0/1000000; sha256(LF) e3b0c44298fc1c14 / 4784db53490ac392 (file modified 12s ago: may still be being written)
+testRnd1mFENsRanked      vs sortedRnd1mRanks         [cpr rank]: output not present
+testRnd100Research       vs sortedRnd100Research     [legal (Legality.hs)]: IDENTICAL; lines 100/100; sha256(LF) 466d57e162abfb0b / 466d57e162abfb0b
+testRnd1kResearch        vs sortedRnd1kResearch      [legal (Legality.hs)]: IDENTICAL; lines 1000/1000; sha256(LF) 1e8d5a5ed437429b / 1e8d5a5ed437429b
+testRnd10kResearch       vs sortedRnd10kResearch     [legal (Legality.hs)]: IDENTICAL; lines 10000/10000; sha256(LF) a552e933756ef136 / a552e933756ef136
+testRnd100kLegalFEN      vs sortedRnd100kLegalFENs   [rank+unrank round trip]: IDENTICAL; lines 100000/100000; sha256(LF) 6e9802b234a66a4f / 6e9802b234a66a4f
+testRnd1mLegalFEN        vs sortedRnd1mLegalFENs     [rank+unrank round trip]: IDENTICAL; lines 1000000/1000000; sha256(LF) 95440eef1d074903 / 95440eef1d074903 (file modified 12s ago: may still be being written)

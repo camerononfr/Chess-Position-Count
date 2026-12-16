@@ -1,0 +1,30 @@
+Hand checks of C33 traps (cross-model review, 2026-12-07). In every pawns-at-home 32-man position no pawn
+has moved and nothing was captured, so the only men that can ever have moved are the knights and the rooks
+(rook a1<->b1, h1<->g1, a8<->b8, h8<->g8); kings, queens and bishops are boxed in for ever. A position is a
+trap if the side that just moved has no possible last move.
+
+1. r1bqkbNr/pppppppp/7N/5n2/6n1/8/PPPPPPPP/R1BQKB1R b KQkq -   (first witness; the unique KQkq trap)
+   White just moved. KQ rights: Ra1, Rh1, Ke1 never moved. White knights g8 and h6.
+   - Ng8 arrived from e7 (black pawn), f6, or h6 (other white knight). From f6: before that move the knight
+     on f6 attacked e8 with White to move (Black, not to move, in check) -> illegal. No captures are possible
+     (32 men), so no other way.
+   - Nh6 arrived from f7 (black pawn), f5 (black knight), g4 (black knight), g8 (white knight). Impossible.
+   - Nothing else of White's can move. => no last move: unreachable. (Listed by C33; reproduced by my BFS.)
+
+2. NrbqkbNr/pppppppp/1n5n/8/8/8/PPPPPPPP/R1BQKB1R b KQk -
+   White just moved; white knights a8, g8. Na8 from b6 (black knight) or c7 (pawn): impossible.
+   Ng8 from e7 (pawn), h6 (black knight) or f6 (illegal predecessor: Nf6 checks e8 with White to move).
+   Rooks a1/h1 and Ke1 unmoved (KQ). => unreachable.
+
+3. nrbqkbrn/pppppppp/1N4N1/8/8/8/PPPPPPPP/R1BQKB1R w KQ -
+   Black just moved. Black: Na8, Rb8, Rg8, Nh8. Na8 from b6 (white knight)/c7 (pawn); Nh8 from g6 (white
+   knight)/f7 (pawn); Rb8 from a8 (knight)/c8 (bishop)/b7 (pawn); Rg8 from h8 (knight)/f8 (bishop)/g7 (pawn);
+   king, queen, bishops boxed in. => unreachable.
+
+4. r1bqkb1r/pppppppp/8/7N/5n2/6n1/PPPPPPPP/R1BQKBRN b Qkq -
+   White just moved; Ra1 and Ke1 unmoved (Q). Nh1 from f2 (pawn)/g3 (black knight); Nh5 from g7 (pawn),
+   f4/g3 (black knights), f6 (illegal: checks e8); Rg1 from h1 (knight), f1 (bishop), g2 (pawn).
+   => unreachable.
+
+All four agree with C33 and with my independent BFS (bfs_full.cpp), which leaves exactly the same 51
+positions unreached (set identity in bfs_full_output.txt).

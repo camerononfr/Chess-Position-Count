@@ -1,0 +1,12 @@
+merged tally: {'illegal': 950, 'legal': 50}
+rows where mult != FEN field 6: []
+legal multiplicity histogram: {1: 49, 2: 1}
+sum 1/m = 99/2 = 49.5
+L  (exact rational) = 431972301909367990601212633478192907357308454573/1000
+L  = 4.319723e+44
+SE = 5.972962e+43
+95% CI (z=1.959963984540054) = [3.149044e+44, 5.490402e+44]  half-width 1.170679e+44
+95% CI (z=1.96)            = [3.149023e+44, 5.490423e+44]
+resolved.tsv idx/rank/fen/mult identical to sample.tsv: True
+status differences vs resolved.tsv: []
+non-unknown rows whose status/reason changed in resolved.tsv: []

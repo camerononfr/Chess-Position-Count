@@ -1,0 +1,62 @@
+stage 1 (EP=1, NFI=1) on the witnesses, rc 0
+   r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1 unknown: kernel: bPb1xPa0 bPa0xPb0 wPe0xPf1 bPa0xQb1 bPb0xDBa0 bPa0xLBbQ wPc0xQd1 wPd1xNe0 wPe0xNf0 extKe
+   r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1 unknown: kernel: wxLB wxDB wxPf1 wxQ wxN wxN extKernel: wxc8 wxf8 wxf7 wxd8 wxb8 wxg8
+2026-12-05 00:46:02 phase 3 (stage 2): 5 of 5 batches to do
+
+--- after stage 2 (22 s); inputs were bare FENs:
+  ordinary0    legal    legal: proof: d4 b5 g4 h5
+  ordinary1    legal    legal: proof: e4 c5 d4 e5
+  pilot#24     legal    legal: proof: g4 a5 b4 f5
+  pilot#3      legal    legal: proof: b4 f5 c4 b5
+  pilot#23     legal    legal: proof: f4 b5 g4 h5
+  pilot#14     legal    legal: proof: d4 c5 b4 g5
+  pilot#6      legal    legal: proof: d4 b5 a4 e5
+  pilot#13     unknown  unknown: kernel: wPb0xPc1 wPh0xRg2 wPd0xNc0 bxPe0
+  C10witness   unknown  unknown: info: untrusted-stage2-illegal No proof kernel
+  C9witness    unknown  unknown: kernel: wxLB wxDB wxPf1 wPe0xNd1
+2026-12-05 00:46:24 phase 4: retry seed 1 on 3 unresolved positions
+--- after retries (41 s):
+  ordinary0    legal    legal: proof: d4 b5 g4 h5
+  ordinary1    legal    legal: proof: e4 c5 d4 e5
+  pilot#24     legal    legal: proof: g4 a5 b4 f5
+  pilot#3      legal    legal: proof: b4 f5 c4 b5
+  pilot#23     legal    legal: proof: f4 b5 g4 h5
+  pilot#14     legal    legal: proof: d4 c5 b4 g5
+  pilot#6      legal    legal: proof: d4 b5 a4 e5
+  pilot#13     unknown  unknown: kernel: wPb0xPc1 wPh0xRg2 wPd0xNc0 bxPe0
+  C10witness   unknown  unknown: info: untrusted-stage2-illegal No proof kernel
+  C9witness    unknown  unknown: kernel: wxLB wxDB wxPf1 wPe0xNd1
+2026-12-05 00:46:43 phase 4b: one-ply predecessor fallback on 3 unresolved positions
+2026-12-05 00:47:01 phase 4b: fallback found 1 proofs (each is replayed again in phase 5)
+--- after fallback (59 s):
+  ordinary0    legal    legal: proof: d4 b5 g4 h5
+  ordinary1    legal    legal: proof: e4 c5 d4 e5
+  pilot#24     legal    legal: proof: g4 a5 b4 f5
+  pilot#3      legal    legal: proof: b4 f5 c4 b5
+  pilot#23     legal    legal: proof: f4 b5 g4 h5
+  pilot#14     legal    legal: proof: d4 c5 b4 g5
+  pilot#6      legal    legal: proof: d4 b5 a4 e5
+  pilot#13     unknown  unknown: kernel: wPb0xPc1 wPh0xRg2 wPd0xNc0 bxPe0
+  C10witness   legal    legal: proof: c4 b5 b4 f5
+  C9witness    unknown  unknown: kernel: wxLB wxDB wxPf1 wPe0xNd1
+  fallback C9witness    {'n_preds': 2, 'tried': 2, 'seconds': 16.99642586708069, 'solved': False}
+  fallback C10witness   {'n_preds': 5, 'tried': 4, 'seconds': 0.9219768047332764, 'solved': True}
+  fallback pilot#13     {'n_preds': 140, 'tried': 48, 'seconds': 4.585824251174927, 'solved': False}
+2026-12-05 00:47:01 phase 5: replayed 8 proof games, 0 failed
+--- replay: {'ordinary0': True, 'ordinary1': True, 'pilot#24': True, 'pilot#3': True, 'pilot#23': True, 'pilot#14': True, 'pilot#6': True, 'C10witness': True}
+C10 witness stage-2 final line: r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1 unknown: info: untrusted-stage2-illegal No proof kernel forced: wxLB
+C10 witness raw texel stage-2 lines: ['al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB', 'al: No proof kernel forced: wxLB']
+draws n = 1000; survivors 3 (0.00300); stage-1 illegal 0; candidates 3 (0.00300)
+stage 2: pi = 1.0; selected 3; legal 0, illegal 0, unknown 3 (replay failures 1)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 6.640000e+39  SE 8.8000e+38 (phase1 0.000e+00, phase2 0.000e+00)  CI95 [4.915232e+39, 8.364768e+39]
+  unknowns legal:   L = 2.618678e+43  SE 1.5100e+43  CI95 [-3.408624e+42, 5.578218e+43]
+  95% interval covering both: [4.915232e+39, 5.578218e+43]
+  relative variance per draw (phase 1): 332.6660
+Tromp convention (m_full, + B 8.18e+39): low 8.180000e+39, high 2.618832e+43, interval [6.376833e+39, 5.578372e+43]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+thread-seconds: gen 1, stage 1 1, stage 2 0, retries 0
+
+estimator outcomes on (texel illegal, unknown, legal-with-bad-replay): {'legal': 0, 'illegal': 0, 'unknown': 3}
+
+RESULT: PASS

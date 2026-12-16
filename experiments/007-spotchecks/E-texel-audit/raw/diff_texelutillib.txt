@@ -1,0 +1,28 @@
+diff -r --strip-trailing-cr "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgame.cpp" /d/tools/src/texel-patched/lib/texelutillib/pg/proofgame.cpp
+34a35
+> #include <cstdlib>
+93a95,102
+> // SESSION-2B PATCH: if env TEXEL_PATCH_EP is set, reverse move generation in
+> // computeLastMoves also generates predecessors carrying an en passant square.
+> static bool
+> patchAllEpSquares() {
+>     static const bool v = std::getenv("TEXEL_PATCH_EP") != nullptr;
+>     return v;
+> }
+> 
+149c158
+<         RevMoveGen::genMoves(goalPos, unMoves, false);
+---
+>         RevMoveGen::genMoves(goalPos, unMoves, patchAllEpSquares());
+180c189
+<                     RevMoveGen::genMoves(tmpPos, unMoves2, false);
+---
+>                     RevMoveGen::genMoves(tmpPos, unMoves2, patchAllEpSquares());
+diff -r --strip-trailing-cr "/c/Users/eljay/Music/Chess Positions/external/texel/lib/texelutillib/pg/proofgamefilter.cpp" /d/tools/src/texel-patched/lib/texelutillib/pg/proofgamefilter.cpp
+36a37
+> #include <cstdlib>
+279c280,281
+<             ProofGame pg(TextIO::startPosFEN, line.fen, true, {}, true, log);
+---
+>             // SESSION-2B PATCH: env TEXEL_PATCH_NFI disables useNonForcedIrreversible here.
+>             ProofGame pg(TextIO::startPosFEN, line.fen, true, {}, std::getenv("TEXEL_PATCH_NFI") == nullptr, log);

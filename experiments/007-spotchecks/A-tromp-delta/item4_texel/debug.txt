@@ -1,0 +1,86 @@
+Finding proof kernel for 2N1Rnb1/1b2pQQ1/8/2Pp4/1qrp1P2/r2PPn1Q/r1Bq2NB/QR1n1k1K w - d6 0 1
+min cost: 92 queue: 0 nodes: 0 time: 2.6226e-06
+Q:3 R:0 Bd:0 Bl:0 N:0 P:-4 sP:1
+q:1 r:1 bd:-1 bl:1 n:1 p:-5 sp:1
+nodes: 2 time: 0.00366354
+Checking move: d7d5 (-, -, -, 0)
+Finding proof kernel for nb1qBr2/p1k1n2p/P1b1Q1Qq/2p1pP1N/pP2N3/3p1r2/6BQ/1KR4B b - b3 0 1
+min cost: 85 queue: 0 nodes: 0 time: 1.66893e-06
+Q:2 R:-1 Bd:-1 Bl:2 N:0 P:-5 sP:1
+q:1 r:0 bd:0 bl:0 n:0 p:-2 sp:1
+nodes: 2 time: 0.00888133
+Checking move: b2b4 (-, -, -, 0)
+found:0 nodes:8078 csp:0 cspNodes:0
+Finding proof kernel for 1b3n1K/bb1P2p1/N1b3P1/N2R1pP1/R1Pr1k1p/3q1n1B/b1r2P1P/1b1NB3 w - f6 0 1
+min cost: 65535 queue: 0 nodes: 0 time: 3.57628e-06
+Q:-1 R:0 Bd:0 Bl:0 N:1 P:-2 sP:1
+q:0 r:0 bd:1 bl:3 n:0 p:-5 sp:1
+nodes: 1 time: 4.07696e-05
+Finding proof kernel for R1N1r1q1/1pQRpnkn/NPp5/NqbB1r2/pP2Pq2/2P5/3r2p1/1bK3B1 b - b3 0 3
+min cost: 65535 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:0 Bd:0 Bl:0 N:1 P:-4 sP:3
+q:2 r:1 bd:0 bl:0 n:0 p:-3 sp:0
+nodes: 1 time: 2.16961e-05
+Finding proof kernel for 4Nqn1/q3R2K/2B5/1Q1BpPpB/3bN1rb/b3PpP1/r3RPk1/r1rn3r w - g6 0 3
+min cost: 65535 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:0 Bd:-1 Bl:2 N:0 P:-4 sP:2
+q:1 r:3 bd:2 bl:-1 n:0 p:-5 sp:-1
+nodes: 1 time: 2.16961e-05
+Finding proof kernel for qQ3B1Q/b1KP1Np1/2N1p1Qn/2rr1pP1/6Pp/Rp3Q2/bN2P3/2k1BnR1 b - g3 0 1
+min cost: 65535 queue: 0 nodes: 0 time: 4.76837e-07
+Q:3 R:0 Bd:1 Bl:-1 N:1 P:-4 sP:-1
+q:0 r:0 bd:0 bl:0 n:0 p:-3 sp:3
+nodes: 1 time: 0.000446081
+Finding proof kernel for 2NQ1rR1/p1Np1b1R/1B1Pp1r1/N2qknqN/KB1pP3/3n4/PN1r4/1bQ5 b - e3 0 3
+min cost: 101 queue: 0 nodes: 0 time: 1.43051e-06
+Q:1 R:0 Bd:1 Bl:-1 N:3 P:-5 sP:0
+q:1 r:1 bd:-1 bl:1 n:0 p:-4 sp:1
+nodes: 2 time: 0.00468183
+Checking move: e2e4 (-, -, -, 0)
+Finding proof kernel for b1b1Q1bn/n6N/N4p2/1pPq1rp1/kN6/qp2r3/1P1P1qb1/1QNKB3 w - b6 0 1
+min cost: 65535 queue: 0 nodes: 0 time: 1.66893e-06
+Q:1 R:-2 Bd:0 Bl:-1 N:2 P:-5 sP:2
+q:2 r:0 bd:-1 bl:3 n:0 p:-4 sp:-1
+nodes: 1 time: 0.000761271
+Finding proof kernel for nQ4Kn/2qr4/Rb4k1/1p1Ppn2/P2p1R2/P2P1nB1/1rN2qB1/r3Q1bq w - e6 0 1
+min cost: 65535 queue: 0 nodes: 0 time: 7.15256e-07
+Q:1 R:0 Bd:0 Bl:0 N:-1 P:-4 sP:3
+q:2 r:1 bd:1 bl:-1 n:2 p:-5 sp:-1
+nodes: 1 time: 2.45571e-05
+Finding proof kernel for nKb1NBQ1/QB3b2/b1q5/2qPp1pk/R7/2Pp4/1qRP2r1/NNrR2q1 w - e6 0 1
+min cost: 98 queue: 0 nodes: 0 time: 7.15256e-07
+Q:1 R:1 Bd:0 Bl:0 N:1 P:-5 sP:2
+q:3 r:0 bd:-1 bl:2 n:-1 p:-5 sp:0
+nodes: 2 time: 0.00618744
+Checking move: e7e5 (-, -, -, 0)
+found:0 nodes:2663 csp:0 cspNodes:0
+Finding proof kernel for 2bN1q2/3Pp3/n2kP1n1/pR1r1p2/1P1rpP2/pnb4Q/BRBqR3/4N1QK b - f3 0 1
+min cost: 89 queue: 0 nodes: 0 time: 1.19209e-06
+Q:1 R:1 Bd:-1 Bl:1 N:0 P:-4 sP:1
+q:1 r:0 bd:0 bl:0 n:1 p:-3 sp:1
+nodes: 2 time: 0.00663137
+Checking move: f2f4 (-, -, -, 0)
+Finding proof kernel for 1b3Qn1/3k1K1n/Pbq4Q/B2r2r1/1pPN1p2/1p1P2Bp/1P6/bNrB2rR b - c3 0 1
+min cost: 87 queue: 0 nodes: 0 time: 1.19209e-06
+Q:1 R:-1 Bd:1 Bl:0 N:0 P:-4 sP:2
+q:0 r:2 bd:2 bl:-1 n:0 p:-4 sp:0
+nodes: 2 time: 0.00565481
+Checking move: c2c4 (-, -, -, 0)
+found:0 nodes:8956 csp:0 cspNodes:0
+Finding proof kernel for 1Q1q2Rb/3pNB2/1n1Pr2p/4p1B1/1rkpP1KQ/P1B5/1b3qnP/N1rBn3 b - e3 0 1
+min cost: 89 queue: 0 nodes: 0 time: 2.6226e-06
+Q:1 R:-1 Bd:1 Bl:1 N:0 P:-4 sP:1
+q:1 r:1 bd:1 bl:-1 n:1 p:-4 sp:0
+nodes: 2 time: 0.00531602
+Checking move: e2e4 (-, -, -, 0)
+found:0 nodes:4377 csp:0 cspNodes:0
+Finding proof kernel for 1b1b3q/1nk5/2r5/1r2Pp2/1Qp1PNnb/3RpPn1/2rBP1KN/bBR1R1B1 w - f6 0 1
+min cost: 65535 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:1 Bd:1 Bl:0 N:0 P:-4 sP:2
+q:0 r:1 bd:3 bl:-1 n:1 p:-5 sp:0
+nodes: 1 time: 2.88486e-05
+Finding proof kernel for BR1N3b/Pb3K2/2p1Q3/B1Pbq1N1/1qPp4/P2P1bnb/1P4R1/rqkB4 b - c3 0 1
+min cost: 65535 queue: 0 nodes: 0 time: 7.15256e-07
+Q:0 R:0 Bd:0 Bl:1 N:0 P:-2 sP:1
+q:2 r:-1 bd:0 bl:3 n:-1 p:-6 sp:1
+nodes: 1 time: 1.40667e-05

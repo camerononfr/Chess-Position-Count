@@ -1,0 +1,17 @@
+python-chess version: 1.11.2
+Input file: c:\Users\eljay\Music\Chess Positions\experiments\023-exact-3man-count\proof_games_3man.jsonl
+Total JSONL lines: 274
+
+Counts by kind:
+  castling_seed   :    4  [OK]
+  gap_direct      :  228  [OK]
+  gap_kpk_otm1    :   16  [OK]
+  nc_seed         :   26  [OK]
+
+Total games replayed : 274 / 274
+Distinct target FENs : 274
+Plies min/max/total  : 58 / 188 / 22014
+Errors found         : 0
+Wrote verified seeds to: c:\Users\eljay\Music\Chess Positions\experiments\007-spotchecks\L-session5-exact3\verified_seeds.json
+Elapsed: 0.25 s
+VERDICT: PASS

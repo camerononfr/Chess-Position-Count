@@ -1,0 +1,29 @@
+=== run_capped.ps1 SELF-TEST ===
+Timestamp: 2026-12-09 19:36:11 +11:00
+
+--- Slot A (expected: rc=0, prio=0x4000 BelowNormal, aff=1) ---
+Launcher: [2026-12-09 19:36:03.955 +11:00] [Slot A] [selftest-slotA] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=6468 Name=python elapsed=1.137s
+ExitCode: 0
+ChildOut: SELF_CHECK pid=30008 ok=1 prio=0x4000 aff=1 sys=4095 omp=1 pyc=1
+
+--- Slot B (expected: rc=0, prio=0x4000 BelowNormal, aff=2) ---
+Launcher: [2026-12-09 19:36:05.995 +11:00] [Slot B] [selftest-slotB] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=1268 Name=python elapsed=0.876s
+ExitCode: 0
+ChildOut: SELF_CHECK pid=11364 ok=1 prio=0x4000 aff=2 sys=4095 omp=1 pyc=1
+
+--- Pipe Deadlock Check (200KB stdout + stderr, Slot A) ---
+Launcher: [2026-12-09 19:36:08.312 +11:00] [Slot A] [selftest-pipe200k] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=26680 Name=python elapsed=0.846s
+ExitCode: 0
+OutBytes: 200002
+ErrText:  STDERR_OK
+
+--- Non-Zero Exit Code Propagation Check (expected rc=7, Slot B) ---
+Launcher: [2026-12-09 19:36:11.490 +11:00] [Slot B] [selftest-rc7] rc=7 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=42324 Name=python elapsed=1.832s
+ExitCode: 7
+ErrText:  EXPECTED_RC7
+
+--- LogFile contents ---
+[2026-12-09 19:36:03.955 +11:00] [Slot A] [selftest-slotA] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=6468 Name=python elapsed=1.137s
+[2026-12-09 19:36:05.995 +11:00] [Slot B] [selftest-slotB] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=1268 Name=python elapsed=0.876s
+[2026-12-09 19:36:08.312 +11:00] [Slot A] [selftest-pipe200k] rc=0 PriorityClass=BelowNormal ProcessorAffinity=1 prePriority=BelowNormal(0x4000) preAffinity=1 PID=26680 Name=python elapsed=0.846s
+[2026-12-09 19:36:11.490 +11:00] [Slot B] [selftest-rc7] rc=7 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=42324 Name=python elapsed=1.832s

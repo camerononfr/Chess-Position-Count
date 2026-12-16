@@ -1,0 +1,21 @@
+12a13,14
+> import { fileURLToPath } from 'node:url'; // [007 rerun] added
+> const HERE = path.dirname(fileURLToPath(import.meta.url)); // [007 rerun] added
+26,27c28,29
+< } from '../001-tromp-reproduction/tromp_cpr.mjs';
+< import { classifyStaticSound } from '../002-pilot-pipeline/classifier.mjs';
+---
+> } from '../../001-tromp-reproduction/tromp_cpr.mjs';
+> import { classifyStaticSound } from '../../002-pilot-pipeline/classifier.mjs';
+29,30c31,32
+< const OUT_DIR = path.resolve('experiments/004-tromp-ep-bug');
+< const REPO = path.resolve('external/ChessPositionRanking');
+---
+> const OUT_DIR = path.join(HERE, 'rerun_out'); // [007 rerun] redirected output
+> const REPO = path.resolve(HERE, '../../../external/ChessPositionRanking'); // [007 rerun] absolute
+559a562
+> const allDraws = []; // [007 rerun] added
+567a571
+>   allDraws.push({ idx: i, rank: deltaRanks[i].toString(), fen: writeFEN(pos), status: res.status, reason: res.reason, ...stats }); // [007 rerun] added
+608a613
+> fs.writeFileSync(path.join(OUT_DIR, 'delta_10k_all_draws.json'), JSON.stringify(allDraws)); // [007 rerun] added

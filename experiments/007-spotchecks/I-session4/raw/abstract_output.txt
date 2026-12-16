@@ -1,0 +1,17 @@
+B PxP                  cases    295245  max decrease 2
+B PxPiece              cases    295245  max decrease 1
+B PxPiece=prom         cases       243  max decrease 0
+B ep                   cases      6561  max decrease 2
+B push1                cases       405  max decrease 0
+B push2                cases        27  max decrease 0
+B push=prom            cases       243  max decrease 0
+W PxP                  cases    295245  max decrease 2
+W PxPiece              cases    295245  max decrease 1
+W PxPiece=prom         cases       243  max decrease 0
+W ep                   cases      6561  max decrease 2
+W push1                cases       405  max decrease 0
+W push2                cases        27  max decrease 0
+W push=prom            cases       243  max decrease 0
+piece x B pawn         cases      1458  max decrease 1
+piece x W pawn         cases      1458  max decrease 1
+RESULT: no configuration exceeds the allowed decrease

@@ -1,0 +1,11 @@
+EP: 61 plies, all legal; final r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq -; check=True mate=False valid=True
+   matches README: True
+   last move f6f7 capture=False captured=None
+   pre-final FEN(legal ep) r3k2r/ppp1p1pp/4NPP1/2KpP3/8/8/PPPP3P/R1BQ1BNR w kq d6 0 31; legal ep moves: ['exd6']
+   white men in final: 16
+   hypothetical d6-d5 predecessor r3k2r/ppp1p1pp/3pNPP1/2K1P3/8/8/PPPP3P/R1BQ1BNR b kq - 0 31: white king attacked by black? True  (=> illegal, Black to move with White in check)
+NFI: 79 plies, all legal; final r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq -; check=True mate=True valid=True
+   matches README: True
+   last move e6f7 capture=True captured=n
+   pre-final FEN(legal ep) r1NqkbNr/R1pppnpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 11 40; legal ep moves: []
+ALL OK

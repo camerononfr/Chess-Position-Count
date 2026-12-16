@@ -1,0 +1,17 @@
+=== ZERO-FALSE-EXCLUSION AUDIT OF MODE A / MODE B / MODE B+ ===
+  Tromp 1M #1 (Texel.out.94903)      n= 56011  fails(ModeA=0, ModeB=0, ModeB+=0)
+  Tromp 1M #2 (Texel.out.95544)      n= 56743  fails(ModeA=0, ModeB=0, ModeB+=0)
+  Pilot 1e7 S2 (s2_results.txt)      n=  2827  fails(ModeA=0, ModeB=0, ModeB+=0)
+  Pilot 1e7 23 (pass1_summary.txt)   n=    23  fails(ModeA=0, ModeB=0, ModeB+=0)
+  Pilot 10k (texel_final_out.txt)    n=   569  fails(ModeA=0, ModeB=0, ModeB+=0)
+  Tromp 100k Games                   n=100000  fails(ModeA=0, ModeB=0, ModeB+=0)
+SUBTOTAL D1 Proven-Legal: n=116173, fails=0 | GRAND TOTAL: n=216173, fails=0
+
+=== CASE-000 ONLY: EXACT B2(U') vs 1-RAY g_+(a,b) (n=50000, 2.128s) ===
+  BASE_033                            1.242099e+45  ( +0.00%)
+  Mode A (minK<=caps) EXACT B2(U')    1.005303e+45  (-19.06%)
+  Mode A (minK<=caps) 1-RAY g_+       1.028574e+45  (-17.19%)
+  Mode B (wM,bM split) EXACT B2(U')   9.944817e+44  (-19.94%)
+  Mode B (wM,bM split) 1-RAY g_+      1.019673e+45  (-17.91%)
+  Mode B+ (wIn+ex)     EXACT B2(U')   9.824097e+44  (-20.91%)
+  Mode B+ (wIn+ex)     1-RAY g_+      1.008997e+45  (-18.77%)

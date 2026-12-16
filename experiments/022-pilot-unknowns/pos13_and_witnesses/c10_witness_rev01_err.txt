@@ -1,0 +1,11 @@
+Finding proof kernel for r1NqkbNr/R1ppprpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 0 1
+min cost: 46 queue: 0 nodes: 0 time: 1.66893e-06
+Q:-1 R:0 Bd:-1 Bl:-1 N:0 P:-2 sP:2
+q:0 r:1 bd:0 bl:0 n:-2 p:-2 sp:1
+nodes: 2 time: 0.00124931
+Forced last move: b7b6 (-, kq, -, 0)
+New goalPos: r1NqkbNr/Rpppprpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1
+min cost: 45 queue: 0 nodes: 0 time: 7.15256e-07
+Q:-1 R:0 Bd:-1 Bl:-1 N:0 P:-2 sP:2
+q:0 r:1 bd:0 bl:0 n:-2 p:-2 sp:1
+nodes: 2 time: 0.000986099

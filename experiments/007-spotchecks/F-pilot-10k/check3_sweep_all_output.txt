@@ -1,0 +1,16 @@
+Both Kings in Check (4967): {'nstm_in_check': 4967}
+Side Not To Move in Check (1730): {'nstm_in_check': 1730}
+Adjacent Kings (1007): {'nstm_in_check': 1007}
+Illegal Opposing Pawn Budget (378): {'NOT SETTLED by elementary rules': 378}
+No Possible Last Move (1-ply retro) (330): {'NOT SETTLED by elementary rules': 330}
+Triple+ Check (282): {'3+checkers': 282}
+Illegal Capture-Promotion Budget (219): {'NOT SETTLED by elementary rules': 219}
+Illegal Promotion Budget Exceeded (165): {'promotion_count': 162, 'NOT SETTLED by elementary rules': 3}
+No Strictly Legal EP Capture (25): {'ep_not_strictly_legal': 25}
+Illegal Black Pawn Capture Budget (20): {'NOT SETTLED by elementary rules': 20}
+Illegal White Pawn Capture Budget (18): {'NOT SETTLED by elementary rules': 18}
+Illegal Corner Bishop (bBh8 with bPg7) (8): {'corner_bishop': 7, 'promotion_count': 1}
+Illegal Corner Bishop (wBh1 with wPg2) (5): {'corner_bishop': 5}
+Illegal Corner Bishop (wBa1 with wPb2) (3): {'corner_bishop': 3}
+Illegal Corner Bishop (bBa8 with bPb7) (1): {'corner_bishop': 1}
+total static rejections=9158; settled by elementary rules=8190; not settled=968

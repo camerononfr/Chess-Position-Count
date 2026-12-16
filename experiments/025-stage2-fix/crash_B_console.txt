@@ -1,0 +1,32 @@
+2026-12-05 01:05:13 start/resume: s6-crashtest-B seed 4243, 4 chunks x 15000 draws (pid 8248)
+2026-12-05 01:05:13 phase 1: 4 of 4 chunks to do
+2026-12-05 01:05:15 gen c000000 done in 2.0 s
+2026-12-05 01:05:18 gen c000001 done in 2.1 s
+2026-12-05 01:05:26 s1 c000000: 1250 survivors, 420 illegal, 830 candidates, 20 thread-s
+2026-12-05 01:05:28 gen c000002 done in 2.1 s
+2026-12-05 01:05:30 start/resume: s6-crashtest-B seed 4243, 4 chunks x 15000 draws (pid 28044)
+2026-12-05 01:05:30 phase 1: 3 of 4 chunks to do
+2026-12-05 01:05:35 s1 c000001: 1261 survivors, 412 illegal, 849 candidates, 10 thread-s
+2026-12-05 01:05:37 gen c000003 done in 2.1 s
+2026-12-05 01:05:43 s1 c000002: 1165 survivors, 379 illegal, 786 candidates, 16 thread-s
+2026-12-05 01:05:53 s1 c000003: 1280 survivors, 401 illegal, 879 candidates, 21 thread-s
+2026-12-05 01:05:53 phase 1 complete
+2026-12-05 01:05:53 phase 2: selected 41 candidates (pi = 0.01)
+2026-12-05 01:05:54 phase 3 (stage 2): 21 of 21 batches to do
+2026-12-05 01:06:22 start/resume: s6-crashtest-B seed 4243, 4 chunks x 15000 draws (pid 404)
+2026-12-05 01:06:22 phase 1 complete
+2026-12-05 01:06:22 phase 3 (stage 2): 18 of 21 batches to do
+2026-12-05 01:21:12 phase 3 complete
+2026-12-05 01:21:12 phase 5: replayed 41 proof games, 0 failed
+draws n = 60000; survivors 4956 (0.08260); stage-1 illegal 1612; candidates 3344 (0.05573)
+stage 2: pi = 0.01; selected 41; legal 41, illegal 0, unknown 0 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.768488e+44  SE 8.0580e+42 (phase1 8.058e+42, phase2 0.000e+00)  CI95 [4.610553e+44, 4.926422e+44]
+  unknowns legal:   L = 4.768488e+44  SE 8.0580e+42  CI95 [4.610553e+44, 4.926422e+44]
+  95% interval covering both: [4.610553e+44, 4.926422e+44]
+  relative variance per draw (phase 1): 17.1340
+Tromp convention (m_full, + B 8.18e+39): low 4.768503e+44, high 4.768503e+44, interval [4.610569e+44, 4.926438e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+thread-seconds: gen 1, stage 1 67, stage 2 1804, retries 0
+
+2026-12-05 01:21:12 all phases complete (890 s this invocation); see results/estimate.txt

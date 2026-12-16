@@ -1,0 +1,65 @@
+old lines=79 new lines=79
+old verdicts: {('illegal', 'No proof kernel'): 20, ('illegal', 'No possible last move, all moves rejected'): 8, ('legal', ''): 50, ('illegal', 'Other'): 1}
+new verdicts: {('illegal', 'No proof kernel'): 20, ('illegal', 'No possible last move, all moves rejected'): 8, ('legal', ''): 50, ('illegal', 'Other'): 1}
+verdict+reason differences: 0
+legal in both with byte-identical proof move list: 50
+--- OLD: suspect-reason illegal verdicts (check 6)
+OLD	idx=17	No proof kernel	R6q/N1rk1br1/nKp1bnR1/2R1nN1Q/r3Q2R/2BrPPbB/8/2q1r3 b - -
+OLD	idx=18	No possible last move, all moves rejected	3bnQ2/r7/bQ2qR1K/Br3P1P/2pB2BR/1rQ3bQ/1k1nR3/r1q3r1 b - -
+OLD	idx=27	No proof kernel	5NB1/qRQ1n2P/1q1p4/1b1P2B1/4q1QR/2B2rr1/Nrn3Rp/2nbNK1k w - -
+OLD	idx=67	No proof kernel	1K2Q1r1/2NqN3/3k3Q/1p1b4/nP2RbP1/2Q3r1/ppBnp2r/1bNR1Q1Q b - -
+OLD	idx=110	No proof kernel	3Nn3/B1qNb2b/prPP1P2/pR3qQp/1BRK4/b2r1Bqb/n3pk2/8 w - -
+OLD	idx=112	No possible last move, all moves rejected	4BK2/3r3q/nBRQk1B1/bP3bBB/Qb1p1R1r/np6/1NQ1B3/r3Q1N1 b - -
+OLD	idx=128	No proof kernel	bN1B1n2/p3p2R/p1N1k2P/B1br3p/R1BQ3K/q2R4/P2p2Qq/1B1b1n2 w - -
+OLD	idx=133	No possible last move, all moves rejected	q2n1BN1/P3Rr2/bqQ3pk/1B6/2b1B1b1/2RNPQnP/2Kb4/QrN1r3 b - -
+OLD	idx=176	No possible last move, all moves rejected	2qn3k/B1nRNR1p/1n3P2/Q1np1PpQ/P2qb3/NB5r/3Pr3/2B2Kb1 w - g6
+OLD	idx=218	No proof kernel	nn5R/4QN1p/1p1nK1Pq/2bp1nqP/3PB3/1k2r1qR/bPr4r/1RR1N3 w - -
+OLD	idx=219	No possible last move, all moves rejected	Qb1q3q/7Q/1q1B1nBp/1p1npNK1/p3Pr1R/Pn1PQ1R1/k3b1B1/4B3 w - -
+OLD	idx=223	No proof kernel	r1RK1b1k/3n3p/B2q1qPP/2rrRn2/1N2q1pr/1b1P4/1b3N2/1NbQ1Q2 w - -
+OLD	idx=330	No proof kernel	2Qb1R2/3Pr3/1Qb1bBb1/1b2b2R/8/kQrQN2P/BnQK1RP1/1q4nN b - -
+OLD	idx=366	No proof kernel	1r2rb2/1Bp1p2k/bPR5/NRNP4/p1rQ1r1n/3q1p1K/1p2PB2/R2q1Q2 w - -
+OLD	idx=378	No possible last move, all moves rejected	rn2NN2/5Qb1/2P4B/1qR1PBp1/b1Pqr2R/K6Q/p2RPb2/1k1R2nB b - -
+OLD	idx=393	No possible last move, all moves rejected	2KbB2N/r1q3kq/1Bq5/1QR1p3/R1PP1nrQ/p3nNr1/b4Q2/1Qn5 w - -
+OLD	idx=420	No proof kernel	4KQBb/NP2Q2r/1N3B2/k1p3Bb/3pN2n/6bn/pR1PQqN1/4n1nr w - -
+OLD	idx=441	No possible last move, all moves rejected	NR3q2/1Q1nnR2/3pN1r1/1b1b1b1K/B4B2/2kRR2b/p1rq3N/r3QB2 b - -
+OLD	idx=445	No proof kernel	3rRN2/B1P2Knn/1NqP4/k2B1PP1/3bn3/bRNn4/2brB2p/n3Q2r b - -
+OLD	idx=522	No proof kernel	n1R1R2r/Npq2PQq/1P3q1n/b2kP3/2N3bK/n3R3/rR6/nBnN3R w - -
+OLD	idx=544	No proof kernel	1R4n1/1K4Rn/BP4N1/4N1Bn/4p2b/r1B1P2n/PQ1bBrk1/nNn1R2q w - -
+OLD	idx=547	No proof kernel	Br5q/1KR1n3/n2q3b/p2N1Rqk/3Q1P2/Bp2r3/pbnB1B1P/2Nb2q1 w - -
+OLD	idx=600	No proof kernel	3B4/2b2pnB/2rqPPpk/2qq2Q1/BP1b1N1n/3K1RPN/b3Q1B1/1r2QR2 b - -
+OLD	idx=731	No proof kernel	B1Q5/1b3QB1/1B3N1p/1pBP2rB/3qn1BK/1PRN4/1n1b1p1r/k2B1R1b w - -
+OLD	idx=776	No proof kernel	B1rB2nN/N5R1/Nbp2NK1/2Rp1B1P/Nn1r1Q2/8/1bnq2N1/Q1k1nb2 b - -
+OLD	idx=790	No proof kernel	1k3B2/Q2n4/3pNp2/NN2pPR1/B3rbpr/1qqp2P1/Np1B1KbQ/1R2n3 b - -
+OLD	idx=924	No proof kernel	qQN2Bk1/r1N1B1P1/pP1p1pr1/qp2p3/P1n3P1/1B2R3/2Rq4/r2N2K1 b - -
+OLD	idx=957	No proof kernel	Qrb1r1N1/Kpq4B/2p3N1/n2RbB2/1P6/1nRbkQ1b/2P2qPB/q5QR b - -
+OLD: 28 suspect verdicts
+--- NEW: suspect-reason illegal verdicts (check 6)
+NEW	idx=17	No proof kernel	R6q/N1rk1br1/nKp1bnR1/2R1nN1Q/r3Q2R/2BrPPbB/8/2q1r3 b - -
+NEW	idx=18	No possible last move, all moves rejected	3bnQ2/r7/bQ2qR1K/Br3P1P/2pB2BR/1rQ3bQ/1k1nR3/r1q3r1 b - -
+NEW	idx=27	No proof kernel	5NB1/qRQ1n2P/1q1p4/1b1P2B1/4q1QR/2B2rr1/Nrn3Rp/2nbNK1k w - -
+NEW	idx=67	No proof kernel	1K2Q1r1/2NqN3/3k3Q/1p1b4/nP2RbP1/2Q3r1/ppBnp2r/1bNR1Q1Q b - -
+NEW	idx=110	No proof kernel	3Nn3/B1qNb2b/prPP1P2/pR3qQp/1BRK4/b2r1Bqb/n3pk2/8 w - -
+NEW	idx=112	No possible last move, all moves rejected	4BK2/3r3q/nBRQk1B1/bP3bBB/Qb1p1R1r/np6/1NQ1B3/r3Q1N1 b - -
+NEW	idx=128	No proof kernel	bN1B1n2/p3p2R/p1N1k2P/B1br3p/R1BQ3K/q2R4/P2p2Qq/1B1b1n2 w - -
+NEW	idx=133	No possible last move, all moves rejected	q2n1BN1/P3Rr2/bqQ3pk/1B6/2b1B1b1/2RNPQnP/2Kb4/QrN1r3 b - -
+NEW	idx=176	No possible last move, all moves rejected	2qn3k/B1nRNR1p/1n3P2/Q1np1PpQ/P2qb3/NB5r/3Pr3/2B2Kb1 w - g6
+NEW	idx=218	No proof kernel	nn5R/4QN1p/1p1nK1Pq/2bp1nqP/3PB3/1k2r1qR/bPr4r/1RR1N3 w - -
+NEW	idx=219	No possible last move, all moves rejected	Qb1q3q/7Q/1q1B1nBp/1p1npNK1/p3Pr1R/Pn1PQ1R1/k3b1B1/4B3 w - -
+NEW	idx=223	No proof kernel	r1RK1b1k/3n3p/B2q1qPP/2rrRn2/1N2q1pr/1b1P4/1b3N2/1NbQ1Q2 w - -
+NEW	idx=330	No proof kernel	2Qb1R2/3Pr3/1Qb1bBb1/1b2b2R/8/kQrQN2P/BnQK1RP1/1q4nN b - -
+NEW	idx=366	No proof kernel	1r2rb2/1Bp1p2k/bPR5/NRNP4/p1rQ1r1n/3q1p1K/1p2PB2/R2q1Q2 w - -
+NEW	idx=378	No possible last move, all moves rejected	rn2NN2/5Qb1/2P4B/1qR1PBp1/b1Pqr2R/K6Q/p2RPb2/1k1R2nB b - -
+NEW	idx=393	No possible last move, all moves rejected	2KbB2N/r1q3kq/1Bq5/1QR1p3/R1PP1nrQ/p3nNr1/b4Q2/1Qn5 w - -
+NEW	idx=420	No proof kernel	4KQBb/NP2Q2r/1N3B2/k1p3Bb/3pN2n/6bn/pR1PQqN1/4n1nr w - -
+NEW	idx=441	No possible last move, all moves rejected	NR3q2/1Q1nnR2/3pN1r1/1b1b1b1K/B4B2/2kRR2b/p1rq3N/r3QB2 b - -
+NEW	idx=445	No proof kernel	3rRN2/B1P2Knn/1NqP4/k2B1PP1/3bn3/bRNn4/2brB2p/n3Q2r b - -
+NEW	idx=522	No proof kernel	n1R1R2r/Npq2PQq/1P3q1n/b2kP3/2N3bK/n3R3/rR6/nBnN3R w - -
+NEW	idx=544	No proof kernel	1R4n1/1K4Rn/BP4N1/4N1Bn/4p2b/r1B1P2n/PQ1bBrk1/nNn1R2q w - -
+NEW	idx=547	No proof kernel	Br5q/1KR1n3/n2q3b/p2N1Rqk/3Q1P2/Bp2r3/pbnB1B1P/2Nb2q1 w - -
+NEW	idx=600	No proof kernel	3B4/2b2pnB/2rqPPpk/2qq2Q1/BP1b1N1n/3K1RPN/b3Q1B1/1r2QR2 b - -
+NEW	idx=731	No proof kernel	B1Q5/1b3QB1/1B3N1p/1pBP2rB/3qn1BK/1PRN4/1n1b1p1r/k2B1R1b w - -
+NEW	idx=776	No proof kernel	B1rB2nN/N5R1/Nbp2NK1/2Rp1B1P/Nn1r1Q2/8/1bnq2N1/Q1k1nb2 b - -
+NEW	idx=790	No proof kernel	1k3B2/Q2n4/3pNp2/NN2pPR1/B3rbpr/1qqp2P1/Np1B1KbQ/1R2n3 b - -
+NEW	idx=924	No proof kernel	qQN2Bk1/r1N1B1P1/pP1p1pr1/qp2p3/P1n3P1/1B2R3/2Rq4/r2N2K1 b - -
+NEW	idx=957	No proof kernel	Qrb1r1N1/Kpq4B/2p3N1/n2RbB2/1P6/1nRbkQ1b/2P2qPB/q5QR b - -
+NEW: 28 suspect verdicts

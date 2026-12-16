@@ -1,0 +1,1 @@
+castling positions=226316  STM-theorem=58140  rest=168176  no 1-ply predecessor=8382  => 1-ply-alive=159794

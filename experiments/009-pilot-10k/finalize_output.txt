@@ -1,0 +1,27 @@
+n=10000 legal=569 illegal=9426 unknown=5 | proofs replayed OK in python-chess: 569, failed: 0
+    4967  static: Both Kings in Check
+    1730  static: Side Not To Move in Check
+    1007  static: Adjacent Kings
+     569  texel: legal (proof verified)
+     378  static: Illegal Opposing Pawn Budget
+     330  static: No Possible Last Move (1-ply retro)
+     282  static: Triple+ Check
+     219  static: Illegal Capture-Promotion Budget
+     197  texel: illegal: No proof kernel
+     165  static: Illegal Promotion Budget Exceeded
+      61  texel: illegal: No possible last move, all moves rejected
+      25  static: No Strictly Legal EP Capture
+      20  static: Illegal Black Pawn Capture Budget
+      18  static: Illegal White Pawn Capture Budget
+       8  static: Illegal Corner Bishop (bBh8 with bPg7)
+       5  texel: unknown:
+       5  static: Illegal Corner Bishop (wBh1 with wPg2)
+       4  texel: illegal: Other
+       4  texel: illegal: No extended proof kernel
+       3  static: Illegal Corner Bishop (wBa1 with wPb2)
+       1  texel: illegal: No possible last move
+       1  texel: illegal: No proof kernel forced: bxLB
+       1  static: Illegal Corner Bishop (bBa8 with bPb7)
+legal multiplicity histogram: {1: 545, 2: 19, 3: 5}
+[legal only] L_hat = 4.853507e+44  SE = 1.988897e+43  95% CI [4.463690e+44, 5.243324e+44]  (positions counted: 569)
+[legal+unknown] L_hat = 4.897141e+44  SE = 1.997383e+43  95% CI [4.505661e+44, 5.288620e+44]  (positions counted: 574)

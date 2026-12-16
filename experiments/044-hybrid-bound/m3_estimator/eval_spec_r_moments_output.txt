@@ -1,0 +1,19 @@
+=== SPEC_R.md EXACT PREDICATE EVALUATION ON TROMP 1M & PILOT1e7 CHUNKS 0..9 (COMPUTED) ===
+
+1. TROMP 1M (1,000,000 draws; 56,011 proven legal):
+   Set         Raw1M   Sum(1/m)       D1_Est         SE  LegFail   p(S6|R)
+   R_BC       606651  594870.51  5.19126e+45  4.237e+42        0   0.13587
+   R_0        233274  228437.78  1.99351e+45  3.641e+42        0   0.35383
+   R_0A       190650  186628.72  1.62866e+45  3.379e+42        0   0.35307
+   R_1        141981  138766.32  1.21097e+45  2.999e+42        0   0.58247
+   R_2        115098  112443.52  9.81262e+44  2.740e+42        0   0.58601
+   Acceptance rate p_acc(R_2 | R_0A) = 0.60250 (expected walks/draw = 1.6598)
+   Acceptance rate p_acc(R_1 | R_0)  = 0.60746 (expected walks/draw = 1.6462)
+   Mode A rejections among 1M S6_all_static (82,606): 15,184 (18.48% D1 mass); by status: {'texel:No proof kernel': 14033, 'texel:Other': 89, 'texel:No possible last': 1062}
+
+2. PILOT 1e7 CHUNKS 0..9 (83,053 cprgen static survivors, 56,321 S1 candidates, 26,732 S1 illegals):
+   R_2 false exclusions on S1 candidates : 0 / 56,321 (Mode A: 0)
+   Mode A rejects 15,166 / 83,053 (18.26%) of cprgen survivors = 15,166 / 26,732 (56.73%) of S1 illegals!
+   Distinct-D1 static survivors remaining inside R_2: 81.65% (raises pre-N1N4 theta from 67.94% -> 83.22%!)
+   Mode A rejected S1 reasons: {'No proof kernel': 13543, 'No possible last move,': 1489, 'Other': 97, 'No proof kernel forced:': 32, 'No possible last move': 5}
+ALL SPEC_R.md ZERO-FALSE-EXCLUSION CHECKS PASSED.

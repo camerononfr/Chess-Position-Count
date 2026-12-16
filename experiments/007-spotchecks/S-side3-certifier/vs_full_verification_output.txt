@@ -1,0 +1,96 @@
+V-S INDEPENDENT CLEAN-ROOM VERIFICATION OF experiments/039-hard-pos-certifier/
+Python: 3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)] | python-chess: 1.11.2
+Timestamp: 2026-12-07 20:06:49
+
+============================================================================
+STAGE 1: MANIFEST, SHA-256, BLINDING, ANTI-HACK & REPO HYGIENE AUDIT
+============================================================================
+SHA256SUMS.txt: bytes=2234, BOM=False, CRLF=False
+039 entries: 26 total, subdirs=[], files_excl_manifest=25, listed=25
+SHA256 verification: 25/25 MATCH (mismatches=0)
+Out-of-tree cert_engine.exe SHA256: 7bf3c18ffd239107492c67193c7667c49a14cabcba6a39ed8863018db000f9d1 (matches README.md)
+Repo .exe files outside external/: 0 ([])
+big9e8 executable/data/log hits: []; docstring-only notes: ['run_legal_sweeps.py (module docstring blinding note only)']
+Non-S0 FEN strings in solver/CLI/verifier: []
+STAGE 1 VERDICT: PASS
+
+============================================================================
+STAGE 2: CLEAN-ROOM C++ RECOMPILE & BINARY PARITY CHECK
+============================================================================
+Compile rc=0, elapsed=22.16s, stdout='', stderr=''
+Fresh vs_cert_engine.exe: D:\tools\tmp\vs_cert\vs_cert_engine.exe (3259278 bytes, SHA256=34fd5cf6c3ff5d92fb1328264271479f860ddf6a5479eeec56a1a84cf7db9b66)
+Independently extracted V-S target_18_illegal.fen matches 039/target_18_illegal.fen 18/18 verbatim!
+Fresh certify.py on 18 targets: rc=0, elapsed=5.19s
+Binary parity (fresh vs_cert_engine.exe vs frozen cert_engine.exe): 18/18 certificates BIT-IDENTICAL!
+Bonus 10k parity: BOTH engines -> UNKNOWN (UNKNOWN_SURVIVING_WITNESS, 33.57 ms)
+Bonus 10k high-budget (50M/500k/8r/128s): UNKNOWN (UNKNOWN_SURVIVING_WITNESS, 14.99 ms)
+STAGE 2 VERDICT: PASS
+
+============================================================================
+STAGE 3: STRUCTURAL AUDIT OF ALL 18 CERTIFICATES + 12 INDEPENDENT FAULT INJECTIONS
+============================================================================
+  [AUDIT OK] #00 Pos13              | Layer2 kernels=4152 nodes=671648 breakdown={'RANK_CSP_UNSAT': 576, 'TEMPORAL_CYCLE': 3576}
+  [AUDIT OK] #01 17_illegal_O1      | Layer2 kernels=408 nodes=157586 breakdown={'SPACE_TIME_CAGE_ENTRY': 408}
+  [AUDIT OK] #02 17_illegal_O2      | Layer2 kernels=72 nodes=30840 breakdown={'PROM_TYPE_MATCHING_UNSAT': 72}
+  [AUDIT OK] #03 17_illegal_O3      | Layer2 kernels=132 nodes=68672 breakdown={'PROM_TYPE_MATCHING_UNSAT': 132}
+  [AUDIT OK] #04 17_illegal_O4      | Layer1 WB@e8 traps BR@e7
+  [AUDIT OK] #05 17_illegal_O5      | Layer1 BB@a1 traps WR@a2
+  [AUDIT OK] #06 17_illegal_O6      | Layer2 kernels=216 nodes=95655 breakdown={'PROM_TYPE_MATCHING_UNSAT': 168, 'RANK_CSP_UNSAT': 48}
+  [AUDIT OK] #07 17_illegal_O7      | Layer2 kernels=5160 nodes=3882861 breakdown={'RANK_CSP_UNSAT': 3790, 'SPACE_TIME_CAGE_ENTRY': 1370}
+  [AUDIT OK] #08 17_illegal_O8      | Layer2 kernels=48 nodes=28691 breakdown={'RANK_CSP_UNSAT': 24, 'TEMPORAL_CYCLE': 24}
+  [AUDIT OK] #09 17_illegal_O9      | Layer2 kernels=1080 nodes=373412 breakdown={'RANK_CSP_UNSAT': 720, 'TEMPORAL_CYCLE': 360}
+  [AUDIT OK] #10 17_illegal_O10     | Layer2 kernels=48 nodes=19113 breakdown={'SPACE_TIME_CAGE_ENTRY': 48}
+  [AUDIT OK] #11 17_illegal_O11     | Layer1 WB@h8 traps WR@h7
+  [AUDIT OK] #12 17_illegal_O12     | Layer2 kernels=48 nodes=27253 breakdown={'RANK_CSP_UNSAT': 24, 'SPACE_TIME_CAGE_ENTRY': 24}
+  [AUDIT OK] #13 17_illegal_O13     | Layer2 kernels=48 nodes=22059 breakdown={'SPACE_TIME_CAGE_ENTRY': 48}
+  [AUDIT OK] #14 17_illegal_O14     | Layer2 kernels=960 nodes=949574 breakdown={'RANK_CSP_UNSAT': 480, 'SPACE_TIME_CAGE_ENTRY': 480}
+  [AUDIT OK] #15 17_illegal_O15     | Layer2 kernels=408 nodes=103983 breakdown={'RANK_CSP_UNSAT': 72, 'TEMPORAL_CYCLE': 336}
+  [AUDIT OK] #16 17_illegal_O16     | Layer2 kernels=72 nodes=23333 breakdown={'TEMPORAL_CYCLE': 72}
+  [AUDIT OK] #17 17_illegal_O17     | Layer3 retro_preds=1 (g5g4) -> kernels=312 nodes=109001
+
+--- 12 Independent V-S Fault-Injection Tests on verify_cert.py ---
+  [REJECTED rc=1] FI01_S0_illegal              -> [    #4] FAIL |      0.3 ms | REJECTED: starting position S0 cannot be illegal! | rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -
+  [REJECTED rc=1] FI02_legal_nearmiss_forged   -> [    #8] FAIL |      0.5 ms | BLOCKED mismatch: expected ['b2', 'c2'], got ['h7'] | 2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/1PP1nQ2/3bQrR1 w - -
+  [REJECTED rc=1] FI03_aborted_true            -> [    #8] FAIL |      0.4 ms | REJECTED: aborted certificate cannot prove illegality! | b5n1/NPnR1q1p/K1p5/Np2k3/Q2pB2b/1Np2r1P/5n2/rBR1rr1R w - -
+  [REJECTED rc=1] FI04_kernel_count_plus1      -> [    #8] FAIL |    890.2 ms | Kernel count mismatch: C++=49 vs clean-room Python=48 | b5n1/NPnR1q1p/K1p5/Np2k3/Q2pB2b/1Np2r1P/5n2/rBR1rr1R w - -
+  [REJECTED rc=1] FI05_kernel_count_minus1     -> [    #8] FAIL |    871.7 ms | Kernel count mismatch: C++=47 vs clean-room Python=48 | b5n1/NPnR1q1p/K1p5/Np2k3/Q2pB2b/1Np2r1P/5n2/rBR1rr1R w - -
+  [REJECTED rc=1] FI06_cycle_no_strict_edge    -> [   #16] FAIL |      0.5 ms | TEMPORAL_CYCLE has no strict edge | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1bB/Nb1R2P1/1K4Nk b - -
+  [REJECTED rc=1] FI07_cycle_broken_chain      -> [   #16] FAIL |      0.4 ms | Broken TEMPORAL_CYCLE chain at edge 0 | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1bB/Nb1R2P1/1K4Nk b - -
+  [REJECTED rc=1] FI08_retro_missing_pred      -> [   #17] FAIL |     61.6 ms | REJECTED: 1 legal 1-ply predecessor(s) missing from certificate: ['bn1Rb1k1/r1n3pq/BB1pRqPb/2P2Bp1/QQ1P3N/3Q2b1/6Q1/2K4N b - -'] | bn1Rb1k1/r1n3pq/BB1pRqPb/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -
+  [REJECTED rc=1] FI09_layer1_unsealed         -> [    #4] FAIL |      0.4 ms | Square e8 is not a sealed promoted bishop | 2NRB3/1b2rp1q/1p2p1Qb/1r2P1N1/2b1N1PK/1k4nb/1Q1R2rN/B4B2 b - -
+  [REJECTED rc=1] FI10_empty_obj               -> ERROR: unsupported or malformed cert039-v1 root object
+  [REJECTED rc=1] FI11_empty_array             -> ERROR: unsupported or malformed cert039-v1 root object
+  [REJECTED rc=1] FI12_empty_results_strict    -> ERROR: --strict-all-illegal requires at least one result entry
+STAGE 3 VERDICT: PASS (18/18 certificates structurally verified + 12/12 fault injections rejected)
+
+============================================================================
+STAGE 4: V-S DEFECT REGRESSIONS (3/3 REPLAYED LEGAL GAMES)
+============================================================================
+  [PASS] Defect1_isOtherPromVictim: true chronological kernel SURVIVES PyKernelVerifier (refuted=False)
+  [PASS] Defect2_otherPromIdx: true chronological kernel SURVIVES PyKernelVerifier (refuted=False)
+  [PASS] Defect3_prePromCapturedLater: true chronological kernel SURVIVES PyKernelVerifier (refuted=False)
+  [PASS] All 3 defect games -> UNKNOWN_SURVIVING_WITNESS in fresh vs_cert_engine.exe!
+STAGE 4 VERDICT: PASS
+
+============================================================================
+STAGE 5: INDEPENDENT 18/18 verify_cert.py + ZERO-FP ADVERSARIAL & CORPUS SWEEPS (<=2T BelowNormal)
+============================================================================
+  verify_cert.py on 18 targets (reused verified log vs_verify_18_output.txt): PASS, elapsed=314.62s
+  [SWEEP] SuiteA_68_targeted_legals         : total=    68 illegal=0 unknown=    68 budget_exc=   1 wall=13.23s
+  [SWEEP] SuiteC_6_nearmiss17_legals        : total=     6 illegal=0 unknown=     6 budget_exc=   0 wall=0.21s
+  [SWEEP] Corpus_deltaU_89_legals           : total=    89 illegal=0 unknown=    89 budget_exc=   0 wall=1.31s
+  [SWEEP] Corpus_pilot10k_573_legals        : total=   573 illegal=0 unknown=   573 budget_exc=   0 wall=13.97s
+  [SWEEP] Corpus_pilot1e7_2850_legals       : total=  2850 illegal=0 unknown=  2850 budget_exc=   0 wall=22.65s
+  [SWEEP] SuiteB_hi22_2326_100k_64split     : total=  2326 illegal=0 unknown=  2326 budget_exc= 412 wall=27.77s
+  [SWEEP] SuiteB_lo22_2269_10k_16split      : total=  2269 illegal=0 unknown=  2269 budget_exc=2073 wall=66.86s
+  [SWEEP] Tromp_sample10k_full_default      : total= 10000 illegal=0 unknown= 10000 budget_exc=   3 wall=104.55s
+  [SWEEP] Tromp_all_112754_300k             : total=112754 illegal=0 unknown=112754 budget_exc= 764 wall=244.32s
+
+============================================================================
+OVERALL V-S VERIFICATION VERDICT: PASS (total_wall=544.76s)
+  18/18 target illegals: CERTIFIED & BIT-EXACT CLEAN-ROOM VERIFIED (0 mismatches)
+  12/12 independent fault injections: STRICTLY REJECTED
+  120,938 known-legal positions tested (incl. 4,672 fresh V-S adversarial + 116,266 corpus): 0 FALSE ILLEGALS
+  Bonus 10k unknown: UNKNOWN_SURVIVING_WITNESS (default & 50M high-budget)
+  Manifest & hygiene: 25/25 BOM-free LF SHA-256 MATCH, 0 __pycache__, 0 .exe in repo, 0 big9e8 contact
+============================================================================

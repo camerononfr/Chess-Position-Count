@@ -1,0 +1,7 @@
+[smoke] draws n = 9000; rank rejections 2861 (0.241211, exact 0.235704); survivors 750; candidates 501; ranks re-drawn: True
+[smoke] stage-2 selection: mine 48, selected.tsv 48, identical (chunk, draw, m_full, m_cpr): True
+[smoke] stage-2 outcomes (own merge + own replays): {'legal': 48}; replay failures 0; legal-vs-illegal conflicts 0
+[smoke] m_cpr + B_omit: low L = 4.753701e+44 SE 2.0760e+43 (ph1 2.076e+43, ph2 0.000e+00); high L = 4.753701e+44 SE 2.0760e+43; interval [4.346806e+44, 5.160596e+44]
+[smoke] m_full + B (Tromp convention): low L = 4.753716e+44 SE 2.0760e+43 (ph1 2.076e+43, ph2 0.000e+00); high L = 4.753716e+44 SE 2.0760e+43; interval [4.346821e+44, 5.160612e+44]
+[smoke] pipeline estimate.json: low L = 4.753701e+44 SE 2.0760e+43; high L = 4.753701e+44 SE 2.0760e+43; interval [4.346806e+44, 5.160596e+44]; outcomes {'legal': 48, 'illegal': 0, 'unknown': 0}
+[smoke] problems: 0

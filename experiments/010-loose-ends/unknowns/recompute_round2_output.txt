@@ -1,0 +1,3 @@
+status counts: {'unknown': 1, 'legal': 573, 'illegal': 9426}
+legal only               sum 1/m = 3361/6 ; L = 4.888414e+44 ; SE = 1.995689e+43 ; 95% CI [4.497266e+44, 5.279562e+44]
+unknowns counted legal   sum 1/m = 3367/6 ; L = 4.897141e+44 ; SE = 1.997383e+43 ; 95% CI [4.505661e+44, 5.288620e+44]

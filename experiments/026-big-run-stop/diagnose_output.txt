@@ -1,0 +1,82 @@
+﻿collected: 2026-12-05T09:04:00.8463752+11:00
+last boot: 12/03/2026 16:16:17
+free RAM GB: 15.5 of 31.8; free commit GB: 8.4 of 36.8
+drive C: free 11.9 GB
+drive D: free 1,717.3 GB
+
+=== run processes now (python/texelutil/cprgen)
+
+=== progress.log tail
+2026-12-05 08:46:57 s1 c000064: 83137 survivors, 26591 illegal, 56546 candidates, 6375 thread-s
+2026-12-05 08:47:19 gen c000076 done in 21.9 s
+2026-12-05 08:47:37 s1 c000065: 83299 survivors, 27002 illegal, 56297 candidates, 2674 thread-s
+2026-12-05 08:48:00 gen c000077 done in 22.7 s
+2026-12-05 08:48:18 s1 c000066: 83050 survivors, 26632 illegal, 56418 candidates, 2673 thread-s
+2026-12-05 08:48:43 gen c000078 done in 24.5 s
+2026-12-05 08:49:02 s1 c000067: 83532 survivors, 26775 illegal, 56757 candidates, 2731 thread-s
+2026-12-05 08:49:25 gen c000079 done in 23.3 s
+
+=== console.txt: lines not also in progress.log (errors, tracebacks)
+count: 0
+
+=== newest files under the outdir (when did the workers stop writing?)
+08:52:28.572    22773 D:\tools\runs\big9e8\s1\tmp_c000070\b00392.out.tmp
+08:52:28.564    23773 D:\tools\runs\big9e8\s1\tmp_c000070\b00398.out.tmp
+08:52:28.563    29777 D:\tools\runs\big9e8\s1\tmp_c000070\b00394.out.tmp
+08:52:28.563    11182 D:\tools\runs\big9e8\s1\tmp_c000070\b00386.out.tmp
+08:52:28.558     4303 D:\tools\runs\big9e8\s1\tmp_c000070\b00401.out.tmp
+08:52:28.555    21274 D:\tools\runs\big9e8\s1\tmp_c000070\b00399.out.tmp
+08:52:28.343    18770 D:\tools\runs\big9e8\s1\tmp_c000070\b00400.out.tmp
+08:52:28.314    19280 D:\tools\runs\big9e8\s1\tmp_c000070\b00396.out.tmp
+in-flight stage-1 dirs:
+tmp_c000068: 415 finished batches, 1 partial
+tmp_c000069: 415 finished batches, 0 partial
+tmp_c000070: 391 finished batches, 11 partial
+tmp_c000071: 0 finished batches, 0 partial
+tmp_c000072: 0 finished batches, 0 partial
+tmp_c000073: 0 finished batches, 0 partial
+tmp_c000074: 0 finished batches, 0 partial
+tmp_c000075: 0 finished batches, 0 partial
+tmp_c000076: 0 finished batches, 0 partial
+tmp_c000077: 0 finished batches, 0 partial
+tmp_c000078: 0 finished batches, 0 partial
+tmp_c000079: 0 finished batches, 0 partial
+done chunks: 68
+
+=== System, 08:40-08:57: 2 events
+08:47:21.244 566 Microsoft-Windows-Kernel-Power :: The system session has transitioned from 52 to 54. Reason InputHid BootId: 30
+08:53:17.963 16 Microsoft-Windows-Kernel-General :: The access history in hive \??\C:\ProgramData\Packages\OpenAI.Codex_2p2nqsd0c76g0\S-1-5-21-1950243100-1606989863-1239693649-1001\SystemAppData\Helium\Cache\94937e07e141a02a_COM15.dat was cleared updat
+
+=== Application, 08:40-08:57: 0 events
+
+=== Microsoft-Windows-Resource-Exhaustion-Detector/Operational, 00:00-08:57: 0 events
+
+=== Microsoft-Windows-Windows Defender/Operational, 08:40-08:57: 0 events
+
+=== Application crash events (1000/1001/1002/1026) today
+(end of list)
+
+=== Microsoft-Windows-AppModel-Runtime/Admin, 03:15-09:05: 9 events
+03:21:27.274 210 Microsoft-Windows-AppModel-Runtime :: Created Desktop AppX container {DAFF0B89-EFF7-11F1-933B-D494A95AF301} for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+03:21:27.274 211 Microsoft-Windows-AppModel-Runtime :: Added process 17936 to Desktop AppX container daff0b89-eff7-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+03:21:27.310 211 Microsoft-Windows-AppModel-Runtime :: Added process 24240 to Desktop AppX container daff0b89-eff7-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+08:50:30.245 211 Microsoft-Windows-AppModel-Runtime :: Added process 23620 to Desktop AppX container daff0b89-eff7-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+08:52:28.614 217 Microsoft-Windows-AppModel-Runtime :: Destroyed Desktop AppX container {DAFF0B89-EFF7-11F1-933B-D494A95AF301} for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+08:52:31.689 210 Microsoft-Windows-AppModel-Runtime :: Created Desktop AppX container {D8E38331-F028-11F1-933B-D494A95AF301} for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+08:52:31.689 211 Microsoft-Windows-AppModel-Runtime :: Added process 10052 to Desktop AppX container d8e38331-f028-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+08:52:31.727 211 Microsoft-Windows-AppModel-Runtime :: Added process 3980 to Desktop AppX container d8e38331-f028-11f1-933b-d494a95af301 for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+08:56:16.208 217 Microsoft-Windows-AppModel-Runtime :: Destroyed Desktop AppX container {D8E38331-F028-11F1-933B-D494A95AF301} for package Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe.
+
+=== default terminal setting (HKCU\Console\%%Startup; empty or {0000...} = let Windows decide, which on Win 11 is Windows Terminal)
+
+=== pending restart indicators (read-only)
+RebootRequired key: True
+
+
+ActiveHoursStart      : 11
+ActiveHoursEnd        : 2
+SmartActiveHoursState : 
+
+
+
+

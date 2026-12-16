@@ -1,0 +1,32 @@
+=== Milestone 2 Small-Board Brute-Force Unit Tests (SPEC_R.md) ===
+[PASS] Test 1 (D1 m=1 collapse vs urpositions on 4x3 board):
+       bf_d1  = 1684451543, dp_d1  = 1684451543 (EXACT MATCH)
+       bf_ur  = 1692686903, dp_ur  = 1692686903 (EXACT MATCH)
+       m>1 distinct boards = 8053920, excess urpos = 8235360
+[PASS] Test 2 (Disjoint EP L+R partition on 4x3 board):
+       bf=0: distinct=19683 (L=0, R_excl=19683, L_inter_R=0; naive double-cap overcount=0)
+       bf=1: distinct=32805 (L=19683, R_excl=13122, L_inter_R=0; naive double-cap overcount=6561)
+       bf=2: distinct=32805 (L=19683, R_excl=13122, L_inter_R=0; naive double-cap overcount=6561)
+       bf=3: distinct=19683 (L=19683, R_excl=0, L_inter_R=0; naive double-cap overcount=0)
+[PASS] Test 3 (A: 2Q+1R+1B+1wP (5 pcs, 4 rays)):
+       S_0..S_4 exact match = [846, 1144, 490, 84, 4]
+       exact IE (K_far==0)  = 112 == bf (112) | Bonf-2 = 192 (overshoot = +80, bf_k3+k4=68+4)
+[PASS] Test 3 (B: 3Q+1wP (4 pcs, 3 identical Q)):
+       S_0..S_4 exact match = [46, 101, 69, 14, 0]
+       exact IE (K_far==0)  = 0 == bf (0) | Bonf-2 = 14 (overshoot = +14, bf_k3+k4=14+0)
+[PASS] Test 3 (C: 1Q+2R+2B (5 pcs, K_far<=4)):
+       S_0..S_4 exact match = [655, 691, 282, 50, 5]
+       exact IE (K_far==0)  = 201 == bf (201) | Bonf-2 = 246 (overshoot = +45, bf_k3+k4=30+5)
+[PASS] Test 3 (D: 2Q+1R+1B+1bN+1wP+1bP (crowded)):
+       S_0..S_4 exact match = [7464, 4848, 658, 0, 0]
+       exact IE (K_far==0)  = 3274 == bf (3274) | Bonf-2 = 3274 (overshoot = +0, bf_k3+k4=0+0)
+[PASS] Test 4a (Exact 7-role automaton over ALL 7^8 = 5764801 role tuples):
+       max(minK) = 6, exact histogram = {0: 1, 1: 129, 2: 6543, 3: 151272, 4: 1434492, 5: 3579660, 6: 592704}
+[PASS] Test 4b (7-role Mode A DFA c=1): exact fail=5764671/5764801, 50k/50k naive match, sizes=[1, 7, 8, 8, 8, 8, 8, 8, 2]
+[PASS] Test 4b (7-role Mode A DFA c=2): exact fail=5758128/5764801, 50k/50k naive match, sizes=[1, 7, 9, 16, 19, 19, 13, 11, 2]
+[PASS] Test 4b (7-role Mode A DFA c=3): exact fail=5606856/5764801, 50k/50k naive match, sizes=[1, 7, 9, 17, 28, 23, 13, 11, 2]
+[PASS] Test 4b (7-role Mode A DFA c=4): exact fail=4172364/5764801, 50k/50k naive match, sizes=[1, 7, 9, 11, 19, 13, 10, 11, 2]
+[PASS] Test 4b (7-role Mode A DFA c=5): exact fail=592704/5764801, 50k/50k naive match, sizes=[1, 7, 2, 2, 7, 2, 2, 8, 2]
+[PASS] Test 4c (Direct 7-role pawn-order BFS soundness on F=4, c<=3): 6686 reachable ordered-pawn states checked, 0 violations!
+[PASS] Test 5 (D1 flip involution): 2/2 exact checks passed
+=== ALL 5 SMALL-BOARD BRUTE-FORCE UNIT TESTS PASSED ===

@@ -1,0 +1,2047 @@
+2026-12-05 03:21:27 start/resume: big-9e8 v2 (session 6: stage-2 fix, pi 0.001; pre-registered, do not edit after starting) seed 20261205, 900 chunks x 1000000 draws (pid 13328)
+2026-12-05 03:21:27 code sha256: pipeline.py 10aba6507104c25c estimate.py ac5bbcfe53bc086b retro.py cd2e0096dfde08cf; binaries: cprgen 4ca56de30780cc0a texelutil 462c48c896e792bd
+2026-12-05 03:21:27 phase 1: 900 of 900 chunks to do
+2026-12-05 03:21:38 gen c000000 done in 11.1 s
+2026-12-05 03:22:10 gen c000001 done in 20.2 s
+2026-12-05 03:22:46 gen c000002 done in 21.8 s
+2026-12-05 03:23:21 gen c000003 done in 22.7 s
+2026-12-05 03:23:55 gen c000004 done in 20.7 s
+2026-12-05 03:24:29 gen c000005 done in 20.0 s
+2026-12-05 03:25:05 gen c000006 done in 20.4 s
+2026-12-05 03:25:42 gen c000007 done in 20.3 s
+2026-12-05 03:26:17 gen c000008 done in 20.1 s
+2026-12-05 03:26:52 gen c000009 done in 20.3 s
+2026-12-05 03:27:29 gen c000010 done in 21.3 s
+2026-12-05 03:28:04 gen c000011 done in 20.9 s
+2026-12-05 03:28:21 s1 c000000: 83316 survivors, 26832 illegal, 56484 candidates, 3179 thread-s
+2026-12-05 03:28:42 gen c000012 done in 21.5 s
+2026-12-05 03:37:39 s1 c000001: 83494 survivors, 26841 illegal, 56653 candidates, 3315 thread-s
+2026-12-05 03:38:02 gen c000013 done in 22.7 s
+2026-12-05 03:38:20 s1 c000002: 83365 survivors, 26806 illegal, 56559 candidates, 2843 thread-s
+2026-12-05 03:38:40 gen c000014 done in 20.4 s
+2026-12-05 03:40:22 s1 c000003: 83248 survivors, 26920 illegal, 56328 candidates, 3249 thread-s
+2026-12-05 03:40:43 gen c000015 done in 20.8 s
+2026-12-05 03:43:34 s1 c000004: 83263 survivors, 26928 illegal, 56335 candidates, 2794 thread-s
+2026-12-05 03:43:55 gen c000016 done in 20.9 s
+2026-12-05 03:47:32 s1 c000005: 82970 survivors, 26697 illegal, 56273 candidates, 2802 thread-s
+2026-12-05 03:47:53 gen c000017 done in 20.5 s
+2026-12-05 03:51:20 s1 c000006: 83465 survivors, 26514 illegal, 56951 candidates, 2750 thread-s
+2026-12-05 03:51:41 gen c000018 done in 20.6 s
+2026-12-05 03:55:46 s1 c000007: 82851 survivors, 26587 illegal, 56264 candidates, 2888 thread-s
+2026-12-05 03:56:08 gen c000019 done in 21.3 s
+2026-12-05 04:36:57 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000008\b00227.in failed (rc=timeout); running its 200 positions one by one
+2026-12-05 05:17:10 stage 1: position kept as candidate after error timeout: Q4K2/1Q2bN2/1pQ2N1N/N1b4p/3BQ2P/2p4b/4bqR1/k1N2Nn1 w - -
+2026-12-05 05:17:23 s1 c000008: 83227 survivors, 26937 illegal, 56290 candidates, 7521 thread-s
+2026-12-05 05:17:35 gen c000020 done in 11.0 s
+2026-12-05 05:17:55 s1 c000009: 82860 survivors, 26514 illegal, 56346 candidates, 2953 thread-s
+2026-12-05 05:18:17 gen c000021 done in 21.9 s
+2026-12-05 05:18:40 s1 c000010: 82709 survivors, 26765 illegal, 55944 candidates, 2791 thread-s
+2026-12-05 05:19:03 gen c000022 done in 22.5 s
+2026-12-05 05:19:26 s1 c000011: 83099 survivors, 26558 illegal, 56541 candidates, 2743 thread-s
+2026-12-05 05:19:47 gen c000023 done in 20.9 s
+2026-12-05 05:20:09 s1 c000012: 83329 survivors, 26846 illegal, 56483 candidates, 2957 thread-s
+2026-12-05 05:20:31 gen c000024 done in 21.1 s
+2026-12-05 05:20:51 s1 c000013: 83179 survivors, 26704 illegal, 56475 candidates, 3078 thread-s
+2026-12-05 05:21:12 gen c000025 done in 20.2 s
+2026-12-05 05:21:33 s1 c000014: 83413 survivors, 26974 illegal, 56439 candidates, 2613 thread-s
+2026-12-05 05:21:55 gen c000026 done in 21.6 s
+2026-12-05 05:22:14 s1 c000015: 83001 survivors, 26724 illegal, 56277 candidates, 2403 thread-s
+2026-12-05 05:22:35 gen c000027 done in 21.2 s
+2026-12-05 05:22:57 s1 c000016: 83181 survivors, 26525 illegal, 56656 candidates, 3422 thread-s
+2026-12-05 05:23:18 gen c000028 done in 21.0 s
+2026-12-05 05:23:40 s1 c000017: 83249 survivors, 26777 illegal, 56472 candidates, 2734 thread-s
+2026-12-05 05:24:01 gen c000029 done in 20.9 s
+2026-12-05 05:24:22 s1 c000018: 83214 survivors, 26711 illegal, 56503 candidates, 3194 thread-s
+2026-12-05 05:24:44 gen c000030 done in 21.6 s
+2026-12-05 05:25:07 s1 c000019: 83057 survivors, 26662 illegal, 56395 candidates, 2733 thread-s
+2026-12-05 05:25:29 gen c000031 done in 21.2 s
+2026-12-05 05:25:49 s1 c000020: 83195 survivors, 26573 illegal, 56622 candidates, 3248 thread-s
+2026-12-05 05:26:10 gen c000032 done in 20.8 s
+2026-12-05 05:29:05 s1 c000021: 83278 survivors, 26840 illegal, 56438 candidates, 3277 thread-s
+2026-12-05 05:29:26 gen c000033 done in 21.3 s
+2026-12-05 05:35:45 s1 c000022: 83247 survivors, 26596 illegal, 56651 candidates, 3111 thread-s
+2026-12-05 05:36:06 gen c000034 done in 21.0 s
+2026-12-05 05:36:27 s1 c000023: 83176 survivors, 26788 illegal, 56388 candidates, 2810 thread-s
+2026-12-05 05:36:49 gen c000035 done in 21.3 s
+2026-12-05 05:39:07 s1 c000024: 83227 survivors, 26596 illegal, 56631 candidates, 2790 thread-s
+2026-12-05 05:39:28 gen c000036 done in 21.2 s
+2026-12-05 05:45:43 s1 c000025: 82803 survivors, 26489 illegal, 56314 candidates, 2780 thread-s
+2026-12-05 05:46:05 gen c000037 done in 21.3 s
+2026-12-05 05:48:50 s1 c000026: 82881 survivors, 26775 illegal, 56106 candidates, 2839 thread-s
+2026-12-05 05:49:12 gen c000038 done in 21.0 s
+2026-12-05 05:52:06 s1 c000027: 83069 survivors, 26741 illegal, 56328 candidates, 2951 thread-s
+2026-12-05 05:52:26 gen c000039 done in 20.5 s
+2026-12-05 05:55:12 s1 c000028: 83197 survivors, 26831 illegal, 56366 candidates, 2818 thread-s
+2026-12-05 05:55:34 gen c000040 done in 21.5 s
+2026-12-05 05:59:04 s1 c000029: 82969 survivors, 26803 illegal, 56166 candidates, 2947 thread-s
+2026-12-05 05:59:25 gen c000041 done in 20.9 s
+2026-12-05 06:03:11 s1 c000030: 83432 survivors, 26806 illegal, 56626 candidates, 2991 thread-s
+2026-12-05 06:03:32 gen c000042 done in 20.8 s
+2026-12-05 06:06:58 s1 c000031: 83195 survivors, 26649 illegal, 56546 candidates, 2672 thread-s
+2026-12-05 06:07:19 gen c000043 done in 20.6 s
+2026-12-05 06:14:54 s1 c000032: 83304 survivors, 26949 illegal, 56355 candidates, 3153 thread-s
+2026-12-05 06:15:15 gen c000044 done in 21.6 s
+2026-12-05 06:18:44 s1 c000033: 83374 survivors, 26755 illegal, 56619 candidates, 3145 thread-s
+2026-12-05 06:19:05 gen c000045 done in 20.8 s
+2026-12-05 06:20:15 s1 c000034: 83022 survivors, 26608 illegal, 56414 candidates, 2861 thread-s
+2026-12-05 06:20:36 gen c000046 done in 20.8 s
+2026-12-05 06:24:05 s1 c000035: 83276 survivors, 26840 illegal, 56436 candidates, 2941 thread-s
+2026-12-05 06:24:27 gen c000047 done in 21.3 s
+2026-12-05 06:27:19 s1 c000036: 83056 survivors, 26558 illegal, 56498 candidates, 2645 thread-s
+2026-12-05 06:27:40 gen c000048 done in 21.5 s
+2026-12-05 06:31:29 s1 c000037: 83615 survivors, 26732 illegal, 56883 candidates, 2736 thread-s
+2026-12-05 06:31:51 gen c000049 done in 21.4 s
+2026-12-05 06:37:38 s1 c000038: 83307 survivors, 26944 illegal, 56363 candidates, 3146 thread-s
+2026-12-05 06:38:02 gen c000050 done in 23.6 s
+2026-12-05 06:42:50 s1 c000039: 82903 survivors, 26575 illegal, 56328 candidates, 2941 thread-s
+2026-12-05 06:43:11 gen c000051 done in 20.9 s
+2026-12-05 06:44:04 s1 c000040: 83150 survivors, 26894 illegal, 56256 candidates, 3100 thread-s
+2026-12-05 06:44:25 gen c000052 done in 21.1 s
+2026-12-05 06:48:07 s1 c000041: 83295 survivors, 26828 illegal, 56467 candidates, 2869 thread-s
+2026-12-05 06:48:29 gen c000053 done in 21.5 s
+2026-12-05 06:51:41 s1 c000042: 82956 survivors, 26783 illegal, 56173 candidates, 2765 thread-s
+2026-12-05 06:52:02 gen c000054 done in 21.1 s
+2026-12-05 06:56:37 s1 c000043: 83268 survivors, 26813 illegal, 56455 candidates, 2804 thread-s
+2026-12-05 06:56:59 gen c000055 done in 21.5 s
+2026-12-05 06:59:49 s1 c000044: 83332 survivors, 26836 illegal, 56496 candidates, 2802 thread-s
+2026-12-05 07:00:11 gen c000056 done in 21.1 s
+2026-12-05 07:16:41 s1 c000045: 83177 survivors, 26800 illegal, 56377 candidates, 3586 thread-s
+2026-12-05 07:17:04 gen c000057 done in 22.6 s
+2026-12-05 07:17:24 s1 c000046: 83391 survivors, 26829 illegal, 56562 candidates, 2881 thread-s
+2026-12-05 07:17:46 gen c000058 done in 21.6 s
+2026-12-05 07:18:06 s1 c000047: 82989 survivors, 26589 illegal, 56400 candidates, 3316 thread-s
+2026-12-05 07:18:28 gen c000059 done in 21.5 s
+2026-12-05 07:18:47 s1 c000048: 82519 survivors, 26699 illegal, 55820 candidates, 2705 thread-s
+2026-12-05 07:19:08 gen c000060 done in 21.0 s
+2026-12-05 07:30:21 s1 c000049: 83740 survivors, 27079 illegal, 56661 candidates, 3547 thread-s
+2026-12-05 07:30:42 gen c000061 done in 21.1 s
+2026-12-05 07:31:01 s1 c000050: 83214 survivors, 26762 illegal, 56452 candidates, 2883 thread-s
+2026-12-05 07:31:22 gen c000062 done in 21.2 s
+2026-12-05 07:54:37 s1 c000051: 82923 survivors, 26622 illegal, 56301 candidates, 4499 thread-s
+2026-12-05 07:54:58 gen c000063 done in 21.0 s
+2026-12-05 07:55:16 s1 c000052: 82974 survivors, 26546 illegal, 56428 candidates, 3107 thread-s
+2026-12-05 07:55:38 gen c000064 done in 21.6 s
+2026-12-05 07:55:55 s1 c000053: 83221 survivors, 26861 illegal, 56360 candidates, 2552 thread-s
+2026-12-05 07:56:16 gen c000065 done in 20.9 s
+2026-12-05 07:56:34 s1 c000054: 82980 survivors, 26608 illegal, 56372 candidates, 2613 thread-s
+2026-12-05 07:56:55 gen c000066 done in 21.4 s
+2026-12-05 07:57:14 s1 c000055: 82743 survivors, 26579 illegal, 56164 candidates, 2755 thread-s
+2026-12-05 07:57:36 gen c000067 done in 21.4 s
+2026-12-05 07:57:55 s1 c000056: 83442 survivors, 27003 illegal, 56439 candidates, 2684 thread-s
+2026-12-05 07:58:16 gen c000068 done in 20.7 s
+2026-12-05 08:02:25 s1 c000057: 82822 survivors, 26516 illegal, 56306 candidates, 3356 thread-s
+2026-12-05 08:02:47 gen c000069 done in 21.0 s
+2026-12-05 08:03:04 s1 c000058: 83418 survivors, 26996 illegal, 56422 candidates, 3150 thread-s
+2026-12-05 08:03:25 gen c000070 done in 21.1 s
+2026-12-05 08:08:14 s1 c000059: 83069 survivors, 26634 illegal, 56435 candidates, 3328 thread-s
+2026-12-05 08:08:37 gen c000071 done in 22.1 s
+2026-12-05 08:09:50 s1 c000060: 83109 survivors, 26919 illegal, 56190 candidates, 2703 thread-s
+2026-12-05 08:10:11 gen c000072 done in 21.5 s
+2026-12-05 08:12:42 s1 c000061: 83086 survivors, 26655 illegal, 56431 candidates, 2827 thread-s
+2026-12-05 08:13:03 gen c000073 done in 21.2 s
+2026-12-05 08:16:21 s1 c000062: 83194 survivors, 26623 illegal, 56571 candidates, 2696 thread-s
+2026-12-05 08:16:42 gen c000074 done in 20.9 s
+2026-12-05 08:19:48 s1 c000063: 83316 survivors, 26696 illegal, 56620 candidates, 2620 thread-s
+2026-12-05 08:20:10 gen c000075 done in 21.4 s
+2026-12-05 08:46:57 s1 c000064: 83137 survivors, 26591 illegal, 56546 candidates, 6375 thread-s
+2026-12-05 08:47:19 gen c000076 done in 21.9 s
+2026-12-05 08:47:37 s1 c000065: 83299 survivors, 27002 illegal, 56297 candidates, 2674 thread-s
+2026-12-05 08:48:00 gen c000077 done in 22.7 s
+2026-12-05 08:48:18 s1 c000066: 83050 survivors, 26632 illegal, 56418 candidates, 2673 thread-s
+2026-12-05 08:48:43 gen c000078 done in 24.5 s
+2026-12-05 08:49:02 s1 c000067: 83532 survivors, 26775 illegal, 56757 candidates, 2731 thread-s
+2026-12-05 08:49:25 gen c000079 done in 23.3 s
+2026-12-05 09:05:38 start/resume: big-9e8 v2 (session 6: stage-2 fix, pi 0.001; pre-registered, do not edit after starting) seed 20261205, 900 chunks x 1000000 draws (pid 29436)
+2026-12-05 09:05:38 code sha256: pipeline.py 10aba6507104c25c estimate.py ac5bbcfe53bc086b retro.py cd2e0096dfde08cf; binaries: cprgen 4ca56de30780cc0a texelutil 462c48c896e792bd
+2026-12-05 09:05:38 phase 1: 832 of 900 chunks to do
+2026-12-05 09:24:23 s1 c000068: 83038 survivors, 26823 illegal, 56215 candidates, 1124 thread-s
+2026-12-05 09:24:47 gen c000080 done in 24.4 s
+2026-12-05 09:25:06 s1 c000069: 82983 survivors, 26795 illegal, 56188 candidates, 0 thread-s
+2026-12-05 09:25:32 gen c000081 done in 26.0 s
+2026-12-05 09:25:50 s1 c000070: 83596 survivors, 26904 illegal, 56692 candidates, 198 thread-s
+2026-12-05 09:26:22 gen c000082 done in 31.8 s
+2026-12-05 09:26:39 s1 c000071: 83033 survivors, 26624 illegal, 56409 candidates, 3149 thread-s
+2026-12-05 09:27:05 gen c000083 done in 25.6 s
+2026-12-05 09:27:22 s1 c000072: 83666 survivors, 27006 illegal, 56660 candidates, 2731 thread-s
+2026-12-05 09:27:48 gen c000084 done in 25.4 s
+2026-12-05 09:28:06 s1 c000073: 83408 survivors, 26926 illegal, 56482 candidates, 2756 thread-s
+2026-12-05 09:28:31 gen c000085 done in 25.3 s
+2026-12-05 09:29:59 s1 c000074: 83450 survivors, 27117 illegal, 56333 candidates, 3585 thread-s
+2026-12-05 09:30:27 gen c000086 done in 27.4 s
+2026-12-05 09:42:07 s1 c000075: 83109 survivors, 26761 illegal, 56348 candidates, 4149 thread-s
+2026-12-05 09:42:31 gen c000087 done in 23.2 s
+2026-12-05 09:42:48 s1 c000076: 83454 survivors, 27004 illegal, 56450 candidates, 3751 thread-s
+2026-12-05 09:43:12 gen c000088 done in 23.4 s
+2026-12-05 09:43:29 s1 c000077: 82978 survivors, 26657 illegal, 56321 candidates, 2851 thread-s
+2026-12-05 09:43:53 gen c000089 done in 23.4 s
+2026-12-05 10:11:55 s1 c000078: 83204 survivors, 26777 illegal, 56427 candidates, 7043 thread-s
+2026-12-05 10:12:18 gen c000090 done in 22.9 s
+2026-12-05 10:13:56 s1 c000079: 83343 survivors, 26881 illegal, 56462 candidates, 5283 thread-s
+2026-12-05 10:14:17 gen c000091 done in 21.2 s
+2026-12-05 10:14:35 s1 c000080: 83305 survivors, 26990 illegal, 56315 candidates, 3805 thread-s
+2026-12-05 10:14:58 gen c000092 done in 22.0 s
+2026-12-05 10:15:15 s1 c000081: 82751 survivors, 26567 illegal, 56184 candidates, 2795 thread-s
+2026-12-05 10:15:39 gen c000093 done in 24.3 s
+2026-12-05 10:15:56 s1 c000082: 83016 survivors, 26761 illegal, 56255 candidates, 3495 thread-s
+2026-12-05 10:16:19 gen c000094 done in 22.7 s
+2026-12-05 10:18:41 s1 c000083: 82865 survivors, 26499 illegal, 56366 candidates, 3529 thread-s
+2026-12-05 10:19:03 gen c000095 done in 22.3 s
+2026-12-05 10:24:44 s1 c000084: 83546 survivors, 27032 illegal, 56514 candidates, 3500 thread-s
+2026-12-05 10:25:06 gen c000096 done in 21.0 s
+2026-12-05 10:25:24 s1 c000085: 83135 survivors, 26709 illegal, 56426 candidates, 2970 thread-s
+2026-12-05 10:25:45 gen c000097 done in 20.9 s
+2026-12-05 10:28:38 s1 c000086: 83942 survivors, 27233 illegal, 56709 candidates, 2917 thread-s
+2026-12-05 10:29:00 gen c000098 done in 21.7 s
+2026-12-05 11:12:22 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000087\b00395.in failed (rc=timeout); running its 200 positions one by one
+2026-12-05 11:33:05 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000091\b00394.in failed (rc=timeout); running its 200 positions one by one
+2026-12-05 11:45:28 s1 c000087: 83246 survivors, 26760 illegal, 56486 candidates, 7414 thread-s
+2026-12-05 11:45:41 gen c000099 done in 12.7 s
+2026-12-05 11:45:55 s1 c000088: 83402 survivors, 26836 illegal, 56566 candidates, 2941 thread-s
+2026-12-05 11:46:21 gen c000100 done in 25.3 s
+2026-12-05 11:46:37 s1 c000089: 83437 survivors, 27061 illegal, 56376 candidates, 3656 thread-s
+2026-12-05 11:47:07 gen c000101 done in 30.4 s
+2026-12-05 11:47:25 s1 c000090: 83119 survivors, 26645 illegal, 56474 candidates, 3810 thread-s
+2026-12-05 11:47:51 gen c000102 done in 25.7 s
+2026-12-05 12:13:38 stage 1: position kept as candidate after error timeout: b3Q1K1/4q3/bPnpP1bB/1n1brB1P/5q2/3P1n2/k2P1RR1/1r2q3 w - -
+2026-12-05 12:13:56 s1 c000091: 83121 survivors, 26637 illegal, 56484 candidates, 8131 thread-s
+2026-12-05 12:14:26 gen c000103 done in 29.9 s
+2026-12-05 12:14:46 s1 c000092: 83082 survivors, 26812 illegal, 56270 candidates, 3654 thread-s
+2026-12-05 12:15:11 gen c000104 done in 25.1 s
+2026-12-05 12:15:30 s1 c000093: 82705 survivors, 26275 illegal, 56430 candidates, 3380 thread-s
+2026-12-05 12:15:59 gen c000105 done in 28.7 s
+2026-12-05 12:16:20 s1 c000094: 83623 survivors, 26732 illegal, 56891 candidates, 3576 thread-s
+2026-12-05 12:17:40 gen c000106 done in 79.5 s
+2026-12-05 12:17:59 s1 c000095: 83476 survivors, 26947 illegal, 56529 candidates, 3481 thread-s
+2026-12-05 12:19:13 gen c000107 done in 73.9 s
+2026-12-05 12:19:35 s1 c000096: 83040 survivors, 26796 illegal, 56244 candidates, 2999 thread-s
+2026-12-05 12:20:46 gen c000108 done in 70.8 s
+2026-12-05 12:21:06 s1 c000097: 83194 survivors, 26547 illegal, 56647 candidates, 4469 thread-s
+2026-12-05 12:22:10 gen c000109 done in 63.3 s
+2026-12-05 12:22:29 s1 c000098: 82774 survivors, 26844 illegal, 55930 candidates, 4667 thread-s
+2026-12-05 12:22:55 gen c000110 done in 26.1 s
+2026-12-05 12:23:14 s1 c000099: 83131 survivors, 26612 illegal, 56519 candidates, 7754 thread-s
+2026-12-05 12:23:40 gen c000111 done in 26.3 s
+2026-12-05 12:23:59 s1 c000100: 83116 survivors, 26704 illegal, 56412 candidates, 10199 thread-s
+2026-12-05 12:24:25 gen c000112 done in 25.4 s
+2026-12-05 12:24:43 s1 c000101: 83147 survivors, 26809 illegal, 56338 candidates, 6747 thread-s
+2026-12-05 12:25:07 gen c000113 done in 24.5 s
+2026-12-05 12:34:54 s1 c000102: 82746 survivors, 26426 illegal, 56320 candidates, 4489 thread-s
+2026-12-05 12:35:27 gen c000114 done in 32.0 s
+2026-12-05 12:42:00 s1 c000103: 83245 survivors, 26640 illegal, 56605 candidates, 9358 thread-s
+2026-12-05 12:42:34 gen c000115 done in 33.7 s
+2026-12-05 12:47:02 s1 c000104: 83601 survivors, 26799 illegal, 56802 candidates, 3577 thread-s
+2026-12-05 12:47:28 gen c000116 done in 26.0 s
+2026-12-05 12:59:49 s1 c000105: 83201 survivors, 26771 illegal, 56430 candidates, 4212 thread-s
+2026-12-05 13:00:20 gen c000117 done in 31.2 s
+2026-12-05 13:00:38 s1 c000106: 83418 survivors, 26718 illegal, 56700 candidates, 3509 thread-s
+2026-12-05 13:01:07 gen c000118 done in 29.0 s
+2026-12-05 13:06:51 s1 c000107: 83222 survivors, 26808 illegal, 56414 candidates, 4083 thread-s
+2026-12-05 13:07:21 gen c000119 done in 30.3 s
+2026-12-05 13:31:46 s1 c000108: 83384 survivors, 26940 illegal, 56444 candidates, 5369 thread-s
+2026-12-05 13:32:18 gen c000120 done in 31.9 s
+2026-12-05 13:32:38 s1 c000109: 82787 survivors, 26496 illegal, 56291 candidates, 3290 thread-s
+2026-12-05 13:33:11 gen c000121 done in 33.1 s
+2026-12-05 13:33:30 s1 c000110: 83689 survivors, 26675 illegal, 57014 candidates, 3692 thread-s
+2026-12-05 13:33:56 gen c000122 done in 26.7 s
+2026-12-05 13:53:21 s1 c000111: 83206 survivors, 26715 illegal, 56491 candidates, 5239 thread-s
+2026-12-05 13:53:47 gen c000123 done in 25.5 s
+2026-12-05 13:56:10 s1 c000112: 83663 survivors, 26892 illegal, 56771 candidates, 5139 thread-s
+2026-12-05 13:56:34 gen c000124 done in 24.6 s
+2026-12-05 13:56:51 s1 c000113: 83625 survivors, 26857 illegal, 56768 candidates, 3955 thread-s
+2026-12-05 13:57:15 gen c000125 done in 23.6 s
+2026-12-05 13:57:32 s1 c000114: 82748 survivors, 26654 illegal, 56094 candidates, 3684 thread-s
+2026-12-05 13:57:57 gen c000126 done in 24.4 s
+2026-12-05 13:58:15 s1 c000115: 83341 survivors, 26735 illegal, 56606 candidates, 3291 thread-s
+2026-12-05 13:58:39 gen c000127 done in 24.4 s
+2026-12-05 13:58:57 s1 c000116: 82832 survivors, 26567 illegal, 56265 candidates, 3239 thread-s
+2026-12-05 13:59:21 gen c000128 done in 24.2 s
+2026-12-05 14:05:29 s1 c000117: 83399 survivors, 26760 illegal, 56639 candidates, 4012 thread-s
+2026-12-05 14:05:53 gen c000129 done in 24.4 s
+2026-12-05 14:06:11 s1 c000118: 82450 survivors, 26713 illegal, 55737 candidates, 3217 thread-s
+2026-12-05 14:06:37 gen c000130 done in 25.5 s
+2026-12-05 14:09:17 s1 c000119: 83298 survivors, 26892 illegal, 56406 candidates, 3376 thread-s
+2026-12-05 14:09:41 gen c000131 done in 23.5 s
+2026-12-05 14:14:42 s1 c000120: 83203 survivors, 26812 illegal, 56391 candidates, 3257 thread-s
+2026-12-05 14:15:09 gen c000132 done in 27.2 s
+2026-12-05 14:19:04 s1 c000121: 83023 survivors, 26551 illegal, 56472 candidates, 3637 thread-s
+2026-12-05 14:19:29 gen c000133 done in 24.8 s
+2026-12-05 14:32:10 s1 c000122: 83321 survivors, 26911 illegal, 56410 candidates, 4141 thread-s
+2026-12-05 14:32:34 gen c000134 done in 23.7 s
+2026-12-05 14:32:52 s1 c000123: 82776 survivors, 26584 illegal, 56192 candidates, 3256 thread-s
+2026-12-05 14:33:16 gen c000135 done in 23.5 s
+2026-12-05 14:33:59 s1 c000124: 83065 survivors, 26554 illegal, 56511 candidates, 3285 thread-s
+2026-12-05 14:34:24 gen c000136 done in 24.2 s
+2026-12-05 14:39:18 s1 c000125: 83473 survivors, 26909 illegal, 56564 candidates, 3474 thread-s
+2026-12-05 14:39:43 gen c000137 done in 24.5 s
+2026-12-05 14:43:38 s1 c000126: 83422 survivors, 26935 illegal, 56487 candidates, 3462 thread-s
+2026-12-05 14:44:03 gen c000138 done in 24.7 s
+2026-12-05 14:47:47 s1 c000127: 82935 survivors, 26449 illegal, 56486 candidates, 3236 thread-s
+2026-12-05 14:48:12 gen c000139 done in 24.4 s
+2026-12-05 14:52:43 s1 c000128: 83264 survivors, 26736 illegal, 56528 candidates, 3406 thread-s
+2026-12-05 14:53:08 gen c000140 done in 24.2 s
+2026-12-05 15:04:00 s1 c000129: 82916 survivors, 26966 illegal, 55950 candidates, 3730 thread-s
+2026-12-05 15:04:25 gen c000141 done in 24.5 s
+2026-12-05 15:04:43 s1 c000130: 83033 survivors, 26864 illegal, 56169 candidates, 3707 thread-s
+2026-12-05 15:05:08 gen c000142 done in 24.4 s
+2026-12-05 15:18:05 s1 c000131: 83231 survivors, 26963 illegal, 56268 candidates, 3925 thread-s
+2026-12-05 15:18:29 gen c000143 done in 23.8 s
+2026-12-05 15:31:52 s1 c000132: 83377 survivors, 26720 illegal, 56657 candidates, 4902 thread-s
+2026-12-05 15:32:16 gen c000144 done in 24.1 s
+2026-12-05 15:32:34 s1 c000133: 82802 survivors, 26750 illegal, 56052 candidates, 3501 thread-s
+2026-12-05 15:32:59 gen c000145 done in 24.3 s
+2026-12-05 15:33:16 s1 c000134: 82718 survivors, 26528 illegal, 56190 candidates, 4123 thread-s
+2026-12-05 15:33:41 gen c000146 done in 24.3 s
+2026-12-05 15:34:00 s1 c000135: 83197 survivors, 26671 illegal, 56526 candidates, 3561 thread-s
+2026-12-05 15:34:25 gen c000147 done in 24.0 s
+2026-12-05 15:36:59 s1 c000136: 83609 survivors, 26888 illegal, 56721 candidates, 3750 thread-s
+2026-12-05 15:37:24 gen c000148 done in 24.7 s
+2026-12-05 15:42:00 s1 c000137: 83108 survivors, 26742 illegal, 56366 candidates, 3305 thread-s
+2026-12-05 15:42:25 gen c000149 done in 24.2 s
+2026-12-05 15:45:17 s1 c000138: 83472 survivors, 26731 illegal, 56741 candidates, 3262 thread-s
+2026-12-05 15:45:41 gen c000150 done in 23.6 s
+2026-12-05 15:49:58 s1 c000139: 83637 survivors, 26805 illegal, 56832 candidates, 3455 thread-s
+2026-12-05 15:50:22 gen c000151 done in 24.3 s
+2026-12-05 16:07:52 s1 c000140: 83401 survivors, 27005 illegal, 56396 candidates, 4136 thread-s
+2026-12-05 16:08:15 gen c000152 done in 23.3 s
+2026-12-05 16:08:34 s1 c000141: 82580 survivors, 26674 illegal, 55906 candidates, 3035 thread-s
+2026-12-05 16:08:58 gen c000153 done in 23.9 s
+2026-12-05 16:10:11 s1 c000142: 83179 survivors, 26928 illegal, 56251 candidates, 3781 thread-s
+2026-12-05 16:10:36 gen c000154 done in 24.5 s
+2026-12-05 16:10:56 s1 c000143: 83256 survivors, 26742 illegal, 56514 candidates, 3026 thread-s
+2026-12-05 16:11:20 gen c000155 done in 23.7 s
+2026-12-05 16:16:07 s1 c000144: 83049 survivors, 26691 illegal, 56358 candidates, 3803 thread-s
+2026-12-05 16:16:32 gen c000156 done in 24.7 s
+2026-12-05 16:19:06 s1 c000145: 82961 survivors, 26518 illegal, 56443 candidates, 3246 thread-s
+2026-12-05 16:19:32 gen c000157 done in 23.7 s
+2026-12-05 16:27:21 s1 c000146: 83287 survivors, 26920 illegal, 56367 candidates, 3607 thread-s
+2026-12-05 16:27:46 gen c000158 done in 24.6 s
+2026-12-05 16:29:06 s1 c000147: 83573 survivors, 26735 illegal, 56838 candidates, 3588 thread-s
+2026-12-05 16:29:32 gen c000159 done in 24.2 s
+2026-12-05 16:49:45 s1 c000148: 83648 survivors, 26960 illegal, 56688 candidates, 5110 thread-s
+2026-12-05 16:50:09 gen c000160 done in 23.6 s
+2026-12-05 16:50:28 s1 c000149: 83157 survivors, 26623 illegal, 56534 candidates, 3148 thread-s
+2026-12-05 16:50:52 gen c000161 done in 23.4 s
+2026-12-05 16:51:12 s1 c000150: 83289 survivors, 26888 illegal, 56401 candidates, 3130 thread-s
+2026-12-05 16:51:35 gen c000162 done in 23.6 s
+2026-12-05 16:51:57 s1 c000151: 82962 survivors, 26651 illegal, 56311 candidates, 3348 thread-s
+2026-12-05 16:52:21 gen c000163 done in 24.1 s
+2026-12-05 17:14:29 s1 c000152: 83160 survivors, 26765 illegal, 56395 candidates, 4977 thread-s
+2026-12-05 17:14:53 gen c000164 done in 24.1 s
+2026-12-05 17:36:45 s1 c000153: 83242 survivors, 26771 illegal, 56471 candidates, 5579 thread-s
+2026-12-05 17:37:10 gen c000165 done in 24.0 s
+2026-12-05 17:37:27 s1 c000154: 83342 survivors, 26656 illegal, 56686 candidates, 3097 thread-s
+2026-12-05 17:37:51 gen c000166 done in 23.8 s
+2026-12-05 17:38:29 s1 c000155: 83681 survivors, 26949 illegal, 56732 candidates, 4742 thread-s
+2026-12-05 17:38:55 gen c000167 done in 25.2 s
+2026-12-05 17:39:14 s1 c000156: 83068 survivors, 26644 illegal, 56424 candidates, 3054 thread-s
+2026-12-05 17:39:38 gen c000168 done in 24.2 s
+2026-12-05 17:39:59 s1 c000157: 82973 survivors, 26792 illegal, 56181 candidates, 3904 thread-s
+2026-12-05 17:40:23 gen c000169 done in 24.4 s
+2026-12-05 17:40:44 s1 c000158: 83435 survivors, 26945 illegal, 56490 candidates, 3578 thread-s
+2026-12-05 17:41:08 gen c000170 done in 24.8 s
+2026-12-05 17:41:30 s1 c000159: 83278 survivors, 26684 illegal, 56594 candidates, 3864 thread-s
+2026-12-05 17:41:53 gen c000171 done in 23.4 s
+2026-12-05 17:42:14 s1 c000160: 83296 survivors, 26848 illegal, 56448 candidates, 3300 thread-s
+2026-12-05 17:42:38 gen c000172 done in 23.7 s
+2026-12-05 17:45:54 s1 c000161: 83495 survivors, 26866 illegal, 56629 candidates, 3907 thread-s
+2026-12-05 17:46:32 gen c000173 done in 37.1 s
+2026-12-05 17:51:29 s1 c000162: 83578 survivors, 26831 illegal, 56747 candidates, 4428 thread-s
+2026-12-05 17:51:56 gen c000174 done in 27.1 s
+2026-12-05 17:56:08 s1 c000163: 83227 survivors, 26966 illegal, 56261 candidates, 3617 thread-s
+2026-12-05 17:56:45 gen c000175 done in 37.0 s
+2026-12-05 18:01:57 s1 c000164: 83014 survivors, 26595 illegal, 56419 candidates, 4078 thread-s
+2026-12-05 18:02:34 gen c000176 done in 36.8 s
+2026-12-05 18:07:36 s1 c000165: 83031 survivors, 26499 illegal, 56532 candidates, 4141 thread-s
+2026-12-05 18:08:07 gen c000177 done in 30.8 s
+2026-12-05 18:13:51 s1 c000166: 83303 survivors, 26742 illegal, 56561 candidates, 4330 thread-s
+2026-12-05 18:14:35 gen c000178 done in 43.7 s
+2026-12-05 18:19:49 s1 c000167: 83184 survivors, 26858 illegal, 56326 candidates, 4319 thread-s
+2026-12-05 18:20:20 gen c000179 done in 31.2 s
+2026-12-05 18:26:25 s1 c000168: 83283 survivors, 26649 illegal, 56634 candidates, 4500 thread-s
+2026-12-05 18:27:19 gen c000180 done in 54.2 s
+2026-12-05 18:36:12 s1 c000169: 83403 survivors, 26603 illegal, 56800 candidates, 6490 thread-s
+2026-12-05 18:36:46 gen c000181 done in 34.6 s
+2026-12-05 18:40:32 s1 c000170: 83419 survivors, 26866 illegal, 56553 candidates, 3969 thread-s
+2026-12-05 18:41:02 gen c000182 done in 29.9 s
+2026-12-05 18:47:51 s1 c000171: 82731 survivors, 26779 illegal, 55952 candidates, 3923 thread-s
+2026-12-05 18:48:18 gen c000183 done in 27.4 s
+2026-12-05 18:51:00 s1 c000172: 82545 survivors, 26590 illegal, 55955 candidates, 3514 thread-s
+2026-12-05 18:51:25 gen c000184 done in 25.2 s
+2026-12-05 18:57:08 s1 c000173: 83126 survivors, 26643 illegal, 56483 candidates, 4426 thread-s
+2026-12-05 18:57:44 gen c000185 done in 36.2 s
+2026-12-05 19:06:46 s1 c000174: 83068 survivors, 26707 illegal, 56361 candidates, 5415 thread-s
+2026-12-05 19:07:27 gen c000186 done in 40.8 s
+2026-12-05 19:11:23 s1 c000175: 83260 survivors, 26607 illegal, 56653 candidates, 4845 thread-s
+2026-12-05 19:12:16 gen c000187 done in 52.0 s
+2026-12-05 19:18:23 s1 c000176: 83814 survivors, 27019 illegal, 56795 candidates, 4953 thread-s
+2026-12-05 19:18:55 gen c000188 done in 32.0 s
+2026-12-05 19:40:01 s1 c000177: 82970 survivors, 26638 illegal, 56332 candidates, 5501 thread-s
+2026-12-05 19:40:27 gen c000189 done in 26.5 s
+2026-12-05 19:40:48 s1 c000178: 83166 survivors, 26606 illegal, 56560 candidates, 4707 thread-s
+2026-12-05 19:41:13 gen c000190 done in 25.1 s
+2026-12-05 19:41:34 s1 c000179: 83663 survivors, 26890 illegal, 56773 candidates, 4490 thread-s
+2026-12-05 19:41:59 gen c000191 done in 25.0 s
+2026-12-05 19:45:43 s1 c000180: 82929 survivors, 26695 illegal, 56234 candidates, 3731 thread-s
+2026-12-05 19:46:10 gen c000192 done in 26.7 s
+2026-12-05 19:49:06 s1 c000181: 83026 survivors, 26586 illegal, 56440 candidates, 3596 thread-s
+2026-12-05 19:49:32 gen c000193 done in 26.0 s
+2026-12-05 19:53:36 s1 c000182: 82750 survivors, 26422 illegal, 56328 candidates, 3472 thread-s
+2026-12-05 19:54:00 gen c000194 done in 23.5 s
+2026-12-05 19:59:18 s1 c000183: 83532 survivors, 26703 illegal, 56829 candidates, 3619 thread-s
+2026-12-05 19:59:41 gen c000195 done in 22.6 s
+2026-12-05 20:04:58 s1 c000184: 83149 survivors, 26812 illegal, 56337 candidates, 3593 thread-s
+2026-12-05 20:05:21 gen c000196 done in 22.7 s
+2026-12-05 20:32:49 s1 c000185: 82939 survivors, 26907 illegal, 56032 candidates, 5313 thread-s
+2026-12-05 20:33:27 gen c000197 done in 37.1 s
+2026-12-05 20:33:46 s1 c000186: 83289 survivors, 26600 illegal, 56689 candidates, 4084 thread-s
+2026-12-05 20:34:19 gen c000198 done in 32.0 s
+2026-12-05 20:34:37 s1 c000187: 83594 survivors, 26675 illegal, 56919 candidates, 3528 thread-s
+2026-12-05 20:35:10 gen c000199 done in 32.2 s
+2026-12-05 20:35:28 s1 c000188: 83151 survivors, 26953 illegal, 56198 candidates, 3624 thread-s
+2026-12-05 20:36:03 gen c000200 done in 34.8 s
+2026-12-05 20:36:22 s1 c000189: 83140 survivors, 26743 illegal, 56397 candidates, 4050 thread-s
+2026-12-05 20:36:56 gen c000201 done in 33.2 s
+2026-12-05 20:40:10 s1 c000190: 83136 survivors, 26870 illegal, 56266 candidates, 5003 thread-s
+2026-12-05 20:40:42 gen c000202 done in 31.5 s
+2026-12-05 20:44:45 s1 c000191: 83409 survivors, 26608 illegal, 56801 candidates, 4186 thread-s
+2026-12-05 20:45:21 gen c000203 done in 35.7 s
+2026-12-05 20:52:13 s1 c000192: 83224 survivors, 26470 illegal, 56754 candidates, 4576 thread-s
+2026-12-05 20:53:04 gen c000204 done in 51.3 s
+2026-12-05 21:01:17 s1 c000193: 83011 survivors, 26633 illegal, 56378 candidates, 4617 thread-s
+2026-12-05 21:01:51 gen c000205 done in 34.0 s
+2026-12-05 21:07:19 s1 c000194: 83044 survivors, 26395 illegal, 56649 candidates, 4375 thread-s
+2026-12-05 21:08:00 gen c000206 done in 41.1 s
+2026-12-05 21:10:43 s1 c000195: 83287 survivors, 26963 illegal, 56324 candidates, 4327 thread-s
+2026-12-05 21:11:22 gen c000207 done in 39.2 s
+2026-12-05 21:18:35 s1 c000196: 82985 survivors, 26669 illegal, 56316 candidates, 4518 thread-s
+2026-12-05 21:19:10 gen c000208 done in 34.0 s
+2026-12-05 21:22:05 s1 c000197: 83278 survivors, 26771 illegal, 56507 candidates, 4236 thread-s
+2026-12-05 21:22:35 gen c000209 done in 29.4 s
+2026-12-05 21:27:58 s1 c000198: 83070 survivors, 26928 illegal, 56142 candidates, 4227 thread-s
+2026-12-05 21:28:28 gen c000210 done in 29.8 s
+2026-12-05 21:33:47 s1 c000199: 83633 survivors, 26879 illegal, 56754 candidates, 4211 thread-s
+2026-12-05 21:34:25 gen c000211 done in 37.7 s
+2026-12-05 21:57:36 s1 c000200: 83217 survivors, 26594 illegal, 56623 candidates, 6141 thread-s
+2026-12-05 21:58:08 gen c000212 done in 32.5 s
+2026-12-05 21:58:27 s1 c000201: 83052 survivors, 26848 illegal, 56204 candidates, 4327 thread-s
+2026-12-05 21:58:56 gen c000213 done in 28.3 s
+2026-12-05 22:11:47 s1 c000202: 83026 survivors, 26806 illegal, 56220 candidates, 5377 thread-s
+2026-12-05 22:12:17 gen c000214 done in 29.4 s
+2026-12-05 22:34:51 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000203\b00088.in failed (rc=timeout); running its 200 positions one by one
+2026-12-05 22:41:15 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000204\b00097.in failed (rc=timeout); running its 200 positions one by one
+2026-12-05 23:15:28 stage 1: position kept as candidate after error timeout: 4n1r1/2Pp2N1/6nK/bPRr3R/p2p2Nb/4Pr2/Q2qPqk1/r1B5 w - -
+2026-12-05 23:15:43 s1 c000203: 83400 survivors, 26946 illegal, 56454 candidates, 8542 thread-s
+2026-12-05 23:15:56 gen c000215 done in 12.7 s
+2026-12-05 23:21:38 stage 1: position kept as candidate after error timeout: 1Br1r2R/N1nn1B2/R1q4q/1p2Qp1n/pK1B2b1/5P1b/2q2P2/3k1N2 b - -
+2026-12-05 23:21:49 s1 c000204: 83174 survivors, 26665 illegal, 56509 candidates, 8488 thread-s
+2026-12-05 23:22:01 gen c000216 done in 11.8 s
+2026-12-05 23:22:16 s1 c000205: 83320 survivors, 26853 illegal, 56467 candidates, 3536 thread-s
+2026-12-05 23:22:37 gen c000217 done in 21.2 s
+2026-12-05 23:22:58 s1 c000206: 82888 survivors, 26674 illegal, 56214 candidates, 3791 thread-s
+2026-12-05 23:23:23 gen c000218 done in 24.5 s
+2026-12-05 23:23:44 s1 c000207: 82640 survivors, 26598 illegal, 56042 candidates, 4621 thread-s
+2026-12-05 23:24:06 gen c000219 done in 21.5 s
+2026-12-05 23:24:28 s1 c000208: 83475 survivors, 27000 illegal, 56475 candidates, 5229 thread-s
+2026-12-05 23:24:50 gen c000220 done in 21.5 s
+2026-12-05 23:25:10 s1 c000209: 82875 survivors, 26531 illegal, 56344 candidates, 4914 thread-s
+2026-12-05 23:25:32 gen c000221 done in 21.8 s
+2026-12-05 23:25:52 s1 c000210: 83167 survivors, 26679 illegal, 56488 candidates, 4204 thread-s
+2026-12-05 23:26:14 gen c000222 done in 22.2 s
+2026-12-05 23:26:36 s1 c000211: 83254 survivors, 26908 illegal, 56346 candidates, 3649 thread-s
+2026-12-05 23:26:59 gen c000223 done in 22.1 s
+2026-12-05 23:27:20 s1 c000212: 83286 survivors, 26701 illegal, 56585 candidates, 3499 thread-s
+2026-12-05 23:27:43 gen c000224 done in 22.4 s
+2026-12-05 23:28:01 s1 c000213: 83548 survivors, 26734 illegal, 56814 candidates, 3528 thread-s
+2026-12-05 23:28:23 gen c000225 done in 21.4 s
+2026-12-05 23:28:42 s1 c000214: 83565 survivors, 26883 illegal, 56682 candidates, 3475 thread-s
+2026-12-05 23:29:05 gen c000226 done in 22.0 s
+2026-12-05 23:29:25 s1 c000215: 83564 survivors, 26965 illegal, 56599 candidates, 3383 thread-s
+2026-12-05 23:29:48 gen c000227 done in 22.3 s
+2026-12-05 23:30:07 s1 c000216: 82877 survivors, 26668 illegal, 56209 candidates, 2951 thread-s
+2026-12-05 23:30:33 gen c000228 done in 25.2 s
+2026-12-05 23:32:10 s1 c000217: 82946 survivors, 26546 illegal, 56400 candidates, 3253 thread-s
+2026-12-05 23:32:33 gen c000229 done in 22.0 s
+2026-12-05 23:46:59 s1 c000218: 83567 survivors, 26887 illegal, 56680 candidates, 3634 thread-s
+2026-12-05 23:47:20 gen c000230 done in 20.9 s
+2026-12-05 23:47:39 s1 c000219: 83252 survivors, 26721 illegal, 56531 candidates, 2981 thread-s
+2026-12-05 23:48:00 gen c000231 done in 21.0 s
+2026-12-05 23:50:08 s1 c000220: 83003 survivors, 26652 illegal, 56351 candidates, 3188 thread-s
+2026-12-05 23:50:29 gen c000232 done in 21.4 s
+2026-12-05 23:53:14 s1 c000221: 83480 survivors, 26837 illegal, 56643 candidates, 3372 thread-s
+2026-12-05 23:53:36 gen c000233 done in 21.8 s
+2026-12-05 23:55:23 s1 c000222: 83021 survivors, 26641 illegal, 56380 candidates, 2803 thread-s
+2026-12-05 23:55:45 gen c000234 done in 21.7 s
+2026-12-05 23:57:51 s1 c000223: 83158 survivors, 26934 illegal, 56224 candidates, 2837 thread-s
+2026-12-05 23:58:13 gen c000235 done in 20.9 s
+2026-12-06 00:12:19 s1 c000224: 83547 survivors, 27013 illegal, 56534 candidates, 3822 thread-s
+2026-12-06 00:12:41 gen c000236 done in 21.3 s
+2026-12-06 00:13:00 s1 c000225: 83618 survivors, 27054 illegal, 56564 candidates, 3362 thread-s
+2026-12-06 00:13:21 gen c000237 done in 21.2 s
+2026-12-06 00:13:40 s1 c000226: 83240 survivors, 26552 illegal, 56688 candidates, 2975 thread-s
+2026-12-06 00:14:01 gen c000238 done in 21.4 s
+2026-12-06 00:39:11 s1 c000227: 82890 survivors, 26434 illegal, 56456 candidates, 5048 thread-s
+2026-12-06 00:39:33 gen c000239 done in 21.7 s
+2026-12-06 00:39:51 s1 c000228: 82882 survivors, 26575 illegal, 56307 candidates, 2853 thread-s
+2026-12-06 00:40:12 gen c000240 done in 20.7 s
+2026-12-06 00:51:48 s1 c000229: 83496 survivors, 26878 illegal, 56618 candidates, 5689 thread-s
+2026-12-06 00:52:09 gen c000241 done in 20.9 s
+2026-12-06 00:52:29 s1 c000230: 83128 survivors, 26950 illegal, 56178 candidates, 2741 thread-s
+2026-12-06 00:52:50 gen c000242 done in 20.9 s
+2026-12-06 00:53:11 s1 c000231: 83076 survivors, 26649 illegal, 56427 candidates, 2885 thread-s
+2026-12-06 00:53:32 gen c000243 done in 21.1 s
+2026-12-06 00:53:51 s1 c000232: 83126 survivors, 26739 illegal, 56387 candidates, 3143 thread-s
+2026-12-06 00:54:13 gen c000244 done in 21.2 s
+2026-12-06 00:54:33 s1 c000233: 83285 survivors, 26918 illegal, 56367 candidates, 3081 thread-s
+2026-12-06 00:54:55 gen c000245 done in 21.5 s
+2026-12-06 00:55:15 s1 c000234: 83221 survivors, 26784 illegal, 56437 candidates, 2744 thread-s
+2026-12-06 00:55:36 gen c000246 done in 21.2 s
+2026-12-06 00:55:59 s1 c000235: 82663 survivors, 26636 illegal, 56027 candidates, 3120 thread-s
+2026-12-06 00:56:21 gen c000247 done in 21.7 s
+2026-12-06 01:03:49 s1 c000236: 83591 survivors, 26852 illegal, 56739 candidates, 3207 thread-s
+2026-12-06 01:04:12 gen c000248 done in 22.5 s
+2026-12-06 01:21:00 s1 c000237: 82758 survivors, 26675 illegal, 56083 candidates, 4395 thread-s
+2026-12-06 01:21:22 gen c000249 done in 21.4 s
+2026-12-06 01:21:42 s1 c000238: 82953 survivors, 26492 illegal, 56461 candidates, 3110 thread-s
+2026-12-06 01:22:03 gen c000250 done in 20.8 s
+2026-12-06 01:36:26 s1 c000239: 83554 survivors, 26731 illegal, 56823 candidates, 5136 thread-s
+2026-12-06 01:36:47 gen c000251 done in 20.7 s
+2026-12-06 01:37:11 s1 c000240: 83275 survivors, 26844 illegal, 56431 candidates, 4094 thread-s
+2026-12-06 01:37:32 gen c000252 done in 21.0 s
+2026-12-06 01:37:51 s1 c000241: 83393 survivors, 26950 illegal, 56443 candidates, 2938 thread-s
+2026-12-06 01:38:14 gen c000253 done in 22.5 s
+2026-12-06 01:38:36 s1 c000242: 83051 survivors, 26611 illegal, 56440 candidates, 2762 thread-s
+2026-12-06 01:38:58 gen c000254 done in 21.6 s
+2026-12-06 01:39:21 s1 c000243: 82692 survivors, 26425 illegal, 56267 candidates, 2711 thread-s
+2026-12-06 01:39:43 gen c000255 done in 21.2 s
+2026-12-06 01:40:03 s1 c000244: 83362 survivors, 26858 illegal, 56504 candidates, 2713 thread-s
+2026-12-06 01:40:24 gen c000256 done in 20.8 s
+2026-12-06 01:42:09 s1 c000245: 82897 survivors, 26614 illegal, 56283 candidates, 2896 thread-s
+2026-12-06 01:42:30 gen c000257 done in 20.8 s
+2026-12-06 01:46:06 s1 c000246: 83523 survivors, 26951 illegal, 56572 candidates, 2936 thread-s
+2026-12-06 01:46:28 gen c000258 done in 21.3 s
+2026-12-06 01:50:12 s1 c000247: 83232 survivors, 26745 illegal, 56487 candidates, 2893 thread-s
+2026-12-06 01:50:34 gen c000259 done in 21.1 s
+2026-12-06 01:54:27 s1 c000248: 83413 survivors, 26821 illegal, 56592 candidates, 2990 thread-s
+2026-12-06 01:54:49 gen c000260 done in 20.9 s
+2026-12-06 02:01:36 s1 c000249: 82973 survivors, 26595 illegal, 56378 candidates, 3134 thread-s
+2026-12-06 02:01:57 gen c000261 done in 20.9 s
+2026-12-06 02:02:20 s1 c000250: 83167 survivors, 26789 illegal, 56378 candidates, 2682 thread-s
+2026-12-06 02:02:42 gen c000262 done in 21.2 s
+2026-12-06 02:06:10 s1 c000251: 83507 survivors, 26732 illegal, 56775 candidates, 2815 thread-s
+2026-12-06 02:06:32 gen c000263 done in 20.9 s
+2026-12-06 02:10:32 s1 c000252: 83311 survivors, 26836 illegal, 56475 candidates, 2822 thread-s
+2026-12-06 02:10:54 gen c000264 done in 21.1 s
+2026-12-06 02:26:25 s1 c000253: 83121 survivors, 26707 illegal, 56414 candidates, 3715 thread-s
+2026-12-06 02:26:46 gen c000265 done in 21.2 s
+2026-12-06 02:27:08 s1 c000254: 82887 survivors, 26681 illegal, 56206 candidates, 2872 thread-s
+2026-12-06 02:27:30 gen c000266 done in 21.5 s
+2026-12-06 02:27:54 s1 c000255: 83204 survivors, 26858 illegal, 56346 candidates, 2813 thread-s
+2026-12-06 02:28:15 gen c000267 done in 20.8 s
+2026-12-06 02:28:37 s1 c000256: 83423 survivors, 27015 illegal, 56408 candidates, 2635 thread-s
+2026-12-06 02:28:58 gen c000268 done in 21.2 s
+2026-12-06 02:42:06 s1 c000257: 83445 survivors, 26833 illegal, 56612 candidates, 3517 thread-s
+2026-12-06 02:42:27 gen c000269 done in 21.0 s
+2026-12-06 02:42:49 s1 c000258: 83797 survivors, 26957 illegal, 56840 candidates, 2917 thread-s
+2026-12-06 02:43:10 gen c000270 done in 21.1 s
+2026-12-06 02:43:30 s1 c000259: 83470 survivors, 26721 illegal, 56749 candidates, 3027 thread-s
+2026-12-06 02:43:52 gen c000271 done in 21.0 s
+2026-12-06 02:44:13 s1 c000260: 83497 survivors, 26782 illegal, 56715 candidates, 2907 thread-s
+2026-12-06 02:44:34 gen c000272 done in 21.3 s
+2026-12-06 02:48:52 s1 c000261: 83191 survivors, 26791 illegal, 56400 candidates, 3126 thread-s
+2026-12-06 02:49:13 gen c000273 done in 21.2 s
+2026-12-06 02:52:21 s1 c000262: 83444 survivors, 26504 illegal, 56940 candidates, 2770 thread-s
+2026-12-06 02:52:42 gen c000274 done in 21.0 s
+2026-12-06 03:13:42 s1 c000263: 82759 survivors, 26399 illegal, 56360 candidates, 4290 thread-s
+2026-12-06 03:14:04 gen c000275 done in 21.3 s
+2026-12-06 03:14:24 s1 c000264: 83360 survivors, 26831 illegal, 56529 candidates, 3010 thread-s
+2026-12-06 03:14:45 gen c000276 done in 21.0 s
+2026-12-06 03:15:06 s1 c000265: 83286 survivors, 26980 illegal, 56306 candidates, 2725 thread-s
+2026-12-06 03:15:27 gen c000277 done in 21.2 s
+2026-12-06 03:15:49 s1 c000266: 83587 survivors, 26705 illegal, 56882 candidates, 3038 thread-s
+2026-12-06 03:16:11 gen c000278 done in 21.1 s
+2026-12-06 03:16:34 s1 c000267: 83289 survivors, 26957 illegal, 56332 candidates, 2836 thread-s
+2026-12-06 03:16:55 gen c000279 done in 20.8 s
+2026-12-06 03:18:14 s1 c000268: 83041 survivors, 26890 illegal, 56151 candidates, 2690 thread-s
+2026-12-06 03:18:36 gen c000280 done in 21.3 s
+2026-12-06 03:36:54 s1 c000269: 83264 survivors, 26917 illegal, 56347 candidates, 4007 thread-s
+2026-12-06 03:37:16 gen c000281 done in 21.1 s
+2026-12-06 03:37:39 s1 c000270: 82977 survivors, 26745 illegal, 56232 candidates, 2643 thread-s
+2026-12-06 03:38:02 gen c000282 done in 22.2 s
+2026-12-06 03:40:41 s1 c000271: 83630 survivors, 26945 illegal, 56685 candidates, 3538 thread-s
+2026-12-06 03:41:02 gen c000283 done in 21.1 s
+2026-12-06 03:41:21 s1 c000272: 82818 survivors, 26756 illegal, 56062 candidates, 2729 thread-s
+2026-12-06 03:41:42 gen c000284 done in 20.9 s
+2026-12-06 03:42:02 s1 c000273: 83565 survivors, 27021 illegal, 56544 candidates, 2778 thread-s
+2026-12-06 03:42:24 gen c000285 done in 21.4 s
+2026-12-06 03:43:36 s1 c000274: 83346 survivors, 26653 illegal, 56693 candidates, 2716 thread-s
+2026-12-06 03:43:58 gen c000286 done in 21.5 s
+2026-12-06 03:50:24 s1 c000275: 83297 survivors, 26774 illegal, 56523 candidates, 3157 thread-s
+2026-12-06 03:50:45 gen c000287 done in 20.9 s
+2026-12-06 03:53:46 s1 c000276: 82885 survivors, 26566 illegal, 56319 candidates, 2836 thread-s
+2026-12-06 03:54:07 gen c000288 done in 21.0 s
+2026-12-06 03:56:58 s1 c000277: 83153 survivors, 26926 illegal, 56227 candidates, 3133 thread-s
+2026-12-06 03:57:19 gen c000289 done in 21.2 s
+2026-12-06 04:00:08 s1 c000278: 82774 survivors, 26548 illegal, 56226 candidates, 2616 thread-s
+2026-12-06 04:00:29 gen c000290 done in 21.3 s
+2026-12-06 04:03:23 s1 c000279: 82852 survivors, 26713 illegal, 56139 candidates, 2553 thread-s
+2026-12-06 04:03:45 gen c000291 done in 21.0 s
+2026-12-06 04:08:05 s1 c000280: 83162 survivors, 26968 illegal, 56194 candidates, 2985 thread-s
+2026-12-06 04:08:25 gen c000292 done in 20.4 s
+2026-12-06 04:11:33 s1 c000281: 83095 survivors, 26721 illegal, 56374 candidates, 2828 thread-s
+2026-12-06 04:11:54 gen c000293 done in 21.2 s
+2026-12-06 04:15:23 s1 c000282: 83175 survivors, 26843 illegal, 56332 candidates, 2747 thread-s
+2026-12-06 04:15:45 gen c000294 done in 21.1 s
+2026-12-06 04:52:46 s1 c000283: 83204 survivors, 26555 illegal, 56649 candidates, 5580 thread-s
+2026-12-06 04:53:08 gen c000295 done in 22.1 s
+2026-12-06 04:53:28 s1 c000284: 83363 survivors, 26906 illegal, 56457 candidates, 2824 thread-s
+2026-12-06 04:53:50 gen c000296 done in 21.5 s
+2026-12-06 04:54:10 s1 c000285: 83171 survivors, 26530 illegal, 56641 candidates, 2962 thread-s
+2026-12-06 04:54:32 gen c000297 done in 21.8 s
+2026-12-06 04:54:56 s1 c000286: 83458 survivors, 26717 illegal, 56741 candidates, 3079 thread-s
+2026-12-06 04:55:17 gen c000298 done in 20.8 s
+2026-12-06 04:55:38 s1 c000287: 83409 survivors, 26944 illegal, 56465 candidates, 2657 thread-s
+2026-12-06 04:55:59 gen c000299 done in 20.9 s
+2026-12-06 04:56:18 s1 c000288: 83200 survivors, 26808 illegal, 56392 candidates, 2978 thread-s
+2026-12-06 04:56:39 gen c000300 done in 21.0 s
+2026-12-06 04:57:01 s1 c000289: 83048 survivors, 26713 illegal, 56335 candidates, 2640 thread-s
+2026-12-06 04:57:22 gen c000301 done in 21.0 s
+2026-12-06 04:57:44 s1 c000290: 83658 survivors, 26917 illegal, 56741 candidates, 2840 thread-s
+2026-12-06 04:58:05 gen c000302 done in 20.9 s
+2026-12-06 04:58:27 s1 c000291: 83226 survivors, 26799 illegal, 56427 candidates, 2924 thread-s
+2026-12-06 04:58:48 gen c000303 done in 20.9 s
+2026-12-06 05:03:40 s1 c000292: 83175 survivors, 26578 illegal, 56597 candidates, 3287 thread-s
+2026-12-06 05:04:01 gen c000304 done in 20.9 s
+2026-12-06 05:04:21 s1 c000293: 83307 survivors, 26571 illegal, 56736 candidates, 2648 thread-s
+2026-12-06 05:04:42 gen c000305 done in 21.2 s
+2026-12-06 05:07:31 s1 c000294: 83337 survivors, 26896 illegal, 56441 candidates, 3039 thread-s
+2026-12-06 05:07:52 gen c000306 done in 20.7 s
+2026-12-06 05:13:23 s1 c000295: 82659 survivors, 26748 illegal, 55911 candidates, 2879 thread-s
+2026-12-06 05:13:44 gen c000307 done in 21.0 s
+2026-12-06 05:15:15 s1 c000296: 83196 survivors, 26642 illegal, 56554 candidates, 2681 thread-s
+2026-12-06 05:15:36 gen c000308 done in 20.8 s
+2026-12-06 05:20:33 s1 c000297: 83209 survivors, 26822 illegal, 56387 candidates, 3047 thread-s
+2026-12-06 05:20:54 gen c000309 done in 20.9 s
+2026-12-06 05:23:00 s1 c000298: 83125 survivors, 26741 illegal, 56384 candidates, 2674 thread-s
+2026-12-06 05:23:23 gen c000310 done in 22.8 s
+2026-12-06 05:26:52 s1 c000299: 83120 survivors, 26610 illegal, 56510 candidates, 2695 thread-s
+2026-12-06 05:27:13 gen c000311 done in 21.3 s
+2026-12-06 05:31:05 s1 c000300: 82838 survivors, 26609 illegal, 56229 candidates, 2804 thread-s
+2026-12-06 05:31:27 gen c000312 done in 21.0 s
+2026-12-06 05:58:06 s1 c000301: 83595 survivors, 26910 illegal, 56685 candidates, 4511 thread-s
+2026-12-06 05:58:28 gen c000313 done in 21.0 s
+2026-12-06 05:58:50 s1 c000302: 83086 survivors, 26500 illegal, 56586 candidates, 2987 thread-s
+2026-12-06 05:59:12 gen c000314 done in 21.2 s
+2026-12-06 05:59:33 s1 c000303: 83794 survivors, 26872 illegal, 56922 candidates, 2719 thread-s
+2026-12-06 05:59:55 gen c000315 done in 21.3 s
+2026-12-06 06:00:16 s1 c000304: 83310 survivors, 26790 illegal, 56520 candidates, 3178 thread-s
+2026-12-06 06:00:37 gen c000316 done in 20.9 s
+2026-12-06 06:00:55 s1 c000305: 83425 survivors, 26773 illegal, 56652 candidates, 2701 thread-s
+2026-12-06 06:01:17 gen c000317 done in 21.3 s
+2026-12-06 06:01:36 s1 c000306: 83086 survivors, 26782 illegal, 56304 candidates, 2794 thread-s
+2026-12-06 06:01:58 gen c000318 done in 21.0 s
+2026-12-06 06:02:19 s1 c000307: 83401 survivors, 26654 illegal, 56747 candidates, 3105 thread-s
+2026-12-06 06:02:40 gen c000319 done in 21.1 s
+2026-12-06 06:05:18 s1 c000308: 83593 survivors, 26894 illegal, 56699 candidates, 2764 thread-s
+2026-12-06 06:05:39 gen c000320 done in 20.8 s
+2026-12-06 06:09:05 s1 c000309: 83402 survivors, 26997 illegal, 56405 candidates, 2919 thread-s
+2026-12-06 06:09:27 gen c000321 done in 20.8 s
+2026-12-06 06:52:12 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000310\b00346.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 07:32:25 stage 1: position kept as candidate after error timeout: 2b1Q3/3nK3/3B3P/1Br5/P1b1Ppq1/3b1P1P/Q2b1Pn1/2NrBk1r b - e3
+2026-12-06 07:32:35 s1 c000310: 83139 survivors, 26853 illegal, 56286 candidates, 7685 thread-s
+2026-12-06 07:32:47 gen c000322 done in 11.3 s
+2026-12-06 07:33:02 s1 c000311: 83065 survivors, 26836 illegal, 56229 candidates, 3031 thread-s
+2026-12-06 07:33:23 gen c000323 done in 21.3 s
+2026-12-06 07:33:44 s1 c000312: 83482 survivors, 26790 illegal, 56692 candidates, 4574 thread-s
+2026-12-06 07:34:07 gen c000324 done in 22.1 s
+2026-12-06 07:34:27 s1 c000313: 83532 survivors, 27068 illegal, 56464 candidates, 2722 thread-s
+2026-12-06 07:34:50 gen c000325 done in 22.5 s
+2026-12-06 07:35:11 s1 c000314: 83164 survivors, 26751 illegal, 56413 candidates, 2898 thread-s
+2026-12-06 07:35:31 gen c000326 done in 20.5 s
+2026-12-06 07:35:54 s1 c000315: 83117 survivors, 26635 illegal, 56482 candidates, 5249 thread-s
+2026-12-06 07:36:15 gen c000327 done in 20.5 s
+2026-12-06 07:36:36 s1 c000316: 83035 survivors, 26678 illegal, 56357 candidates, 2861 thread-s
+2026-12-06 07:36:57 gen c000328 done in 20.8 s
+2026-12-06 07:37:16 s1 c000317: 83426 survivors, 26919 illegal, 56507 candidates, 3071 thread-s
+2026-12-06 07:37:37 gen c000329 done in 21.2 s
+2026-12-06 07:37:58 s1 c000318: 83161 survivors, 26717 illegal, 56444 candidates, 3044 thread-s
+2026-12-06 07:38:19 gen c000330 done in 20.8 s
+2026-12-06 07:38:39 s1 c000319: 83199 survivors, 26769 illegal, 56430 candidates, 3234 thread-s
+2026-12-06 07:39:01 gen c000331 done in 22.1 s
+2026-12-06 07:39:21 s1 c000320: 82986 survivors, 26687 illegal, 56299 candidates, 2727 thread-s
+2026-12-06 07:39:43 gen c000332 done in 21.4 s
+2026-12-06 07:40:02 s1 c000321: 83284 survivors, 26726 illegal, 56558 candidates, 2932 thread-s
+2026-12-06 07:40:24 gen c000333 done in 21.3 s
+2026-12-06 07:40:45 s1 c000322: 82826 survivors, 26401 illegal, 56425 candidates, 3085 thread-s
+2026-12-06 07:41:06 gen c000334 done in 21.4 s
+2026-12-06 07:41:30 s1 c000323: 83180 survivors, 26805 illegal, 56375 candidates, 2786 thread-s
+2026-12-06 07:41:51 gen c000335 done in 20.8 s
+2026-12-06 07:45:50 s1 c000324: 83179 survivors, 26502 illegal, 56677 candidates, 2822 thread-s
+2026-12-06 07:46:11 gen c000336 done in 20.7 s
+2026-12-06 07:49:34 s1 c000325: 83835 survivors, 26880 illegal, 56955 candidates, 3102 thread-s
+2026-12-06 07:49:56 gen c000337 done in 20.9 s
+2026-12-06 07:53:37 s1 c000326: 82811 survivors, 26758 illegal, 56053 candidates, 2906 thread-s
+2026-12-06 07:53:59 gen c000338 done in 21.9 s
+2026-12-06 08:00:13 s1 c000327: 83614 survivors, 26973 illegal, 56641 candidates, 3324 thread-s
+2026-12-06 08:00:36 gen c000339 done in 22.5 s
+2026-12-06 08:02:22 s1 c000328: 83024 survivors, 26495 illegal, 56529 candidates, 3058 thread-s
+2026-12-06 08:02:43 gen c000340 done in 21.2 s
+2026-12-06 08:06:25 s1 c000329: 82916 survivors, 26617 illegal, 56299 candidates, 2842 thread-s
+2026-12-06 08:06:46 gen c000341 done in 21.4 s
+2026-12-06 08:10:21 s1 c000330: 83097 survivors, 26567 illegal, 56530 candidates, 2926 thread-s
+2026-12-06 08:10:42 gen c000342 done in 21.0 s
+2026-12-06 08:17:40 s1 c000331: 83083 survivors, 26617 illegal, 56466 candidates, 3139 thread-s
+2026-12-06 08:18:01 gen c000343 done in 21.3 s
+2026-12-06 08:58:28 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000332\b00412.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 16:05:42 start/resume: big-9e8 v2 (session 6: stage-2 fix, pi 0.001; pre-registered, do not edit after starting) seed 20261205, 900 chunks x 1000000 draws (pid 36688)
+2026-12-06 16:05:42 code sha256: pipeline.py 10aba6507104c25c estimate.py ac5bbcfe53bc086b retro.py cd2e0096dfde08cf; binaries: cprgen 4ca56de30780cc0a texelutil 462c48c896e792bd
+2026-12-06 16:05:43 phase 1: 568 of 900 chunks to do
+2026-12-06 16:45:43 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000332\b00412.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 17:25:56 stage 1: position kept as candidate after error timeout: B4b2/q3b1k1/p1pQ4/1pP1K3/3RR2Q/q2bP3/r1qqr3/Q1r3nn w - b6
+2026-12-06 17:26:05 s1 c000332: 83347 survivors, 26778 illegal, 56569 candidates, 4815 thread-s
+2026-12-06 17:26:19 gen c000344 done in 12.2 s
+2026-12-06 17:26:50 s1 c000333: 83095 survivors, 26864 illegal, 56231 candidates, 0 thread-s
+2026-12-06 17:27:14 gen c000345 done in 23.7 s
+2026-12-06 17:27:42 s1 c000334: 83456 survivors, 26710 illegal, 56746 candidates, 0 thread-s
+2026-12-06 17:28:06 gen c000346 done in 24.3 s
+2026-12-06 17:28:34 s1 c000335: 83346 survivors, 26979 illegal, 56367 candidates, 0 thread-s
+2026-12-06 17:28:59 gen c000347 done in 25.3 s
+2026-12-06 17:29:25 s1 c000336: 83433 survivors, 26836 illegal, 56597 candidates, 0 thread-s
+2026-12-06 17:29:49 gen c000348 done in 23.6 s
+2026-12-06 17:30:21 s1 c000337: 83227 survivors, 26735 illegal, 56492 candidates, 0 thread-s
+2026-12-06 17:30:48 gen c000349 done in 26.4 s
+2026-12-06 17:31:20 s1 c000338: 83442 survivors, 26851 illegal, 56591 candidates, 0 thread-s
+2026-12-06 17:31:43 gen c000350 done in 22.8 s
+2026-12-06 17:32:10 s1 c000339: 82938 survivors, 26520 illegal, 56418 candidates, 0 thread-s
+2026-12-06 17:32:33 gen c000351 done in 22.7 s
+2026-12-06 17:33:00 s1 c000340: 83247 survivors, 26706 illegal, 56541 candidates, 0 thread-s
+2026-12-06 17:33:23 gen c000352 done in 22.2 s
+2026-12-06 17:33:47 s1 c000341: 82779 survivors, 26709 illegal, 56070 candidates, 0 thread-s
+2026-12-06 17:34:10 gen c000353 done in 22.5 s
+2026-12-06 17:34:36 s1 c000342: 83365 survivors, 26850 illegal, 56515 candidates, 0 thread-s
+2026-12-06 17:34:59 gen c000354 done in 23.2 s
+2026-12-06 17:35:25 s1 c000343: 83242 survivors, 26981 illegal, 56261 candidates, 0 thread-s
+2026-12-06 17:35:47 gen c000355 done in 22.2 s
+2026-12-06 17:36:09 s1 c000344: 83015 survivors, 26640 illegal, 56375 candidates, 3357 thread-s
+2026-12-06 17:36:32 gen c000356 done in 23.4 s
+2026-12-06 17:36:48 s1 c000345: 83085 survivors, 26628 illegal, 56457 candidates, 3131 thread-s
+2026-12-06 17:37:14 gen c000357 done in 25.6 s
+2026-12-06 17:56:23 s1 c000346: 83245 survivors, 26496 illegal, 56749 candidates, 4858 thread-s
+2026-12-06 17:56:49 gen c000358 done in 26.3 s
+2026-12-06 17:57:10 s1 c000347: 82650 survivors, 26749 illegal, 55901 candidates, 3022 thread-s
+2026-12-06 17:57:35 gen c000359 done in 25.1 s
+2026-12-06 17:57:53 s1 c000348: 83286 survivors, 26609 illegal, 56677 candidates, 2798 thread-s
+2026-12-06 17:58:19 gen c000360 done in 25.3 s
+2026-12-06 18:02:57 s1 c000349: 83362 survivors, 27109 illegal, 56253 candidates, 4431 thread-s
+2026-12-06 18:03:22 gen c000361 done in 24.9 s
+2026-12-06 18:03:41 s1 c000350: 83386 survivors, 26722 illegal, 56664 candidates, 3322 thread-s
+2026-12-06 18:04:08 gen c000362 done in 26.8 s
+2026-12-06 18:09:46 s1 c000351: 82961 survivors, 26694 illegal, 56267 candidates, 4034 thread-s
+2026-12-06 18:10:10 gen c000363 done in 23.8 s
+2026-12-06 18:12:20 s1 c000352: 82889 survivors, 26762 illegal, 56127 candidates, 3396 thread-s
+2026-12-06 18:12:45 gen c000364 done in 25.0 s
+2026-12-06 18:19:55 s1 c000353: 83300 survivors, 26775 illegal, 56525 candidates, 3925 thread-s
+2026-12-06 18:20:22 gen c000365 done in 27.2 s
+2026-12-06 18:22:23 s1 c000354: 83046 survivors, 26749 illegal, 56297 candidates, 3688 thread-s
+2026-12-06 18:22:47 gen c000366 done in 23.8 s
+2026-12-06 18:52:10 s1 c000355: 83726 survivors, 26884 illegal, 56842 candidates, 5483 thread-s
+2026-12-06 18:52:33 gen c000367 done in 22.6 s
+2026-12-06 18:52:53 s1 c000356: 83371 survivors, 26733 illegal, 56638 candidates, 3327 thread-s
+2026-12-06 18:53:16 gen c000368 done in 22.5 s
+2026-12-06 18:53:34 s1 c000357: 83030 survivors, 26736 illegal, 56294 candidates, 4059 thread-s
+2026-12-06 18:53:57 gen c000369 done in 22.7 s
+2026-12-06 18:54:18 s1 c000358: 83167 survivors, 26573 illegal, 56594 candidates, 4380 thread-s
+2026-12-06 18:54:41 gen c000370 done in 22.4 s
+2026-12-06 18:55:01 s1 c000359: 83348 survivors, 26815 illegal, 56533 candidates, 3379 thread-s
+2026-12-06 18:55:24 gen c000371 done in 22.8 s
+2026-12-06 18:55:44 s1 c000360: 82872 survivors, 26649 illegal, 56223 candidates, 3233 thread-s
+2026-12-06 18:56:07 gen c000372 done in 22.3 s
+2026-12-06 19:11:27 s1 c000361: 83226 survivors, 26708 illegal, 56518 candidates, 4213 thread-s
+2026-12-06 19:11:54 gen c000373 done in 26.9 s
+2026-12-06 19:12:13 s1 c000362: 83080 survivors, 26810 illegal, 56270 candidates, 3975 thread-s
+2026-12-06 19:12:39 gen c000374 done in 25.3 s
+2026-12-06 19:13:02 s1 c000363: 83086 survivors, 26928 illegal, 56158 candidates, 3297 thread-s
+2026-12-06 19:13:31 gen c000375 done in 28.9 s
+2026-12-06 19:17:33 s1 c000364: 83593 survivors, 26841 illegal, 56752 candidates, 3598 thread-s
+2026-12-06 19:17:57 gen c000376 done in 23.2 s
+2026-12-06 19:38:00 s1 c000365: 83261 survivors, 26977 illegal, 56284 candidates, 4124 thread-s
+2026-12-06 19:38:22 gen c000377 done in 22.4 s
+2026-12-06 20:02:47 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000366\b00198.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 20:39:51 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000373\b00049.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 20:43:05 stage 1: position kept as candidate after error timeout: 7Q/Kr1rrrnq/1N2R3/kq1b2Pb/7p/PP2N2P/2r1bq2/1n4B1 w - -
+2026-12-06 20:43:19 s1 c000366: 83376 survivors, 26474 illegal, 56902 candidates, 8567 thread-s
+2026-12-06 20:43:33 gen c000378 done in 14.1 s
+2026-12-06 20:43:49 s1 c000367: 83185 survivors, 26925 illegal, 56260 candidates, 2923 thread-s
+2026-12-06 20:44:31 gen c000379 done in 42.0 s
+2026-12-06 20:44:50 s1 c000368: 83045 survivors, 26596 illegal, 56449 candidates, 3314 thread-s
+2026-12-06 20:45:48 gen c000380 done in 57.6 s
+2026-12-06 20:46:07 s1 c000369: 82751 survivors, 26364 illegal, 56387 candidates, 3980 thread-s
+2026-12-06 20:46:51 gen c000381 done in 43.8 s
+2026-12-06 20:47:10 s1 c000370: 83282 survivors, 26865 illegal, 56417 candidates, 4893 thread-s
+2026-12-06 20:47:45 gen c000382 done in 35.0 s
+2026-12-06 20:48:03 s1 c000371: 83322 survivors, 26637 illegal, 56685 candidates, 3124 thread-s
+2026-12-06 20:48:43 gen c000383 done in 40.0 s
+2026-12-06 20:49:05 s1 c000372: 82716 survivors, 26644 illegal, 56072 candidates, 3703 thread-s
+2026-12-06 20:51:34 gen c000384 done in 148.8 s
+2026-12-06 21:19:57 stage 1: position kept as candidate after error timeout: 1rq2NKN/6Qp/r4R1p/2q4n/4QBrk/4b3/P2nNR1R/NN2N3 b - -
+2026-12-06 21:20:40 s1 c000373: 83213 survivors, 26681 illegal, 56532 candidates, 8546 thread-s
+2026-12-06 21:21:13 gen c000385 done in 32.3 s
+2026-12-06 21:21:30 s1 c000374: 83185 survivors, 26583 illegal, 56602 candidates, 4767 thread-s
+2026-12-06 21:22:06 gen c000386 done in 35.2 s
+2026-12-06 21:22:24 s1 c000375: 83055 survivors, 26815 illegal, 56240 candidates, 4400 thread-s
+2026-12-06 21:23:05 gen c000387 done in 40.5 s
+2026-12-06 21:23:24 s1 c000376: 83830 survivors, 26985 illegal, 56845 candidates, 5158 thread-s
+2026-12-06 21:23:59 gen c000388 done in 34.1 s
+2026-12-06 21:24:17 s1 c000377: 83429 survivors, 26773 illegal, 56656 candidates, 4892 thread-s
+2026-12-06 21:24:45 gen c000389 done in 27.8 s
+2026-12-06 21:25:04 s1 c000378: 83376 survivors, 26769 illegal, 56607 candidates, 5619 thread-s
+2026-12-06 21:25:31 gen c000390 done in 26.7 s
+2026-12-06 21:25:49 s1 c000379: 83012 survivors, 26743 illegal, 56269 candidates, 5113 thread-s
+2026-12-06 21:26:16 gen c000391 done in 26.4 s
+2026-12-06 21:26:33 s1 c000380: 83613 survivors, 26808 illegal, 56805 candidates, 4356 thread-s
+2026-12-06 21:27:03 gen c000392 done in 29.0 s
+2026-12-06 21:27:21 s1 c000381: 82653 survivors, 26194 illegal, 56459 candidates, 4421 thread-s
+2026-12-06 21:27:49 gen c000393 done in 27.0 s
+2026-12-06 21:51:13 s1 c000382: 83433 survivors, 26959 illegal, 56474 candidates, 7040 thread-s
+2026-12-06 21:51:43 gen c000394 done in 29.5 s
+2026-12-06 21:52:01 s1 c000383: 83000 survivors, 26637 illegal, 56363 candidates, 4578 thread-s
+2026-12-06 21:52:32 gen c000395 done in 30.3 s
+2026-12-06 21:52:50 s1 c000384: 82908 survivors, 26675 illegal, 56233 candidates, 3421 thread-s
+2026-12-06 21:53:23 gen c000396 done in 32.6 s
+2026-12-06 22:14:31 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000385\b00091.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 22:38:00 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000388\b00202.in failed (rc=timeout); running its 200 positions one by one
+2026-12-06 22:54:37 stage 1: position kept as candidate after error timeout: 1K3nq1/p1rR1N2/7r/n1B3nQ/q2pR2n/1P1P3P/1P1Nk3/1r3br1 b - -
+2026-12-06 22:55:07 s1 c000385: 83127 survivors, 26540 illegal, 56587 candidates, 8379 thread-s
+2026-12-06 22:55:32 gen c000397 done in 25.2 s
+2026-12-06 22:55:50 s1 c000386: 82543 survivors, 26473 illegal, 56070 candidates, 6687 thread-s
+2026-12-06 22:56:14 gen c000398 done in 23.5 s
+2026-12-06 22:56:33 s1 c000387: 82912 survivors, 26539 illegal, 56373 candidates, 5063 thread-s
+2026-12-06 22:56:59 gen c000399 done in 25.6 s
+2026-12-06 23:18:03 s1 c000388: 83271 survivors, 26701 illegal, 56570 candidates, 8402 thread-s
+2026-12-06 23:18:17 gen c000400 done in 11.7 s
+2026-12-06 23:18:36 s1 c000389: 83349 survivors, 26937 illegal, 56412 candidates, 4062 thread-s
+2026-12-06 23:19:04 gen c000401 done in 27.5 s
+2026-12-06 23:19:27 s1 c000390: 82718 survivors, 26625 illegal, 56093 candidates, 3352 thread-s
+2026-12-06 23:19:51 gen c000402 done in 24.0 s
+2026-12-06 23:20:14 s1 c000391: 83396 survivors, 26770 illegal, 56626 candidates, 4136 thread-s
+2026-12-06 23:20:38 gen c000403 done in 23.2 s
+2026-12-06 23:21:03 s1 c000392: 83333 survivors, 26867 illegal, 56466 candidates, 3691 thread-s
+2026-12-06 23:21:28 gen c000404 done in 24.5 s
+2026-12-06 23:21:52 s1 c000393: 83260 survivors, 26672 illegal, 56588 candidates, 4409 thread-s
+2026-12-06 23:22:16 gen c000405 done in 23.0 s
+2026-12-06 23:22:42 s1 c000394: 83128 survivors, 26798 illegal, 56330 candidates, 4579 thread-s
+2026-12-06 23:23:05 gen c000406 done in 22.8 s
+2026-12-06 23:23:28 s1 c000395: 83248 survivors, 26858 illegal, 56390 candidates, 4025 thread-s
+2026-12-06 23:23:51 gen c000407 done in 23.0 s
+2026-12-06 23:24:14 s1 c000396: 83184 survivors, 27130 illegal, 56054 candidates, 3526 thread-s
+2026-12-06 23:24:38 gen c000408 done in 23.9 s
+2026-12-06 23:25:02 s1 c000397: 83626 survivors, 26903 illegal, 56723 candidates, 4080 thread-s
+2026-12-06 23:25:25 gen c000409 done in 23.1 s
+2026-12-06 23:25:51 s1 c000398: 82770 survivors, 26516 illegal, 56254 candidates, 4032 thread-s
+2026-12-06 23:26:14 gen c000410 done in 22.9 s
+2026-12-06 23:26:39 s1 c000399: 83260 survivors, 26530 illegal, 56730 candidates, 4001 thread-s
+2026-12-06 23:27:02 gen c000411 done in 22.4 s
+2026-12-06 23:27:22 s1 c000400: 83465 survivors, 26855 illegal, 56610 candidates, 3172 thread-s
+2026-12-06 23:27:46 gen c000412 done in 23.5 s
+2026-12-06 23:28:05 s1 c000401: 82764 survivors, 26709 illegal, 56055 candidates, 3259 thread-s
+2026-12-06 23:28:28 gen c000413 done in 23.1 s
+2026-12-06 23:33:19 s1 c000402: 83393 survivors, 26832 illegal, 56561 candidates, 3469 thread-s
+2026-12-06 23:33:42 gen c000414 done in 22.3 s
+2026-12-06 23:42:55 s1 c000403: 83117 survivors, 26651 illegal, 56466 candidates, 3507 thread-s
+2026-12-06 23:43:20 gen c000415 done in 24.1 s
+2026-12-06 23:44:51 s1 c000404: 83506 survivors, 26851 illegal, 56655 candidates, 3490 thread-s
+2026-12-06 23:45:15 gen c000416 done in 23.0 s
+2026-12-06 23:47:09 s1 c000405: 83084 survivors, 26885 illegal, 56199 candidates, 3363 thread-s
+2026-12-06 23:47:35 gen c000417 done in 25.1 s
+2026-12-06 23:51:08 s1 c000406: 83659 survivors, 26737 illegal, 56922 candidates, 3029 thread-s
+2026-12-06 23:51:30 gen c000418 done in 22.0 s
+2026-12-06 23:55:28 s1 c000407: 82787 survivors, 26588 illegal, 56199 candidates, 3145 thread-s
+2026-12-06 23:55:52 gen c000419 done in 23.5 s
+2026-12-07 00:00:11 s1 c000408: 83206 survivors, 26655 illegal, 56551 candidates, 3315 thread-s
+2026-12-07 00:00:34 gen c000420 done in 22.5 s
+2026-12-07 00:37:49 s1 c000409: 83757 survivors, 26979 illegal, 56778 candidates, 5135 thread-s
+2026-12-07 00:38:12 gen c000421 done in 22.3 s
+2026-12-07 00:38:30 s1 c000410: 83428 survivors, 26765 illegal, 56663 candidates, 4495 thread-s
+2026-12-07 00:38:52 gen c000422 done in 21.3 s
+2026-12-07 00:39:11 s1 c000411: 83244 survivors, 26657 illegal, 56587 candidates, 4191 thread-s
+2026-12-07 00:39:32 gen c000423 done in 21.3 s
+2026-12-07 00:39:51 s1 c000412: 83042 survivors, 26640 illegal, 56402 candidates, 3307 thread-s
+2026-12-07 00:40:14 gen c000424 done in 23.2 s
+2026-12-07 01:03:39 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000413\b00251.in failed (rc=timeout); running its 200 positions one by one
+2026-12-07 01:31:34 s1 c000413: 82947 survivors, 26671 illegal, 56276 candidates, 7057 thread-s
+2026-12-07 01:31:48 gen c000425 done in 12.4 s
+2026-12-07 01:32:05 s1 c000414: 83054 survivors, 26667 illegal, 56387 candidates, 3431 thread-s
+2026-12-07 01:32:29 gen c000426 done in 23.9 s
+2026-12-07 01:32:49 s1 c000415: 82804 survivors, 26510 illegal, 56294 candidates, 2927 thread-s
+2026-12-07 01:33:11 gen c000427 done in 22.0 s
+2026-12-07 01:33:44 s1 c000416: 83231 survivors, 26607 illegal, 56624 candidates, 3421 thread-s
+2026-12-07 01:34:07 gen c000428 done in 22.0 s
+2026-12-07 01:34:31 s1 c000417: 83363 survivors, 26851 illegal, 56512 candidates, 3014 thread-s
+2026-12-07 01:34:54 gen c000429 done in 22.2 s
+2026-12-07 01:35:15 s1 c000418: 83201 survivors, 27023 illegal, 56178 candidates, 2978 thread-s
+2026-12-07 01:35:37 gen c000430 done in 22.3 s
+2026-12-07 01:36:00 s1 c000419: 83647 survivors, 26450 illegal, 57197 candidates, 3329 thread-s
+2026-12-07 01:36:22 gen c000431 done in 22.0 s
+2026-12-07 01:36:40 s1 c000420: 83111 survivors, 26611 illegal, 56500 candidates, 2846 thread-s
+2026-12-07 01:37:02 gen c000432 done in 22.4 s
+2026-12-07 01:37:20 s1 c000421: 83181 survivors, 26704 illegal, 56477 candidates, 3292 thread-s
+2026-12-07 01:37:43 gen c000433 done in 22.1 s
+2026-12-07 01:38:03 s1 c000422: 83281 survivors, 26534 illegal, 56747 candidates, 3547 thread-s
+2026-12-07 01:38:25 gen c000434 done in 22.3 s
+2026-12-07 01:38:44 s1 c000423: 83140 survivors, 26932 illegal, 56208 candidates, 3124 thread-s
+2026-12-07 01:39:06 gen c000435 done in 22.5 s
+2026-12-07 01:39:27 s1 c000424: 82507 survivors, 26372 illegal, 56135 candidates, 2707 thread-s
+2026-12-07 01:39:49 gen c000436 done in 22.2 s
+2026-12-07 01:40:08 s1 c000425: 83355 survivors, 26768 illegal, 56587 candidates, 3628 thread-s
+2026-12-07 01:40:31 gen c000437 done in 22.5 s
+2026-12-07 01:42:18 s1 c000426: 83365 survivors, 27046 illegal, 56319 candidates, 3583 thread-s
+2026-12-07 01:42:41 gen c000438 done in 22.5 s
+2026-12-07 01:47:19 s1 c000427: 82871 survivors, 26696 illegal, 56175 candidates, 3674 thread-s
+2026-12-07 01:47:41 gen c000439 done in 22.1 s
+2026-12-07 01:54:02 s1 c000428: 82740 survivors, 26651 illegal, 56089 candidates, 3610 thread-s
+2026-12-07 01:54:25 gen c000440 done in 22.3 s
+2026-12-07 01:57:17 s1 c000429: 83469 survivors, 26838 illegal, 56631 candidates, 3161 thread-s
+2026-12-07 01:57:40 gen c000441 done in 22.4 s
+2026-12-07 02:01:05 s1 c000430: 83120 survivors, 26692 illegal, 56428 candidates, 3054 thread-s
+2026-12-07 02:01:28 gen c000442 done in 23.4 s
+2026-12-07 02:42:26 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000431\b00156.in failed (rc=timeout); running its 200 positions one by one
+2026-12-07 03:22:58 stage 1: position kept as candidate after error timeout: 2Qb2r1/1pqNRbk1/p1bpN3/8/1R4p1/2r3qb/1R1KBq2/4B3 b - -
+2026-12-07 03:22:59 s1 c000431: 83234 survivors, 26811 illegal, 56423 candidates, 8475 thread-s
+2026-12-07 03:23:10 gen c000443 done in 11.2 s
+2026-12-07 03:23:24 s1 c000432: 83269 survivors, 26656 illegal, 56613 candidates, 3383 thread-s
+2026-12-07 03:23:47 gen c000444 done in 22.9 s
+2026-12-07 03:24:07 s1 c000433: 83064 survivors, 26767 illegal, 56297 candidates, 2820 thread-s
+2026-12-07 03:24:31 gen c000445 done in 23.9 s
+2026-12-07 03:24:50 s1 c000434: 83151 survivors, 26527 illegal, 56624 candidates, 3410 thread-s
+2026-12-07 03:25:12 gen c000446 done in 22.2 s
+2026-12-07 03:25:32 s1 c000435: 82362 survivors, 26446 illegal, 55916 candidates, 4020 thread-s
+2026-12-07 03:25:56 gen c000447 done in 23.9 s
+2026-12-07 03:26:16 s1 c000436: 83321 survivors, 26789 illegal, 56532 candidates, 5434 thread-s
+2026-12-07 03:26:39 gen c000448 done in 22.3 s
+2026-12-07 03:26:58 s1 c000437: 82649 survivors, 26419 illegal, 56230 candidates, 3288 thread-s
+2026-12-07 03:27:21 gen c000449 done in 22.8 s
+2026-12-07 03:27:40 s1 c000438: 82722 survivors, 26717 illegal, 56005 candidates, 3003 thread-s
+2026-12-07 03:28:03 gen c000450 done in 22.7 s
+2026-12-07 03:28:24 s1 c000439: 83537 survivors, 26804 illegal, 56733 candidates, 3606 thread-s
+2026-12-07 03:28:47 gen c000451 done in 22.8 s
+2026-12-07 03:29:06 s1 c000440: 83158 survivors, 26865 illegal, 56293 candidates, 3461 thread-s
+2026-12-07 03:29:28 gen c000452 done in 22.3 s
+2026-12-07 03:29:49 s1 c000441: 83548 survivors, 26802 illegal, 56746 candidates, 3349 thread-s
+2026-12-07 03:30:14 gen c000453 done in 24.1 s
+2026-12-07 03:30:35 s1 c000442: 83271 survivors, 26793 illegal, 56478 candidates, 3201 thread-s
+2026-12-07 03:30:59 gen c000454 done in 23.9 s
+2026-12-07 03:31:18 s1 c000443: 83252 survivors, 26781 illegal, 56471 candidates, 2926 thread-s
+2026-12-07 03:31:41 gen c000455 done in 23.0 s
+2026-12-07 03:32:38 s1 c000444: 83241 survivors, 26847 illegal, 56394 candidates, 3423 thread-s
+2026-12-07 03:33:01 gen c000456 done in 23.1 s
+2026-12-07 03:37:37 s1 c000445: 83381 survivors, 26616 illegal, 56765 candidates, 3366 thread-s
+2026-12-07 03:38:00 gen c000457 done in 22.9 s
+2026-12-07 03:41:26 s1 c000446: 83057 survivors, 26659 illegal, 56398 candidates, 3095 thread-s
+2026-12-07 03:41:49 gen c000458 done in 22.7 s
+2026-12-07 03:50:45 s1 c000447: 83615 survivors, 26429 illegal, 57186 candidates, 3687 thread-s
+2026-12-07 03:51:08 gen c000459 done in 22.3 s
+2026-12-07 03:51:57 s1 c000448: 83195 survivors, 26650 illegal, 56545 candidates, 3207 thread-s
+2026-12-07 03:52:19 gen c000460 done in 22.0 s
+2026-12-07 04:14:59 s1 c000449: 83497 survivors, 26841 illegal, 56656 candidates, 4573 thread-s
+2026-12-07 04:15:21 gen c000461 done in 21.9 s
+2026-12-07 04:15:40 s1 c000450: 82992 survivors, 26845 illegal, 56147 candidates, 3167 thread-s
+2026-12-07 04:16:03 gen c000462 done in 23.1 s
+2026-12-07 04:16:23 s1 c000451: 83427 survivors, 26982 illegal, 56445 candidates, 3632 thread-s
+2026-12-07 04:16:46 gen c000463 done in 23.4 s
+2026-12-07 04:17:06 s1 c000452: 83252 survivors, 26626 illegal, 56626 candidates, 3766 thread-s
+2026-12-07 04:17:29 gen c000464 done in 22.3 s
+2026-12-07 04:17:47 s1 c000453: 83421 survivors, 26806 illegal, 56615 candidates, 3019 thread-s
+2026-12-07 04:18:10 gen c000465 done in 22.1 s
+2026-12-07 04:31:35 s1 c000454: 82848 survivors, 26790 illegal, 56058 candidates, 4175 thread-s
+2026-12-07 04:31:59 gen c000466 done in 22.8 s
+2026-12-07 04:32:19 s1 c000455: 83042 survivors, 26571 illegal, 56471 candidates, 3138 thread-s
+2026-12-07 04:32:42 gen c000467 done in 23.1 s
+2026-12-07 04:33:00 s1 c000456: 83093 survivors, 26459 illegal, 56634 candidates, 2965 thread-s
+2026-12-07 04:33:24 gen c000468 done in 23.8 s
+2026-12-07 04:34:37 s1 c000457: 82719 survivors, 26790 illegal, 55929 candidates, 3077 thread-s
+2026-12-07 04:35:01 gen c000469 done in 23.1 s
+2026-12-07 04:39:03 s1 c000458: 83356 survivors, 26771 illegal, 56585 candidates, 3019 thread-s
+2026-12-07 04:39:26 gen c000470 done in 22.6 s
+2026-12-07 05:05:00 s1 c000459: 82852 survivors, 26693 illegal, 56159 candidates, 5372 thread-s
+2026-12-07 05:05:27 gen c000471 done in 22.7 s
+2026-12-07 05:05:48 s1 c000460: 83321 survivors, 26742 illegal, 56579 candidates, 3117 thread-s
+2026-12-07 05:06:11 gen c000472 done in 23.1 s
+2026-12-07 05:06:32 s1 c000461: 83180 survivors, 26621 illegal, 56559 candidates, 3656 thread-s
+2026-12-07 05:06:54 gen c000473 done in 22.4 s
+2026-12-07 05:07:13 s1 c000462: 83292 survivors, 26793 illegal, 56499 candidates, 3747 thread-s
+2026-12-07 05:07:36 gen c000474 done in 22.8 s
+2026-12-07 05:07:56 s1 c000463: 83448 survivors, 27109 illegal, 56339 candidates, 3949 thread-s
+2026-12-07 05:08:19 gen c000475 done in 22.5 s
+2026-12-07 05:12:11 s1 c000464: 83087 survivors, 26744 illegal, 56343 candidates, 3529 thread-s
+2026-12-07 05:12:34 gen c000476 done in 22.9 s
+2026-12-07 05:15:39 s1 c000465: 83116 survivors, 26845 illegal, 56271 candidates, 3062 thread-s
+2026-12-07 05:16:03 gen c000477 done in 23.7 s
+2026-12-07 05:22:15 s1 c000466: 83472 survivors, 26754 illegal, 56718 candidates, 3402 thread-s
+2026-12-07 05:22:38 gen c000478 done in 22.8 s
+2026-12-07 05:24:39 s1 c000467: 83066 survivors, 26624 illegal, 56442 candidates, 2966 thread-s
+2026-12-07 05:25:03 gen c000479 done in 23.9 s
+2026-12-07 05:28:52 s1 c000468: 82828 survivors, 26448 illegal, 56380 candidates, 3156 thread-s
+2026-12-07 05:29:16 gen c000480 done in 23.3 s
+2026-12-07 05:32:37 s1 c000469: 83494 survivors, 26635 illegal, 56859 candidates, 2776 thread-s
+2026-12-07 05:33:01 gen c000481 done in 23.8 s
+2026-12-07 05:36:56 s1 c000470: 82882 survivors, 26822 illegal, 56060 candidates, 3099 thread-s
+2026-12-07 05:37:20 gen c000482 done in 23.9 s
+2026-12-07 06:16:35 s1 c000471: 83465 survivors, 26714 illegal, 56751 candidates, 5719 thread-s
+2026-12-07 06:16:58 gen c000483 done in 22.8 s
+2026-12-07 06:17:16 s1 c000472: 83349 survivors, 26592 illegal, 56757 candidates, 3597 thread-s
+2026-12-07 06:17:39 gen c000484 done in 22.8 s
+2026-12-07 06:17:57 s1 c000473: 83190 survivors, 26782 illegal, 56408 candidates, 3536 thread-s
+2026-12-07 06:18:19 gen c000485 done in 22.0 s
+2026-12-07 06:18:36 s1 c000474: 82907 survivors, 26792 illegal, 56115 candidates, 3902 thread-s
+2026-12-07 06:18:58 gen c000486 done in 21.8 s
+2026-12-07 06:19:17 s1 c000475: 83204 survivors, 26581 illegal, 56623 candidates, 4328 thread-s
+2026-12-07 06:19:39 gen c000487 done in 21.8 s
+2026-12-07 06:32:26 s1 c000476: 83072 survivors, 26752 illegal, 56320 candidates, 4646 thread-s
+2026-12-07 06:32:49 gen c000488 done in 22.7 s
+2026-12-07 06:33:07 s1 c000477: 83344 survivors, 26801 illegal, 56543 candidates, 3129 thread-s
+2026-12-07 06:33:31 gen c000489 done in 23.5 s
+2026-12-07 06:33:49 s1 c000478: 82957 survivors, 26908 illegal, 56049 candidates, 3378 thread-s
+2026-12-07 06:34:12 gen c000490 done in 22.5 s
+2026-12-07 06:34:31 s1 c000479: 83197 survivors, 26490 illegal, 56707 candidates, 3396 thread-s
+2026-12-07 06:34:54 gen c000491 done in 22.3 s
+2026-12-07 06:35:11 s1 c000480: 83282 survivors, 26580 illegal, 56702 candidates, 3536 thread-s
+2026-12-07 06:35:34 gen c000492 done in 22.3 s
+2026-12-07 06:36:31 s1 c000481: 83349 survivors, 26823 illegal, 56526 candidates, 3551 thread-s
+2026-12-07 06:36:54 gen c000493 done in 22.5 s
+2026-12-07 06:41:40 s1 c000482: 83543 survivors, 26832 illegal, 56711 candidates, 3174 thread-s
+2026-12-07 06:42:03 gen c000494 done in 22.7 s
+2026-12-07 06:49:29 s1 c000483: 83819 survivors, 26827 illegal, 56992 candidates, 3545 thread-s
+2026-12-07 06:49:51 gen c000495 done in 22.4 s
+2026-12-07 06:50:16 s1 c000484: 82648 survivors, 26594 illegal, 56054 candidates, 3344 thread-s
+2026-12-07 06:50:38 gen c000496 done in 22.1 s
+2026-12-07 06:54:53 s1 c000485: 83200 survivors, 26840 illegal, 56360 candidates, 3318 thread-s
+2026-12-07 06:55:16 gen c000497 done in 22.8 s
+2026-12-07 06:59:31 s1 c000486: 83726 survivors, 26859 illegal, 56867 candidates, 3367 thread-s
+2026-12-07 06:59:53 gen c000498 done in 22.0 s
+2026-12-07 07:06:15 s1 c000487: 83278 survivors, 26894 illegal, 56384 candidates, 3506 thread-s
+2026-12-07 07:06:37 gen c000499 done in 22.0 s
+2026-12-07 07:09:20 s1 c000488: 83701 survivors, 27019 illegal, 56682 candidates, 3441 thread-s
+2026-12-07 07:09:44 gen c000500 done in 23.3 s
+2026-12-07 07:13:48 s1 c000489: 82892 survivors, 26725 illegal, 56167 candidates, 3079 thread-s
+2026-12-07 07:14:10 gen c000501 done in 22.3 s
+2026-12-07 07:17:52 s1 c000490: 83161 survivors, 26817 illegal, 56344 candidates, 2972 thread-s
+2026-12-07 07:18:14 gen c000502 done in 21.7 s
+2026-12-07 07:21:30 s1 c000491: 83519 survivors, 26579 illegal, 56940 candidates, 2716 thread-s
+2026-12-07 07:21:52 gen c000503 done in 21.7 s
+2026-12-07 07:25:15 s1 c000492: 83150 survivors, 26884 illegal, 56266 candidates, 2692 thread-s
+2026-12-07 07:25:38 gen c000504 done in 21.8 s
+2026-12-07 07:30:39 s1 c000493: 83013 survivors, 26605 illegal, 56408 candidates, 3387 thread-s
+2026-12-07 07:31:03 gen c000505 done in 23.2 s
+2026-12-07 07:34:42 s1 c000494: 83331 survivors, 26820 illegal, 56511 candidates, 2951 thread-s
+2026-12-07 07:35:03 gen c000506 done in 21.4 s
+2026-12-07 07:38:00 s1 c000495: 83187 survivors, 26734 illegal, 56453 candidates, 2893 thread-s
+2026-12-07 07:38:22 gen c000507 done in 21.8 s
+2026-12-07 07:44:46 s1 c000496: 83429 survivors, 26658 illegal, 56771 candidates, 2985 thread-s
+2026-12-07 07:45:11 gen c000508 done in 24.4 s
+2026-12-07 07:48:01 s1 c000497: 83526 survivors, 26641 illegal, 56885 candidates, 2837 thread-s
+2026-12-07 07:48:23 gen c000509 done in 22.3 s
+2026-12-07 07:53:40 s1 c000498: 83367 survivors, 26924 illegal, 56443 candidates, 3431 thread-s
+2026-12-07 07:54:03 gen c000510 done in 23.2 s
+2026-12-07 07:56:24 s1 c000499: 83473 survivors, 26614 illegal, 56859 candidates, 3573 thread-s
+2026-12-07 07:56:48 gen c000511 done in 24.5 s
+2026-12-07 08:01:11 s1 c000500: 83316 survivors, 26582 illegal, 56734 candidates, 3726 thread-s
+2026-12-07 08:01:34 gen c000512 done in 23.2 s
+2026-12-07 08:05:15 s1 c000501: 83158 survivors, 26835 illegal, 56323 candidates, 3033 thread-s
+2026-12-07 08:05:37 gen c000513 done in 22.3 s
+2026-12-07 08:09:45 s1 c000502: 83326 survivors, 26617 illegal, 56709 candidates, 3271 thread-s
+2026-12-07 08:10:08 gen c000514 done in 22.8 s
+2026-12-07 08:44:49 s1 c000503: 83093 survivors, 26605 illegal, 56488 candidates, 5079 thread-s
+2026-12-07 08:45:14 gen c000515 done in 24.2 s
+2026-12-07 08:45:32 s1 c000504: 83479 survivors, 26874 illegal, 56605 candidates, 3099 thread-s
+2026-12-07 08:45:56 gen c000516 done in 23.7 s
+2026-12-07 08:46:16 s1 c000505: 83061 survivors, 26631 illegal, 56430 candidates, 3147 thread-s
+2026-12-07 08:46:39 gen c000517 done in 22.5 s
+2026-12-07 08:46:56 s1 c000506: 82807 survivors, 26367 illegal, 56440 candidates, 3678 thread-s
+2026-12-07 08:47:19 gen c000518 done in 22.9 s
+2026-12-07 08:47:37 s1 c000507: 83339 survivors, 26955 illegal, 56384 candidates, 3355 thread-s
+2026-12-07 08:48:00 gen c000519 done in 22.3 s
+2026-12-07 08:48:17 s1 c000508: 83253 survivors, 26831 illegal, 56422 candidates, 3336 thread-s
+2026-12-07 08:48:40 gen c000520 done in 22.4 s
+2026-12-07 08:48:56 s1 c000509: 83173 survivors, 26633 illegal, 56540 candidates, 3404 thread-s
+2026-12-07 08:49:18 gen c000521 done in 21.8 s
+2026-12-07 09:00:11 s1 c000510: 83066 survivors, 26799 illegal, 56267 candidates, 4761 thread-s
+2026-12-07 09:00:34 gen c000522 done in 22.2 s
+2026-12-07 09:12:48 s1 c000511: 83192 survivors, 26600 illegal, 56592 candidates, 4172 thread-s
+2026-12-07 09:13:11 gen c000523 done in 22.1 s
+2026-12-07 09:13:29 s1 c000512: 83209 survivors, 26715 illegal, 56494 candidates, 3444 thread-s
+2026-12-07 09:13:51 gen c000524 done in 22.2 s
+2026-12-07 09:37:11 s1 c000513: 83308 survivors, 26653 illegal, 56655 candidates, 5613 thread-s
+2026-12-07 09:37:35 gen c000525 done in 23.7 s
+2026-12-07 09:37:54 s1 c000514: 83221 survivors, 27014 illegal, 56207 candidates, 3415 thread-s
+2026-12-07 09:38:19 gen c000526 done in 24.6 s
+2026-12-07 09:38:38 s1 c000515: 83025 survivors, 26818 illegal, 56207 candidates, 3442 thread-s
+2026-12-07 09:39:01 gen c000527 done in 23.0 s
+2026-12-07 09:39:19 s1 c000516: 83632 survivors, 27051 illegal, 56581 candidates, 4869 thread-s
+2026-12-07 09:39:42 gen c000528 done in 22.5 s
+2026-12-07 09:40:00 s1 c000517: 82710 survivors, 26585 illegal, 56125 candidates, 3560 thread-s
+2026-12-07 09:40:22 gen c000529 done in 21.9 s
+2026-12-07 09:55:10 s1 c000518: 83338 survivors, 26895 illegal, 56443 candidates, 4675 thread-s
+2026-12-07 09:55:32 gen c000530 done in 21.6 s
+2026-12-07 09:55:50 s1 c000519: 83503 survivors, 26835 illegal, 56668 candidates, 3701 thread-s
+2026-12-07 09:56:13 gen c000531 done in 22.3 s
+2026-12-07 09:56:31 s1 c000520: 82933 survivors, 26833 illegal, 56100 candidates, 3819 thread-s
+2026-12-07 09:56:53 gen c000532 done in 21.5 s
+2026-12-07 09:57:12 s1 c000521: 83304 survivors, 26965 illegal, 56339 candidates, 3230 thread-s
+2026-12-07 09:57:33 gen c000533 done in 21.4 s
+2026-12-07 09:57:52 s1 c000522: 83251 survivors, 26540 illegal, 56711 candidates, 3549 thread-s
+2026-12-07 09:58:14 gen c000534 done in 21.5 s
+2026-12-07 10:01:57 s1 c000523: 83075 survivors, 26746 illegal, 56329 candidates, 3196 thread-s
+2026-12-07 10:02:19 gen c000535 done in 21.9 s
+2026-12-07 10:07:16 s1 c000524: 83171 survivors, 26616 illegal, 56555 candidates, 3362 thread-s
+2026-12-07 10:07:39 gen c000536 done in 21.9 s
+2026-12-07 10:14:06 s1 c000525: 83006 survivors, 26724 illegal, 56282 candidates, 3992 thread-s
+2026-12-07 10:14:28 gen c000537 done in 21.4 s
+2026-12-07 10:16:33 s1 c000526: 83111 survivors, 26908 illegal, 56203 candidates, 3383 thread-s
+2026-12-07 10:16:55 gen c000538 done in 21.7 s
+2026-12-07 10:31:30 s1 c000527: 82950 survivors, 26638 illegal, 56312 candidates, 4589 thread-s
+2026-12-07 10:31:53 gen c000539 done in 22.9 s
+2026-12-07 10:32:11 s1 c000528: 83347 survivors, 26555 illegal, 56792 candidates, 3791 thread-s
+2026-12-07 10:32:33 gen c000540 done in 22.1 s
+2026-12-07 10:36:46 s1 c000529: 83154 survivors, 26753 illegal, 56401 candidates, 3831 thread-s
+2026-12-07 10:37:08 gen c000541 done in 21.5 s
+2026-12-07 10:43:13 s1 c000530: 83176 survivors, 26795 illegal, 56381 candidates, 3802 thread-s
+2026-12-07 10:43:36 gen c000542 done in 22.0 s
+2026-12-07 10:52:58 s1 c000531: 83626 survivors, 26875 illegal, 56751 candidates, 4164 thread-s
+2026-12-07 10:53:21 gen c000543 done in 22.7 s
+2026-12-07 10:54:14 s1 c000532: 83107 survivors, 26887 illegal, 56220 candidates, 4110 thread-s
+2026-12-07 10:54:37 gen c000544 done in 22.6 s
+2026-12-07 10:54:55 s1 c000533: 83090 survivors, 26578 illegal, 56512 candidates, 3160 thread-s
+2026-12-07 10:55:18 gen c000545 done in 22.5 s
+2026-12-07 10:58:43 s1 c000534: 83751 survivors, 26971 illegal, 56780 candidates, 2951 thread-s
+2026-12-07 10:59:06 gen c000546 done in 23.1 s
+2026-12-07 11:03:49 s1 c000535: 83282 survivors, 26867 illegal, 56415 candidates, 3610 thread-s
+2026-12-07 11:04:12 gen c000547 done in 23.3 s
+2026-12-07 11:08:16 s1 c000536: 83181 survivors, 26471 illegal, 56710 candidates, 3303 thread-s
+2026-12-07 11:08:40 gen c000548 done in 24.0 s
+2026-12-07 11:13:32 s1 c000537: 82978 survivors, 26538 illegal, 56440 candidates, 3617 thread-s
+2026-12-07 11:13:55 gen c000549 done in 22.8 s
+2026-12-07 11:44:54 s1 c000538: 83221 survivors, 26811 illegal, 56410 candidates, 5921 thread-s
+2026-12-07 11:45:16 gen c000550 done in 21.4 s
+2026-12-07 11:45:35 s1 c000539: 83290 survivors, 26607 illegal, 56683 candidates, 3448 thread-s
+2026-12-07 11:45:57 gen c000551 done in 21.3 s
+2026-12-07 11:46:17 s1 c000540: 83686 survivors, 26945 illegal, 56741 candidates, 3265 thread-s
+2026-12-07 11:46:38 gen c000552 done in 21.2 s
+2026-12-07 11:46:56 s1 c000541: 82895 survivors, 26725 illegal, 56170 candidates, 2871 thread-s
+2026-12-07 11:47:17 gen c000553 done in 21.2 s
+2026-12-07 11:47:36 s1 c000542: 83099 survivors, 26824 illegal, 56275 candidates, 2800 thread-s
+2026-12-07 11:47:58 gen c000554 done in 21.1 s
+2026-12-07 12:01:07 s1 c000543: 83109 survivors, 26709 illegal, 56400 candidates, 4128 thread-s
+2026-12-07 12:01:29 gen c000555 done in 21.7 s
+2026-12-07 12:01:47 s1 c000544: 83294 survivors, 26858 illegal, 56436 candidates, 2930 thread-s
+2026-12-07 12:02:09 gen c000556 done in 21.6 s
+2026-12-07 12:04:20 s1 c000545: 83343 survivors, 26724 illegal, 56619 candidates, 3722 thread-s
+2026-12-07 12:04:41 gen c000557 done in 21.2 s
+2026-12-07 12:05:01 s1 c000546: 82774 survivors, 26540 illegal, 56234 candidates, 2702 thread-s
+2026-12-07 12:05:22 gen c000558 done in 21.2 s
+2026-12-07 12:05:41 s1 c000547: 82822 survivors, 26740 illegal, 56082 candidates, 2883 thread-s
+2026-12-07 12:06:04 gen c000559 done in 21.8 s
+2026-12-07 12:09:15 s1 c000548: 83732 survivors, 27027 illegal, 56705 candidates, 3381 thread-s
+2026-12-07 12:09:36 gen c000560 done in 21.2 s
+2026-12-07 12:10:09 s1 c000549: 83470 survivors, 26867 illegal, 56603 candidates, 2697 thread-s
+2026-12-07 12:10:31 gen c000561 done in 21.0 s
+2026-12-07 12:18:32 s1 c000550: 83739 survivors, 27031 illegal, 56708 candidates, 3330 thread-s
+2026-12-07 12:18:53 gen c000562 done in 20.8 s
+2026-12-07 12:20:50 s1 c000551: 83722 survivors, 26925 illegal, 56797 candidates, 3422 thread-s
+2026-12-07 12:21:11 gen c000563 done in 21.3 s
+2026-12-07 12:23:59 s1 c000552: 83257 survivors, 26806 illegal, 56451 candidates, 3011 thread-s
+2026-12-07 12:24:20 gen c000564 done in 21.2 s
+2026-12-07 12:27:24 s1 c000553: 82811 survivors, 26837 illegal, 55974 candidates, 2883 thread-s
+2026-12-07 12:27:46 gen c000565 done in 21.6 s
+2026-12-07 12:32:52 s1 c000554: 83239 survivors, 27068 illegal, 56171 candidates, 3068 thread-s
+2026-12-07 12:33:13 gen c000566 done in 21.3 s
+2026-12-07 12:39:41 s1 c000555: 82953 survivors, 26531 illegal, 56422 candidates, 3275 thread-s
+2026-12-07 12:40:02 gen c000567 done in 21.3 s
+2026-12-07 12:40:23 s1 c000556: 83096 survivors, 26623 illegal, 56473 candidates, 2459 thread-s
+2026-12-07 12:40:46 gen c000568 done in 22.8 s
+2026-12-07 12:44:22 s1 c000557: 83402 survivors, 26865 illegal, 56537 candidates, 2843 thread-s
+2026-12-07 12:44:43 gen c000569 done in 21.4 s
+2026-12-07 12:48:53 s1 c000558: 82797 survivors, 26769 illegal, 56028 candidates, 3042 thread-s
+2026-12-07 12:49:14 gen c000570 done in 21.1 s
+2026-12-07 12:52:39 s1 c000559: 82898 survivors, 26520 illegal, 56378 candidates, 2995 thread-s
+2026-12-07 12:53:01 gen c000571 done in 21.0 s
+2026-12-07 12:55:43 s1 c000560: 82786 survivors, 26481 illegal, 56305 candidates, 2709 thread-s
+2026-12-07 12:56:07 gen c000572 done in 23.9 s
+2026-12-07 13:20:30 s1 c000561: 82757 survivors, 26583 illegal, 56174 candidates, 4707 thread-s
+2026-12-07 13:20:52 gen c000573 done in 22.3 s
+2026-12-07 13:24:29 s1 c000562: 83028 survivors, 26660 illegal, 56368 candidates, 4140 thread-s
+2026-12-07 13:24:51 gen c000574 done in 21.5 s
+2026-12-07 13:36:43 s1 c000563: 83184 survivors, 26912 illegal, 56272 candidates, 4544 thread-s
+2026-12-07 13:37:05 gen c000575 done in 21.8 s
+2026-12-07 13:37:23 s1 c000564: 83712 survivors, 26874 illegal, 56838 candidates, 2840 thread-s
+2026-12-07 13:37:44 gen c000576 done in 21.0 s
+2026-12-07 13:38:03 s1 c000565: 83359 survivors, 27001 illegal, 56358 candidates, 2873 thread-s
+2026-12-07 13:38:24 gen c000577 done in 21.2 s
+2026-12-07 13:38:44 s1 c000566: 83168 survivors, 26588 illegal, 56580 candidates, 3301 thread-s
+2026-12-07 13:39:05 gen c000578 done in 21.3 s
+2026-12-07 13:39:24 s1 c000567: 82651 survivors, 26513 illegal, 56138 candidates, 2978 thread-s
+2026-12-07 13:39:46 gen c000579 done in 21.3 s
+2026-12-07 13:40:06 s1 c000568: 83348 survivors, 26759 illegal, 56589 candidates, 3087 thread-s
+2026-12-07 13:40:27 gen c000580 done in 20.9 s
+2026-12-07 13:40:45 s1 c000569: 82866 survivors, 26564 illegal, 56302 candidates, 3003 thread-s
+2026-12-07 13:41:08 gen c000581 done in 23.0 s
+2026-12-07 13:55:41 s1 c000570: 82983 survivors, 26708 illegal, 56275 candidates, 4179 thread-s
+2026-12-07 13:56:04 gen c000582 done in 23.1 s
+2026-12-07 13:56:25 s1 c000571: 83446 survivors, 27049 illegal, 56397 candidates, 2743 thread-s
+2026-12-07 13:56:46 gen c000583 done in 20.9 s
+2026-12-07 13:57:07 s1 c000572: 83419 survivors, 26875 illegal, 56544 candidates, 2819 thread-s
+2026-12-07 13:57:28 gen c000584 done in 21.4 s
+2026-12-07 13:57:47 s1 c000573: 82837 survivors, 26603 illegal, 56234 candidates, 2991 thread-s
+2026-12-07 13:58:09 gen c000585 done in 21.3 s
+2026-12-07 14:01:30 s1 c000574: 83364 survivors, 26989 illegal, 56375 candidates, 2888 thread-s
+2026-12-07 14:01:52 gen c000586 done in 21.4 s
+2026-12-07 14:07:12 s1 c000575: 83006 survivors, 26525 illegal, 56481 candidates, 3080 thread-s
+2026-12-07 14:07:34 gen c000587 done in 21.6 s
+2026-12-07 14:10:27 s1 c000576: 83253 survivors, 26958 illegal, 56295 candidates, 2899 thread-s
+2026-12-07 14:10:50 gen c000588 done in 22.8 s
+2026-12-07 14:13:22 s1 c000577: 82883 survivors, 26600 illegal, 56283 candidates, 2800 thread-s
+2026-12-07 14:13:44 gen c000589 done in 21.2 s
+2026-12-07 14:17:27 s1 c000578: 82967 survivors, 26610 illegal, 56357 candidates, 2900 thread-s
+2026-12-07 14:17:48 gen c000590 done in 21.6 s
+2026-12-07 14:21:49 s1 c000579: 82758 survivors, 26579 illegal, 56179 candidates, 2843 thread-s
+2026-12-07 14:22:11 gen c000591 done in 21.4 s
+2026-12-07 14:25:17 s1 c000580: 83163 survivors, 26763 illegal, 56400 candidates, 2843 thread-s
+2026-12-07 14:25:39 gen c000592 done in 21.3 s
+2026-12-07 14:38:09 s1 c000581: 83041 survivors, 26454 illegal, 56587 candidates, 3470 thread-s
+2026-12-07 14:38:31 gen c000593 done in 21.7 s
+2026-12-07 14:38:51 s1 c000582: 83246 survivors, 26864 illegal, 56382 candidates, 3065 thread-s
+2026-12-07 14:39:12 gen c000594 done in 21.4 s
+2026-12-07 14:39:30 s1 c000583: 83271 survivors, 26851 illegal, 56420 candidates, 2839 thread-s
+2026-12-07 14:39:52 gen c000595 done in 21.5 s
+2026-12-07 14:54:56 s1 c000584: 83166 survivors, 26644 illegal, 56522 candidates, 3772 thread-s
+2026-12-07 14:55:17 gen c000596 done in 21.1 s
+2026-12-07 14:55:35 s1 c000585: 83340 survivors, 26785 illegal, 56555 candidates, 2705 thread-s
+2026-12-07 14:55:59 gen c000597 done in 23.1 s
+2026-12-07 14:56:19 s1 c000586: 83589 survivors, 26620 illegal, 56969 candidates, 2780 thread-s
+2026-12-07 14:56:40 gen c000598 done in 21.4 s
+2026-12-07 14:56:58 s1 c000587: 82863 survivors, 26567 illegal, 56296 candidates, 2930 thread-s
+2026-12-07 14:57:20 gen c000599 done in 21.8 s
+2026-12-07 15:24:54 s1 c000588: 83374 survivors, 26690 illegal, 56684 candidates, 5586 thread-s
+2026-12-07 15:25:16 gen c000600 done in 21.4 s
+2026-12-07 15:25:35 s1 c000589: 83260 survivors, 26846 illegal, 56414 candidates, 3536 thread-s
+2026-12-07 15:25:58 gen c000601 done in 23.4 s
+2026-12-07 15:26:17 s1 c000590: 82854 survivors, 26543 illegal, 56311 candidates, 2876 thread-s
+2026-12-07 15:26:38 gen c000602 done in 21.1 s
+2026-12-07 15:26:58 s1 c000591: 83368 survivors, 26973 illegal, 56395 candidates, 2930 thread-s
+2026-12-07 15:27:19 gen c000603 done in 21.2 s
+2026-12-07 15:27:39 s1 c000592: 83257 survivors, 26627 illegal, 56630 candidates, 2959 thread-s
+2026-12-07 15:28:00 gen c000604 done in 21.4 s
+2026-12-07 15:28:20 s1 c000593: 83160 survivors, 26895 illegal, 56265 candidates, 2778 thread-s
+2026-12-07 15:28:41 gen c000605 done in 21.7 s
+2026-12-07 15:29:01 s1 c000594: 83170 survivors, 26982 illegal, 56188 candidates, 2950 thread-s
+2026-12-07 15:29:22 gen c000606 done in 20.7 s
+2026-12-07 15:31:45 s1 c000595: 83495 survivors, 27114 illegal, 56381 candidates, 2679 thread-s
+2026-12-07 15:32:08 gen c000607 done in 22.7 s
+2026-12-07 15:36:26 s1 c000596: 83001 survivors, 26625 illegal, 56376 candidates, 3023 thread-s
+2026-12-07 15:36:49 gen c000608 done in 22.8 s
+2026-12-07 15:45:10 s1 c000597: 83313 survivors, 26684 illegal, 56629 candidates, 3676 thread-s
+2026-12-07 15:45:32 gen c000609 done in 21.5 s
+2026-12-07 15:45:53 s1 c000598: 83433 survivors, 26929 illegal, 56504 candidates, 2885 thread-s
+2026-12-07 15:46:15 gen c000610 done in 21.6 s
+2026-12-07 15:49:42 s1 c000599: 83272 survivors, 26674 illegal, 56598 candidates, 2974 thread-s
+2026-12-07 15:50:04 gen c000611 done in 21.3 s
+2026-12-07 15:54:24 s1 c000600: 83273 survivors, 26860 illegal, 56413 candidates, 3267 thread-s
+2026-12-07 15:54:47 gen c000612 done in 23.0 s
+2026-12-07 15:58:00 s1 c000601: 83546 survivors, 26957 illegal, 56589 candidates, 2937 thread-s
+2026-12-07 15:58:25 gen c000613 done in 21.4 s
+2026-12-07 16:02:06 s1 c000602: 83232 survivors, 26916 illegal, 56316 candidates, 2988 thread-s
+2026-12-07 16:02:30 gen c000614 done in 23.7 s
+2026-12-07 16:06:12 s1 c000603: 82887 survivors, 26662 illegal, 56225 candidates, 2952 thread-s
+2026-12-07 16:06:36 gen c000615 done in 24.2 s
+2026-12-07 16:12:12 s1 c000604: 83045 survivors, 26385 illegal, 56660 candidates, 3849 thread-s
+2026-12-07 16:12:34 gen c000616 done in 22.4 s
+2026-12-07 16:44:43 s1 c000605: 83227 survivors, 26780 illegal, 56447 candidates, 4892 thread-s
+2026-12-07 16:45:07 gen c000617 done in 23.5 s
+2026-12-07 16:45:25 s1 c000606: 83228 survivors, 26657 illegal, 56571 candidates, 3037 thread-s
+2026-12-07 16:45:51 gen c000618 done in 25.7 s
+2026-12-07 16:46:10 s1 c000607: 83352 survivors, 26676 illegal, 56676 candidates, 3046 thread-s
+2026-12-07 16:46:36 gen c000619 done in 25.5 s
+2026-12-07 16:49:58 s1 c000608: 83107 survivors, 26571 illegal, 56536 candidates, 4772 thread-s
+2026-12-07 16:50:23 gen c000620 done in 24.2 s
+2026-12-07 16:50:41 s1 c000609: 83100 survivors, 26646 illegal, 56454 candidates, 3666 thread-s
+2026-12-07 16:51:12 gen c000621 done in 30.7 s
+2026-12-07 16:51:31 s1 c000610: 83389 survivors, 26670 illegal, 56719 candidates, 3572 thread-s
+2026-12-07 16:51:55 gen c000622 done in 23.2 s
+2026-12-07 16:52:13 s1 c000611: 83192 survivors, 26624 illegal, 56568 candidates, 3860 thread-s
+2026-12-07 16:52:38 gen c000623 done in 25.0 s
+2026-12-07 17:19:53 s1 c000612: 83134 survivors, 26512 illegal, 56622 candidates, 5556 thread-s
+2026-12-07 17:20:22 gen c000624 done in 23.0 s
+2026-12-07 17:20:44 s1 c000613: 83952 survivors, 26923 illegal, 57029 candidates, 5632 thread-s
+2026-12-07 17:21:07 gen c000625 done in 23.0 s
+2026-12-07 17:21:29 s1 c000614: 82999 survivors, 26995 illegal, 56004 candidates, 4228 thread-s
+2026-12-07 17:21:52 gen c000626 done in 23.1 s
+2026-12-07 17:22:14 s1 c000615: 83017 survivors, 26689 illegal, 56328 candidates, 3511 thread-s
+2026-12-07 17:22:37 gen c000627 done in 23.1 s
+2026-12-07 17:22:56 s1 c000616: 82899 survivors, 26631 illegal, 56268 candidates, 3499 thread-s
+2026-12-07 17:23:19 gen c000628 done in 22.7 s
+2026-12-07 17:25:02 s1 c000617: 83319 survivors, 26859 illegal, 56460 candidates, 3633 thread-s
+2026-12-07 17:25:25 gen c000629 done in 22.5 s
+2026-12-07 17:31:27 s1 c000618: 83561 survivors, 26568 illegal, 56993 candidates, 4382 thread-s
+2026-12-07 17:31:55 gen c000630 done in 27.6 s
+2026-12-07 17:37:16 s1 c000619: 83510 survivors, 26714 illegal, 56796 candidates, 4208 thread-s
+2026-12-07 17:37:41 gen c000631 done in 24.8 s
+2026-12-07 18:07:40 s1 c000620: 82945 survivors, 26451 illegal, 56494 candidates, 5472 thread-s
+2026-12-07 18:08:03 gen c000632 done in 22.9 s
+2026-12-07 18:08:24 s1 c000621: 82928 survivors, 26587 illegal, 56341 candidates, 3332 thread-s
+2026-12-07 18:08:46 gen c000633 done in 22.7 s
+2026-12-07 18:09:08 s1 c000622: 82991 survivors, 26402 illegal, 56589 candidates, 3383 thread-s
+2026-12-07 18:09:30 gen c000634 done in 22.3 s
+2026-12-07 18:09:50 s1 c000623: 83335 survivors, 26710 illegal, 56625 candidates, 4327 thread-s
+2026-12-07 18:10:12 gen c000635 done in 22.6 s
+2026-12-07 18:10:32 s1 c000624: 83465 survivors, 27117 illegal, 56348 candidates, 3110 thread-s
+2026-12-07 18:10:55 gen c000636 done in 23.2 s
+2026-12-07 18:11:15 s1 c000625: 82992 survivors, 26518 illegal, 56474 candidates, 3312 thread-s
+2026-12-07 18:11:38 gen c000637 done in 22.7 s
+2026-12-07 18:12:54 s1 c000626: 82708 survivors, 26659 illegal, 56049 candidates, 3000 thread-s
+2026-12-07 18:13:17 gen c000638 done in 22.7 s
+2026-12-07 18:17:28 s1 c000627: 82802 survivors, 26680 illegal, 56122 candidates, 3176 thread-s
+2026-12-07 18:17:51 gen c000639 done in 22.3 s
+2026-12-07 18:22:41 s1 c000628: 83335 survivors, 26858 illegal, 56477 candidates, 3243 thread-s
+2026-12-07 18:23:04 gen c000640 done in 23.1 s
+2026-12-07 18:27:06 s1 c000629: 82853 survivors, 26630 illegal, 56223 candidates, 3669 thread-s
+2026-12-07 18:27:30 gen c000641 done in 24.0 s
+2026-12-07 18:31:56 s1 c000630: 83509 survivors, 27202 illegal, 56307 candidates, 3437 thread-s
+2026-12-07 18:32:21 gen c000642 done in 24.3 s
+2026-12-07 18:36:21 s1 c000631: 83209 survivors, 26819 illegal, 56390 candidates, 3293 thread-s
+2026-12-07 18:36:45 gen c000643 done in 23.9 s
+2026-12-07 18:43:03 s1 c000632: 83710 survivors, 26930 illegal, 56780 candidates, 4394 thread-s
+2026-12-07 18:43:27 gen c000644 done in 23.8 s
+2026-12-07 18:50:06 s1 c000633: 83302 survivors, 26819 illegal, 56483 candidates, 4588 thread-s
+2026-12-07 18:50:30 gen c000645 done in 24.3 s
+2026-12-07 18:55:07 s1 c000634: 83342 survivors, 26960 illegal, 56382 candidates, 4460 thread-s
+2026-12-07 18:55:56 gen c000646 done in 47.8 s
+2026-12-07 19:00:24 s1 c000635: 82664 survivors, 26403 illegal, 56261 candidates, 3949 thread-s
+2026-12-07 19:00:51 gen c000647 done in 27.5 s
+2026-12-07 19:06:21 s1 c000636: 83446 survivors, 26721 illegal, 56725 candidates, 3534 thread-s
+2026-12-07 19:06:48 gen c000648 done in 25.8 s
+2026-12-07 19:49:24 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000637\b00322.in failed (rc=timeout); running its 200 positions one by one
+2026-12-07 20:25:15 s1 c000637: 83133 survivors, 26776 illegal, 56357 candidates, 8654 thread-s
+2026-12-07 20:25:27 gen c000649 done in 11.4 s
+2026-12-07 20:25:41 s1 c000638: 83464 survivors, 26715 illegal, 56749 candidates, 3885 thread-s
+2026-12-07 20:26:11 gen c000650 done in 29.6 s
+2026-12-07 20:26:30 s1 c000639: 83259 survivors, 26914 illegal, 56345 candidates, 3611 thread-s
+2026-12-07 20:26:51 gen c000651 done in 20.7 s
+2026-12-07 20:27:13 s1 c000640: 83345 survivors, 26689 illegal, 56656 candidates, 3976 thread-s
+2026-12-07 20:27:34 gen c000652 done in 20.8 s
+2026-12-07 20:27:53 s1 c000641: 83446 survivors, 26850 illegal, 56596 candidates, 3930 thread-s
+2026-12-07 20:28:15 gen c000653 done in 21.3 s
+2026-12-07 20:28:34 s1 c000642: 83247 survivors, 26730 illegal, 56517 candidates, 4096 thread-s
+2026-12-07 20:28:55 gen c000654 done in 21.3 s
+2026-12-07 20:29:15 s1 c000643: 82882 survivors, 26709 illegal, 56173 candidates, 4320 thread-s
+2026-12-07 20:29:36 gen c000655 done in 20.8 s
+2026-12-07 20:29:57 s1 c000644: 83100 survivors, 26720 illegal, 56380 candidates, 3680 thread-s
+2026-12-07 20:30:22 gen c000656 done in 24.6 s
+2026-12-07 20:30:41 s1 c000645: 83052 survivors, 26646 illegal, 56406 candidates, 4321 thread-s
+2026-12-07 20:31:05 gen c000657 done in 24.5 s
+2026-12-07 20:31:24 s1 c000646: 83305 survivors, 26753 illegal, 56552 candidates, 4706 thread-s
+2026-12-07 20:31:49 gen c000658 done in 24.2 s
+2026-12-07 20:32:06 s1 c000647: 82733 survivors, 26742 illegal, 55991 candidates, 4563 thread-s
+2026-12-07 20:32:32 gen c000659 done in 26.0 s
+2026-12-07 20:32:50 s1 c000648: 83580 survivors, 26803 illegal, 56777 candidates, 3285 thread-s
+2026-12-07 20:33:16 gen c000660 done in 25.8 s
+2026-12-07 20:33:36 s1 c000649: 83637 survivors, 26630 illegal, 57007 candidates, 3289 thread-s
+2026-12-07 20:33:57 gen c000661 done in 21.1 s
+2026-12-07 20:48:18 s1 c000650: 83420 survivors, 26741 illegal, 56679 candidates, 4236 thread-s
+2026-12-07 20:48:49 gen c000662 done in 30.4 s
+2026-12-07 20:49:09 s1 c000651: 83126 survivors, 26768 illegal, 56358 candidates, 3473 thread-s
+2026-12-07 20:49:36 gen c000663 done in 26.8 s
+2026-12-07 20:49:54 s1 c000652: 83245 survivors, 26892 illegal, 56353 candidates, 3929 thread-s
+2026-12-07 20:50:21 gen c000664 done in 26.4 s
+2026-12-07 20:52:35 s1 c000653: 82812 survivors, 26534 illegal, 56278 candidates, 4088 thread-s
+2026-12-07 20:53:05 gen c000665 done in 29.5 s
+2026-12-07 20:58:58 s1 c000654: 82675 survivors, 26623 illegal, 56052 candidates, 3946 thread-s
+2026-12-07 20:59:21 gen c000666 done in 22.9 s
+2026-12-07 21:03:06 s1 c000655: 83719 survivors, 26852 illegal, 56867 candidates, 3338 thread-s
+2026-12-07 21:03:29 gen c000667 done in 22.7 s
+2026-12-07 21:08:39 s1 c000656: 83187 survivors, 26707 illegal, 56480 candidates, 3519 thread-s
+2026-12-07 21:09:02 gen c000668 done in 22.8 s
+2026-12-07 21:12:02 s1 c000657: 82726 survivors, 26706 illegal, 56020 candidates, 3321 thread-s
+2026-12-07 21:12:26 gen c000669 done in 23.1 s
+2026-12-07 21:16:22 s1 c000658: 82746 survivors, 26637 illegal, 56109 candidates, 3009 thread-s
+2026-12-07 21:16:45 gen c000670 done in 22.9 s
+2026-12-07 21:23:07 s1 c000659: 82736 survivors, 26531 illegal, 56205 candidates, 3449 thread-s
+2026-12-07 21:23:32 gen c000671 done in 24.8 s
+2026-12-07 21:31:41 s1 c000660: 83513 survivors, 26967 illegal, 56546 candidates, 4106 thread-s
+2026-12-07 21:32:10 gen c000672 done in 28.5 s
+2026-12-07 21:33:03 s1 c000661: 83059 survivors, 26750 illegal, 56309 candidates, 3845 thread-s
+2026-12-07 21:33:31 gen c000673 done in 28.1 s
+2026-12-07 21:41:05 s1 c000662: 83627 survivors, 26941 illegal, 56686 candidates, 4157 thread-s
+2026-12-07 21:41:28 gen c000674 done in 22.7 s
+2026-12-07 21:43:10 s1 c000663: 83109 survivors, 26853 illegal, 56256 candidates, 3674 thread-s
+2026-12-07 21:43:33 gen c000675 done in 23.0 s
+2026-12-07 21:47:52 s1 c000664: 83228 survivors, 26461 illegal, 56767 candidates, 3634 thread-s
+2026-12-07 21:48:18 gen c000676 done in 26.4 s
+2026-12-07 22:00:27 s1 c000665: 82950 survivors, 26869 illegal, 56081 candidates, 4638 thread-s
+2026-12-07 22:00:54 gen c000677 done in 26.8 s
+2026-12-07 22:01:12 s1 c000666: 82599 survivors, 26716 illegal, 55883 candidates, 3900 thread-s
+2026-12-07 22:01:43 gen c000678 done in 31.2 s
+2026-12-07 22:06:05 s1 c000667: 83215 survivors, 26701 illegal, 56514 candidates, 4540 thread-s
+2026-12-07 22:06:36 gen c000679 done in 30.7 s
+2026-12-07 22:12:30 s1 c000668: 83062 survivors, 26743 illegal, 56319 candidates, 4365 thread-s
+2026-12-07 22:13:07 gen c000680 done in 36.9 s
+2026-12-07 22:23:32 s1 c000669: 83389 survivors, 26871 illegal, 56518 candidates, 5146 thread-s
+2026-12-07 22:23:58 gen c000681 done in 26.1 s
+2026-12-07 22:24:51 s1 c000670: 83738 survivors, 26987 illegal, 56751 candidates, 4048 thread-s
+2026-12-07 22:25:17 gen c000682 done in 25.3 s
+2026-12-07 22:30:57 s1 c000671: 82297 survivors, 26256 illegal, 56041 candidates, 4350 thread-s
+2026-12-07 22:31:24 gen c000683 done in 27.0 s
+2026-12-07 22:39:24 s1 c000672: 83177 survivors, 26697 illegal, 56480 candidates, 4563 thread-s
+2026-12-07 22:39:53 gen c000684 done in 28.9 s
+2026-12-07 22:42:57 s1 c000673: 83395 survivors, 26825 illegal, 56570 candidates, 3964 thread-s
+2026-12-07 22:43:23 gen c000685 done in 25.9 s
+2026-12-07 22:47:32 s1 c000674: 83016 survivors, 26664 illegal, 56352 candidates, 3357 thread-s
+2026-12-07 22:47:59 gen c000686 done in 27.6 s
+2026-12-07 22:51:51 s1 c000675: 83038 survivors, 26634 illegal, 56404 candidates, 3259 thread-s
+2026-12-07 22:52:14 gen c000687 done in 23.4 s
+2026-12-07 22:56:55 s1 c000676: 83290 survivors, 27026 illegal, 56264 candidates, 3247 thread-s
+2026-12-07 22:57:18 gen c000688 done in 23.2 s
+2026-12-07 23:32:54 s1 c000677: 83330 survivors, 26898 illegal, 56432 candidates, 5390 thread-s
+2026-12-07 23:33:24 gen c000689 done in 22.9 s
+2026-12-07 23:33:47 s1 c000678: 83021 survivors, 26733 illegal, 56288 candidates, 2978 thread-s
+2026-12-07 23:34:11 gen c000690 done in 23.8 s
+2026-12-07 23:34:31 s1 c000679: 82874 survivors, 26416 illegal, 56458 candidates, 3192 thread-s
+2026-12-07 23:34:55 gen c000691 done in 23.6 s
+2026-12-07 23:35:12 s1 c000680: 83263 survivors, 26661 illegal, 56602 candidates, 3200 thread-s
+2026-12-07 23:35:35 gen c000692 done in 23.3 s
+2026-12-07 23:35:54 s1 c000681: 83428 survivors, 26597 illegal, 56831 candidates, 3406 thread-s
+2026-12-07 23:36:17 gen c000693 done in 23.4 s
+2026-12-07 23:36:36 s1 c000682: 83132 survivors, 26740 illegal, 56392 candidates, 3124 thread-s
+2026-12-07 23:37:03 gen c000694 done in 26.2 s
+2026-12-07 23:37:23 s1 c000683: 82830 survivors, 26534 illegal, 56296 candidates, 3299 thread-s
+2026-12-07 23:37:48 gen c000695 done in 24.8 s
+2026-12-07 23:38:06 s1 c000684: 83205 survivors, 26741 illegal, 56464 candidates, 3621 thread-s
+2026-12-07 23:38:31 gen c000696 done in 24.1 s
+2026-12-08 00:12:53 s1 c000685: 82774 survivors, 26614 illegal, 56160 candidates, 5313 thread-s
+2026-12-08 00:13:19 gen c000697 done in 26.3 s
+2026-12-08 00:13:37 s1 c000686: 82924 survivors, 26740 illegal, 56184 candidates, 3661 thread-s
+2026-12-08 00:14:04 gen c000698 done in 26.9 s
+2026-12-08 00:14:25 s1 c000687: 83032 survivors, 26598 illegal, 56434 candidates, 3826 thread-s
+2026-12-08 00:14:50 gen c000699 done in 24.9 s
+2026-12-08 00:15:10 s1 c000688: 83464 survivors, 27238 illegal, 56226 candidates, 4800 thread-s
+2026-12-08 00:15:36 gen c000700 done in 26.2 s
+2026-12-08 00:15:53 s1 c000689: 82956 survivors, 26721 illegal, 56235 candidates, 4206 thread-s
+2026-12-08 00:16:19 gen c000701 done in 25.6 s
+2026-12-08 00:16:36 s1 c000690: 83045 survivors, 26578 illegal, 56467 candidates, 3870 thread-s
+2026-12-08 00:17:02 gen c000702 done in 25.2 s
+2026-12-08 00:17:39 s1 c000691: 82506 survivors, 26627 illegal, 55879 candidates, 4118 thread-s
+2026-12-08 00:18:05 gen c000703 done in 25.5 s
+2026-12-08 00:22:05 s1 c000692: 83560 survivors, 26846 illegal, 56714 candidates, 3693 thread-s
+2026-12-08 00:22:30 gen c000704 done in 25.2 s
+2026-12-08 00:28:37 s1 c000693: 83478 survivors, 26810 illegal, 56668 candidates, 3773 thread-s
+2026-12-08 00:29:02 gen c000705 done in 25.5 s
+2026-12-08 00:34:16 s1 c000694: 83388 survivors, 26760 illegal, 56628 candidates, 3857 thread-s
+2026-12-08 00:34:41 gen c000706 done in 24.8 s
+2026-12-08 00:37:44 s1 c000695: 83329 survivors, 26579 illegal, 56750 candidates, 3562 thread-s
+2026-12-08 00:38:09 gen c000707 done in 24.8 s
+2026-12-08 00:43:11 s1 c000696: 83591 survivors, 26673 illegal, 56918 candidates, 3879 thread-s
+2026-12-08 00:43:37 gen c000708 done in 26.0 s
+2026-12-08 00:48:03 s1 c000697: 82710 survivors, 26543 illegal, 56167 candidates, 3522 thread-s
+2026-12-08 00:48:31 gen c000709 done in 27.6 s
+2026-12-08 00:53:09 s1 c000698: 83211 survivors, 26515 illegal, 56696 candidates, 3571 thread-s
+2026-12-08 00:53:35 gen c000710 done in 25.3 s
+2026-12-08 00:57:29 s1 c000699: 83198 survivors, 26758 illegal, 56440 candidates, 3253 thread-s
+2026-12-08 00:57:54 gen c000711 done in 24.0 s
+2026-12-08 01:02:30 s1 c000700: 83457 survivors, 26825 illegal, 56632 candidates, 3163 thread-s
+2026-12-08 01:02:55 gen c000712 done in 24.6 s
+2026-12-08 01:06:34 s1 c000701: 82722 survivors, 26513 illegal, 56209 candidates, 3427 thread-s
+2026-12-08 01:06:59 gen c000713 done in 24.9 s
+2026-12-08 01:17:51 s1 c000702: 83586 survivors, 26880 illegal, 56706 candidates, 3946 thread-s
+2026-12-08 01:18:17 gen c000714 done in 25.6 s
+2026-12-08 01:18:37 s1 c000703: 83393 survivors, 26933 illegal, 56460 candidates, 3300 thread-s
+2026-12-08 01:19:03 gen c000715 done in 25.3 s
+2026-12-08 01:21:28 s1 c000704: 83268 survivors, 26805 illegal, 56463 candidates, 3356 thread-s
+2026-12-08 01:21:53 gen c000716 done in 25.5 s
+2026-12-08 01:30:19 s1 c000705: 83253 survivors, 26797 illegal, 56456 candidates, 3774 thread-s
+2026-12-08 01:30:45 gen c000717 done in 25.2 s
+2026-12-08 01:32:01 s1 c000706: 83067 survivors, 26494 illegal, 56573 candidates, 3821 thread-s
+2026-12-08 01:32:27 gen c000718 done in 25.4 s
+2026-12-08 01:49:10 s1 c000707: 83272 survivors, 26779 illegal, 56493 candidates, 4215 thread-s
+2026-12-08 01:49:35 gen c000719 done in 24.9 s
+2026-12-08 01:49:56 s1 c000708: 83496 survivors, 26809 illegal, 56687 candidates, 3349 thread-s
+2026-12-08 01:50:20 gen c000720 done in 24.1 s
+2026-12-08 02:11:25 s1 c000709: 83398 survivors, 26977 illegal, 56421 candidates, 4790 thread-s
+2026-12-08 02:11:51 gen c000721 done in 25.5 s
+2026-12-08 02:12:07 s1 c000710: 83388 survivors, 26819 illegal, 56569 candidates, 3152 thread-s
+2026-12-08 02:12:32 gen c000722 done in 24.6 s
+2026-12-08 02:12:51 s1 c000711: 82497 survivors, 26657 illegal, 55840 candidates, 3743 thread-s
+2026-12-08 02:13:17 gen c000723 done in 25.2 s
+2026-12-08 02:13:37 s1 c000712: 82857 survivors, 26801 illegal, 56056 candidates, 3788 thread-s
+2026-12-08 02:14:02 gen c000724 done in 24.7 s
+2026-12-08 02:14:22 s1 c000713: 83327 survivors, 26845 illegal, 56482 candidates, 3474 thread-s
+2026-12-08 02:14:48 gen c000725 done in 25.2 s
+2026-12-08 02:15:07 s1 c000714: 82937 survivors, 26764 illegal, 56173 candidates, 3666 thread-s
+2026-12-08 02:15:33 gen c000726 done in 25.0 s
+2026-12-08 02:18:40 s1 c000715: 83121 survivors, 26723 illegal, 56398 candidates, 3266 thread-s
+2026-12-08 02:19:06 gen c000727 done in 24.7 s
+2026-12-08 02:22:49 s1 c000716: 83354 survivors, 26809 illegal, 56545 candidates, 3324 thread-s
+2026-12-08 02:23:15 gen c000728 done in 25.1 s
+2026-12-08 02:28:01 s1 c000717: 83931 survivors, 26891 illegal, 57040 candidates, 3235 thread-s
+2026-12-08 02:28:26 gen c000729 done in 24.5 s
+2026-12-08 02:31:53 s1 c000718: 82986 survivors, 26838 illegal, 56148 candidates, 2982 thread-s
+2026-12-08 02:32:19 gen c000730 done in 25.3 s
+2026-12-08 02:35:59 s1 c000719: 83293 survivors, 26806 illegal, 56487 candidates, 3226 thread-s
+2026-12-08 02:36:24 gen c000731 done in 24.8 s
+2026-12-08 02:40:42 s1 c000720: 83600 survivors, 26813 illegal, 56787 candidates, 3179 thread-s
+2026-12-08 02:41:08 gen c000732 done in 25.5 s
+2026-12-08 02:45:19 s1 c000721: 82499 survivors, 26640 illegal, 55859 candidates, 3311 thread-s
+2026-12-08 02:45:46 gen c000733 done in 27.3 s
+2026-12-08 02:50:13 s1 c000722: 83298 survivors, 26715 illegal, 56583 candidates, 3593 thread-s
+2026-12-08 02:50:38 gen c000734 done in 24.6 s
+2026-12-08 02:54:37 s1 c000723: 82935 survivors, 26546 illegal, 56389 candidates, 3264 thread-s
+2026-12-08 02:55:03 gen c000735 done in 25.8 s
+2026-12-08 02:59:34 s1 c000724: 83227 survivors, 26980 illegal, 56247 candidates, 3336 thread-s
+2026-12-08 03:00:01 gen c000736 done in 27.0 s
+2026-12-08 03:03:58 s1 c000725: 82905 survivors, 26698 illegal, 56207 candidates, 3218 thread-s
+2026-12-08 03:04:24 gen c000737 done in 25.7 s
+2026-12-08 03:09:13 s1 c000726: 82940 survivors, 26625 illegal, 56315 candidates, 3668 thread-s
+2026-12-08 03:09:41 gen c000738 done in 28.7 s
+2026-12-08 03:16:48 s1 c000727: 82940 survivors, 26462 illegal, 56478 candidates, 3726 thread-s
+2026-12-08 03:17:13 gen c000739 done in 25.0 s
+2026-12-08 03:17:58 s1 c000728: 82682 survivors, 26302 illegal, 56380 candidates, 3022 thread-s
+2026-12-08 03:18:23 gen c000740 done in 24.5 s
+2026-12-08 03:22:43 s1 c000729: 83013 survivors, 26874 illegal, 56139 candidates, 3064 thread-s
+2026-12-08 03:23:11 gen c000741 done in 27.2 s
+2026-12-08 03:40:49 s1 c000730: 83286 survivors, 26697 illegal, 56589 candidates, 4991 thread-s
+2026-12-08 03:41:15 gen c000742 done in 25.5 s
+2026-12-08 03:41:33 s1 c000731: 83590 survivors, 26867 illegal, 56723 candidates, 3869 thread-s
+2026-12-08 03:41:59 gen c000743 done in 25.8 s
+2026-12-08 03:42:19 s1 c000732: 82956 survivors, 26576 illegal, 56380 candidates, 3625 thread-s
+2026-12-08 03:42:44 gen c000744 done in 24.8 s
+2026-12-08 03:44:45 s1 c000733: 82571 survivors, 26439 illegal, 56132 candidates, 3437 thread-s
+2026-12-08 03:45:11 gen c000745 done in 25.4 s
+2026-12-08 03:49:29 s1 c000734: 83175 survivors, 26738 illegal, 56437 candidates, 3511 thread-s
+2026-12-08 03:49:54 gen c000746 done in 24.8 s
+2026-12-08 03:54:01 s1 c000735: 82787 survivors, 26750 illegal, 56037 candidates, 3438 thread-s
+2026-12-08 03:54:31 gen c000747 done in 29.9 s
+2026-12-08 03:58:49 s1 c000736: 83763 survivors, 26991 illegal, 56772 candidates, 3308 thread-s
+2026-12-08 03:59:13 gen c000748 done in 24.2 s
+2026-12-08 04:04:07 s1 c000737: 83047 survivors, 26732 illegal, 56315 candidates, 3597 thread-s
+2026-12-08 04:04:33 gen c000749 done in 25.8 s
+2026-12-08 04:08:40 s1 c000738: 83101 survivors, 26558 illegal, 56543 candidates, 3408 thread-s
+2026-12-08 04:09:06 gen c000750 done in 25.9 s
+2026-12-08 04:13:11 s1 c000739: 83479 survivors, 26774 illegal, 56705 candidates, 3407 thread-s
+2026-12-08 04:13:39 gen c000751 done in 27.9 s
+2026-12-08 04:22:16 s1 c000740: 83295 survivors, 26837 illegal, 56458 candidates, 3980 thread-s
+2026-12-08 04:22:42 gen c000752 done in 26.0 s
+2026-12-08 04:27:02 s1 c000741: 83189 survivors, 26854 illegal, 56335 candidates, 4209 thread-s
+2026-12-08 04:27:28 gen c000753 done in 24.8 s
+2026-12-08 04:29:34 s1 c000742: 82771 survivors, 26811 illegal, 55960 candidates, 3471 thread-s
+2026-12-08 04:30:00 gen c000754 done in 25.7 s
+2026-12-08 04:34:47 s1 c000743: 83265 survivors, 26833 illegal, 56432 candidates, 3649 thread-s
+2026-12-08 04:35:14 gen c000755 done in 26.9 s
+2026-12-08 04:39:37 s1 c000744: 83394 survivors, 26941 illegal, 56453 candidates, 3454 thread-s
+2026-12-08 04:40:04 gen c000756 done in 26.8 s
+2026-12-08 04:57:58 s1 c000745: 82832 survivors, 26865 illegal, 55967 candidates, 4330 thread-s
+2026-12-08 04:58:25 gen c000757 done in 26.6 s
+2026-12-08 04:58:45 s1 c000746: 83038 survivors, 26637 illegal, 56401 candidates, 3537 thread-s
+2026-12-08 04:59:12 gen c000758 done in 26.5 s
+2026-12-08 04:59:30 s1 c000747: 83340 survivors, 26838 illegal, 56502 candidates, 3495 thread-s
+2026-12-08 04:59:57 gen c000759 done in 26.8 s
+2026-12-08 05:00:17 s1 c000748: 83183 survivors, 26868 illegal, 56315 candidates, 3449 thread-s
+2026-12-08 05:00:44 gen c000760 done in 27.3 s
+2026-12-08 05:13:40 s1 c000749: 83888 survivors, 26904 illegal, 56984 candidates, 4332 thread-s
+2026-12-08 05:14:11 gen c000761 done in 30.4 s
+2026-12-08 05:20:04 s1 c000750: 83392 survivors, 26678 illegal, 56714 candidates, 5173 thread-s
+2026-12-08 05:20:34 gen c000762 done in 29.9 s
+2026-12-08 05:32:48 s1 c000751: 83391 survivors, 26694 illegal, 56697 candidates, 5420 thread-s
+2026-12-08 05:33:30 gen c000763 done in 33.2 s
+2026-12-08 05:33:52 s1 c000752: 83177 survivors, 26643 illegal, 56534 candidates, 4468 thread-s
+2026-12-08 05:34:21 gen c000764 done in 28.6 s
+2026-12-08 06:00:04 s1 c000753: 83079 survivors, 26681 illegal, 56398 candidates, 6188 thread-s
+2026-12-08 06:00:35 gen c000765 done in 30.8 s
+2026-12-08 06:00:53 s1 c000754: 82886 survivors, 26643 illegal, 56243 candidates, 4055 thread-s
+2026-12-08 06:01:26 gen c000766 done in 32.7 s
+2026-12-08 06:01:44 s1 c000755: 82690 survivors, 26554 illegal, 56136 candidates, 4117 thread-s
+2026-12-08 06:02:12 gen c000767 done in 28.3 s
+2026-12-08 06:02:30 s1 c000756: 83376 survivors, 26854 illegal, 56522 candidates, 3950 thread-s
+2026-12-08 06:02:58 gen c000768 done in 27.6 s
+2026-12-08 06:03:17 s1 c000757: 83062 survivors, 26770 illegal, 56292 candidates, 4579 thread-s
+2026-12-08 06:03:47 gen c000769 done in 30.0 s
+2026-12-08 06:04:32 s1 c000758: 83450 survivors, 26776 illegal, 56674 candidates, 4205 thread-s
+2026-12-08 06:05:00 gen c000770 done in 28.6 s
+2026-12-08 06:09:30 s1 c000759: 82912 survivors, 26756 illegal, 56156 candidates, 3645 thread-s
+2026-12-08 06:09:59 gen c000771 done in 28.8 s
+2026-12-08 06:14:50 s1 c000760: 83187 survivors, 26866 illegal, 56321 candidates, 3889 thread-s
+2026-12-08 06:15:24 gen c000772 done in 33.7 s
+2026-12-08 06:32:52 s1 c000761: 83235 survivors, 26821 illegal, 56414 candidates, 5000 thread-s
+2026-12-08 06:33:23 gen c000773 done in 31.1 s
+2026-12-08 06:33:43 s1 c000762: 83185 survivors, 26840 illegal, 56345 candidates, 4336 thread-s
+2026-12-08 06:34:11 gen c000774 done in 27.7 s
+2026-12-08 06:36:06 s1 c000763: 83293 survivors, 26715 illegal, 56578 candidates, 4293 thread-s
+2026-12-08 06:36:38 gen c000775 done in 31.2 s
+2026-12-08 06:40:02 s1 c000764: 83209 survivors, 26641 illegal, 56568 candidates, 3987 thread-s
+2026-12-08 06:40:32 gen c000776 done in 30.0 s
+2026-12-08 06:45:50 s1 c000765: 83128 survivors, 26538 illegal, 56590 candidates, 4024 thread-s
+2026-12-08 06:46:22 gen c000777 done in 32.5 s
+2026-12-08 07:19:49 s1 c000766: 82483 survivors, 26525 illegal, 55958 candidates, 5856 thread-s
+2026-12-08 07:20:20 gen c000778 done in 30.5 s
+2026-12-08 07:20:37 s1 c000767: 83448 survivors, 26819 illegal, 56629 candidates, 4922 thread-s
+2026-12-08 07:21:08 gen c000779 done in 30.7 s
+2026-12-08 07:21:26 s1 c000768: 83306 survivors, 26745 illegal, 56561 candidates, 4837 thread-s
+2026-12-08 07:21:55 gen c000780 done in 28.5 s
+2026-12-08 07:22:12 s1 c000769: 82900 survivors, 26683 illegal, 56217 candidates, 4323 thread-s
+2026-12-08 07:22:42 gen c000781 done in 29.5 s
+2026-12-08 07:23:00 s1 c000770: 83511 survivors, 26676 illegal, 56835 candidates, 4046 thread-s
+2026-12-08 07:23:45 gen c000782 done in 44.3 s
+2026-12-08 07:30:17 s1 c000771: 83005 survivors, 26832 illegal, 56173 candidates, 5180 thread-s
+2026-12-08 07:30:42 gen c000783 done in 25.2 s
+2026-12-08 07:31:13 s1 c000772: 83128 survivors, 26886 illegal, 56242 candidates, 4062 thread-s
+2026-12-08 07:31:40 gen c000784 done in 26.8 s
+2026-12-08 07:39:48 s1 c000773: 83174 survivors, 26868 illegal, 56306 candidates, 4628 thread-s
+2026-12-08 07:40:14 gen c000785 done in 25.7 s
+2026-12-08 08:18:29 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000774\b00108.in failed (rc=timeout); running its 200 positions one by one
+2026-12-08 08:55:45 s1 c000774: 83048 survivors, 26790 illegal, 56258 candidates, 8416 thread-s
+2026-12-08 08:55:57 gen c000786 done in 12.0 s
+2026-12-08 08:56:11 s1 c000775: 83317 survivors, 26707 illegal, 56610 candidates, 4147 thread-s
+2026-12-08 08:56:38 gen c000787 done in 26.5 s
+2026-12-08 08:56:57 s1 c000776: 83849 survivors, 26862 illegal, 56987 candidates, 3879 thread-s
+2026-12-08 08:57:24 gen c000788 done in 27.0 s
+2026-12-08 08:57:44 s1 c000777: 83211 survivors, 26934 illegal, 56277 candidates, 6790 thread-s
+2026-12-08 08:58:11 gen c000789 done in 26.8 s
+2026-12-08 08:58:30 s1 c000778: 83575 survivors, 27120 illegal, 56455 candidates, 4073 thread-s
+2026-12-08 08:58:57 gen c000790 done in 26.5 s
+2026-12-08 08:59:15 s1 c000779: 82773 survivors, 26448 illegal, 56325 candidates, 4191 thread-s
+2026-12-08 08:59:42 gen c000791 done in 26.5 s
+2026-12-08 09:00:00 s1 c000780: 83084 survivors, 26714 illegal, 56370 candidates, 4098 thread-s
+2026-12-08 09:00:27 gen c000792 done in 27.0 s
+2026-12-08 09:00:43 s1 c000781: 83063 survivors, 26798 illegal, 56265 candidates, 4357 thread-s
+2026-12-08 09:01:09 gen c000793 done in 25.7 s
+2026-12-08 09:01:26 s1 c000782: 83137 survivors, 26786 illegal, 56351 candidates, 3678 thread-s
+2026-12-08 09:01:53 gen c000794 done in 26.6 s
+2026-12-08 09:02:13 s1 c000783: 83106 survivors, 26654 illegal, 56452 candidates, 3692 thread-s
+2026-12-08 09:02:38 gen c000795 done in 25.5 s
+2026-12-08 09:02:56 s1 c000784: 83147 survivors, 26390 illegal, 56757 candidates, 3249 thread-s
+2026-12-08 09:03:21 gen c000796 done in 25.1 s
+2026-12-08 09:03:40 s1 c000785: 83551 survivors, 26951 illegal, 56600 candidates, 3914 thread-s
+2026-12-08 09:04:08 gen c000797 done in 27.7 s
+2026-12-08 09:04:26 s1 c000786: 83289 survivors, 26653 illegal, 56636 candidates, 4045 thread-s
+2026-12-08 09:04:54 gen c000798 done in 27.3 s
+2026-12-08 09:09:47 s1 c000787: 83179 survivors, 26547 illegal, 56632 candidates, 3955 thread-s
+2026-12-08 09:10:15 gen c000799 done in 27.4 s
+2026-12-08 09:12:52 s1 c000788: 83290 survivors, 26941 illegal, 56349 candidates, 3781 thread-s
+2026-12-08 09:13:20 gen c000800 done in 27.9 s
+2026-12-08 09:17:28 s1 c000789: 83743 survivors, 27063 illegal, 56680 candidates, 3344 thread-s
+2026-12-08 09:17:53 gen c000801 done in 25.1 s
+2026-12-08 09:25:33 s1 c000790: 82912 survivors, 26749 illegal, 56163 candidates, 3872 thread-s
+2026-12-08 09:26:02 gen c000802 done in 28.8 s
+2026-12-08 09:28:25 s1 c000791: 83389 survivors, 26738 illegal, 56651 candidates, 3437 thread-s
+2026-12-08 09:28:51 gen c000803 done in 26.3 s
+2026-12-08 09:32:34 s1 c000792: 82862 survivors, 26892 illegal, 55970 candidates, 3574 thread-s
+2026-12-08 09:33:03 gen c000804 done in 28.8 s
+2026-12-08 09:40:29 s1 c000793: 83325 survivors, 26775 illegal, 56550 candidates, 3700 thread-s
+2026-12-08 09:40:56 gen c000805 done in 26.5 s
+2026-12-08 09:42:47 s1 c000794: 83811 survivors, 27021 illegal, 56790 candidates, 3540 thread-s
+2026-12-08 09:43:16 gen c000806 done in 28.2 s
+2026-12-08 09:47:13 s1 c000795: 82863 survivors, 26649 illegal, 56214 candidates, 3330 thread-s
+2026-12-08 09:47:39 gen c000807 done in 26.4 s
+2026-12-08 09:52:10 s1 c000796: 83633 survivors, 26929 illegal, 56704 candidates, 3632 thread-s
+2026-12-08 09:52:37 gen c000808 done in 25.7 s
+2026-12-08 10:01:14 s1 c000797: 83014 survivors, 26692 illegal, 56322 candidates, 3918 thread-s
+2026-12-08 10:01:40 gen c000809 done in 25.7 s
+2026-12-08 10:02:47 s1 c000798: 83064 survivors, 26677 illegal, 56387 candidates, 3549 thread-s
+2026-12-08 10:03:13 gen c000810 done in 24.9 s
+2026-12-08 10:23:53 s1 c000799: 83322 survivors, 26661 illegal, 56661 candidates, 4805 thread-s
+2026-12-08 10:24:22 gen c000811 done in 29.3 s
+2026-12-08 10:24:39 s1 c000800: 82805 survivors, 26793 illegal, 56012 candidates, 3512 thread-s
+2026-12-08 10:25:07 gen c000812 done in 27.1 s
+2026-12-08 10:25:24 s1 c000801: 83361 survivors, 26616 illegal, 56745 candidates, 3400 thread-s
+2026-12-08 10:25:51 gen c000813 done in 26.6 s
+2026-12-08 10:28:07 s1 c000802: 83045 survivors, 26640 illegal, 56405 candidates, 3811 thread-s
+2026-12-08 10:28:36 gen c000814 done in 28.1 s
+2026-12-08 10:33:56 s1 c000803: 83300 survivors, 26905 illegal, 56395 candidates, 4163 thread-s
+2026-12-08 10:34:25 gen c000815 done in 28.4 s
+2026-12-08 11:13:52 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000804\b00336.in failed (rc=timeout); running its 200 positions one by one
+2026-12-08 11:53:56 stage 1: position kept as candidate after error timeout: bk6/1P2N2b/rp2Q1b1/Q2n2rn/6bQ/3b1q2/rR1p4/2KN1n2 w - -
+2026-12-08 11:54:13 s1 c000804: 83004 survivors, 26705 illegal, 56299 candidates, 8991 thread-s
+2026-12-08 11:54:27 gen c000816 done in 13.2 s
+2026-12-08 11:54:41 s1 c000805: 83466 survivors, 26948 illegal, 56518 candidates, 5616 thread-s
+2026-12-08 11:55:08 gen c000817 done in 27.1 s
+2026-12-08 11:55:27 s1 c000806: 83062 survivors, 26799 illegal, 56263 candidates, 3747 thread-s
+2026-12-08 11:55:52 gen c000818 done in 24.6 s
+2026-12-08 11:56:11 s1 c000807: 83558 survivors, 26858 illegal, 56700 candidates, 3908 thread-s
+2026-12-08 11:56:37 gen c000819 done in 25.6 s
+2026-12-08 11:56:57 s1 c000808: 83272 survivors, 26547 illegal, 56725 candidates, 3866 thread-s
+2026-12-08 11:57:23 gen c000820 done in 26.1 s
+2026-12-08 11:57:41 s1 c000809: 83173 survivors, 26905 illegal, 56268 candidates, 5291 thread-s
+2026-12-08 11:58:06 gen c000821 done in 25.1 s
+2026-12-08 11:58:26 s1 c000810: 82991 survivors, 26756 illegal, 56235 candidates, 3975 thread-s
+2026-12-08 11:58:52 gen c000822 done in 26.4 s
+2026-12-08 11:59:11 s1 c000811: 83003 survivors, 26702 illegal, 56301 candidates, 3185 thread-s
+2026-12-08 11:59:37 gen c000823 done in 25.9 s
+2026-12-08 11:59:54 s1 c000812: 83109 survivors, 26901 illegal, 56208 candidates, 4551 thread-s
+2026-12-08 12:00:21 gen c000824 done in 26.0 s
+2026-12-08 12:00:39 s1 c000813: 82925 survivors, 26452 illegal, 56473 candidates, 4125 thread-s
+2026-12-08 12:01:05 gen c000825 done in 25.3 s
+2026-12-08 12:01:24 s1 c000814: 83021 survivors, 26576 illegal, 56445 candidates, 3673 thread-s
+2026-12-08 12:01:51 gen c000826 done in 26.2 s
+2026-12-08 12:02:09 s1 c000815: 82910 survivors, 26730 illegal, 56180 candidates, 3430 thread-s
+2026-12-08 12:02:36 gen c000827 done in 26.6 s
+2026-12-08 12:02:58 s1 c000816: 82927 survivors, 26718 illegal, 56209 candidates, 3558 thread-s
+2026-12-08 12:03:24 gen c000828 done in 25.6 s
+2026-12-08 12:04:54 s1 c000817: 82864 survivors, 26855 illegal, 56009 candidates, 3434 thread-s
+2026-12-08 12:05:24 gen c000829 done in 30.1 s
+2026-12-08 12:19:43 s1 c000818: 82626 survivors, 26338 illegal, 56288 candidates, 4098 thread-s
+2026-12-08 12:20:12 gen c000830 done in 29.0 s
+2026-12-08 12:20:31 s1 c000819: 83287 survivors, 26784 illegal, 56503 candidates, 3694 thread-s
+2026-12-08 12:20:57 gen c000831 done in 25.9 s
+2026-12-08 12:21:17 s1 c000820: 83342 survivors, 26946 illegal, 56396 candidates, 3453 thread-s
+2026-12-08 12:21:45 gen c000832 done in 27.5 s
+2026-12-08 12:24:58 s1 c000821: 83155 survivors, 26748 illegal, 56407 candidates, 3486 thread-s
+2026-12-08 12:25:26 gen c000833 done in 28.2 s
+2026-12-08 12:31:25 s1 c000822: 82897 survivors, 26703 illegal, 56194 candidates, 3722 thread-s
+2026-12-08 12:31:52 gen c000834 done in 26.3 s
+2026-12-08 12:35:20 s1 c000823: 83503 survivors, 27001 illegal, 56502 candidates, 3407 thread-s
+2026-12-08 12:35:47 gen c000835 done in 27.2 s
+2026-12-08 12:40:14 s1 c000824: 83083 survivors, 26639 illegal, 56444 candidates, 3652 thread-s
+2026-12-08 12:40:40 gen c000836 done in 25.5 s
+2026-12-08 12:44:18 s1 c000825: 83497 survivors, 26645 illegal, 56852 candidates, 3148 thread-s
+2026-12-08 12:44:46 gen c000837 done in 26.6 s
+2026-12-08 13:02:00 s1 c000826: 83238 survivors, 26701 illegal, 56537 candidates, 4350 thread-s
+2026-12-08 13:02:29 gen c000838 done in 28.4 s
+2026-12-08 13:02:48 s1 c000827: 83125 survivors, 26965 illegal, 56160 candidates, 3936 thread-s
+2026-12-08 13:03:15 gen c000839 done in 27.7 s
+2026-12-08 13:03:35 s1 c000828: 83799 survivors, 26924 illegal, 56875 candidates, 3996 thread-s
+2026-12-08 13:04:04 gen c000840 done in 28.2 s
+2026-12-08 13:10:16 s1 c000829: 83250 survivors, 26604 illegal, 56646 candidates, 3994 thread-s
+2026-12-08 13:10:44 gen c000841 done in 27.6 s
+2026-12-08 13:12:44 s1 c000830: 83293 survivors, 26837 illegal, 56456 candidates, 3810 thread-s
+2026-12-08 13:13:12 gen c000842 done in 28.0 s
+2026-12-08 13:17:37 s1 c000831: 83227 survivors, 26854 illegal, 56373 candidates, 3370 thread-s
+2026-12-08 13:18:04 gen c000843 done in 26.5 s
+2026-12-08 13:22:50 s1 c000832: 83707 survivors, 27030 illegal, 56677 candidates, 3635 thread-s
+2026-12-08 13:23:17 gen c000844 done in 27.1 s
+2026-12-08 13:27:07 s1 c000833: 83135 survivors, 26596 illegal, 56539 candidates, 3482 thread-s
+2026-12-08 13:27:35 gen c000845 done in 27.3 s
+2026-12-08 13:31:45 s1 c000834: 83101 survivors, 26885 illegal, 56216 candidates, 3268 thread-s
+2026-12-08 13:32:15 gen c000846 done in 29.8 s
+2026-12-08 14:03:40 s1 c000835: 83102 survivors, 26798 illegal, 56304 candidates, 5269 thread-s
+2026-12-08 14:04:06 gen c000847 done in 26.1 s
+2026-12-08 14:05:10 s1 c000836: 83471 survivors, 26599 illegal, 56872 candidates, 6079 thread-s
+2026-12-08 14:05:37 gen c000848 done in 26.3 s
+2026-12-08 14:05:54 s1 c000837: 83275 survivors, 26807 illegal, 56468 candidates, 3592 thread-s
+2026-12-08 14:06:21 gen c000849 done in 26.3 s
+2026-12-08 14:30:29 s1 c000838: 83537 survivors, 26715 illegal, 56822 candidates, 7613 thread-s
+2026-12-08 14:30:59 gen c000850 done in 29.8 s
+2026-12-08 14:31:17 s1 c000839: 82843 survivors, 26754 illegal, 56089 candidates, 3669 thread-s
+2026-12-08 14:31:45 gen c000851 done in 28.4 s
+2026-12-08 14:32:03 s1 c000840: 83587 survivors, 26825 illegal, 56762 candidates, 3417 thread-s
+2026-12-08 14:32:31 gen c000852 done in 28.2 s
+2026-12-08 14:49:53 stage 1: batch D:/tools/runs/big9e8\s1\tmp_c000841\b00008.in failed (rc=timeout); running its 200 positions one by one
+2026-12-08 15:27:13 s1 c000841: 83216 survivors, 26778 illegal, 56438 candidates, 9563 thread-s
+2026-12-08 15:27:25 gen c000853 done in 12.2 s
+2026-12-08 15:27:40 s1 c000842: 82912 survivors, 26681 illegal, 56231 candidates, 3607 thread-s
+2026-12-08 15:28:12 gen c000854 done in 32.2 s
+2026-12-08 15:28:31 s1 c000843: 82711 survivors, 26444 illegal, 56267 candidates, 3187 thread-s
+2026-12-08 15:28:58 gen c000855 done in 27.1 s
+2026-12-08 15:29:19 s1 c000844: 83194 survivors, 26810 illegal, 56384 candidates, 4269 thread-s
+2026-12-08 15:29:45 gen c000856 done in 25.5 s
+2026-12-08 15:30:05 s1 c000845: 83327 survivors, 26718 illegal, 56609 candidates, 3446 thread-s
+2026-12-08 15:30:32 gen c000857 done in 26.7 s
+2026-12-08 15:30:53 s1 c000846: 83177 survivors, 26596 illegal, 56581 candidates, 3393 thread-s
+2026-12-08 15:31:19 gen c000858 done in 26.2 s
+2026-12-08 15:31:40 s1 c000847: 82985 survivors, 26405 illegal, 56580 candidates, 3563 thread-s
+2026-12-08 15:32:07 gen c000859 done in 26.1 s
+2026-12-08 15:32:24 s1 c000848: 83191 survivors, 26521 illegal, 56670 candidates, 3218 thread-s
+2026-12-08 15:32:52 gen c000860 done in 27.9 s
+2026-12-08 15:33:12 s1 c000849: 83157 survivors, 26774 illegal, 56383 candidates, 3651 thread-s
+2026-12-08 15:33:39 gen c000861 done in 27.5 s
+2026-12-08 15:33:59 s1 c000850: 83035 survivors, 26586 illegal, 56449 candidates, 4552 thread-s
+2026-12-08 15:34:29 gen c000862 done in 29.0 s
+2026-12-08 15:34:50 s1 c000851: 83306 survivors, 26589 illegal, 56717 candidates, 3616 thread-s
+2026-12-08 15:35:16 gen c000863 done in 26.1 s
+2026-12-08 15:35:35 s1 c000852: 82827 survivors, 26877 illegal, 55950 candidates, 4161 thread-s
+2026-12-08 15:36:06 gen c000864 done in 31.2 s
+2026-12-08 15:36:26 s1 c000853: 83330 survivors, 26881 illegal, 56449 candidates, 3451 thread-s
+2026-12-08 15:36:54 gen c000865 done in 28.0 s
+2026-12-08 15:42:52 s1 c000854: 83429 survivors, 26901 illegal, 56528 candidates, 3721 thread-s
+2026-12-08 15:43:19 gen c000866 done in 27.0 s
+2026-12-08 15:43:39 s1 c000855: 83634 survivors, 26948 illegal, 56686 candidates, 3608 thread-s
+2026-12-08 15:44:06 gen c000867 done in 26.5 s
+2026-12-08 15:47:47 s1 c000856: 82891 survivors, 26780 illegal, 56111 candidates, 3382 thread-s
+2026-12-08 15:48:14 gen c000868 done in 27.3 s
+2026-12-08 15:55:00 s1 c000857: 83340 survivors, 26701 illegal, 56639 candidates, 4087 thread-s
+2026-12-08 15:55:29 gen c000869 done in 28.4 s
+2026-12-08 15:58:18 s1 c000858: 82828 survivors, 26620 illegal, 56208 candidates, 3387 thread-s
+2026-12-08 15:58:46 gen c000870 done in 27.3 s
+2026-12-08 16:02:26 s1 c000859: 82917 survivors, 26601 illegal, 56316 candidates, 3327 thread-s
+2026-12-08 16:02:57 gen c000871 done in 30.0 s
+2026-12-08 16:19:23 s1 c000860: 83310 survivors, 26607 illegal, 56703 candidates, 4663 thread-s
+2026-12-08 16:19:47 gen c000872 done in 23.6 s
+2026-12-08 16:20:06 s1 c000861: 83423 survivors, 27043 illegal, 56380 candidates, 4215 thread-s
+2026-12-08 16:20:30 gen c000873 done in 24.2 s
+2026-12-08 16:20:51 s1 c000862: 83211 survivors, 26730 illegal, 56481 candidates, 3693 thread-s
+2026-12-08 16:21:12 gen c000874 done in 21.5 s
+2026-12-08 16:25:57 s1 c000863: 83359 survivors, 26973 illegal, 56386 candidates, 3700 thread-s
+2026-12-08 16:26:21 gen c000875 done in 23.6 s
+2026-12-08 16:31:40 s1 c000864: 82993 survivors, 26660 illegal, 56333 candidates, 3937 thread-s
+2026-12-08 16:32:03 gen c000876 done in 23.2 s
+2026-12-08 16:35:09 s1 c000865: 83127 survivors, 26810 illegal, 56317 candidates, 3269 thread-s
+2026-12-08 16:35:34 gen c000877 done in 24.1 s
+2026-12-08 16:43:41 s1 c000866: 83488 survivors, 27010 illegal, 56478 candidates, 3903 thread-s
+2026-12-08 16:44:20 gen c000878 done in 38.8 s
+2026-12-08 16:50:00 s1 c000867: 83363 survivors, 26976 illegal, 56387 candidates, 4388 thread-s
+2026-12-08 16:50:26 gen c000879 done in 26.3 s
+2026-12-08 16:52:53 s1 c000868: 83406 survivors, 26626 illegal, 56780 candidates, 3981 thread-s
+2026-12-08 16:53:23 gen c000880 done in 30.1 s
+2026-12-08 16:57:48 s1 c000869: 83423 survivors, 26638 illegal, 56785 candidates, 3780 thread-s
+2026-12-08 16:58:16 gen c000881 done in 28.3 s
+2026-12-08 17:08:55 s1 c000870: 83047 survivors, 26591 illegal, 56456 candidates, 4088 thread-s
+2026-12-08 17:09:18 gen c000882 done in 22.9 s
+2026-12-08 17:09:38 s1 c000871: 82898 survivors, 26683 illegal, 56215 candidates, 3517 thread-s
+2026-12-08 17:10:01 gen c000883 done in 23.1 s
+2026-12-08 17:12:36 s1 c000872: 83232 survivors, 26913 illegal, 56319 candidates, 3325 thread-s
+2026-12-08 17:12:59 gen c000884 done in 23.2 s
+2026-12-08 17:17:50 s1 c000873: 83295 survivors, 26390 illegal, 56905 candidates, 3823 thread-s
+2026-12-08 17:18:17 gen c000885 done in 26.2 s
+2026-12-08 17:31:33 s1 c000874: 83304 survivors, 26867 illegal, 56437 candidates, 4496 thread-s
+2026-12-08 17:32:11 gen c000886 done in 29.7 s
+2026-12-08 17:33:02 s1 c000875: 83207 survivors, 26817 illegal, 56390 candidates, 4243 thread-s
+2026-12-08 17:33:31 gen c000887 done in 28.8 s
+2026-12-08 17:35:20 s1 c000876: 83943 survivors, 26982 illegal, 56961 candidates, 3893 thread-s
+2026-12-08 17:35:56 gen c000888 done in 36.3 s
+2026-12-08 17:40:50 s1 c000877: 83224 survivors, 26538 illegal, 56686 candidates, 3634 thread-s
+2026-12-08 17:41:15 gen c000889 done in 24.5 s
+2026-12-08 17:45:15 s1 c000878: 82663 survivors, 26771 illegal, 55892 candidates, 3218 thread-s
+2026-12-08 17:45:38 gen c000890 done in 22.9 s
+2026-12-08 17:49:48 s1 c000879: 83124 survivors, 26867 illegal, 56257 candidates, 3152 thread-s
+2026-12-08 17:50:10 gen c000891 done in 21.6 s
+2026-12-08 17:55:03 s1 c000880: 83343 survivors, 26754 illegal, 56589 candidates, 3928 thread-s
+2026-12-08 17:55:44 gen c000892 done in 30.4 s
+2026-12-08 18:01:56 s1 c000881: 83154 survivors, 26863 illegal, 56291 candidates, 4133 thread-s
+2026-12-08 18:02:28 gen c000893 done in 31.6 s
+2026-12-08 18:08:01 s1 c000882: 82826 survivors, 26820 illegal, 56006 candidates, 4775 thread-s
+2026-12-08 18:08:35 gen c000894 done in 33.3 s
+2026-12-08 18:14:32 s1 c000883: 82723 survivors, 26636 illegal, 56087 candidates, 4434 thread-s
+2026-12-08 18:14:58 gen c000895 done in 25.6 s
+2026-12-08 18:20:48 s1 c000884: 83341 survivors, 26536 illegal, 56805 candidates, 3578 thread-s
+2026-12-08 18:21:10 gen c000896 done in 22.1 s
+2026-12-08 18:23:43 s1 c000885: 83197 survivors, 26887 illegal, 56310 candidates, 3218 thread-s
+2026-12-08 18:24:05 gen c000897 done in 21.9 s
+2026-12-08 18:33:00 s1 c000886: 82986 survivors, 26866 illegal, 56120 candidates, 3809 thread-s
+2026-12-08 18:33:25 gen c000898 done in 25.5 s
+2026-12-08 18:33:46 s1 c000887: 83193 survivors, 27009 illegal, 56184 candidates, 3636 thread-s
+2026-12-08 18:34:15 gen c000899 done in 28.6 s
+2026-12-08 18:44:06 s1 c000888: 83147 survivors, 26898 illegal, 56249 candidates, 4327 thread-s
+2026-12-08 18:44:07 s1 c000889: 83103 survivors, 26823 illegal, 56280 candidates, 3497 thread-s
+2026-12-08 18:49:05 s1 c000890: 82649 survivors, 26471 illegal, 56178 candidates, 3422 thread-s
+2026-12-08 18:59:26 s1 c000891: 82575 survivors, 26686 illegal, 55889 candidates, 6472 thread-s
+2026-12-08 19:08:05 s1 c000892: 83291 survivors, 26933 illegal, 56358 candidates, 4648 thread-s
+2026-12-08 19:09:15 s1 c000893: 82971 survivors, 26643 illegal, 56328 candidates, 3626 thread-s
+2026-12-08 19:16:19 s1 c000894: 82971 survivors, 26835 illegal, 56136 candidates, 3970 thread-s
+2026-12-08 19:19:43 s1 c000895: 83417 survivors, 26922 illegal, 56495 candidates, 3415 thread-s
+2026-12-08 19:24:56 s1 c000896: 82845 survivors, 26795 illegal, 56050 candidates, 3553 thread-s
+2026-12-08 19:29:38 s1 c000897: 83350 survivors, 26652 illegal, 56698 candidates, 3629 thread-s
+2026-12-08 19:36:41 s1 c000898: 82841 survivors, 26650 illegal, 56191 candidates, 4156 thread-s
+2026-12-08 19:40:47 s1 c000899: 83575 survivors, 26764 illegal, 56811 candidates, 3848 thread-s
+2026-12-08 19:40:47 phase 1 complete
+2026-12-08 19:49:11 phase 2: selected 50823 candidates (pi = 0.001)
+2026-12-08 20:01:36 phase 3 (stage 2): 12706 of 12706 batches to do
+2026-12-08 20:44:24 stage 2: 50 of 12706 batches done
+2026-12-08 21:09:06 stage 2: 100 of 12706 batches done
+2026-12-08 21:09:06 stage 2: 150 of 12706 batches done
+2026-12-08 21:09:07 stage 2: 200 of 12706 batches done
+2026-12-08 21:09:19 stage 2: 250 of 12706 batches done
+2026-12-08 21:23:48 stage 2: 300 of 12706 batches done
+2026-12-08 21:23:48 stage 2: 350 of 12706 batches done
+2026-12-08 21:59:07 stage 2: 400 of 12706 batches done
+2026-12-08 22:06:18 stage 2: 450 of 12706 batches done
+2026-12-08 22:18:57 stage 2: 500 of 12706 batches done
+2026-12-08 22:47:32 stage 2: 550 of 12706 batches done
+2026-12-08 22:58:06 stage 2: 600 of 12706 batches done
+2026-12-08 23:11:05 stage 2: 650 of 12706 batches done
+2026-12-08 23:11:05 stage 2: 700 of 12706 batches done
+2026-12-08 23:39:52 stage 2: 750 of 12706 batches done
+2026-12-09 00:24:57 stage 2: 800 of 12706 batches done
+2026-12-09 00:24:57 stage 2: 850 of 12706 batches done
+2026-12-09 00:24:58 stage 2: 900 of 12706 batches done
+2026-12-09 00:42:32 stage 2: 950 of 12706 batches done
+2026-12-09 00:42:32 stage 2: 1000 of 12706 batches done
+2026-12-09 01:27:56 stage 2: 1050 of 12706 batches done
+2026-12-09 01:48:06 stage 2: 1100 of 12706 batches done
+2026-12-09 01:48:07 stage 2: 1150 of 12706 batches done
+2026-12-09 02:01:14 stage 2: 1200 of 12706 batches done
+2026-12-09 02:01:14 stage 2: 1250 of 12706 batches done
+2026-12-09 02:25:05 stage 2: 1300 of 12706 batches done
+2026-12-09 02:25:10 stage 2: 1350 of 12706 batches done
+2026-12-09 03:02:08 stage 2: 1400 of 12706 batches done
+2026-12-09 03:05:29 stage 2: 1450 of 12706 batches done
+2026-12-09 03:05:30 stage 2: 1500 of 12706 batches done
+2026-12-09 03:52:59 stage 2: 1550 of 12706 batches done
+2026-12-09 03:52:59 stage 2: 1600 of 12706 batches done
+2026-12-09 03:52:59 stage 2: 1650 of 12706 batches done
+2026-12-09 04:11:12 stage 2: 1700 of 12706 batches done
+2026-12-09 04:11:12 stage 2: 1750 of 12706 batches done
+2026-12-09 04:32:22 stage 2: 1800 of 12706 batches done
+2026-12-09 04:51:45 stage 2: 1850 of 12706 batches done
+2026-12-09 04:54:12 stage 2: 1900 of 12706 batches done
+2026-12-09 04:54:13 stage 2: 1950 of 12706 batches done
+2026-12-09 05:04:03 stage 2: 2000 of 12706 batches done
+2026-12-09 05:43:30 stage 2: 2050 of 12706 batches done
+2026-12-09 05:43:30 stage 2: 2100 of 12706 batches done
+2026-12-09 05:43:31 stage 2: 2150 of 12706 batches done
+2026-12-09 06:07:27 stage 2: 2200 of 12706 batches done
+2026-12-09 06:07:27 stage 2: 2250 of 12706 batches done
+2026-12-09 06:07:28 stage 2: 2300 of 12706 batches done
+2026-12-09 06:07:28 stage 2: 2350 of 12706 batches done
+2026-12-09 06:33:03 stage 2: 2400 of 12706 batches done
+2026-12-09 06:41:40 stage 2: 2450 of 12706 batches done
+2026-12-09 07:04:42 stage 2: 2500 of 12706 batches done
+2026-12-09 07:06:59 stage 2: 2550 of 12706 batches done
+2026-12-09 07:25:43 stage 2: 2600 of 12706 batches done
+2026-12-09 07:25:44 stage 2: 2650 of 12706 batches done
+2026-12-09 07:25:44 stage 2: 2700 of 12706 batches done
+2026-12-09 07:39:34 stage 2: 2750 of 12706 batches done
+2026-12-09 08:12:28 stage 2: 2800 of 12706 batches done
+2026-12-09 08:16:45 stage 2: 2850 of 12706 batches done
+2026-12-09 08:38:19 stage 2: 2900 of 12706 batches done
+2026-12-09 08:38:19 stage 2: 2950 of 12706 batches done
+2026-12-09 08:54:24 stage 2: 3000 of 12706 batches done
+2026-12-09 09:08:14 stage 2: 3050 of 12706 batches done
+2026-12-09 09:08:14 stage 2: 3100 of 12706 batches done
+2026-12-09 09:34:05 stage 2: 3150 of 12706 batches done
+2026-12-09 09:46:53 stage 2: 3200 of 12706 batches done
+2026-12-09 09:59:58 stage 2: 3250 of 12706 batches done
+2026-12-09 10:11:05 stage 2: 3300 of 12706 batches done
+2026-12-09 10:11:06 stage 2: 3350 of 12706 batches done
+2026-12-09 10:11:06 stage 2: 3400 of 12706 batches done
+2026-12-09 10:20:36 stage 2: 3450 of 12706 batches done
+2026-12-09 10:27:59 stage 2: 3500 of 12706 batches done
+2026-12-09 11:03:54 stage 2: 3550 of 12706 batches done
+2026-12-09 11:03:55 stage 2: 3600 of 12706 batches done
+2026-12-09 11:03:55 stage 2: 3650 of 12706 batches done
+2026-12-09 11:22:03 stage 2: 3700 of 12706 batches done
+2026-12-09 11:26:29 stage 2: 3750 of 12706 batches done
+2026-12-09 11:55:55 stage 2: 3800 of 12706 batches done
+2026-12-09 12:07:19 stage 2: 3850 of 12706 batches done
+2026-12-09 12:07:19 stage 2: 3900 of 12706 batches done
+2026-12-09 12:25:14 stage 2: 3950 of 12706 batches done
+2026-12-09 12:25:14 stage 2: 4000 of 12706 batches done
+2026-12-09 12:40:08 stage 2: 4050 of 12706 batches done
+2026-12-09 12:51:22 stage 2: 4100 of 12706 batches done
+2026-12-09 12:51:22 stage 2: 4150 of 12706 batches done
+2026-12-09 13:26:48 stage 2: 4200 of 12706 batches done
+2026-12-09 13:32:00 stage 2: 4250 of 12706 batches done
+2026-12-09 13:32:01 stage 2: 4300 of 12706 batches done
+2026-12-09 13:51:56 stage 2: 4350 of 12706 batches done
+2026-12-09 13:51:56 stage 2: 4400 of 12706 batches done
+2026-12-09 14:27:30 stage 2: 4450 of 12706 batches done
+2026-12-09 14:28:04 stage 2: 4500 of 12706 batches done
+2026-12-09 14:38:57 stage 2: 4550 of 12706 batches done
+2026-12-09 15:01:25 stage 2: 4600 of 12706 batches done
+2026-12-09 15:01:26 stage 2: 4650 of 12706 batches done
+2026-12-09 15:08:20 stage 2: 4700 of 12706 batches done
+2026-12-09 15:08:21 stage 2: 4750 of 12706 batches done
+2026-12-09 15:15:50 stage 2: 4800 of 12706 batches done
+2026-12-09 15:46:31 stage 2: 4850 of 12706 batches done
+2026-12-09 15:46:31 stage 2: 4900 of 12706 batches done
+2026-12-09 16:05:25 stage 2: 4950 of 12706 batches done
+2026-12-09 16:09:29 stage 2: 5000 of 12706 batches done
+2026-12-09 16:47:35 stage 2: 5050 of 12706 batches done
+2026-12-09 16:47:35 stage 2: 5100 of 12706 batches done
+2026-12-09 16:57:50 stage 2: 5150 of 12706 batches done
+2026-12-09 17:16:04 stage 2: 5200 of 12706 batches done
+2026-12-09 17:16:05 stage 2: 5250 of 12706 batches done
+2026-12-09 17:20:02 stage 2: 5300 of 12706 batches done
+2026-12-09 17:45:23 stage 2: 5350 of 12706 batches done
+2026-12-09 17:45:23 stage 2: 5400 of 12706 batches done
+2026-12-09 18:31:15 stage 2: 5450 of 12706 batches done
+2026-12-09 18:31:23 stage 2: 5500 of 12706 batches done
+2026-12-09 18:31:23 stage 2: 5550 of 12706 batches done
+2026-12-09 18:31:24 stage 2: 5600 of 12706 batches done
+2026-12-09 18:31:24 stage 2: 5650 of 12706 batches done
+2026-12-09 18:43:23 stage 2: 5700 of 12706 batches done
+2026-12-09 19:04:04 stage 2: 5750 of 12706 batches done
+2026-12-09 19:04:05 stage 2: 5800 of 12706 batches done
+2026-12-09 19:05:05 stage 2: 5850 of 12706 batches done
+2026-12-09 19:15:51 stage 2: 5900 of 12706 batches done
+2026-12-09 19:16:55 stage 2: 5950 of 12706 batches done
+2026-12-09 19:30:41 stage 2: 6000 of 12706 batches done
+2026-12-09 19:38:32 stage 2: 6050 of 12706 batches done
+2026-12-09 20:14:58 stage 2: 6100 of 12706 batches done
+2026-12-09 20:14:58 stage 2: 6150 of 12706 batches done
+2026-12-09 20:26:23 stage 2: 6200 of 12706 batches done
+2026-12-09 20:46:14 stage 2: 6250 of 12706 batches done
+2026-12-09 20:46:14 stage 2: 6300 of 12706 batches done
+2026-12-09 20:56:55 stage 2: 6350 of 12706 batches done
+2026-12-09 21:07:18 stage 2: 6400 of 12706 batches done
+2026-12-09 22:37:44 stage 2: 6450 of 12706 batches done
+2026-12-09 22:38:56 stage 2: 6500 of 12706 batches done
+2026-12-09 22:38:57 stage 2: 6550 of 12706 batches done
+2026-12-09 22:38:57 stage 2: 6600 of 12706 batches done
+2026-12-09 22:38:58 stage 2: 6650 of 12706 batches done
+2026-12-09 22:38:58 stage 2: 6700 of 12706 batches done
+2026-12-09 22:38:59 stage 2: 6750 of 12706 batches done
+2026-12-09 23:07:59 stage 2: 6800 of 12706 batches done
+2026-12-09 23:08:06 stage 2: 6850 of 12706 batches done
+2026-12-09 23:10:40 stage 2: 6900 of 12706 batches done
+2026-12-09 23:10:40 stage 2: 6950 of 12706 batches done
+2026-12-09 23:19:58 stage 2: 7000 of 12706 batches done
+2026-12-10 00:00:03 stage 2: 7050 of 12706 batches done
+2026-12-10 00:00:03 stage 2: 7100 of 12706 batches done
+2026-12-10 00:00:04 stage 2: 7150 of 12706 batches done
+2026-12-10 00:12:41 stage 2: 7200 of 12706 batches done
+2026-12-10 00:21:22 stage 2: 7250 of 12706 batches done
+2026-12-10 00:40:55 stage 2: 7300 of 12706 batches done
+2026-12-10 00:41:18 stage 2: 7350 of 12706 batches done
+2026-12-10 00:42:20 stage 2: 7400 of 12706 batches done
+2026-12-10 00:43:09 stage 2: 7450 of 12706 batches done
+Traceback (most recent call last):
+  File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 666, in <module>
+    main()
+  File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 653, in main
+    results = phase3_stage2(ctx, sel)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 418, in phase3_stage2
+    f.result()
+  File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 373, in s2_task
+    rc = ctx.run([ctx.cfg['texelutil'], '-j', '1', 'proofgame', '-f', '-o', os.path.join(bdir, 'out')] + extra_args,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\pipeline.py", line 118, in run
+    p = subprocess.run(args, stdin=fin, stdout=fout, stderr=subprocess.DEVNULL,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "D:\tools\python\cpython-3.12-windows-x86_64-none\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 1455] The paging file is too small for this operation to complete
+2026-12-10 19:19:41 start/resume: big-9e8 v2 (session 6: stage-2 fix, pi 0.001; pre-registered, do not edit after starting) seed 20261205, 900 chunks x 1000000 draws (pid 6948)
+2026-12-10 19:19:41 code sha256: pipeline.py 10aba6507104c25c estimate.py ac5bbcfe53bc086b retro.py cd2e0096dfde08cf; binaries: cprgen 4ca56de30780cc0a texelutil 462c48c896e792bd
+2026-12-10 19:19:41 phase 1 complete
+2026-12-10 19:19:42 phase 3 (stage 2): 20 of 12706 batches to do
+2026-12-10 19:26:08 phase 3 complete
+2026-12-10 19:26:38 phase 4: retry seed 1 on 507 unresolved positions
+2026-12-10 23:03:35 phase 4: retry seed 2 on 140 unresolved positions
+2026-12-11 00:39:11 phase 4: retry seed 3 on 105 unresolved positions
+2026-12-11 01:40:40 phase 4: retry seed 4 on 90 unresolved positions
+2026-12-11 02:31:52 phase 4: retry seed 5 on 82 unresolved positions
+2026-12-11 03:17:05 phase 4: retry seed 6 on 75 unresolved positions
+2026-12-11 04:03:19 phase 4b: one-ply predecessor fallback on 70 unresolved positions
+2026-12-11 06:29:29 phase 4b: fallback found 7 proofs (each is replayed again in phase 5)
+2026-12-11 06:30:10 phase 5: replayed 50760 proof games, 0 failed
+draws n = 900000000; survivors 74872441 (0.08319); stage-1 illegal 24071370; candidates 50801071 (0.05645)
+stage 2: pi = 0.001; selected 50823; legal 50760, illegal 0, unknown 63 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.821954e+44  SE 9.8434e+40 (phase1 6.614e+40, phase2 7.290e+40)  CI95 [4.820025e+44, 4.823884e+44]
+  unknowns legal:   L = 4.827627e+44  SE 6.6177e+40  CI95 [4.826330e+44, 4.828924e+44]
+  95% interval covering both: [4.820025e+44, 4.828924e+44]
+  relative variance per draw (phase 1): 16.9091
+Tromp convention (m_full, + B 8.18e+39): low 4.821956e+44, high 4.827629e+44, interval [4.820027e+44, 4.828926e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+thread-seconds: gen 18653, stage 1 3316940, stage 2 1986561, retries 328572, fallback 39221
+
+2026-12-11 06:31:16 all phases complete (40295 s this invocation); see results/estimate.txt

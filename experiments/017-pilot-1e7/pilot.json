@@ -1,0 +1,7 @@
+{"name": "pilot-1e7 (session 4)", "outdir": "D:/tools/runs/pilot1e7",
+ "cprgen": "D:/tools/builds/cprgen/cprgen.exe",
+ "texelutil": "D:/tools/builds/texel-patched/texelutil.exe", "mingw_bin": "D:/tools/winlibs/mingw64/bin",
+ "texel_env": {"TEXEL_PATCH_EP": "1", "TEXEL_PATCH_NFI": "1"},
+ "seed": 20261204, "n_chunks": 100, "draws_per_chunk": 100000, "workers": 12, "s1_batch": 200,
+ "s2_seed": 1, "s2_pi": 0.005, "s2_batch": 4, "s2_timeout": 7200,
+ "retry_seeds": [1, 2, 3, 4, 5, 6], "retry_timeout": 3600, "priority": "normal"}

@@ -1,0 +1,26 @@
+draws 10000000; candidates 564026 (recounted from raw files); hist m_cpr {1: 542892, 2: 17012, 3: 3765, 4: 215, 5: 6, 6: 132, 8: 1, 10: 2, 15: 1}
+selection: recomputed 2851, selected.tsv 2851, identical: True
+stage-2 outcomes (own replay): {'legal': 2827, 'illegal': 0, 'unknown': 24}
+  m_cpr low  L         exact 4.7840244523e+44  estimate.json 4.7840244523e+44  rel.diff 1.7e-16
+  m_cpr low  SE        exact 1.0316472832e+42  estimate.json 1.0316472832e+42  rel.diff 0.0e+00
+  m_cpr low  SE_phase1 exact 6.2509363496e+41  estimate.json 6.2509363496e+41  rel.diff 0.0e+00
+  m_cpr low  SE_phase2 exact 8.2070292439e+41  estimate.json 8.2070292439e+41  rel.diff 0.0e+00
+  m_cpr high L         exact 4.8235855520e+44  estimate.json 4.8235855520e+44  rel.diff 0.0e+00
+  m_cpr high SE        exact 6.2749297582e+41  estimate.json 6.2749297582e+41  rel.diff 1.2e-16
+  m_cpr high SE_phase1 exact 6.2749235876e+41  estimate.json 6.2749235876e+41  rel.diff 0.0e+00
+  m_cpr high SE_phase2 exact 0.0000000000e+00  estimate.json 0.0000000000e+00  rel.diff 0.0e+00
+  m_cpr interval95[0] exact 4.7638045370e+44  estimate.json 4.7638045370e+44
+  m_cpr interval95[1] exact 4.8358841884e+44  estimate.json 4.8358841884e+44
+  tromp low  L         exact 4.7840122177e+44  estimate.json 4.7840122177e+44  rel.diff 1.7e-16
+  tromp low  SE        exact 1.0316457341e+42  estimate.json 1.0316457341e+42  rel.diff 1.5e-16
+  tromp low  SE_phase1 exact 6.2509102065e+41  estimate.json 6.2509102065e+41  rel.diff 1.2e-16
+  tromp low  SE_phase2 exact 8.2070292439e+41  estimate.json 8.2070292439e+41  rel.diff 0.0e+00
+  tromp high L         exact 4.8235733174e+44  estimate.json 4.8235733174e+44  rel.diff 0.0e+00
+  tromp high SE        exact 6.2749043062e+41  estimate.json 6.2749043062e+41  rel.diff 1.2e-16
+  tromp high SE_phase1 exact 6.2748975619e+41  estimate.json 6.2748975619e+41  rel.diff 0.0e+00
+  tromp high SE_phase2 exact 0.0000000000e+00  estimate.json 0.0000000000e+00  rel.diff 0.0e+00
+  tromp interval95[0] exact 4.7637923327e+44  estimate.json 4.7637923327e+44
+  tromp interval95[1] exact 4.8358719040e+44  estimate.json 4.8358719040e+44
+largest relative difference vs estimate.json: 3.33e-16
+EXACT (m_cpr + B_omit): low L 4.784024e+44 SE 1.0316e+42; high L 4.823586e+44 SE 6.2749e+41; interval [4.763805e+44, 4.835884e+44]
+RESULT: PASS

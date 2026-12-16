@@ -1,0 +1,11 @@
+sample rows: 1000
+idx values 0..999 contiguous: True
+status counts: {'illegal': 921, 'unknown': 79}
+unknown rows in tsv: 79  distinct: 79
+unknown_79.fen non-blank lines: 79  blank: 0  distinct: 79
+same multiset: True
+same order: True
+in fen file but not tsv-unknown: []
+tsv-unknown but not in fen file: []
+unknown FENs also appearing with another status: []
+duplicate FENs in whole sample: 0

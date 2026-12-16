@@ -1,0 +1,50 @@
+{
+  "spec": "experiments/045-two-king/SPEC_R3.md (3-shard end-to-end smoke test manifest)",
+  "total_subcases": 3,
+  "case000_shards_count": 1,
+  "other31_shards_count": 2,
+  "total_units": 3,
+  "case000_shards": [
+    {
+      "unit_id": "case000_s059of1806",
+      "kind": "case000_shard",
+      "subcase_id": "sub_none_none_noEP",
+      "wc": "-",
+      "bc": "-",
+      "fixp": 0,
+      "case18": "000",
+      "shard_id": 59,
+      "total_shards": 1806,
+      "symmetry_weight": 2,
+      "expected_pairs": 1
+    }
+  ],
+  "other31_shards": [
+    {
+      "unit_id": "sub_KQ_kq_noEP_s000of001",
+      "kind": "subcase_shard",
+      "subcase_id": "sub_KQ_kq_noEP",
+      "wc": "KQ",
+      "bc": "kq",
+      "fixp": 0,
+      "case18": "220",
+      "shard_id": 0,
+      "total_shards": 1,
+      "symmetry_weight": 1,
+      "expected_pairs": 1
+    },
+    {
+      "unit_id": "sub_K_kq_noEP_s000of001",
+      "kind": "subcase_shard",
+      "subcase_id": "sub_K_kq_noEP",
+      "wc": "K",
+      "bc": "kq",
+      "fixp": 0,
+      "case18": "120",
+      "shard_id": 0,
+      "total_shards": 1,
+      "symmetry_weight": 1,
+      "expected_pairs": 1
+    }
+  ]
+}

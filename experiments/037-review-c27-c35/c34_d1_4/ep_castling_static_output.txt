@@ -1,0 +1,12 @@
+EP (KPvKP, both colours): static D1 e.p. positions = 87572; pre-push illegal = 2840; rest = 84732
+  castling mask K    : static=  56798  locked-only STM= 14055  general STM (incl. home-rank pawns)= 14506
+  castling mask KQ   : static=     95  locked-only STM=    56  general STM (incl. home-rank pawns)=    56
+  castling mask Kk   : static=      2  locked-only STM=     2  general STM (incl. home-rank pawns)=     2
+  castling mask Kq   : static=      2  locked-only STM=     2  general STM (incl. home-rank pawns)=     2
+  castling mask Q    : static=  56261  locked-only STM= 14053  general STM (incl. home-rank pawns)= 14504
+  castling mask Qk   : static=      2  locked-only STM=     2  general STM (incl. home-rank pawns)=     2
+  castling mask Qq   : static=      2  locked-only STM=     2  general STM (incl. home-rank pawns)=     2
+  castling mask k    : static=  56798  locked-only STM= 14055  general STM (incl. home-rank pawns)= 14506
+  castling mask kq   : static=     95  locked-only STM=    56  general STM (incl. home-rank pawns)=    56
+  castling mask q    : static=  56261  locked-only STM= 14053  general STM (incl. home-rank pawns)= 14504
+Castling (all non-empty masks, 4 men): static = 226316; locked-only STM = 56336; general STM = 58140; rest = 168176

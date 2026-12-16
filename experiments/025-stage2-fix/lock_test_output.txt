@@ -1,0 +1,9 @@
+03:14:56 processes matching before start: []
+03:15:02 R2 (second runner) rc=1; message: another runner is already working on D:/tools/runs/s6_lock (it holds D:/tools/runs/s6_lock\runner.lock). Nothing was changed. To watch it use status.cmd; to stop it use stop_big.cmd.
+03:15:02 R1 still running after R2: True
+03:15:05 processes before stop_big.cmd: 2 (['28660 python.exe', '29348 python.exe'])
+03:15:05 stop_big.cmd output: 'stopping runner pid 28660 and everything it started\nPress any key to continue . . .' stderr: ''
+03:15:09 R1 exit code after stop: 1; processes left: []
+03:16:20 R3 (resume) rc=0
+03:16:20 vs final-code smoke run D:/tools/runs/s6_smoke_final: 19 files same, 0 different; estimate SAME
+03:16:20 RESULT: second runner refused True; stop_big.cmd stops everything True; resume identical True -> PASS

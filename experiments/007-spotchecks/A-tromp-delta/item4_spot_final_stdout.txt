@@ -1,0 +1,5 @@
+{
+ "python-chess": 285,
+ "texel illegal: No possible last move, all moves rejected": 7,
+ "texel illegal: Other": 8
+}

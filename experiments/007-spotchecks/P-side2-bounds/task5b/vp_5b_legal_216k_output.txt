@@ -1,0 +1,7 @@
+﻿=== V-P Clean-Room Task 5b Zero-False-Exclusion Legal Audit ===
+  external\ChessPositionRanking\Texel.out.94903        n= 56011  fail(BC=0 adjK=0 loc=0 far=0 mA=0 mB=0)
+  external\ChessPositionRanking\Texel.out.95544        n= 56743  fail(BC=0 adjK=0 loc=0 far=0 mA=0 mB=0)
+  D:\tools\tmp\vp_bounds\pilot_s2_and_022.txt          n=  2850  fail(BC=0 adjK=0 loc=0 far=0 mA=0 mB=0)
+  experiments\009-pilot-10k\texel_final_out.txt        n=   569  fail(BC=0 adjK=0 loc=0 far=0 mA=0 mB=0)
+  external\ChessPositionRanking\sortedRnd100kLegalFENs n=100000  fail(BC=0 adjK=0 loc=0 far=0 mA=0 mB=0)
+  GRAND TOTAL: n=216173  fail(BC=0 adjK=0 loc=0 far=0 mA=0 mB=0)  [1.14s]

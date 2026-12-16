@@ -1,0 +1,1 @@
+cert_engine.exe --input budget20x_one.fen --out budget20x_one_output.jsonl --max-nodes 400000000 --max-kernels 4000000 --max-retro 4 --max-rank-branches 64  (wall 2m23s, 2026-12-07 ~22:12)

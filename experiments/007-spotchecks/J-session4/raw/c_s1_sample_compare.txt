@@ -1,0 +1,2 @@
+sample 2000 survivors; identical full lines (all tokens) 2000; identical status 2000
+(pilot status, re-run status) counts: {('unknown:', 'unknown:'): 1339, ('illegal:', 'illegal:'): 661}

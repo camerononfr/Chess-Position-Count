@@ -1,0 +1,6 @@
+8,9c8,9
+< import { getCPRTable, unrankFEN, readFEN } from '../001-tromp-reproduction/tromp_cpr.mjs';
+< import { classifyStaticSound } from '../002-pilot-pipeline/classifier.mjs';
+---
+> import { getCPRTable, unrankFEN, readFEN } from '../../001-tromp-reproduction/tromp_cpr.mjs';
+> import { classifyStaticSound } from '../../002-pilot-pipeline/classifier.mjs';

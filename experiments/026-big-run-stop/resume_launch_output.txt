@@ -1,0 +1,3 @@
+﻿Started the big run in the background at 2026-12-05 09:05:38 (cmd pid 712).
+Command: cmd.exe /c ""C:\Users\eljay\Music\Chess Positions\experiments\018-big-run\run_big.cmd" detached"
+It has no window. Watch it with status.cmd or D:\tools\runs\big9e8\progress.log; stop it with stop_big.cmd.

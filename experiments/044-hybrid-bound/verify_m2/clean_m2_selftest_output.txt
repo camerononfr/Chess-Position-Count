@@ -1,0 +1,8 @@
+=== clean_m2_counter Self-Test Suite (COMPUTED) ===
+[Self-Test 1] Mode A DFA layer sizes: [1, 7, 9, 17, 28, 33, 41, 45, 7]
+[Self-Test 1] Exhaustive 7^8 = 5764801 / 5,764,801 Mode A DFA == Interval DP == Reversed: PASS
+[Self-Test 2] Naive 256-mask 8-ray c3 == 3-Stage Outward (S_0..S_8 > 0 exact), and full Mode-A a1 == direct h1: PASS
+  a1 D1 R1 K_far==0 = 18874829257037210327669361988935015277014967
+  a1 D1 R2 K_far==0 = 15286673519539300925353351742482997927309951
+[Self-Test 2B] 27-mask 3-near-file d4 Mode-A naive == Merged Stage-3 == direct e4: PASS
+ALL SELF-TESTS PASSED in 737.692 s

@@ -1,0 +1,18 @@
+static-illegal rows: 9158
+seed=2026120362 picked=300
+static reason: [confirmed by python-chess, needs texel]
+  Both Kings in Check                           [151, 0]
+  Side Not To Move in Check                     [56, 0]
+  Adjacent Kings                                [36, 0]
+  Illegal Opposing Pawn Budget                  [0, 15]
+  No Possible Last Move (1-ply retro)           [0, 14]
+  Triple+ Check                                 [13, 0]
+  Illegal Promotion Budget Exceeded             [0, 8]
+  Illegal Capture-Promotion Budget              [0, 6]
+  Illegal Corner Bishop (bBh8 with bPg7)        [0, 1]
+specific static reason reproduced by python-chess:
+  ('Adjacent Kings', True): 36
+  ('Both Kings in Check', True): 151
+  ('Side Not To Move in Check', True): 56
+  ('Triple+ Check', True): 13
+python-chess confirmed: 256  texel needed: 44

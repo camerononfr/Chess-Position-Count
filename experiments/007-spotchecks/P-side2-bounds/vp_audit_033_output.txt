@@ -1,0 +1,53 @@
+﻿=== 1. SHA-256 & BYTE-SIZE MANIFEST VERIFICATION (033/README.md �7) ===
+  PASS [Manifest entry count == 16] found 16
+  PASS [SHA256+size bounds_counter.cpp] bytes=99812 sha=9fe3e9a2e319...
+  PASS [SHA256+size mc_and_legal_audit.cpp] bytes=18597 sha=9013d699a415...
+  PASS [SHA256+size verify_unit.py] bytes=14890 sha=f01f505fd256...
+  PASS [SHA256+size combine_and_report.py] bytes=8673 sha=7f0c85060611...
+  PASS [SHA256+size soundness_proof.md] bytes=44251 sha=0f1b479df183...
+  PASS [SHA256+size out_bc_head.txt] bytes=3102 sha=32970223a57e...
+  PASS [SHA256+size out_bc_cpr.txt] bytes=3101 sha=9cae6dad214f...
+  PASS [SHA256+size out_adjk_head.txt] bytes=7682 sha=33d436f4986f...
+  PASS [SHA256+size out_adjk_cpr.txt] bytes=7681 sha=1fadaec21a2b...
+  PASS [SHA256+size out_local_head.txt] bytes=7656 sha=0ce9f887d041...
+  PASS [SHA256+size out_local_cpr.txt] bytes=7655 sha=11ed3076cc95...
+  PASS [SHA256+size out_bonf2_case000.txt] bytes=13615 sha=2eb9e236710d...
+  PASS [SHA256+size out_bonf2_mirror_check.txt] bytes=452 sha=876e41726263...
+  PASS [SHA256+size verify_unit_output.txt] bytes=2222 sha=728cdb86ca8d...
+  PASS [SHA256+size combine_output.txt] bytes=2160 sha=4d752e29e0e5...
+  PASS [SHA256+size mc_and_legal_audit_output.txt] bytes=2539 sha=0ac954b52284...
+  PASS [No unlisted files in 033/] extra=[]
+
+=== 2. ZERO-BINARY HYGIENE CHECK ===
+  PASS [Zero binaries in 033/] found=[]
+  PASS [Zero binaries in P-side2-bounds/] found=[]
+
+=== 3. PRIORITY HYGIENE IN ALL 033 CODE FILES ===
+  PASS [BELOW_NORMAL in bounds_counter.cpp] 
+  PASS [BELOW_NORMAL in combine_and_report.py] 
+  PASS [BELOW_NORMAL in mc_and_legal_audit.cpp] 
+  PASS [BELOW_NORMAL in verify_unit.py] 
+
+=== 4. SOUNDNESS_PROOF.MD �5 EXACT OVERFLOW-BOUND VERIFICATION ===
+  PASS [C(64,32) < 2^61] C(64,32)=1832624140942590534
+  PASS [20! < 2^62] 20!=2432902008176640000
+  PASS [Pawn DP max single == 122,773,081,626,795,600 < 2^57] computed=122,773,081,626,795,600
+  PASS [Pawn DP sum all == 508,086,987,324,117,942 < 2^59] computed=508,086,987,324,117,942
+  PASS [beta bound 3^13*C(64,13) == 20,944,396,152,081,404,352 < 2^65] computed=20,944,396,152,081,404,352
+  PASS [28 * C16_head < 2^157] bits=157
+
+=== 5. CROSS-CHECK 033 MC & LEGAL AUDIT VS V-P INDEPENDENT RUNS ===
+  PASS [1M MC N_bc_cpr == VP N_BC(cpr)] 033=5.269506e+45 VP=5.269506e+45
+  PASS [1M MC N_adjk_cpr == VP N_adjK(cpr)] 033=4.727684e+45 VP=4.727684e+45
+  PASS [1M MC N_local_cpr == VP N_local(cpr)] 033=2.025841e+45 VP=2.025841e+45
+  PASS [1M MC N_local_000 == VP U_local(000)] 033=2.002751e+45 VP=2.002751e+45
+  PASS [1M MC S1_000 == VP S1(000)] 033=9.570928e+44 VP=9.570928e+44
+  PASS [1M MC S2_000 == VP S2(000)] 033=1.802699e+44 VP=1.802699e+44
+  PASS [1M MC B2_000 == VP Bonf2(000)] 033=1.225928e+45 VP=1.225928e+45
+  PASS [1M MC N_bonf2_000_comb == VP N_hybrid(Bonf2_000+Loc17)] 033=1.249018e+45 VP=1.249018e+45
+  PASS [1M MC S1_all_cpr == VP S1(cpr,all)] 033=9.673764e+44 VP=9.673764e+44
+  PASS [1M MC S2_all_cpr == VP S2(cpr,all)] 033=1.819789e+44 VP=1.819789e+44
+  PASS [1M MC N_bonf2_all_cpr == VP N_bonf2(cpr,all)] 033=1.240444e+45 VP=1.240444e+45
+  PASS [Legal 116,173 subtotal == 0 failures in both 033 & VP] 
+
+=== AUDIT SUMMARY: 42/42 CHECKS PASSED, 0 FAILURES ===

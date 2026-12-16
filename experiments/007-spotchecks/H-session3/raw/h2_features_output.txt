@@ -1,0 +1,8 @@
+legal positions in C:/Users/eljay/Music/Chess Positions/external/ChessPositionRanking/Texel.out.94903: 56011
+rows checked: 1000000 (stride 1); legal draws among them: 56011 (0.0560)
+rule        fires   share    95%hw   rows agreeing with feat1m.tsv   fires on legal
+adjK        102541  0.1025   0.0006   1000000/1000000   0
+ntmChk      739411  0.7394   0.0009   1000000/1000000   0
+tmChecks                              1000000/1000000
+tm3         123214  0.1232   0.0006   1000000/1000000   0
+budColour   393349  0.3933   0.0010   1000000/1000000   0

@@ -1,0 +1,20 @@
+{
+  "toy_total_wtm": 34080,
+  "toy_total_all": 68160,
+  "toy_bf_size": 68160,
+  "toy_exact_bijection": true,
+  "toy_roundtrip_failures": 0,
+  "toy_chi2": 83.95896949888252,
+  "toy_p": 0.8600992858227212,
+  "toy_obs_rej_rate": 0.92405,
+  "toy_exp_rej_rate": 0.9230046948356807,
+  "adv_S": 257,
+  "adv_chi2": 260.98,
+  "adv_p": 0.4020138686729062,
+  "real_S": "1003885674753729960546325643446745282484163558",
+  "real_bits": 150,
+  "real_chi2": 90.516,
+  "real_p": 0.01316679831147536,
+  "real_obs_rej_rate": 0.421375,
+  "real_exp_rej_rate": 0.42172333822383484
+}

@@ -1,0 +1,2 @@
+family KRvKB (white R, black B): static wtm=10780728 btm=11832464 total=22613192 | no-1ply-predecessor wtm=38274 btm=1756 total=40030
+  pass 2: alive at 1 ply, no alive quiet in-family predecessor, no un-promotion/un-castling predecessor (candidates, 5-man un-captures checked separately): wtm=870 btm=8146 total=9016

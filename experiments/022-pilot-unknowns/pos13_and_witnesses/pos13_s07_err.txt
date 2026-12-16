@@ -1,0 +1,41 @@
+Finding proof kernel for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 80 queue: 0 nodes: 0 time: 1.66893e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00250244
+min cost: 80 queue: 0 nodes: 0 time: 7.15256e-07
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.0019331
+kernel: [ wxPb1, wPe0xRf2, wPh0xNg2, bPc1xPd0 ]
+nVars:28 nConstr:25
+CSP nodes: 28
+found:2 nodes:20360 csp:1 cspNodes:28
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wxb7, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNb8-g5, wPh4xg5, bPc7-c6, bPc6-c5, wPd2-d3, wPd3-d4, bPc5xd4 ]
+nodes: 260 new extKernel: [ wNb1-a3, wNa3-c4, wNc4-a5, wNa5xb7, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bNb8-c6, wNb7-a5, bLBc8-a6, bPg7-g6, bPg6-g5, bRa8-b8, bRb8-b3, bRb3-h3, bRh3-h6, bRh6-g6, bRg6-g7, bRg7-f7, wPe6xf7, wPh2-h3, wPh3-h4, bLBa6-e2, bLBe2-g4, bLBg4-h3, bPg5-g4, bNc6-d4, bNd4-f3, bNf3-g5, wPh4xg5, bPc7-c6, bPc6-c5, wPd2-d3, wPd3-d4, bPc5xd4 ]
+min cost: 34 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-1 p:-1 sp:1
+bound: 19 -w 1:5 queue: 244 nodes: 16 time: 0.00286698
+h4 g5 d4 c5 e4 cxd4 e5 f6 e6 Nc6 Qe2 Ne5 Qa6 Nf7 Qxb7
+min cost: 36 queue: 541 nodes: 45 time: 0.00531387
+bound: 13 -w 1:5 queue: 736 nodes: 60 time: 0.00699759
+h4 g5 d4 c5 e4 cxd4 e5 f6 e6 Nc6 Qe2 Ne5 Qa6 Nf7 Qxb7 Rb8 Qb6 Ba6 Na3 Bc4 Qb4 Rb5 Qb3
+min cost: 38 queue: 829 nodes: 64 time: 0.00767612
+bound: 5 -w 1:5 queue: 1066 nodes: 78 time: 0.00975657
+h4 g5 d4 c5 e4 cxd4 e5 f6 e6 Nc6 Qe2 Ne5 Qa6 Nf7 Qxb7 Rb8 Qb6 Ba6 Na3 Bc4 Qb4 Rb5 Qb3 Be2 Qd5 Bg4 Nc4 Bh3 Na5 g4 Qf3 Rg5 hxg5
+min cost: 40 queue: 1082 nodes: 80 time: 0.0099926
+min cost: 42 queue: 1166 nodes: 87 time: 0.0105262
+min cost: 44 queue: 3006 nodes: 252 time: 0.018065
+bound: 1 -w 1:5 queue: 4406 nodes: 394 time: 0.0225453
+h4 g5 d4 c5 e4 cxd4 e5 f6 e6 Nc6 Qe2 Ne5 Qa6 Nf7 Qxb7 Rb8 Qb6 Ba6 Na3 Bc4 Qb4 Rb5 Qb3 Be2 Qd5 Bg4 Nc4 Bh3 Na5 g4 Qf3 Rg5 hxg5 Qc8 exf7+ Kd8 Nc4 Kc7 Na5 Kd6 Qd1
+42 -w 1:5 queue: 4405 nodes: 395 time: 0.0226185
+h4 g5 d4 c5 e4 cxd4 e5 f6 e6 Nc6 Qe2 Ne5 Qa6 Nf7 Qxb7 Rb8 Qb6 Ba6 Na3 Bc4 Qb4 Rb5 Qb3 Be2 Qd5 Bg4 Nc4 Bh3 Na5 g4 Qf3 Rg5 hxg5 Qc8 exf7+ Kd8 Nc4 Kc7 Na5 Kd6 Qd1 Qd8
+nodes: 395 time: 0.0226965
+Path solution: -w 1:5 nodes: 5000 len: 42
+Finding proof game for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 65577 queue: 0 nodes: 0 time: 2.86102e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-3 sP:0
+q:1 r:0 bd:0 bl:1 n:0 p:-2 sp:0
+nodes: 1 time: 0.000178099

@@ -1,0 +1,1 @@
+﻿SCAN_FENS_COMPLETE draws=1000000 legal=56011 mm_head=0 diff_cpr=16 sec=6.503

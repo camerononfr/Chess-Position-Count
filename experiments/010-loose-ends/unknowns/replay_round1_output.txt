@@ -1,0 +1,4 @@
+OK    150 plies  2N2n2/N4nr1/2Q3N1/4bbrp/b1p2n2/5P2/KbkpPQQP/Q3R1NB w - -
+OK    167 plies  N4r2/rP1nknK1/Q1B1R1P1/P6p/Q2Q3p/Q3r2b/1bN1p3/1rn1Nq2 b - -
+OK    161 plies  k1KQr2R/PBn2p1b/4p1B1/1r1bnBRN/4P3/nq1R1Qb1/5Pqq/B4N2 b - -
+replayed OK: 3, failed: 0; python-chess 1.11.2

@@ -1,0 +1,38 @@
+=== Experiment 035: Unreachability Taxonomy (Full 4-Man Counts) ===
+U_1_blocked_bishop_check_or_c1_desc               205436
+U_1_blocked_knight_check                            3244
+U_1_blocked_queen_check                             1184
+U_1_blocked_rook_check                             28340
+U_1_corner_bishop_check_or_c1_desc                512140
+U_1_double_check_impossible                      6753712
+U_1_home_rank_pawn_check                          745032
+U_1_other_pawn_check                                 508
+U_1_retro_stalemate_or_c1_desc                     24580
+U_2plus_KBBvK                                        876
+U_2plus_KBNvK                                       1020
+U_2plus_KBPvK                                        700
+U_2plus_KBvKP                                        116
+U_2plus_KNNvK                                         64
+U_2plus_KNPvK                                         84
+U_2plus_KPPvK                                         24
+U_2plus_KQBvK                                       1236
+U_2plus_KQNvK                                        272
+U_2plus_KQPvK                                        116
+U_2plus_KQQvK                                       1192
+U_2plus_KQRvK                                        448
+U_2plus_KRBvK                                       2212
+U_2plus_KRNvK                                        712
+U_2plus_KRPvK                                        400
+U_2plus_KRvKB                                         40
+U_2plus_KRvKP                                         20
+U_C1_KBPvK_corner_bishop                           26612
+U_EP_prepush_illegal                                2840
+U_EP_2plus                                             0
+
+--- Castling Unreachability Breakdown (Full 4-Man Counts) ---
+U_C_STM_theorem                                   58,140
+U_C_1ply_retro                                     8,382
+U_C_2plus_retro                                        0
+TOTAL_UNREACHABLE_U4                           8,379,682
+EXACT_REACHABLE_D1_4                       1,027,108,846
+STATIC_UNIVERSE_S4                         1,035,488,528

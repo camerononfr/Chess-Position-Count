@@ -1,0 +1,16 @@
+﻿=== V-Q Layer 7: Complete Partition, Manifest, & Cross-Architecture Reconciliation ===
+[7a] Repo hygiene: 0 .exe files in experiments/035-exact-4man-count/ -> PASS
+[7b] Manifest SHA-256 integrity: 68/69 PASS, MISMATCHES: ['exp_files/finalize_output.txt']
+[7c] Family reconciliation: 26/30 exact match between V-Q Arch A and 035
+[7d] Castling family reconciliation: 10/10 exact match (Arch A un-reduced vs 035)
+[7e] DISCREPANCIES DETECTED (9):
+  - manifest SHA mismatch: exp_files/finalize_output.txt
+  - nc_reached: VQ=1,026,864,320, 035=1,026,864,360, exp=1,026,864,320
+  - nc_unreached: VQ=8,310,320, 035=8,310,280, exp=8,310,320
+  - d1_4: VQ=1,027,108,846, 035=1,027,108,886, exp=1,027,108,846
+  - d1_le4: VQ=1,031,004,320, 035=1,031,004,360, exp=1,031,004,320
+  - fam KRPvK: VQ_full=36,070,986 vs 035_full=36,070,996 (delta=-10; VQ_one_wtm/btm=7,876,516/10,158,977 vs 035=7,876,516/10,158,982; VQ left_wk=9,017,746, right_wk=9,017,747)
+  - fam KRRvK: VQ_full=21,571,030 vs 035_full=21,571,040 (delta=-10; VQ_one_wtm/btm=4,162,592/6,622,923 vs 035=4,162,592/6,622,928; VQ left_wk=5,392,757, right_wk=5,392,758)
+  - fam KQRvK: VQ_full=39,658,454 vs 035_full=39,658,464 (delta=-10; VQ_one_wtm/btm=6,911,072/12,918,155 vs 035=6,911,072/12,918,160; VQ left_wk=9,914,613, right_wk=9,914,614)
+  - fam KRvKN: VQ_full=46,627,478 vs 035_full=46,627,488 (delta=-10; VQ_one_wtm/btm=10,780,534/12,533,205 vs 035=10,780,534/12,533,210; VQ left_wk=11,656,869, right_wk=11,656,870)
+LAYER 7 FULL VERDICT: FAIL (9 discrepancies, 0.46 s)

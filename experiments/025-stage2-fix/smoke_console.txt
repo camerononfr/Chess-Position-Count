@@ -1,0 +1,26 @@
+2026-12-05 00:47:27 start/resume: s6-smoke seed 6061, 3 chunks x 3000 draws (pid 36616)
+2026-12-05 00:47:27 phase 1: 3 of 3 chunks to do
+2026-12-05 00:47:29 gen c000000 done in 1.8 s
+2026-12-05 00:47:31 gen c000001 done in 1.9 s
+2026-12-05 00:47:33 gen c000002 done in 1.9 s
+2026-12-05 00:47:33 s1 c000000: 245 survivors, 74 illegal, 171 candidates, 3 thread-s
+2026-12-05 00:47:33 s1 c000001: 228 survivors, 82 illegal, 146 candidates, 3 thread-s
+2026-12-05 00:47:36 s1 c000002: 234 survivors, 72 illegal, 162 candidates, 4 thread-s
+2026-12-05 00:47:36 phase 1 complete
+2026-12-05 00:47:36 phase 2: selected 41 candidates (pi = 0.1)
+2026-12-05 00:47:36 phase 3 (stage 2): 11 of 11 batches to do
+2026-12-05 00:48:47 phase 3 complete
+2026-12-05 00:48:48 phase 5: replayed 41 proof games, 0 failed
+draws n = 9000; survivors 707 (0.07856); stage-1 illegal 228; candidates 479 (0.05322)
+stage 2: pi = 0.1; selected 41; legal 41, illegal 0, unknown 0 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.565430e+44  SE 2.0400e+43 (phase1 2.040e+43, phase2 0.000e+00)  CI95 [4.165607e+44, 4.965253e+44]
+  unknowns legal:   L = 4.565430e+44  SE 2.0400e+43  CI95 [4.165607e+44, 4.965253e+44]
+  95% interval covering both: [4.165607e+44, 4.965253e+44]
+  relative variance per draw (phase 1): 17.9693
+Tromp convention (m_full, + B 8.18e+39): low 4.565446e+44, high 4.565446e+44, interval [4.165623e+44, 4.965269e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+thread-seconds: gen 0, stage 1 10, stage 2 348, retries 0
+
+2026-12-05 00:48:48 all phases complete (80 s this invocation); see results/estimate.txt
+EXIT 0

@@ -1,0 +1,213 @@
+=== MILESTONE 1: GAP DECOMPOSITION & STAGE-1 REJECTION AUDIT ===
+Python: 3.12.16, PID: 23316
+
+[1M SCAN COMPLETE] n=1000000 elapsed=129.77s head_mism=0 c6_diffs=16 bc_bud_diffs_noep=0
+[PILOT1E7 SCAN COMPLETE] draws=10000000 surv=831706 elapsed=53.15s
+
+====================================================================================================
+SECTION 1: EXACT PROVEN / COMPUTED LADDER ANCHORS & 1M VALIDATION
+====================================================================================================
+  01_BC                      exact_head=  5.277601e+45 exact_cpr=  5.276902e+45 1M_BC_HT=  5.269506e+45 +/- 4.279e+42 (z=-1.73)
+  02_BC_adjK                 exact_head=  4.735431e+45 exact_cpr=  4.734803e+45 1M_BC_HT=  4.727684e+45 +/- 4.358e+42 (z=-1.63)
+  03_BC_adjK_local           exact_head=  2.030499e+45 exact_cpr=  2.030206e+45 1M_BC_HT=  2.025841e+45 +/- 3.690e+42 (z=-1.18)
+  04a_033_bonf2              exact_head=  1.253672e+45 exact_cpr=  1.253379e+45 1M_BC_HT=  1.249018e+45 +/- 3.070e+42 (z=-1.42)
+  04b_036_A2_bonf2           exact_head=  1.245134e+45 exact_cpr=  1.244939e+45 1M_BC_HT=  1.240444e+45 +/- 3.061e+42 (z=-1.47)
+  05a_C35_Bonf2_ModeB_le4    exact_head=  1.003886e+45 exact_cpr=  1.003691e+45 1M_BC_HT=  9.998169e+44 +/- 2.793e+42 (z=-1.39)
+
+====================================================================================================
+SECTION 2: FULL GAP LADDER � URPOSITIONS (TROMP & BC) vs DISTINCT D1 POSITIONS (1M SAMPLE)
+====================================================================================================
+Rung                             |  Tromp-Urpos |          BC-Urpos (SE) |       Distinct D1 (SE) | BC Infl |   Excess BC ( Cut%) |  D1/L
+-----------------------------------------------------------------------------------------------------------------------------------------
+00_Tromp_cpr                     |  8.72671e+45 | 5.26951e+45 (4.28e+42) | 8.60314e+45 (7.62e+41) |  0.6125 | -3.3336e+45 (-63.26%) | 17.84x
+01_BC                            |  5.29392e+45 | 5.26951e+45 (4.28e+42) | 5.19116e+45 (4.24e+42) |  1.0151 |  7.8347e+43 ( 1.49%) | 10.76x
+02_BC_adjK                       |  4.74966e+45 | 4.72768e+45 (4.36e+42) | 4.65739e+45 (4.31e+42) |  1.0151 |  7.0299e+43 ( 1.49%) |  9.66x
+03_BC_adjK_local                 |  2.03565e+45 | 2.02584e+45 (3.69e+42) | 1.99347e+45 (3.64e+42) |  1.0162 |  3.2373e+43 ( 1.60%) |  4.13x
+04a_033_bonf2                    |  1.25562e+45 | 1.24902e+45 (3.07e+42) | 1.22736e+45 (3.03e+42) |  1.0176 |  2.1654e+43 ( 1.73%) |  2.54x
+04b_036_A2_bonf2                 |  1.24688e+45 | 1.24044e+45 (3.06e+42) | 1.21910e+45 (3.02e+42) |  1.0175 |  2.1340e+43 ( 1.72%) |  2.53x
+04c_exact_NTM                    |  1.23009e+45 | 1.22370e+45 (3.03e+42) | 1.20254e+45 (2.99e+42) |  1.0176 |  2.1161e+43 ( 1.73%) |  2.49x
+05a_C35_Bonf2_ModeB_le4          |  1.00455e+45 | 9.99817e+44 (2.79e+42) | 9.81744e+44 (2.75e+42) |  1.0184 |  1.8072e+43 ( 1.81%) |  2.04x
+05b_exact_NTM_ModeB_le4_000      |  9.90098e+44 | 9.85402e+44 (2.77e+42) | 9.67492e+44 (2.72e+42) |  1.0185 |  1.7910e+43 ( 1.82%) |  2.01x
+05c_exact_NTM_ModeB_le4_all18    |  9.86738e+44 | 9.82095e+44 (2.76e+42) | 9.64304e+44 (2.72e+42) |  1.0184 |  1.7791e+43 ( 1.81%) |  2.00x
+05d_exact_NTM_ModeB_all_all18    |  9.86546e+44 | 9.81903e+44 (2.76e+42) | 9.64112e+44 (2.72e+42) |  1.0185 |  1.7791e+43 ( 1.81%) |  2.00x
+05e_local_ModeB_le4_all18        |  1.64656e+45 | 1.63925e+45 (3.41e+42) | 1.61198e+45 (3.37e+42) |  1.0169 |  2.7274e+43 ( 1.66%) |  3.34x
+05f_local_ModeB_all_all18        |  1.64632e+45 | 1.63901e+45 (3.41e+42) | 1.61173e+45 (3.37e+42) |  1.0169 |  2.7274e+43 ( 1.66%) |  3.34x
+06a_local_B1_B2                  |  1.61517e+45 | 1.60731e+45 (3.39e+42) | 1.58082e+45 (3.34e+42) |  1.0168 |  2.6495e+43 ( 1.65%) |  3.28x
+06b_local_ModeB_all_N1_B1_B2     |  1.28090e+45 | 1.27543e+45 (3.09e+42) | 1.25427e+45 (3.04e+42) |  1.0169 |  2.1158e+43 ( 1.66%) |  2.60x
+06c_exact_NTM_B2                 |  9.80499e+44 | 9.75237e+44 (2.75e+42) | 9.57741e+44 (2.71e+42) |  1.0183 |  1.7496e+43 ( 1.79%) |  1.99x
+06d_exact_NTM_B1_B2              |  9.75097e+44 | 9.69939e+44 (2.75e+42) | 9.52720e+44 (2.71e+42) |  1.0181 |  1.7219e+43 ( 1.78%) |  1.98x
+06e_exact_NTM_ModeB_all_N1_B1_B2 |  7.65856e+44 | 7.62350e+44 (2.47e+42) | 7.48689e+44 (2.43e+42) |  1.0182 |  1.3661e+43 ( 1.79%) |  1.55x
+07_all_static_013                |  7.20870e+44 | 7.17400e+44 (2.40e+42) | 7.05350e+44 (2.37e+42) |  1.0171 |  1.2051e+43 ( 1.68%) |  1.46x
+08_Stage1_cand_1M                |  4.88897e+44 | 4.87761e+44 (2.01e+42) | 4.79182e+44 (1.98e+42) |  1.0179 |  8.5785e+42 ( 1.76%) |  0.99x
+09_True_Legal_1M                 |  4.88792e+44 | 4.87656e+44 (2.01e+42) | 4.79082e+44 (1.98e+42) |  1.0179 |  8.5741e+42 ( 1.76%) |  0.99x
+
+Bonferroni-2 Overshoot (all-18 A2 minus exact_NTM, K_far >= 3):
+  BC-urpos overshoot = 1.674802e+43 +/- 4.535e+41 (1.35% of A2)
+  D1-pos   overshoot = 1.656839e+43 +/- 4.477e+41
+  K_far distribution inside 03_local (BC-urpos share / D1 share):
+    K_far=0: BC_share=60.404% (1.2237e+45) | D1_share=60.324% (1.2025e+45) | bonf2_wt=1
+    K_far=1: BC_share=32.214% (6.5261e+44) | D1_share=32.263% (6.4315e+44) | bonf2_wt=0
+    K_far=2: BC_share= 6.657% (1.3486e+44) | D1_share= 6.683% (1.3323e+44) | bonf2_wt=0
+    K_far=3: BC_share= 0.677% (1.3711e+43) | D1_share= 0.682% (1.3601e+43) | bonf2_wt=1
+    K_far=4: BC_share= 0.046% (9.2503e+41) | D1_share= 0.046% (9.1049e+41) | bonf2_wt=3
+    K_far=5: BC_share= 0.002% (4.3634e+40) | D1_share= 0.002% (3.9270e+40) | bonf2_wt=6
+
+====================================================================================================
+SECTION 3: URPOSITION MULTIPLICITY DISTRIBUTIONS (m_BC and m_cpr) AT KEY RUNGS (1M)
+====================================================================================================
+
+  Rung 00_Tromp_cpr (raw=1000000, Tromp_infl=1.01436, excess_Tromp=1.2358e+44 = 1.42%):
+    m_cpr m=1   : D1_share=98.784%  Tromp_urpos_share=97.385%  excess_share=  0.00%
+    m_cpr m=2   : D1_share= 1.012%  Tromp_urpos_share= 1.996%  excess_share= 70.48%
+    m_cpr m=3   : D1_share= 0.192%  Tromp_urpos_share= 0.569%  excess_share= 26.80%
+    m_cpr m=4   : D1_share= 0.009%  Tromp_urpos_share= 0.034%  excess_share=  1.82%
+    m_cpr m=5   : D1_share= 0.001%  Tromp_urpos_share= 0.003%  excess_share=  0.14%
+    m_cpr 6..10 : D1_share= 0.002%  Tromp_urpos_share= 0.013%  excess_share=  0.76%
+    max observed m_cpr = 10
+
+  Rung 01_BC (raw=606634, BC_infl=1.01509, Tromp_infl=1.01980, excess_BC=7.8347e+43 = 1.49%):
+    m_BC m=1   : D1_share=98.685%  BC_urpos_share=97.217%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.137%  BC_urpos_share= 2.240%  excess_share= 75.34%
+    m_BC m=3   : D1_share= 0.168%  BC_urpos_share= 0.496%  excess_share= 22.23%
+    m_BC m=4   : D1_share= 0.008%  BC_urpos_share= 0.032%  excess_share=  1.60%
+    m_BC m=5   : D1_share= 0.000%  BC_urpos_share= 0.002%  excess_share=  0.12%
+    m_BC 6..10 : D1_share= 0.002%  BC_urpos_share= 0.013%  excess_share=  0.72%
+    max observed m_BC = 10
+
+  Rung 03_BC_adjK_local (raw=233267, BC_infl=1.01624, Tromp_infl=1.02116, excess_BC=3.2373e+43 = 1.60%):
+    m_BC m=1   : D1_share=98.592%  BC_urpos_share=97.017%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.208%  BC_urpos_share= 2.377%  excess_share= 74.39%
+    m_BC m=3   : D1_share= 0.188%  BC_urpos_share= 0.555%  excess_share= 23.16%
+    m_BC m=4   : D1_share= 0.009%  BC_urpos_share= 0.037%  excess_share=  1.72%
+    m_BC m=5   : D1_share= 0.000%  BC_urpos_share= 0.002%  excess_share=  0.12%
+    m_BC 6..10 : D1_share= 0.002%  BC_urpos_share= 0.012%  excess_share=  0.61%
+    max observed m_BC = 10
+
+  Rung 04c_exact_NTM (raw=140957, BC_infl=1.01760, Tromp_infl=1.02291, excess_BC=2.1161e+43 = 1.73%):
+    m_BC m=1   : D1_share=98.482%  BC_urpos_share=96.779%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.294%  BC_urpos_share= 2.544%  excess_share= 73.56%
+    m_BC m=3   : D1_share= 0.211%  BC_urpos_share= 0.622%  excess_share= 23.97%
+    m_BC m=4   : D1_share= 0.009%  BC_urpos_share= 0.036%  excess_share=  1.56%
+    m_BC m=5   : D1_share= 0.001%  BC_urpos_share= 0.003%  excess_share=  0.15%
+    m_BC 6..10 : D1_share= 0.003%  BC_urpos_share= 0.016%  excess_share=  0.76%
+    max observed m_BC = 10
+
+  Rung 05d_exact_NTM_ModeB_all_all18 (raw=113049, BC_infl=1.01845, Tromp_infl=1.02327, excess_BC=1.7791e+43 = 1.81%):
+    m_BC m=1   : D1_share=98.375%  BC_urpos_share=96.593%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.421%  BC_urpos_share= 2.791%  excess_share= 77.02%
+    m_BC m=3   : D1_share= 0.192%  BC_urpos_share= 0.567%  excess_share= 20.86%
+    m_BC m=4   : D1_share= 0.008%  BC_urpos_share= 0.031%  excess_share=  1.28%
+    m_BC m=5   : D1_share= 0.000%  BC_urpos_share= 0.001%  excess_share=  0.06%
+    m_BC 6..10 : D1_share= 0.003%  BC_urpos_share= 0.017%  excess_share=  0.78%
+    max observed m_BC = 10
+
+  Rung 07_all_static_013 (raw=82605, BC_infl=1.01708, Tromp_infl=1.02200, excess_BC=1.2051e+43 = 1.68%):
+    m_BC m=1   : D1_share=98.519%  BC_urpos_share=96.865%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.269%  BC_urpos_share= 2.495%  excess_share= 74.25%
+    m_BC m=3   : D1_share= 0.201%  BC_urpos_share= 0.594%  excess_share= 23.56%
+    m_BC m=4   : D1_share= 0.008%  BC_urpos_share= 0.032%  excess_share=  1.43%
+    m_BC m=5   : D1_share= 0.000%  BC_urpos_share= 0.002%  excess_share=  0.09%
+    m_BC 6..10 : D1_share= 0.002%  BC_urpos_share= 0.013%  excess_share=  0.67%
+    max observed m_BC = 10
+
+  Rung 08_Stage1_cand_1M (raw=56023, BC_infl=1.01790, Tromp_infl=1.02027, excess_BC=8.5785e+42 = 1.76%):
+    m_BC m=1   : D1_share=98.423%  BC_urpos_share=96.692%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.378%  BC_urpos_share= 2.708%  excess_share= 76.97%
+    m_BC m=3   : D1_share= 0.189%  BC_urpos_share= 0.558%  excess_share= 21.16%
+    m_BC m=4   : D1_share= 0.007%  BC_urpos_share= 0.027%  excess_share=  1.14%
+    m_BC m=5   : D1_share= 0.001%  BC_urpos_share= 0.003%  excess_share=  0.12%
+    m_BC 6..10 : D1_share= 0.002%  BC_urpos_share= 0.013%  excess_share=  0.60%
+    max observed m_BC = 10
+
+  Rung 09_True_Legal_1M (raw=56011, BC_infl=1.01790, Tromp_infl=1.02027, excess_BC=8.5741e+42 = 1.76%):
+    m_BC m=1   : D1_share=98.424%  BC_urpos_share=96.693%  excess_share=  0.00%
+    m_BC m=2   : D1_share= 1.377%  BC_urpos_share= 2.706%  excess_share= 76.96%
+    m_BC m=3   : D1_share= 0.189%  BC_urpos_share= 0.558%  excess_share= 21.17%
+    m_BC m=4   : D1_share= 0.007%  BC_urpos_share= 0.027%  excess_share=  1.15%
+    m_BC m=5   : D1_share= 0.001%  BC_urpos_share= 0.003%  excess_share=  0.12%
+    m_BC 6..10 : D1_share= 0.002%  BC_urpos_share= 0.013%  excess_share=  0.60%
+    max observed m_BC = 10
+
+====================================================================================================
+SECTION 4: STANDALONE EXCLUSION POWER INSIDE 03_LOCAL (2.0305e45) AND 04c_EXACT_NTM (~1.224e45)
+====================================================================================================
+  Baseline 03_local    : BC_urpos=2.02584e+45  D1=1.99347e+45  (BC_infl=1.0162)
+  Baseline 04c_exactNTM: BC_urpos=1.22370e+45  D1=1.20254e+45  (BC_infl=1.0176)
+
+  --- Standalone rules inside 03_local ---
+  Rule                         | BC-Urpos Cut (  Cut%) |       D1 Cut (  Cut%) |      Rem D1
+  in_local__exact_NTM          |   8.0215e+44 (39.60%) |   7.9093e+44 (39.68%) |  1.2025e+45
+  in_local__ModeB_le4          |   3.8659e+44 (19.08%) |   3.8149e+44 (19.14%) |  1.6120e+45
+  in_local__ModeB_all          |   3.8683e+44 (19.09%) |   3.8173e+44 (19.15%) |  1.6117e+45
+  in_local__N1                 |   4.0288e+43 ( 1.99%) |   3.8404e+43 ( 1.93%) |  1.9551e+45
+  in_local__B1                 |   2.0803e+43 ( 1.03%) |   2.0023e+43 ( 1.00%) |  1.9734e+45
+  in_local__B2                 |   4.1001e+44 (20.24%) |   4.0452e+44 (20.29%) |  1.5889e+45
+  in_local__tm3                |   2.5308e+44 (12.49%) |   2.5000e+44 (12.54%) |  1.7435e+45
+  in_local__trompDbl           |   2.4429e+44 (12.06%) |   2.4047e+44 (12.06%) |  1.7530e+45
+  in_local__pawnCap            |   6.4506e+43 ( 3.18%) |   6.1707e+43 ( 3.10%) |  1.9318e+45
+  in_local__retro1             |   3.1112e+44 (15.36%) |   3.0579e+44 (15.34%) |  1.6877e+45
+  in_local__epBad              |   1.1219e+43 ( 0.55%) |   1.0614e+43 ( 0.53%) |  1.9829e+45
+
+  --- Standalone rules inside 04c_exact_NTM ---
+  Rule                         | BC-Urpos Cut (  Cut%) |       D1 Cut (  Cut%) |      Rem D1
+  in_exactNTM__ModeB_le4       |   2.4160e+44 (19.74%) |   2.3823e+44 (19.81%) |  9.6430e+44
+  in_exactNTM__ModeB_all       |   2.4179e+44 (19.76%) |   2.3842e+44 (19.83%) |  9.6411e+44
+  in_exactNTM__N1              |   2.5373e+43 ( 2.07%) |   2.4103e+43 ( 2.00%) |  1.1784e+45
+  in_exactNTM__B1              |   1.2964e+43 ( 1.06%) |   1.2399e+43 ( 1.03%) |  1.1901e+45
+  in_exactNTM__B2              |   2.4846e+44 (20.30%) |   2.4479e+44 (20.36%) |  9.5774e+44
+  in_exactNTM__tm3             |   1.5582e+44 (12.73%) |   1.5379e+44 (12.79%) |  1.0487e+45
+  in_exactNTM__trompDbl        |   2.4429e+44 (19.96%) |   2.4047e+44 (20.00%) |  9.6207e+44
+  in_exactNTM__pawnCap         |   4.2346e+43 ( 3.46%) |   4.0417e+43 ( 3.36%) |  1.1621e+45
+  in_exactNTM__retro1          |   3.1112e+44 (25.42%) |   3.0579e+44 (25.43%) |  8.9674e+44
+  in_exactNTM__epBad           |   7.1290e+42 ( 0.58%) |   6.7203e+42 ( 0.56%) |  1.1958e+45
+
+====================================================================================================
+SECTION 5: PILOT 1E7 (10,000,000 DRAWS, 831,706 CPRGEN SURVIVORS) � HIGH-PRECISION STAGE-1 & MULTIPLICITY AUDIT
+====================================================================================================
+  pilot1e7 all_static (cprgen surv, n=831706/10000000):
+    Tromp-urpos = 7.258060e+44 +/- 7.620e+41 (share=8.31706%)
+    BC-urpos    = 7.221995e+44 +/- 7.614e+41
+    Distinct D1 = 7.099770e+44 +/- 7.503e+41
+    Tromp infl  = 1.02230 (excess=1.5829e+43), BC infl = 1.01722 (excess=1.2223e+43 = 1.692%)
+  pilot1e7 Stage-1 candidates (unknown:, n=564026/10000000):
+    Tromp-urpos = 4.922093e+44 +/- 6.366e+41 (share=5.64026%)
+    BC-urpos    = 4.910509e+44 +/- 6.374e+41
+    Distinct D1 = 4.823519e+44 +/- 6.275e+41 (+B_omit 6.64e39 -> 4.823586e+44)
+    Tromp infl  = 1.02044 (excess=9.8574e+42), BC infl = 1.01803 (excess=8.6990e+42 = 1.772%)
+    pilot1e7 m_cpr hist (cprgen surv): {1: 798231, 2: 25503, 3: 7337, 4: 399, 5: 27, 6: 199, 7: 1, 8: 1, 9: 1, 10: 5, 15: 2}
+    pilot1e7 m_BC  hist (cprgen surv): {0: 8, 1: 808043, 2: 18464, 3: 4734, 4: 320, 5: 17, 6: 115, 7: 1, 8: 1, 10: 1, 15: 2}
+    pilot1e7 m_cpr hist (S1 cand)    : {1: 542892, 2: 17012, 3: 3765, 4: 215, 5: 6, 6: 132, 8: 1, 10: 2, 15: 1}
+
+  --- pilot1e7 Stage-1 Rejection String Breakdown (831,706 cprgen survivors, EP=1, NFI=1) ---
+  Category                                         |    Count |  %Surv | %S1Ill |     D1 Mass (      SE) |     BC Mass
+  unknown                                          |   564024 | 67.82% |  0.00% |  4.8235e+44 (6.27e+41) |  4.9105e+44
+  illegal:No proof kernel (bare)                   |   198503 | 23.87% | 74.16% |  1.6929e+44 (3.79e+41) |  1.7142e+44
+  illegal:No possible last move, all moves rejected |    60644 |  7.29% | 22.66% |  5.1683e+43 (2.11e+41) |  5.2549e+43
+  illegal:No extended proof kernel                 |     3551 |  0.43% |  1.33% |  2.8899e+42 (4.94e+40) |  2.9573e+42
+  illegal:Other                                    |     2872 |  0.35% |  1.07% |  2.2676e+42 (4.35e+40) |  2.4207e+42
+  illegal:No proof kernel (with forced:)           |     1901 |  0.23% |  0.71% |  1.3151e+42 (3.20e+40) |  1.6212e+42
+  illegal:No possible last move (bare)             |      209 |  0.03% |  0.08% |  1.7592e+41 (1.23e+40) |  1.8224e+41
+  unknown:fail                                     |        2 |  0.00% |  0.00% |  1.7453e+39 (1.23e+39) |  1.7453e+39
+  TOTAL S1 ILLEGAL: count=267680 (32.18% of surv), D1 mass=2.27625e+44
+  pilot1e7 forced: token histogram (top 15): [('wxDB', 499), ('bxLB', 476), ('wxLB', 464), ('bxDB', 459), ('bxDB wxLB', 2), ('bxLB wxDB', 1)]
+
+====================================================================================================
+SECTION 6: TEXEL.OUT.94903 / 95544 STAGE-1 REJECTION STRING BREAKDOWN (TROMP 2M)
+====================================================================================================
+  Texel.out.94903 total lines=94903; Texel.out.95544 total=95544 (skipped free-text=1)
+  Category                                         |   94903 |   95544 |  2M Tot | %2M Ill | In 013-82k | 013 D1 Mass
+  legal                                            |   56011 |   56743 |  112754 |   0.00% |      56011 |  4.7908e+44
+  illegal:No proof kernel (bare)                   |   20400 |   19695 |   40095 |  51.61% |      20398 |  1.7405e+44
+  illegal:No possible last move (bare)             |    7422 |    6714 |   14136 |  18.19% |         18 |  1.5708e+41
+  illegal:No possible last move, all moves rejected |    5561 |    6056 |   11617 |  14.95% |       5284 |  4.5115e+43
+  illegal:Other                                    |    4131 |    4986 |    9117 |  11.73% |        288 |  2.2697e+42
+  illegal:Lossy FEN conversion                     |     491 |     497 |     988 |   1.27% |          0 |  0.0000e+00
+  illegal:No proof kernel (with forced:)           |     487 |     468 |     955 |   1.23% |        206 |  1.4217e+42
+  illegal:No extended proof kernel                 |     388 |     374 |     762 |   0.98% |        388 |  3.1496e+42
+  illegal:manual                                   |      12 |      11 |      23 |   0.03% |         12 |  1.0036e+41
+  Texel.out.94903 forced: tokens (top 15): [('bxLB', 140), ('wxDB', 134), ('bxDB', 107), ('wxLB', 105), ('bxDB wxLB', 1)]
+  Texel.out.95544 forced: tokens (top 15): [('wxLB', 126), ('wxDB', 118), ('bxDB', 113), ('bxLB', 110), ('bxLB wxDB', 1)]
+  In 013-82k forced: tokens (top 15)     : [('bxLB', 60), ('wxDB', 53), ('wxLB', 50), ('bxDB', 43)]
+
+Saved JSON summary -> C:\Users\eljay\Music\Chess Positions\experiments\044-hybrid-bound\m1_gap\gap_decomp_summary.json
+TOTAL_ELAPSED_SEC 186.03

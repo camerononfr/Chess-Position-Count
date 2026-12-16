@@ -1,0 +1,12 @@
+=== RUNNING BUILT-IN UNIT TESTS ===
+TEST 1 (u256 arithmetic incl. 3-limb add_mul_u128 & add_mul_u128_u128): PASS
+TEST 2 (Mode A DFAs caps=1..5 vs naive + L-R reversal, 10000 trials): PASS
+TEST 3 (Mode A PASS+FAIL==ALL conservation on a1 & d4, caps=1..5): PASS
+TEST 4 (D1 EP disjoint L+R L-R symmetry bf=0==7 & bf=1==6): PASS
+  bf=0/7: 521033515459649495395691930112156106013985
+  bf=1/6: 1072582971285355265291102142618605370891772
+# exact_rays_timing sqs=1 mult=1 d1=0 modea_caps=-1 tuples=686 tids=51 trie=(64,175) tot=50.42s (dp=1.66s sc=0.25s v5=48.30s)
+# exact_rays_timing sqs=1 mult=1 d1=1 modea_caps=-1 tuples=686 tids=51 trie=(64,175) tot=36.56s (dp=0.71s sc=0.21s v5=35.60s)
+# exact_rays_timing sqs=1 mult=1 d1=1 modea_caps=4 tuples=686 tids=51 trie=(64,175) tot=9.50s (dp=4.70s sc=0.17s v5=4.60s)
+TEST 5 (033 a1 U/S1/S2/B2 exact match + direct a1==h1 exact 8-ray & ModeA4): PASS
+=== ALL 5 BUILT-IN UNIT TESTS PASSED ===

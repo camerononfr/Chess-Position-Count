@@ -1,0 +1,91 @@
+{
+  "tromp1m_spec_r": {
+    "n": 1000000,
+    "n_legal": 56011,
+    "sets": {
+      "R_BC": {
+        "raw_1m": 606651,
+        "sum_inv_m": 594870.508333354,
+        "d1_est": 5.1912642994495916e+45,
+        "d1_se": 4.236872731296274e+42,
+        "legal_fails": 0,
+        "s6_overlap_raw": 82606,
+        "s6_overlap_w": 80827.51666666636,
+        "p_s6_in_R": 0.13587413652951202
+      },
+      "R_0": {
+        "raw_1m": 233274,
+        "sum_inv_m": 228437.7750000061,
+        "d1_est": 1.9935109395920588e+45,
+        "d1_se": 3.6411936799724576e+42,
+        "legal_fails": 0,
+        "s6_overlap_raw": 82606,
+        "s6_overlap_w": 80827.51666666636,
+        "p_s6_in_R": 0.35382728039031286
+      },
+      "R_0A": {
+        "raw_1m": 190650,
+        "sum_inv_m": 186628.71666667023,
+        "d1_est": 1.628655279613995e+45,
+        "d1_se": 3.379447542112685e+42,
+        "legal_fails": 0,
+        "s6_overlap_raw": 67422,
+        "s6_overlap_w": 65892.56666666707,
+        "p_s6_in_R": 0.3530676727759696
+      },
+      "R_1": {
+        "raw_1m": 141981,
+        "sum_inv_m": 138766.3249999989,
+        "d1_est": 1.210973915914202e+45,
+        "d1_se": 2.998759941390222e+42,
+        "legal_fails": 0,
+        "s6_overlap_raw": 82606,
+        "s6_overlap_w": 80827.51666666636,
+        "p_s6_in_R": 0.58247212835439
+      },
+      "R_2": {
+        "raw_1m": 115098,
+        "sum_inv_m": 112443.5166666652,
+        "d1_est": 9.81262317763308e+44,
+        "d1_se": 2.7401563796282105e+42,
+        "legal_fails": 0,
+        "s6_overlap_raw": 67422,
+        "s6_overlap_w": 65892.56666666707,
+        "p_s6_in_R": 0.5860059220844475
+      }
+    },
+    "p_acc_R2_from_R0A_1m": 0.6024984722340232,
+    "p_acc_R1_from_R0_1m": 0.6074578733749056,
+    "s6_tot_raw": 82606,
+    "s6_tot_w": 80827.51666666636,
+    "s6_modea_fail_raw": 15184,
+    "s6_modea_fail_w": 14934.950000000048,
+    "s6_modea_fail_frac_d1": 0.1847755642622544,
+    "s6_modea_fail_reasons": {
+      "texel:No proof kernel": 14033,
+      "texel:Other": 89,
+      "texel:No possible last": 1062
+    }
+  },
+  "pilot10_spec_r": {
+    "chunks": "0..9",
+    "tot_surv": 83053,
+    "tot_cand": 56321,
+    "tot_s1_ill": 26732,
+    "modea_rej_surv": 15166,
+    "modea_rej_surv_pct": 18.260628755132267,
+    "modea_rej_s1_ill": 15166,
+    "modea_rej_s1_ill_pct": 56.73350291785126,
+    "modea_rej_cand": 0,
+    "r2_rej_cand": 0,
+    "d1_surv_remaining_frac": 0.816537519655191,
+    "d1_theta_in_R2_before_N1N4": 0.8321614239804191,
+    "top_reasons_rej": {
+      "No proof kernel": 13543,
+      "No possible last move,": 1489,
+      "Other": 97,
+      "No proof kernel forced:": 32,
+      "No possible last move": 5
+    }
+  }
+}

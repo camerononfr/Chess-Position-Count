@@ -1,0 +1,2 @@
+cmd: texelutil.exe -j 2 proofgame -f -o item4_texel/out < item4_spot_fortexel.fen 2> item4_texel/debug.txt ; start Thu Dec  3 21:13:52 AUSEDT 2026
+exit=0 secs=0 end Thu Dec  3 21:13:52 AUSEDT 2026

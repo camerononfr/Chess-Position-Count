@@ -1,0 +1,16 @@
+legal: 0 path: 0 kernel: 1 fail: 0 illegal: 0 time: 0.059
+legal: 0 path: 0 kernel: 2 fail: 0 illegal: 0 time: 0.060
+legal: 0 path: 0 kernel: 3 fail: 0 illegal: 0 time: 0.060
+legal: 0 path: 0 kernel: 4 fail: 0 illegal: 0 time: 0.060
+legal: 0 path: 0 kernel: 5 fail: 0 illegal: 0 time: 0.096
+legal: 0 path: 1 kernel: 4 fail: 0 illegal: 0 time: 1.218
+legal: 0 path: 2 kernel: 3 fail: 0 illegal: 0 time: 1.218
+legal: 0 path: 3 kernel: 2 fail: 0 illegal: 0 time: 11.457
+legal: 0 path: 4 kernel: 1 fail: 0 illegal: 0 time: 11.457
+legal: 0 path: 5 kernel: 0 fail: 0 illegal: 0 time: 11.457
+legal: 1 path: 4 kernel: 0 fail: 0 illegal: 0 time: 17.888
+legal: 2 path: 3 kernel: 0 fail: 0 illegal: 0 time: 18.030
+legal: 2 path: 2 kernel: 0 fail: 1 illegal: 0 time: 18.030
+legal: 3 path: 1 kernel: 0 fail: 1 illegal: 0 time: 23.463
+legal: 3 path: 0 kernel: 0 fail: 2 illegal: 0 time: 23.463
+exit 0

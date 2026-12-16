@@ -1,0 +1,9 @@
+=== D:/tools/runs/s6_dryrun
+selected candidates: 276
+stage-2 batches + retries: 69 files, 276 lines, statuses {'legal': 276}; legal lines 276, replayed OK 276; illegal statuses 0
+fallback finals: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+fallback predecessor runs: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+results/s2_results.txt: 1 files, 276 lines, statuses {'legal': 276}; legal lines 276, replayed OK 276; illegal statuses 0
+replay.tsv: 276 entries (276 OK); mine on s2_results.txt: 276 (276 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_dryrun: PASS
+OVERALL: PASS

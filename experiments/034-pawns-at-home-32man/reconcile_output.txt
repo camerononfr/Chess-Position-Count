@@ -1,0 +1,11 @@
+﻿=== Exact Reconciliation: Way 1 (Formula) vs Way 2 (Exhaustive BFS) ===
+Grand total:      formula=25452174  bfs=25452174  diff=0
+WTM total:        formula=12727457  bfs=12727457  diff=0
+BTM total:        formula=12724717  bfs=12724717  diff=0
+Check=none:       formula=22709838  bfs=22709838  diff=0
+Check=w_in_check: formula=1371168  bfs=1371168  diff=0
+Check=b_in_check: formula=1371168  bfs=1371168  diff=0
+Rook-state cells checked (81 x 8, reach + cand): 648
+Castling-mask cells checked (16 x 4):            64
+Total mismatches: 0
+VERDICT: EXACT 100% INTEGER AGREEMENT ACROSS EVERY SINGLE CELL (0 DISCREPANCIES).

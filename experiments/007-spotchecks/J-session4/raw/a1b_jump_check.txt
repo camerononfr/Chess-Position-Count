@@ -1,0 +1,8 @@
+linearity check: True; matrix == stepping on x: True
+seed 20261204: jump() == T^(2^128): True; two jumps == T^(2^129): True
+seed 777: jump() == T^(2^128): True; two jumps == T^(2^129): True
+seed 0: jump() == T^(2^128): True; two jumps == T^(2^129): True
+seed 1: jump() == T^(2^128): True; two jumps == T^(2^129): True
+xoshiro256** from state {1,2,3,4}, first 6 outputs: 11520 0 1509978240 1215971899390074240 1216172134540287360 607988272756665600
+splitmix64(1234567), first 5 outputs: 6457827717110365317 3203168211198807973 9817491932198370423 4593380528125082431 16408922859458223821
+JUMP == T^(2^128) for all seeds: True

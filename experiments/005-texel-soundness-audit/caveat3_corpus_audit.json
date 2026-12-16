@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Texel.out.94903",
+    "total_illegal": 38892,
+    "all_rejected": 5561,
+    "ep_candidates": 125,
+    "tested_ep_restored_predecessors": 0,
+    "non_illegal_predecessors": 0,
+    "hits": []
+  },
+  {
+    "file": "Texel.out.95544",
+    "total_illegal": 38801,
+    "all_rejected": 6056,
+    "ep_candidates": 164,
+    "tested_ep_restored_predecessors": 0,
+    "non_illegal_predecessors": 0,
+    "hits": []
+  }
+]

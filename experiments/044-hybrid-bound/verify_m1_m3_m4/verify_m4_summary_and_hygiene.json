@@ -1,0 +1,49 @@
+{
+  "summary_placeholders_remaining": 0,
+  "exact_46digit_identities_verified": 14,
+  "s0_to_s8_alternating_sums_verified": true,
+  "bonf2_overshoot_R1": "16581240746898215727026983875601003782671104",
+  "bonf2_overshoot_R2": "14299389865116226898323317804715965147240040",
+  "margin_below_1e45": "14722785412137952537988454845620350512859910",
+  "margin_below_C35": "18608460165867913084314098292365632997023468",
+  "git_tracked_modifications_outside_044": [],
+  "other_preexisting_untracked_dirs": [
+    "experiments/041-lower-bound"
+  ],
+  "forbidden_binaries_or_pycache": [],
+  "big9e8_filesystem_code_hits": [],
+  "worker_cap_logs": {
+    "m1_gap/cpu_cap_confirm.txt": {
+      "lines": 23,
+      "affinities_observed": [
+        2
+      ]
+    },
+    "m2_exact/cpu_cap_verification.log": {
+      "lines": 35,
+      "affinities_observed": [
+        1
+      ]
+    },
+    "m3_estimator/cpu_cap_verification.log": {
+      "lines": 10,
+      "affinities_observed": [
+        2
+      ]
+    },
+    "verify_m2/process_cap_audit.log": {
+      "lines": 38,
+      "affinities_observed": [
+        1,
+        2
+      ]
+    },
+    "verify_m1_m3_m4/process_cap_audit.log": {
+      "lines": 28,
+      "affinities_observed": [
+        2
+      ]
+    }
+  },
+  "all_m4_and_hygiene_checks_passed": true
+}

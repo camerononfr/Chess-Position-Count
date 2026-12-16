@@ -1,0 +1,15 @@
+2026-12-07 21:44:40 done in 100.6 s; 1818 positions; engine sha256 7bf3c18ffd239107492c67193c7667c49a14cabcba6a39ed8863018db000f9d1
+settings: nodes=300000 kernels=50000 retro=None rank=None (None = certify.py defaults 20M/200k/4/64)
+  ILLEGAL  FORCED_SEALED_PROM_ROUTING       83
+  ILLEGAL  KERNEL_EXHAUSTION                145
+  ILLEGAL  PROM_TYPE_MATCHING_UNSAT         153
+  ILLEGAL  PROOF_KERNEL_EMPTY               84
+  ILLEGAL  RANK_CSP_UNSAT                   2
+  ILLEGAL  RETRO_1PLY                       43
+  ILLEGAL  SPACE_TIME_CAGE_ENTRY            118
+  ILLEGAL  STATIC_D1                        284
+  ILLEGAL  TEMPORAL_CYCLE                   25
+  UNKNOWN  UNKNOWN_BUDGET_EXCEEDED          218
+  UNKNOWN  UNKNOWN_SURVIVING_WITNESS        663
+  time ms: median 11.13, p99 325.2, max 5656.8
+ILLEGAL verdicts = 937

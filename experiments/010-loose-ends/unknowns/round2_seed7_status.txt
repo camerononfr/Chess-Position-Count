@@ -1,0 +1,7 @@
+legal: 0 path: 0 kernel: 1 fail: 0 illegal: 0 time: 0.022
+legal: 0 path: 0 kernel: 2 fail: 0 illegal: 0 time: 0.039
+legal: 0 path: 1 kernel: 1 fail: 0 illegal: 0 time: 18.320
+legal: 0 path: 2 kernel: 0 fail: 0 illegal: 0 time: 19.845
+legal: 0 path: 1 kernel: 0 fail: 1 illegal: 0 time: 19.867
+legal: 1 path: 0 kernel: 0 fail: 1 illegal: 0 time: 26.865
+exit 0

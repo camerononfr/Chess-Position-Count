@@ -1,0 +1,19 @@
+=== F_{uncond} EXHAUSTIVE LEMMA VERIFICATION ===
+Timestamp UTC: 2026-12-08T14:49:16Z
+Python: 3.12.16 | python-chess: 1.11.2
+Priority: BELOW_NORMAL_PRIORITY_CLASS (0x00004000) | Threads: 1
+
+[Z & Wiggle safety (all 16 pairs)] fails=0
+[Rank-Peel Lemma] tested=680, fails=0 in 0.07s
+[Worst-Case nbr1 + nbr1_alt (k2>=2)] tested=16840, fails=0, k2>=2_with_valid_nbr1_alt=13990, essential_other2_eq_nbr1_cases=8 in 5.99s
+  Invariant note: In 8/16840 worst-case tuples (sq1=a6(N,B),sq2=c6(R,W) and sq1=h6(N,W),sq2=f6(R,B) across BASE_4), nbr1 == other2 is mandatory; allowing other2 == nbr1 via direct rest1 -> nbr1_alt (even k2>=2) or rest1 -> u -> nbr1 (odd k2) gives 0 failures across all 16,840 cases.
+    essential case: (a1,g1) r_min=5 sq1=a6(N,B) sq2=c6(R,W)
+    essential case: (a1,g1) r_min=5 sq1=h6(N,W) sq2=f6(R,B)
+    essential case: (a1,h1) r_min=5 sq1=a6(N,B) sq2=c6(R,W)
+    essential case: (a1,h1) r_min=5 sq1=h6(N,W) sq2=f6(R,B)
+    essential case: (b1,g1) r_min=5 sq1=a6(N,B) sq2=c6(R,W)
+    essential case: (b1,g1) r_min=5 sq1=h6(N,W) sq2=f6(R,B)
+    essential case: (b1,h1) r_min=5 sq1=a6(N,B) sq2=c6(R,W)
+    essential case: (b1,h1) r_min=5 sq1=h6(N,W) sq2=f6(R,B)
+[Part B exhaustive step-indexed S_above(sq) length-7 slot-reachability (max_b=2, rest0+part0+opp_wig/opp_all)] 1910952/1910952 passed (fails=0) in 61.96s
+Total elapsed: 68.03s

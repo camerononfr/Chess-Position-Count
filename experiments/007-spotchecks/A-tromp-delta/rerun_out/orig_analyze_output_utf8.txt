@@ -1,0 +1,41 @@
+=== PART 1: AUDIT OF ALL 2,000,000 TROMP SAMPLES (Texel.out.94903 & Texel.out.95544) ===
+
+[Texel.out.94903] n=1000000 | lines=94903 | legal=56011 (EP=179) | illegal=38892 (EP=666)
+  Affected legal (m_cpr != m_full):   0
+  Affected illegal (m_cpr != m_full): 4
+  Orig est (1/m_rep):       4.790819e+44 +- 3.876911e+42
+  Corrected L_rank (1/m_cpr): 4.790819e+44 +- 3.876911e+42
+
+[Texel.out.95544] n=1000000 | lines=95544 | legal=56743 (EP=193) | illegal=38801 (EP=640)
+  Affected legal (m_cpr != m_full):   0
+  Affected illegal (m_cpr != m_full): 5
+  Orig est (1/m_rep):       4.853040e+44 +- 3.900327e+42
+  Corrected L_rank (1/m_cpr): 4.853040e+44 +- 3.900327e+42
+
+[COMBINED 2M] legal=112754 (EP=372)
+  Affected legal total:   0
+  Affected illegal total: 9
+  Orig 2M est:      4.821929e+44 +- 2.749684e+42 (SE 1.402926e+42)
+  Corrected L_rank: 4.821929e+44 +- 2.749684e+42 (SE 1.402926e+42)
+
+=== PART 2: EXACT UNRANKER & UNIFORM SAMPLER FOR OMITTED SLICE DeltaU ===
+DeltaU computed total: 1165366991986111843153458607660488537904296
+Expected (N_HEAD-N_CPR): 1165366991986111843153458607660488537904296
+EXACT MATCH: true (blocks=771875)
+
+Sampled n_delta=10000 from DeltaU (seed=tromp-ep-delta-slice-10k-v1):
+  Sound-filter illegal: 9677 | Survivors for texelutil: 323 (of which m_cpr==0: 245)
+     4286  illegal: Both Kings in Check
+     1954  illegal: Side Not To Move in Check
+     1580  illegal: No Strictly Legal EP Capture
+     1038  illegal: Adjacent Kings
+      323  unknown: Passed sound static + 1-ply retro checks
+      253  illegal: Illegal Opposing Pawn Budget
+      245  illegal: Triple+ Check
+      128  illegal: Illegal Promotion Budget Exceeded
+       68  illegal: Illegal Black Pawn Capture Budget
+       62  illegal: Illegal White Pawn Capture Budget
+       36  illegal: Illegal Capture-Promotion Budget
+       11  illegal: No Possible Last Move (1-ply retro)
+
+Exported 323 DeltaU survivors to experiments/004-tromp-ep-bug/delta_10k_survivors.fen

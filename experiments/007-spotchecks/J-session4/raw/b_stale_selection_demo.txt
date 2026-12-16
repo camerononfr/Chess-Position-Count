@@ -1,0 +1,3 @@
+2026-12-04 17:48:23 phase 2: selected 2 candidates (pi = 1.0)
+run 1 (n_chunks 1): selected 2 rows
+run 2 (n_chunks raised to 2, chunk 1 has 3 candidates, pi = 1): selected 2 rows; chunks in selection: ['0']

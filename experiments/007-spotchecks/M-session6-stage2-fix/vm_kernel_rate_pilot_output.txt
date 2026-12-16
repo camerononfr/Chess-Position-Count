@@ -1,0 +1,4 @@
+set pilot: 2851 positions (2851 distinct), 2851 with output; rc [0, 0, 0, 0]; wall 10 s (4 processes)
+verdicts of the stage-2 first step (EP=1, NFI unset): {'unknown': 2851}
+pilot #13 verdict: unknown  unknown: kernel: wPb0xPc1 wPh0xRg2 wPd0xNc0 bxPe0 extKernel: wPb2-b4 bPc7-c5 wPb4xc5 wPh2-h4 bPg7-g
+known-legal pilot positions given illegal: by the NFI-unset first step: 0 of 2850

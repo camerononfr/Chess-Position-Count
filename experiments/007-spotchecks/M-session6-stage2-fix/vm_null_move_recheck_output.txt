@@ -1,0 +1,8 @@
+pipeline.py SHA-256: d156838cf25dc3903f0a8168e31d9b3b5ab0e3cfda9a783ba3373f4f1e8f1e0c
+S5: fallback final line for the unreachable P0: rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 unknown: info: test | meta {"n_preds": 82, "tried": 48, "seconds": 0.0, "solved": false}
+S5b: replay_one("-- e5") -> ('rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq -', False, "illegal move: null move '--'")
+S5b: replay_one("Z0 e5") -> ('rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq -', False, "illegal move: null move 'Z0'")
+S5b: replay_one("0000 e5") -> ('rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq -', False, "illegal move: null move '0000'")
+S5b: replay_one("@@@@ e5") -> ('rnbqkbnr/pppp1ppp/8/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq -', False, "illegal move: null move '@@@@'")
+regression: current replay_one accepts 326 of 326 legal: lines (dry run, smoke, s6_paths)
+RESULT: PASS (null moves rejected; no regression)

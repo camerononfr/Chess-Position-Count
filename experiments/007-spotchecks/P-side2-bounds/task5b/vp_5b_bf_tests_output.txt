@@ -1,0 +1,43 @@
+﻿=== PART 1: Exhaustive Reachable Pawn-Column Simulation vs Mode B ===
+  PASS 3-file exhaustive history (k <= 3): 2654 reachable (cols,wu,bu) states, 0 false rejections!
+  PASS 4-file exhaustive history (k <= 2): 3422 reachable (cols,wu,bu) states, 0 false rejections!
+
+=== PART 2: Exhaustive 2D Toy-Board Mode B Subtraction Verification ===
+  PASS 3x4 corner sk=(0,1) Q+R, ModeB (wM=1,bM=0)
+       Full=(U=3152,S1=1278,S2=46) Fail=(U=1240,S1=512,S2=20) B2_pass=1172 >= Exact=1172
+  PASS 3x4 corner sk=(0,1) Q+Q (ident!), ModeB (wM=0,bM=1)
+       Full=(U=4806,S1=1932,S2=114) Fail=(U=4206,S1=1666,S2=96) B2_pass=352 >= Exact=352
+  PASS 3x4 center sk=(1,2) Q+R+Bc, ModeB (wM=1,bM=1)
+       Full=(U=204,S1=0,S2=0) Fail=(U=0,S1=0,S2=0) B2_pass=204 >= Exact=204
+  PASS 4x3 corner sk=(0,1) 3Q (k_far>=3 overshoot!), ModeB (wM=1,bM=1)
+       Full=(U=432,S1=464,S2=108) Fail=(U=0,S1=0,S2=0) B2_pass=76 >= Exact=72
+  PASS 4x3 corner sk=(0,1) 3Q (k_far>=3 overshoot AND nonzero Fail!), ModeB (wM=1,bM=0)
+       Full=(U=216,S1=232,S2=54) Fail=(U=216,S1=232,S2=54) B2_pass=0 >= Exact=0
+
+=== PART 3: Exhaustive 2D Toy-Board A2 Castling & EP Bonf-2 (head & cpr) ===
+  PASS 4x3 castling fixed R(3,1) distant check + unfixed Q,R (no K block)
+       U=398, S1=484, S2=88, B2=2 >= Exact=0
+  PASS 5x3 castling fixed K(2,1) BLOCKING fixed R(4,1) along rank 1!
+       U=492, S1=138, S2=6, B2=360 >= Exact=360
+  PASS 4x4 castling bc=k: sk=(2,4) fixed Black r(3,4) blocking east + fixed White K(2,1) blocking south
+       U=2642, S1=1096, S2=74, B2=1620 >= Exact=1620
+  PASS 4x4 EP (head): fixed P(1,2), p(2,2), '.'(2,3), '.'(2,4); sk=(0,3) ray passes THROUGH '.'(2,3)!
+       U=0, S1=0, S2=0, B2=0 >= Exact=0
+  PASS 4x4 EP (cpr): same EP geometry with cpr opposing-pair restriction!
+       U=0, S1=0, S2=0, B2=0 >= Exact=0
+  PASS 4x4 EP diagonal transit: sk=(1,4) SE ray passes through '.'(2,3) to checker on (3,2)!
+       U=326, S1=121, S2=9, B2=214 >= Exact=214
+  PASS 4x4 EP fixed P(1,2) locally attacks sk=(0,3)? No, (0,3) is diagonal above (1,2) -> MUST BE 0!
+       U=0, S1=0, S2=0, B2=0 >= Exact=0
+  PASS 4x4 EP fixed P(1,2) NOT attacking sk=(0,2), blocking east ray at d=1; sk=(0,2) NE ray hits '.'(2,4)!
+       U=470, S1=64, S2=0, B2=406 >= Exact=406
+  PASS 4x4 EP (head) non-attacked sk=(3,3) west ray passes THROUGH '.'(2,3) to (1,3)/(0,3)!
+       U=60, S1=20, S2=1, B2=41 >= Exact=41
+  PASS 4x4 EP (cpr) non-attacked sk=(3,3) west ray passes THROUGH '.'(1,3) to (0,3)!
+       U=60, S1=20, S2=1, B2=41 >= Exact=41
+  PASS 3x5 EP (head != cpr!) sk=(2,5) west ray passes through '.'(1,5) to (0,5); pair (2,3) allowed in head
+       U=960, S1=512, S2=46, B2=494 >= Exact=494
+  PASS 3x5 EP (head != cpr!) sk=(2,5) west ray passes through '.'(1,5) to (0,5); pair (2,3) forbidden in cpr
+       U=848, S1=412, S2=34, B2=470 >= Exact=470
+
+ALL TASK 5b CLEAN-ROOM BRUTE-FORCE TESTS PASSED EXACTLY!

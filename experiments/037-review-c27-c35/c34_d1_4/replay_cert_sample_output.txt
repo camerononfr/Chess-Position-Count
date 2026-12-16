@@ -1,0 +1,1 @@
+replayed 120 certificates (40 seeds, 40 hubs, 40 castling gap certs): ok=120 failed=0

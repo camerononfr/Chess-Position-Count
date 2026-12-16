@@ -1,0 +1,14 @@
+    324 No Possible Last Move (1-ply retro) | illegal: No possible last move
+    234 Illegal Opposing Pawn Budget | illegal: No proof kernel
+    135 Illegal Capture-Promotion Budget | illegal: No proof kernel
+     88 Illegal Opposing Pawn Budget | illegal: No possible last move
+     61 Illegal Capture-Promotion Budget | illegal: No possible last move
+     34 Illegal Opposing Pawn Budget | illegal: No possible last move, all moves rejected
+     21 Illegal Opposing Pawn Budget | illegal: Other
+     20 Illegal Black Pawn Capture Budget | illegal: Other
+     18 Illegal White Pawn Capture Budget | illegal: Other
+     17 Illegal Capture-Promotion Budget | illegal: No possible last move, all moves rejected
+      6 No Possible Last Move (1-ply retro) | illegal: Other
+      6 Illegal Capture-Promotion Budget | illegal: Other
+      3 Illegal Promotion Budget Exceeded | illegal: Other
+      1 Illegal Opposing Pawn Budget | illegal: No proof kernel forced: bxDB

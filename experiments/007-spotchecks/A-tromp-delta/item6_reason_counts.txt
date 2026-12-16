@@ -1,0 +1,6 @@
+# verdict/reason counts in experiments/004-tromp-ep-bug/delta_10k_texel_out.txt
+    234 illegal:
+     89 legal:
+# illegal reasons (full text after 'illegal:')
+    232 No possible last move, all moves rejected
+      2 Other

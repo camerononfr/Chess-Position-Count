@@ -1,0 +1,181 @@
+Finding proof kernel for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 80 queue: 0 nodes: 0 time: 1.19209e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00297046
+min cost: 80 queue: 0 nodes: 0 time: 9.53674e-07
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00255251
+kernel: [ wPd0xNc1, wPe0xRf2, bPc2xPb0, wPh0xNg2 ]
+nVars:32 nConstr:34
+CSP nodes: 32
+found:2 nodes:121 csp:1 cspNodes:32
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 6.62804e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 3.57628e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 6.58035e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 3.33786e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.67436e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 6.07967e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 3.09944e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.72205e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 4.93526e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 4.76837e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 3.57628e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 6.1512e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 5.96046e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 0.000116348
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.05447e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.07832e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 3.33786e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.24521e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 4.52995e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 7.58171e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.96046e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.29289e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 4.79221e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.24521e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.29289e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.19753e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.38419e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.43594e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 3.33786e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.4121e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.14984e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 5.07832e-05
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ wPd2-d3, wPd3-d4, bNb8-c5, wPd4xc5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, bPf7-f6, bRa8-f7, wPe6xf7, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, bPc6xb5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNg8-g5, wPh4xg5 ]
+nodes: 71406 new extKernel: [ wPd2-d3, bPb7-b6, bLBc8-a6, bNb8-c6, bNc6-a5, bQd8-b8, bQb8-b7, bQb7-d5, bQd5-d6, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, bPc6xb5, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bLBa6-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bPf7-f6, bRa8-c8, bRc8-c5, bRc5-g5, bRg5-g7, bRg7-f7, wPd3-d4, bNa5-a6, bNa6-c5, wPd4xc5, wPe6xf7, bNg8-h6, bNh6-f5, bNf5-g3, bNg3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 65535 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-2 p:0 sp:0
+nodes: 1 time: 4.57764e-05

@@ -1,0 +1,71 @@
+{
+  "test1_nonpawn_invariance": {
+    "n_pass_perms": 12,
+    "all_pass_unknown": true,
+    "identical_kernel": "wPa0xNb1 wxN bxN",
+    "n_fail_perms": 12,
+    "all_fail_no_proof_kernel": true
+  },
+  "test2_bishop_colour_swap": {
+    "2a_8wP_c1_dark_to_b1_light": [
+      "unknown:",
+      "illegal: Other"
+    ],
+    "2b_1sq_f4_dark_to_e4_light": [
+      "unknown:",
+      "illegal: No proof kernel"
+    ]
+  },
+  "test3_traps_and_castling_king": {
+    "c1_vs_d4_same_dark_colour": [
+      "unknown:",
+      "illegal: No proof kernel forced: bxDB"
+    ],
+    "e8_king_canRQProm_Qa4_k_vs_nocastle_vs_Qd8_k": [
+      "illegal: No proof kernel",
+      "unknown:",
+      "unknown:"
+    ],
+    "deadlocked_Qa1_Rd1_32men_vs_31men": [
+      "illegal: Other",
+      "illegal: Other"
+    ]
+  },
+  "test4_extproofkernel": {
+    "b2_b3_x_DB_across_3_nonpawn_perms": [
+      "illegal: No extended proof kernel",
+      "illegal: No extended proof kernel",
+      "illegal: No extended proof kernel",
+      "illegal: No extended proof kernel"
+    ],
+    "slide_b3_to_b4_same_file_order": "unknown:"
+  },
+  "test5_castling_mask": {
+    "castle_k_blocks_h8_rook": [
+      "illegal: No proof kernel",
+      "unknown:"
+    ],
+    "castle_k_blocks_d8_Q_prom_PK": [
+      "illegal: No proof kernel",
+      "unknown:"
+    ]
+  },
+  "test6_c9_c10_switch_matrix": {
+    "EP=0_NFI=0": {
+      "C9": "illegal: No possible last move, all moves rejected",
+      "C10": "illegal: No proof kernel forced: wxLB"
+    },
+    "EP=0_NFI=1": {
+      "C9": "illegal: No possible last move, all moves rejected",
+      "C10": "unknown: kernel: bPb1xPa0 bPa0xPb0 wPe0xPf1 bPa0xQb1 bPb0xDBa0 bPa0xLBbQ wPc0xQd1 wPd1xNe0 wPe0xNf0 extKernel: bPb7-b6 wPa2-a5 bPb6xa5 wPb2-b4 bPa5xb4 wPe2-e4 bPf7-f5 wPe4xf5 wQd1-b6 bPa7xb6 wDBc1-a3 bPb4xa3 bPa3-a2 wLBf1-b1 bPa2xb1Q bQb1-d3 wPc2xd3 bNb8-e4 wPd3xe4 wPf5-f7 wPf2-f6 bNg8-f5 wPe4xf5"
+    },
+    "EP=1_NFI=0": {
+      "C9": "unknown: kernel: wxLB wxDB wxPf1 wPe0xNd1 wPd1xNe0 extKernel: wxc8 wxf8 wxf7 wPe2-e3 bNb8-d4 wPe3xd4 bNg8-e5 wPd4xe5",
+      "C10": "illegal: No proof kernel forced: wxLB"
+    },
+    "EP=1_NFI=1": {
+      "C9": "unknown: kernel: wxLB wxDB wxPf1 wxQ wxN wxN extKernel: wxc8 wxf8 wxf7 wxd8 wxb8 wxg8",
+      "C10": "unknown: kernel: bPb1xPa0 bPa0xPb0 wPe0xPf1 bPa0xQb1 bPb0xDBa0 bPa0xLBbQ wPc0xQd1 wPd1xNe0 wPe0xNf0 extKernel: bPb7-b6 wPa2-a5 bPb6xa5 wPb2-b4 bPa5xb4 wPe2-e4 bPf7-f5 wPe4xf5 wQd1-b6 bPa7xb6 wDBc1-a3 bPb4xa3 bPa3-a2 wLBf1-b1 bPa2xb1Q bQb1-d3 wPc2xd3 bNb8-e4 wPd3xe4 wPf5-f7 wPf2-f6 bNg8-f5 wPe4xf5"
+    }
+  }
+}

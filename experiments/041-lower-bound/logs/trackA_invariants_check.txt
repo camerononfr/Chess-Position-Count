@@ -1,0 +1,9 @@
+=== TRACK A + TIER 0 STRUCTURAL INVARIANTS CHECK ===
+Timestamp UTC: 2026-12-08T06:47:02Z
+[1] r45-preserving K_conn orbits: 411 orbits, 1644 pairs (PASS)
+[2] Exhaustive ALL-k (k >= 0) half-board trap DFS across 411 orbits: top24_traps=0, bot24_traps=0 (C++ 60.36s + 21-orbit Python cross-check, 144.32s total, PASS)
+[3] build_hub across 411 orbits x 4 extremal N=26 sigs (1644 hubs): fails=0, max_outer_idx=39 (<=39), touch_c3f6=0 (51.46s, PASS)
+[3b] Track A active-strict + Stage 3 holdback across 411 orbits x 4 extremal N=26 sigs (1644 cases): fails=0 (259.92s, PASS)
+[4] Disjoint Wiggle-Bank existence across 10275 cases: OUTER_ORDER[36..63] fails=0/10275; OUTER_ORDER[40..63] fails=6/10275 (exact 6 N<=6 pure-same-Bishop cases, max_outer_idx=15<=15, OUTER_ORDER[16..63] fails=0/6) (92.23s, PASS)
+[5] Tier 0 (342 D_4 orbits): build_hub fails=0, max_outer_idx=23 (<=34), OUTER_ORDER[35..63] disjoint Wiggle-Banks=8550/8550, T_max(OUTER_ORDER[0..34]) nonempty=0/342, T_max(OUTER_ORDER[35..63]) empty nonempty=0/342, T_max(OUTER_ORDER[35..63]\{ws,bs}) pinned (Q,Q)=0/342 all-25-banks=0/8550, active-strict+s3 across 342x9 (3078) fails=0 (286.64s, PASS)
+ALL INVARIANTS VERIFIED IN 840.75s

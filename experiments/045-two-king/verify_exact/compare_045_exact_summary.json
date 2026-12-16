@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "clean_room_records": 69,
+  "builder_records": 63,
+  "direct_overlap_records": 58,
+  "direct_overlap_exact_integers": 116,
+  "py_8x8_exact_slices": 0,
+  "m2_044_clean_checks": 5,
+  "m2_044_builder_checks": 7,
+  "clean_mirror_checks": 12,
+  "clean_lattice_checks": 114,
+  "manifest_audit": {
+    "total_subcases": 32,
+    "total_units": 176,
+    "case000_shards": 64,
+    "other31_shards": 112,
+    "case000_eval_pairs": 1806,
+    "other31_eval_pairs": 26654,
+    "other31_full_pairs": 48547,
+    "canon_idx59": "(a1, h8)"
+  },
+  "cpu_cap_slot_a_runs": 49,
+  "cpu_cap_slot_b_runs": 38,
+  "repo_hygiene_violations": 0,
+  "failures": []
+}

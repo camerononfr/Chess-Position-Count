@@ -1,0 +1,26 @@
+{
+  "n": 1000,
+  "legal": 50,
+  "python_chess_verified_legal": 50,
+  "illegal": 950,
+  "unknown": 0,
+  "ep_legal_count": 0,
+  "legal_mults": {
+    "1": 49,
+    "2": 1
+  },
+  "avg_inv_mult": 0.99,
+  "texel_illegal_reasons": {
+    "No proof kernel": 20,
+    "No possible last move, all moves rejected": 8,
+    "Other": 1
+  },
+  "mu_over_N": 0.0495,
+  "se_over_N": 0.006844457363195171,
+  "estimate_L_rank": 4.31972301909368e+44,
+  "se_L_rank": 5.972961621212001e+43,
+  "ci95_halfwidth": 1.1706789658615496e+44,
+  "ci95_lo": 3.1490440532321304e+44,
+  "ci95_hi": 5.49040198495523e+44,
+  "max_omitted_EP_upper_bound": 1165366991986111843153458607660488537904296
+}

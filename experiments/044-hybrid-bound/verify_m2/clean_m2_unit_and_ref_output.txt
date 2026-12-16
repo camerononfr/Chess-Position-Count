@@ -1,0 +1,22 @@
+=== verify_m2 Clean-Room Pure-Python Unit & 8x8 Reference Suite (COMPUTED) ===
+[Test 1] Mode A minimized 8-file DFA layer sizes: [1, 7, 9, 17, 28, 33, 41, 45, 7] (max=45)
+[Test 1] Mode A DFA == O(8^2) interval DP on 20049/20049 strings (all minK in 0..6): PASS
+[Test 2] Small-board brute-force: 6/6 3-ray IE tests PASS (3-ray witnesses=6, Bonf-2 overshoot eliminated to 0); EP Branch L(729)+R(486)=1215 exact m=1 bijection: PASS
+[Test 3] Full 8x8 Pure-Python Signed-IE Reference Slices:
+  WTM (KQ,kq,noEP) urpos_bc         = 2663260738661684546479524631950635111
+  WTM (KQ,kq,noEP) urpos_local      = 1404940234513616989619213818710335001
+  WTM (KQ,kq,noEP) d1_bc            = 2632451381046503049685475331756973715
+  WTM (KQ,kq,noEP) d1_local         = 1387006328684210102126864885058332213
+  WTM (KQ,kq,noEP) d1_local_modea   = 1164485097529899639359085925839848977
+  WTM (KQ,kq,EP) bf=0,wf=1 d1_local_modea          = 633929781324941205599381735691621
+  WTM (KQ,kq,EP) bf=1,wf=0 (Branch L) d1_loc_modea = 608052675158898369638477515927114
+  WTM (KQ,kq,EP) bf=1,wf=2 (Branch R) d1_loc_modea = 543493008066530702963496751957625
+  WTM (KQ,kq,EP) bf=1 2-capturer overlap removed   = 19899930316947054403978449732391
+  WTM (K,kq,noEP)  d1_local         = 33757641144059115666430678183233612224
+  WTM (Q,kq,noEP)  d1_local         = 33830217605658368849339562595916249008
+  WTM case000 a1   urpos_local      = 28923324877690286394847351354957169813914020
+  WTM case000 h1   urpos_local      = 28923324877690286394847351354957169813914020
+  WTM case000 a1   d1_local         = 28462665081954909320010761915509015092103962
+  WTM case000 h1   d1_local         = 28462665081954909320010761915509015092103962
+  Direct L-R parity & C++ cross-check assertions (a1==h1 to 45 digits): PASS (2797.04s)
+ALL PURE-PYTHON CLEAN-ROOM UNIT & REFERENCE CHECKS PASSED in 2797.80s

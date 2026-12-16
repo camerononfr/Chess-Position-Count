@@ -1,0 +1,58 @@
+[
+  {
+    "label": "O1_bBa2_to_d1",
+    "orig_fen4": "2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/bPP1nQ2/4QrR1 w - -",
+    "fen4": "2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/1PP1nQ2/3bQrR1 w - -",
+    "plies": 166,
+    "proof_san": "e4 b5 h4 g5 d4 gxh4 e5 b4 d5 b3 axb3 f6 d6 Kf7 Bf4 Ke6 Bd2 Kd5 Bc3+ Kc5 dxe7 Kb6 e6 Kc6 Be5 fxe5 Kd2 Kd6 e8B Ke7 Kc3 Kf6 f4 d5 g4 h5 f5 a5 e7 d4+ Kc4 d3 Nf3 h3 Qd2 a4 Kb4 h4 Bg6 a3 Qe2 h2 Qf2 h3 Qg2 d2 Qf2 d1N Bd3 a2 Bb5 Ra6 Ng5 Rh7 Ba4 Qd5 Bf7 Re6 Nf3 Nd7 Ne1 Ne3 Nc3 Nc4 Nd3 Kg5 f6 Nc5 e8Q Nb7+ Qe7 Nd2 Rag1 a1R Nb5 Rf1 Nd6 Nf3 Ka3 Bh6 Qf8 c5 Qe1 Bd7 Nc8 Bb5 Qd8 Bc6 Qda5 Bb5 Qab4 Ba6 Nc1 Be2 Nd3 Bd1 Bg6 Rhe7 Bh7 Rg7 f7 Nf6 Bg8 Rh7 Rg2 Kg6 Rgg1 Be3 g5 Bd4 Qf2 Kh5 g6 Kh6 Rg4 Kh5 Rhg1 h1N g7 h2 Rg6 Ng3 Rh6+ Kg5 Qe3+ Kg4 Qee1 h1N Rg6+ Kf5 Rh6 Ne2 Nb6 Nf4 Nc8 Rh8 Bh7+ Ng6 Nf2 Kf4 g8Q Kf5 Qg7 Kf4 Bg8 Rh7 Nd3+ Kf5 Rh2 Nf4 Qg2 Ne2 Rh6 Nhg3 Qgf2 Kg5"
+  },
+  {
+    "label": "O2_swap_wPg3_wRg4",
+    "orig_fen4": "3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nR1/3Q2P1/NKb2PPk/R2Nr1n1 b - -",
+    "fen4": "3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nP1/3Q2R1/NKb2PPk/R2Nr1n1 b - -",
+    "plies": 161,
+    "proof_san": "b4 b5 e4 g5 h3 d5 exd5 c5 c3 g4 hxg4 c4 Bd3 Be6 Bc2 Bf5 a4 Be6 axb5 Bc8 Bb3 cxb3 d4 Kd7 Kd2 Kd6 b6 a5 c4 h5 Kc3 a4 b7 b2 Ne2 a3 Qf1 h4 Ra2 h3 Rh2 Nf6 Ra1 a2 Qd1 Ra6 Qg1 Bd7 Qf1 Bh6 Be3 Qb6 Kc2 Nh5 Qg1 Bg5 Qf1 Nf4 Nbc3 b1B+ Kb2 Bc2 Nc1 Bda4 b5 Nd7 b8N Nf6 Nd7 Rh7 Rh1 h2 Qd3 Qc6 Re1 h1N Nd1 Ng3 Rh1 Rh5 Rh3 Nge2 Rg3 Ng1 c5+ Kc7 Ne2 Rh1 Nc1 Qb6 c6 Kd6 c7 Qc6 c8Q Rb6 Rb1 a1B+ Ka2 Bc3 Qg8 Bb4 Kb2 Bc5 Na2 Ra6 Qdg6 Ba7 Qh6 Nge2 Ra1 Re1 Qhg6 Ng1 Qf5 Qc8 Qd3 Qf8 Ka3 Qh6 Kb2 Kc7 d6+ Kb7 Ne5 Kb6 d7 Ka5 d8Q+ Rb6 Nac3 Kb4 d5 Ra6 Nd7 Rc6 Qd2 Kc4 Na2 Re6 Qb4+ Kd3 d6 Ke2 Bc5 Kf1 Qe4 Ngh3 Qd3+ Kg1 Nb8 Kh2 d7 Ng1 Qb6 Ne8 d8B Rg6 Qbd6 Nf6 Nd7"
+  },
+  {
+    "label": "O5_wRa2_to_c1",
+    "orig_fen4": "B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/RP6/bN1kb1r1 b - -",
+    "fen4": "B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/1P6/bNRkb1r1 b - -",
+    "plies": 201,
+    "proof_san": "f4 b5 c4 e5 fxe5 d5 cxd5 h5 g4 b4 gxh5 b3 a3 Qd7 d3 Rh7 Be3 Qc6 Nc3 Qd6 Rc1 Rh8 Na2 Qd8 Rc4 Bd6 Qa1 Ne7 Ra4 Ng8 Nc1 Bf8 Qa2 bxa2 Kd2 Ke7 Kc3 a1B h4 g5 d6+ Ke6 h6 Kd5 h5 c5 h7 g4 h6 c4 d7 g3 d4 Ke4 e6 f6 e7 a6 e8Q+ Qe7 d8N g2 d5 Bf5 d6 Be6 d7 Bg7 Ra5 Qd6 Nd3 Qf4 Rb5 Qe5+ Kb4 c3 Nb7 c2 d8B c1R Ba5 Qg5 Qf7 Rb1 Nf3 g1R Rh2 Qd5 Nd2+ Kf5 Ba7 Kg4 e4 Qf5 e5 Nd7 Bg2 Ne7 Nf4 Nc5 Nd5 Rbc1 Nb1 Qh5 Bh1 Rae8 Rc2 Ng6 Qc7 Bc8 e6 Reg8 e7 Bf8 e8R Nb3+ Rcc5 Bd6 Re2 Bg3 Rec2 Bh4 Qc6 Kg3 Bf3 Bg4 Qe6 Rg7 Qe4 Rc7 Qc4 Rg8 Bh1 Nh8 Bg2 Rg5 Bf3 Ng6 h8Q Rh7 Qg7 Nh8 Nd2 Kf2 Nb1+ Ke1 Bh1 Ng6 Bg2 Rh8 h7 Kd1 Bh1 Rg8 h8Q Be1+ Rc3 Re8 Qhh7 Re3 Bg2 Nh8 Be4 Bh4 Rc2 Rd3 Ka4 Rdg3 Bc3 Rh3 Kb4 Be1 Qf1 Bd7 Nc7 Rg6 Rf5 Rh6 Nd8 Rg5 Ba8 Rh1 Rh2 Na5 Bd2 Qe8 Nb7 Rh3 Qf4 Rc6 Rfc5 Nb3 Bc3 Qh5 Nd5 Rc7 Rc2 Bg4 Qc4 Rg1 Rc1+"
+  },
+  {
+    "label": "O6_bNa8_to_g8",
+    "orig_fen4": "n4R2/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -",
+    "fen4": "5Rn1/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -",
+    "plies": 169,
+    "proof_san": "e4 a5 b4 axb4 h4 f5 e5 g5 e6 gxh4 Ba3 f4 Bb2 dxe6 Bd4 e5 Bc5 e4 Be3 fxe3 c4 Kf7 f4 Ke6 a4 h5 d4 b3 c5 Kd5 f5 e5 a5 b6 g3 h3 a6 e2 a7 h2 f6 h4 f7 h3 Qc1 b2 Qd1 Qd6 Na3 b1B Qc2 Rh4 Nb5 Na6 Qc1 Bd7 Bg2 Be7 f8R Nb4 Ra6 Rd8 Rf5 Na2 Kf2 e1N Na3 Nd3+ Kf1 Ba4 Qc2 Ndc1 Rf8 Nb3 Nf3 e3 Nd2+ e4 Bf3 Rd7 Rg1 h1Q Ndc4 h2 Bd1 e2+ Ke1 Qg6 Rgf1 Qd6 Ra5 Qg2 R1f6 Qh1+ Kf2 e1B+ Ke2 e3 a8B+ Bc6 Ra4 Bd2 Bb7 Qe4 Kf1 Qee6 Raa8 Qf7 Rae8 e2+ Kf2 e1B+ Kf1 Bg5 Ba8 Bd8 Re3 Be7 Qd2 Bg6 Qc2 Qfe6 Nb1 Bf5 Rd3 Ke4 d5 Ba4 Re3+ Kd4 Bb7 Bh7 Bc6 Qde5 d6 h1Q+ Ke2 Rd8 d7 Qhd5 Kf1 Qf4+ Rf3 Qc1 Re3 Re8 d8Q Qed6 Qc8 Rd8 Qa6 Re8 Qb5 Bd8 Rf5 Na5 Ra3 Re2 Re3 Bde7 R5f6 Rd2 Qbb2+ Nc3 Qa1 Nb3 Nb2 Na2 Nc4+"
+  },
+  {
+    "label": "O11_wRh7_to_f7",
+    "orig_fen4": "Q1KBkq1B/1N1nr1pR/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -",
+    "fen4": "Q1KBkq1B/1N1nrRp1/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -",
+    "plies": 169,
+    "proof_san": "f4 b5 g4 e5 a4 exf4 axb5 d5 c4 h6 cxd5 Bf5 g5 Bh7 g6 Qc8 gxh7 Qd8 Kf2 c5 Kf3 f5 d4 a5 b4 c4 e4 a4 b6 a3 d6 c3 b5 a2 b7 c2 d5 Ra4 b6 Ra6 d7+ Kf7 d6 Ra7 Qd3 Qg5 d8Q Qe7 d7 Qa3 Nc3 Qb2 Nh3 Bd6 Nd1 Qe5 Qc4+ Qe6 Be2 Ra6 Rf1 Ne7 Bd3 Re8 h8B Qd5 Ba3 c1B Bc2 Bd2 Ba4 Ng6 Bb2 Qe6 Bf6 Be5 Qdc8 Qd5 Bd8 Re7 Qb4 Be3 Qcc4 Qe6 Rb1 a1R Rb2 Kf8 Rd2 Ra3 Rd4 Nc6 b8Q Nh4+ Ke2 Qg8 b7 Rb6 Qa8 Qe6 b8R f3+ Ke1 f2+ Ke2 Kf7 Nf4 Qd5 Ng6 f4 Qcb3 f3+ Kd3 Qe6 Q3c3 Qd5 Rb7 Qa5 Kc4 Nb8 Qd3 Qa7 Kd5 Qa6 Qdc3 Qe2 Qcc4 Qa2 Rg1 f1Q Rg2 Qd3 Rb2 f2 Ra7 f1Q Rc7 Qdb1 Kc5+ Rbe6 Rb7 Nc6 Kb6 Nb8+ Ka7 Qf3 Rc7 Qf6 Kb7 Qf1 Kc8 Qf3 Qd3 Rb6 Qdc4+ Ree6 Bg5 Qf5 Bc2 Qf4 d8N+ Ke8 Nb7 Qf8 Rf7 Nd7 Bd8 Re7 Ba4"
+  },
+  {
+    "label": "O14_wBb1_to_h3",
+    "orig_fen4": "4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1R1/nqP5/1BkB2Bn w - -",
+    "fen4": "4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1RB/nqP5/2kB2Bn w - -",
+    "plies": 172,
+    "proof_san": "f4 e5 g4 h5 gxh5 d6 e4 exf4 e5 d5 Nc3 Nf6 Ne4 dxe4 Bd3 Ng8 Ba6 Ba3 Bf1 Bf8 b4 b5 Ke2 a5 Kf2 a4 Ke1 Ra5 bxa5 Rh6 Qg4 Rh7 Qd1 Rh8 Nf3 b4 Bc4 b3 Ng1 b2 Bd3 Be6 Bf1 Bb3 axb3 Qd6 Qg4 Qd5 Qd1 Qd8 Kf2 Kd7 h4 Ke6 d3 Kd5 e6 Kd4 a6 Kc3 h6 b1N h7 f5 h5 c5 h6 a3 a7 e3+ Kf3 c4 a8B a2 Bh3 e2 Be3 Kb2 Bf2 e1Q Bg4 Qg5 Bd4+ Nc3 Nh3 Nf6 Rg1 Qe4+ Kf2 f3 Bd5 f4 Bb7 Na6 Qf1 Ne8 Bc8 Qc6 Bh5 Qg6 Rg3 Bd6 e7 Rf8 h8R Nec7 h7 Rf6 Re8 Ne6 h8R Bc7 Bg4 Bb6 Rh5 Bc7 Rc1 a1Q Rd5 Qa2 Ra1 Qb1 Ra4 Qc1 Bb6 Na2 Ra3 Qa1 Ng1 Qb1 Ne2 Qc1 Nc3 Qb1 Qg2 Kc1 Qh2 Qa1 Na4 Qb2 Kg1 f2+ Kg2 f1N Bd1 Ne3+ Kf3 Qh6 Ke4 f3 Bc5 f2 Nb6 f1N Qf2 Qg6+ Qf5 Ng4 Bg1 Nfe3 Bd7 Qh6 Qf4 Nf2+ Kf3 Nh1 Ke4 Nf8 Bf5 Ne6 Bh3 Qg6+"
+  },
+  {
+    "label": "O16_wBh3_to_d1",
+    "orig_fen4": "qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1bB/Nb1R2P1/1K4Nk b - -",
+    "fen4": "qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1b1/Nb1R2P1/1K1B2Nk b - -",
+    "plies": 169,
+    "proof_san": "e4 b5 b4 f5 a4 fxe4 h3 bxa4 Bb2 Ba6 Bc3 Be2 b5 c5 Bb4 Bg4 hxg4 cxb4 c4 Kf7 d4 Kf6 Kd2 Kg5 Kc1 Kf4 f3 Kg3 b6 h5 b7 a5 f4 e5 c5 g5 f5 h4 f6 e3 c6 h3 c7 h2 c8N b3 f7 b2+ Kc2 e2 Nd6 e1B Nd2 b1R Ndf3 a3 Bc4 a2 Nc8 e4 Bf1 e3 Nd2 a4 Nh3 a3 Nd6 e2 Nf2 Ra7 N2c4 Rh7 Nb2 Ne7 Nbd3 Rb4 Ne8 Ng6 Rc1 a1Q Qd2 a2 Nc7 Nc6 b8Q Nce7 Nh3 Nf5 Rd1 Nh8 Nb5+ Rc7+ Qc3 Bf2 Ng1 e1B Qc4 Qc8 Qb6 Qa8 Rd2 Rh3 Na3 Qd1+ Kc3 Qda4 Nc1 a1B+ Kd3 Rh7 Qd5 Bb2 Na2 Rg7 Be2 Rh7 Nf3 Rh3 Rf1 h1R Ng1 Kh2+ Bf3 Bh4 Qg6 Bhg3 Bd1 Rh7 Rf3 Rh3 Ne2 Rg1 Re3 Kh1 Rf3 Rf1 Ng1 Rf2 Re3 Re2 Rf3 Re7 Re3 Bh6 f8Q Bg7 Qb8 Bf8 Rc2 Bd2 Rf3 Bdf4 Re3 Bd6 Kd2 Bde5 Rb3 Bf6 Kd3 Re1 Rd2 Bd8 Qc5 Rh7 Kc2 Rhe7 Kb1 R1e3 Qd5"
+  },
+  {
+    "label": "O17_bBh6_to_f8",
+    "orig_fen4": "bn1Rb1k1/r1n3pq/BB1pRqPb/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -",
+    "fen4": "bn1Rbbk1/r1n3pq/BB1pRqP1/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -",
+    "plies": 164,
+    "proof_san": "e4 c5 a4 h5 g4 f5 exf5 a5 b4 b5 bxc5 b4 g5 Ra6 Qe2 Rb6 Qg4 Rb5 axb5 hxg4 Kd1 Kf7 h4 e5 f4 b3 c4 d6 b6 e4 g6+ Ke8 f6 a4 h5 e3 h6 a3 b7 a2 f7+ Ke7 h7 b2 f5 Nh6 f6+ Ke6 c6 Qa5 c7 Nc6 b8Q Qb4 Ne2 Ng8 Ng3 Bd7 c8B Qc5 Qb4 Be7 f8Q Qh5 f7 Nd8 Qe8 Qf5 f8Q Qh5 Qf2 Nc6 Qg2 Nb8 d4 Nf6 c5 Nd5 Bd2 Nc7 Bfa6 e2+ Kc2 Qg5 Re1 Qf6 Nh1 Rf8 Bc3 Rf7 Nd2 b1B+ Kc1 Be4 h8Q Ba8 Rb1 a1Q Qhh3 Qa2 Nf3 Qd5 Bd2 Qh5 Nh4 Qh6 Qd3 Qh7 Bcb7 Ba4 Be4 Bb5 Qc6 Bf8 Bf5+ Ke7 Rb3 Bc4 Qca4 Bb5 Qba3 Be8 Ba5 Be4 Q3b4 Ba8 Rg1 e1B Bb6 Bg3 Rb1 Kd8 Rf1 Rd7 Rf2 Ke7 Re2+ Ne6 Re4 Ra7 Qbc3 Nc6 Re1 Bf2 Bc7 Bg3 Rb7 Nb8 Qcb4 Bd7 Kd1 Ke8 Re4 Be7 Kc1 Kf8 Bb6 Be8 Rd7 Kg8 Rd8 Nc7 Re6 Bf8"
+  }
+]

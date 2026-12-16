@@ -1,0 +1,58 @@
+=== 1. HASH VERIFICATION & FRESH COMPILATION OF prefilters.cpp ===
+  prefilters.cpp SHA-256: 8218d53d7534bc6007b934c7c60b0691e07a8b6e13a4477f75c9db31a08bf488
+  [PASS] Freshly compiled C:\Users\eljay\Music\Chess Positions\experiments\007-spotchecks\N-side-session-exp\prefilters_fresh.exe
+
+=== 2. ADVERSARIAL LEGAL PROOF-GAME BATTERY (python-chess replayed from S0) ===
+  Tested 2020 replayed legal positions (20 custom stress witnesses incl. C9/C10/265c55f/sealed/EP/OOO + 2,000 biased random): FALSE_REJ = 0
+  [PASS] 0 false rejections across ALL adversarial legal proof games!
+
+=== 3. CLEAN-ROOM PYTHON N1 & N2 VS prefilters_fresh.exe ===
+  1,500 bench positions: N1 mismatches=0, N2 mismatches=0; adversarial suite false rej=0
+  [PASS] Clean-room Python N1 & N2 agree 100.00% (1500/1500) with C++ implementation!
+
+=== 4. FULL LEGAL CORPORA + OUT-OF-SAMPLE PILOT CHUNKS 10..19 ===
+  === ZERO FALSE REJECTION VERIFICATION (ALL PROVEN-LEGAL CORPORA) ===
+    Tromp 1M #1 (Texel.out.94903)     : n=  56011  FALSE_REJ=0 (N1=0 N2=0 N3=0 N4=0) | 11.398s (203.49 us/pos)
+    Tromp 1M #2 (Texel.out.95544)     : n=  56743  FALSE_REJ=0 (N1=0 N2=0 N3=0 N4=0) | 12.055s (212.45 us/pos)
+    Pilot 1e7 Stage-2 (s2_results)    : n=   2827  FALSE_REJ=0 (N1=0 N2=0 N3=0 N4=0) | 0.591s (208.91 us/pos)
+    Pilot 1e7 Resolved 23 (022)       : n=     23  FALSE_REJ=0 (N1=0 N2=0 N3=0 N4=0) | 0.012s (531.31 us/pos)
+    Pilot 10k Legal (009)             : n=    569  FALSE_REJ=0 (N1=0 N2=0 N3=0 N4=0) | 0.121s (211.90 us/pos)
+    Tromp 100k Random Games           : n= 100000  FALSE_REJ=0 (N1=0 N2=0 N3=0 N4=0) | 2.576s (25.76 us/pos)
+  Peak stack usage: maxOptList=47/256, maxDedupPool=48/256
+
+  --- Independent 20-chunk pilot eval (chunks 0..19 = 166k survivors, incl. 83k UNSEEN!) ---
+  === PIPELINE EVAL on pilot1e7 chunks 0..19 (165824 surv: 53462 ill, 112362 unk) ===
+  Total runtime: 42.700 s  (257.50 us/pos, 3883 pos/s)
+  Union rejected: 49768 / 53462 stage-1 illegals (93.09%), 30.01% of cprgen survivors; unknown hits = 0
+  First-match breakdown:
+    N1_SEALED_CAP  :     974 ( 1.82% of ill,  0.59% of surv)
+    N2_PAWN_PROM   :     643 ( 1.20% of ill,  0.39% of surv)
+    N3_CHAIN_DP    :   40127 (75.06% of ill, 24.20% of surv)
+    N4_RETRO_ENH   :    8024 (15.01% of ill,  4.84% of surv)
+    PASS           :  116056 (69.99% of surv)
+  
+  By Stage-1 Reason (first-match):
+    No extended proof kernel                   tot=    733 | rej=      0 (  0.0%) | N1=0 N2=0 N3=0 N4=0
+    No possible last move                      tot=     42 | rej=     42 (100.0%) | N1=0 N2=0 N3=12 N4=30
+    No possible last move, all moves rejected  tot=  12268 | rej=  12068 ( 98.4%) | N1=69 N2=42 N3=3964 N4=7993
+    No proof kernel                            tot=  39473 | rej=  36738 ( 93.1%) | N1=299 N2=353 N3=36086 N4=0
+    No proof kernel [forced]                   tot=    389 | rej=    386 ( 99.2%) | N1=326 N2=5 N3=55 N4=0
+    Other                                      tot=    557 | rej=    534 ( 95.9%) | N1=280 N2=243 N3=10 N4=1
+    unknown                                    tot= 112362 | rej=      0 (  0.0%) | N1=0 N2=0 N3=0 N4=0
+  [PASS] PURE OUT-OF-SAMPLE chunks 10..19 (82,771 surv: 26,730 ill, 56,041 unk):
+         Rejected: 24,852/26,730 (92.97% of S1 illegals), 30.03% of surv; unknown hits = 0
+
+=== 5. ARITHMETIC RE-VERIFICATION OF bench_stage1_1500.tsv ===
+  Recomputed n=1500: count=442/1500 (29.47%), total=37.852s
+  Raw time share = 24.85% (SE 2.33%, boot [20.61%, 29.77%]) [author: 24.85%, SE 2.33%, [20.61%, 29.77%]]
+  Net time share = 23.79% (SE 2.29%, boot [19.63%, 28.65%]) [author: 23.79%, SE 2.29%, [19.63%, 28.65%]]
+  [PASS] All benchmark statistics match bench_stage1_summary_1500.txt & README.md exactly!
+
+=== 6. INDEPENDENT OUT-OF-SAMPLE TEXEL STAGE-1 TIMING (n=500, chunks 10..19, seed=314159) ===
+  Verdict agreement: 500/500 (0 mismatches); total texel time = 15.966s (mean 31.93 ms/pos)
+  OOS n=500 count share = 124/500 (24.80%), filter mean = 233.80 us/pos (0.73% of texel)
+  OOS n=500 RAW time share = 22.53% (SE 7.42%, boot 95% CI [11.14%, 38.31%])
+  OOS n=500 NET time share = 21.80% (SE 7.44%, boot 95% CI [10.41%, 37.59%]) -> speedup 1.279x
+  OOS n=500 missed No-proof-kernel tail: n=8 (1.60%), time=2.643s (16.55% of all S1 time, mean 330.3 ms)
+
+ALL VERIFICATION CHECKS COMPLETED in 179.85s.

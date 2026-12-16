@@ -1,0 +1,66 @@
+[
+  {
+    "name": "master",
+    "commit": {
+      "sha": "b1883f8ddf28802871a5ae0b1e930982bac40d37",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37"
+    },
+    "protected": false
+  },
+  {
+    "name": "merged/lazycluster",
+    "commit": {
+      "sha": "a62e54a27592723dae717146d32ab9ac5f287f12",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/a62e54a27592723dae717146d32ab9ac5f287f12"
+    },
+    "protected": false
+  },
+  {
+    "name": "merged/lazysmp",
+    "commit": {
+      "sha": "57fc7aff2f705c0be67576bd119d74e4be7d6c63",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/57fc7aff2f705c0be67576bd119d74e4be7d6c63"
+    },
+    "protected": false
+  },
+  {
+    "name": "merged/smp",
+    "commit": {
+      "sha": "d79a686c07ee63a44d3427bcec90aade2f46c51a",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d79a686c07ee63a44d3427bcec90aade2f46c51a"
+    },
+    "protected": false
+  },
+  {
+    "name": "merged/tb",
+    "commit": {
+      "sha": "51a182b3743faffc03431c41d18e667e774b8ea8",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/51a182b3743faffc03431c41d18e667e774b8ea8"
+    },
+    "protected": false
+  },
+  {
+    "name": "neweval",
+    "commit": {
+      "sha": "12e6c98014d7a26b16051600fea255ebbd169bd5",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/12e6c98014d7a26b16051600fea255ebbd169bd5"
+    },
+    "protected": false
+  },
+  {
+    "name": "old/simplify",
+    "commit": {
+      "sha": "6a4250f540d57fd9a3352bfd61615dff4ea29ea1",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/6a4250f540d57fd9a3352bfd61615dff4ea29ea1"
+    },
+    "protected": false
+  },
+  {
+    "name": "regular",
+    "commit": {
+      "sha": "2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/2c0d75bb5efc02a8771376fa763d009493fcd0ac"
+    },
+    "protected": false
+  }
+]

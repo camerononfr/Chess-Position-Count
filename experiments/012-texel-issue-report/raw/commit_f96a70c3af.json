@@ -1,0 +1,125 @@
+{
+  "sha": "f96a70c3af627009050fac46be0f54d91fa928a4",
+  "node_id": "C_kwDOChBSGNoAKGY5NmE3MGMzYWY2MjcwMDkwNTBmYWM0NmJlMGY1NGQ5MWZhOTI4YTQ",
+  "commit": {
+    "author": {
+      "name": "Peter Osterlund",
+      "email": "peterosterlund2@gmail.com",
+      "date": "2022-01-24T19:30:04Z"
+    },
+    "committer": {
+      "name": "Peter Osterlund",
+      "email": "peterosterlund2@gmail.com",
+      "date": "2022-01-25T05:42:40Z"
+    },
+    "message": "In proof game search, better handling of forced last moves\n\nDetect the situation where a position is illegal because there is no\nvalid second-to-last move, even though there are multiple quiet valid\nlast moves. This analysis is only performed if the side to move before\nthe last move is in check, because that is where the problem usually\noccurs.\n\nThis causes the following positions from the 1M sample to be\nclassified as illegal:\n\n5r2/P1r1R1nR/kb2Bb2/1n1qpnQq/b1BB1B2/KN2P1np/n2N4/4N3 w - - 0 1\nNN1b1K2/pQ3Qn1/2qQ1q1N/7k/2B4n/Nnb2rQR/r3RPr1/1qB4b b - - 0 1\n2QN1nqq/k3Pb1q/prp2b2/1N5R/B1P5/QK3Nrb/2N2R2/bB2r1B1 b - - 0 1\n2rNK3/R1B4R/1bp1k1Bb/1nRb2R1/rNPP4/Q2QN1nq/n2n2q1/N7 b - - 0 1\n3Q4/1Rq1r1Q1/2P2pbB/3n2PB/1NnB3Q/1k4r1/1PN3qR/qqNKb2q b - - 0 1",
+    "tree": {
+      "sha": "cea5a8e1254df924b1197503f10afc68e134db6e",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/cea5a8e1254df924b1197503f10afc68e134db6e"
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/f96a70c3af627009050fac46be0f54d91fa928a4",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/peterosterlund2/texel/commits/f96a70c3af627009050fac46be0f54d91fa928a4",
+  "html_url": "https://github.com/peterosterlund2/texel/commit/f96a70c3af627009050fac46be0f54d91fa928a4",
+  "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/f96a70c3af627009050fac46be0f54d91fa928a4/comments",
+  "author": {
+    "login": "peterosterlund2",
+    "id": 4955175,
+    "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/peterosterlund2",
+    "html_url": "https://github.com/peterosterlund2",
+    "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+    "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+    "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+    "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+    "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+    "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "peterosterlund2",
+    "id": 4955175,
+    "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/peterosterlund2",
+    "html_url": "https://github.com/peterosterlund2",
+    "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+    "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+    "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+    "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+    "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+    "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "81e8fcd16a6b3e8083fc374ce38bf74910dbabd1",
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/81e8fcd16a6b3e8083fc374ce38bf74910dbabd1",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/81e8fcd16a6b3e8083fc374ce38bf74910dbabd1"
+    }
+  ],
+  "stats": {
+    "total": 152,
+    "additions": 99,
+    "deletions": 53
+  },
+  "files": [
+    {
+      "sha": "c02b5033baa95db432c7fdc68f9be5c259b2844b",
+      "filename": "lib/texelutillib/proofgame.cpp",
+      "status": "modified",
+      "additions": 86,
+      "deletions": 52,
+      "changes": 138,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/f96a70c3af627009050fac46be0f54d91fa928a4/lib%2Ftexelutillib%2Fproofgame.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/f96a70c3af627009050fac46be0f54d91fa928a4/lib%2Ftexelutillib%2Fproofgame.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexelutillib%2Fproofgame.cpp?ref=f96a70c3af627009050fac46be0f54d91fa928a4",
+      "patch": "@@ -89,17 +89,18 @@ ProofGame::staticInit() {\n     }\n }\n \n+static void\n+resetMoveCnt(Position& pos) {\n+    pos.setFullMoveCounter(1);\n+    pos.setHalfMoveClock(0);\n+}\n+\n ProofGame::ProofGame(const std::string& start, const std::string& goal,\n                      const std::vector<Move>& initialPath,\n                      bool useNonForcedCapture, std::ostream& log)\n     : initialFen(start), initialPath(initialPath), log(log) {\n     setRandomSeed(1);\n \n-    auto resetMoveCnt = [](Position& pos) {\n-        pos.setFullMoveCounter(1);\n-        pos.setHalfMoveClock(0);\n-    };\n-\n     Position startPos = TextIO::readFEN(initialFen);\n     UndoInfo ui;\n     for (Move m : initialPath)\n@@ -113,6 +114,32 @@ ProofGame::ProofGame(const std::string& start, const std::string& goal,\n \n     validatePieceCounts(goalPos);\n \n+    computeLastMoves(startPos, goalPos, useNonForcedCapture, lastMoves, log);\n+\n+    for (int p = Piece::WKING; p <= Piece::BPAWN; p++)\n+        goalPieceCnt[p] = BitBoard::bitCount(goalPos.pieceTypeBB((Piece::Type)p));\n+\n+    pathDataCache.resize(1);\n+\n+    Matrix<int> m(8, 8);\n+    captureAP[0] = Assignment<int>(m);\n+    captureAP[1] = Assignment<int>(m);\n+    for (int c = 0; c < 2; c++) {\n+        for (int n = 0; n <= maxMoveAPSize; n++) {\n+            Matrix<int> m(n, n);\n+            moveAP[c][n] = Assignment<int>(m);\n+        }\n+    }\n+\n+    std::once_flag flag;\n+    call_once(flag, staticInit);\n+}\n+\n+void\n+ProofGame::computeLastMoves(const Position& startPos, Position& goalPos,\n+                            bool useNonForcedCapture,\n+                            std::vector<Move>& lastMoves,\n+                            std::ostream& log) {\n     while (true) {\n         if (startPos == goalPos)\n             break;\n@@ -124,6 +151,7 @@ ProofGame::ProofGame(const std::string& start, const std::string& goal,\n         for (const UnMove& um : unMoves)\n             ((um.ui.capturedPiece == Piece::EMPTY) ? quiets : captures).push_back(um);\n \n+        std::vector<UnMove> quietsInCheck;\n         unMoves.clear();\n         bool rejected = false;\n         for (const UnMove& um : quiets) {\n@@ -132,9 +160,15 @@ ProofGame::ProofGame(const std::string& start, const std::string& goal,\n             resetMoveCnt(tmpPos);\n             bool valid = tmpPos == startPos;\n             if (!valid) {\n-                std::vector<UnMove> unMoves2;\n-                RevMoveGen::genMoves(tmpPos, unMoves2, false);\n-                valid = !unMoves2.empty();\n+                if (BitBoard::bitCount(tmpPos.occupiedBB()) >= 25 && // Hack to avoid expensive endgame positions\n+                    MoveGen::inCheck(tmpPos)) {\n+                    quietsInCheck.push_back(um);\n+                    continue;\n+                } else {\n+                    std::vector<UnMove> unMoves2;\n+                    RevMoveGen::genMoves(tmpPos, unMoves2, false);\n+                    valid = !unMoves2.empty();\n+                }\n             }\n             if (valid) {\n                 unMoves.push_back(um);\n@@ -144,41 +178,53 @@ ProofGame::ProofGame(const std::string& start, const std::string& goal,\n                 rejected = true;\n             }\n         }\n-        bool validQuiet = !unMoves.empty();\n \n-        for (const UnMove& um : captures) {\n-            if (unMoves.size() > 1)\n-                break;\n-            log << \"Checking capture: \" << um << std::endl;\n+        auto knownIllegal = [&startPos,&goalPos,&log](const UnMove& um) -> bool {\n             Position tmpPos(goalPos);\n             tmpPos.unMakeMove(um.move, um.ui);\n             resetMoveCnt(tmpPos);\n-\n             U64 blocked;\n-            if (!computeBlocked(startPos, blocked))\n+            if (!computeBlocked(startPos, goalPos, blocked))\n                 blocked = 0xffffffffffffffffULL;\n             ProofKernel pk(startPos, tmpPos, blocked, log);\n             std::vector<ProofKernel::PkMove> kernel;\n             std::vector<ProofKernel::ExtPkMove> extKernel;\n-            if (pk.findProofKernel(kernel, extKernel) != ProofKernel::EXT_PROOF_KERNEL) {\n+            if (pk.findProofKernel(kernel, extKernel) != ProofKernel::EXT_PROOF_KERNEL)\n+                return true;\n+\n+            bool ret;\n+            try {\n+                ProofGame ps(TextIO::toFEN(startPos), TextIO::toFEN(tmpPos), {}, false, log);\n+                auto opts = ProofGame::Options().setSmallCache(true).setMaxNodes(2);\n+                ProofGame::Result result;\n+                ret = ps.search(opts, result) == INT_MAX;\n+            } catch (ChessError& e) {\n+                ret = true;\n+            }\n+            if (ret)\n+                log << \"Capture rejected by recursive proof game search\" << std::endl;\n+            return ret;\n+        };\n+\n+        for (const UnMove& um : quietsInCheck) {\n+            if (unMoves.size() > 1)\n+                break;\n+            if (knownIllegal(um)) {\n                 rejected = true;\n             } else {\n-                bool knownIllegal = false;\n-                try {\n-                    ProofGame ps(TextIO::toFEN(startPos), TextIO::toFEN(tmpPos), {}, false, log);\n-                    auto opts = ProofGame::Options().setSmallCache(true).setMaxNodes(2);\n-                    ProofGame::Result result;\n-                    int ret = ps.search(opts, result);\n-                    knownIllegal = ret == INT_MAX;\n-                } catch (ChessError& e) {\n-                    knownIllegal = true;\n-                }\n-                if (knownIllegal) {\n-                    log << \"Capture rejected by recursive proof game search\" << std::endl;\n-                    rejected = true;\n-                } else {\n-                    unMoves.push_back(um);\n-                }\n+                unMoves.push_back(um);\n+            }\n+        }\n+        bool validQuiet = !unMoves.empty();\n+\n+        for (const UnMove& um : captures) {\n+            if (unMoves.size() > 1)\n+                break;\n+            log << \"Checking capture: \" << um << std::endl;\n+            if (knownIllegal(um)) {\n+                rejected = true;\n+            } else {\n+                unMoves.push_back(um);\n             }\n         }\n \n@@ -208,24 +254,6 @@ ProofGame::ProofGame(const std::string& start, const std::string& goal,\n             break;\n         }\n     }\n-\n-    for (int p = Piece::WKING; p <= Piece::BPAWN; p++)\n-        goalPieceCnt[p] = BitBoard::bitCount(goalPos.pieceTypeBB((Piece::Type)p));\n-\n-    pathDataCache.resize(1);\n-\n-    Matrix<int> m(8, 8);\n-    captureAP[0] = Assignment<int>(m);\n-    captureAP[1] = Assignment<int>(m);\n-    for (int c = 0; c < 2; c++) {\n-        for (int n = 0; n <= maxMoveAPSize; n++) {\n-            Matrix<int> m(n, n);\n-            moveAP[c][n] = Assignment<int>(m);\n-        }\n-    }\n-\n-    std::once_flag flag;\n-    call_once(flag, staticInit);\n }\n \n void\n@@ -1248,6 +1276,11 @@ ProofGame::solveAssignment(Assignment<int>& as) {\n \n bool\n ProofGame::computeBlocked(const Position& pos, U64& blocked) const {\n+    return computeBlocked(pos, goalPos, blocked);\n+}\n+\n+bool\n+ProofGame::computeBlocked(const Position& pos, const Position& goalPos, U64& blocked) {\n     blocked = 0;\n     const U64 wGoalPawns = goalPos.pieceTypeBB(Piece::WPAWN);\n     const U64 bGoalPawns = goalPos.pieceTypeBB(Piece::BPAWN);\n@@ -1344,14 +1377,15 @@ ProofGame::computeBlocked(const Position& pos, U64& blocked) const {\n     if (goalPos.a8Castle())\n         blocked |= BitBoard::sqMask(E8,A8);\n \n-    if (!computeDeadlockedPieces(pos, blocked))\n+    if (!computeDeadlockedPieces(pos, goalPos, blocked))\n         return false;\n \n     return true;\n }\n \n bool\n-ProofGame::computeDeadlockedPieces(const Position& pos, U64& blocked) const {\n+ProofGame::computeDeadlockedPieces(const Position& pos, const Position& goalPos,\n+                                   U64& blocked) {\n     if (BitBoard::bitCount(pos.occupiedBB()) > BitBoard::bitCount(goalPos.occupiedBB()))\n         return true; // Captures can break a deadlock\n "
+    },
+    {
+      "sha": "134fea935840c464c0b05923e96f5056c94b3b07",
+      "filename": "lib/texelutillib/proofgame.hpp",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1,
+      "changes": 12,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/f96a70c3af627009050fac46be0f54d91fa928a4/lib%2Ftexelutillib%2Fproofgame.hpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/f96a70c3af627009050fac46be0f54d91fa928a4/lib%2Ftexelutillib%2Fproofgame.hpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexelutillib%2Fproofgame.hpp?ref=f96a70c3af627009050fac46be0f54d91fa928a4",
+      "patch": "@@ -113,6 +113,8 @@ class ProofGame {\n      *  can not move without making it impossible to reach the goal position.\n      *  If false is returned, it is impossible to reach goalPos from pos. */\n     bool computeBlocked(const Position& pos, U64& blocked) const;\n+    static bool computeBlocked(const Position& pos, const Position& goalPos,\n+                               U64& blocked);\n \n     /** Return the goal position. */\n     const Position& getGoalPos() const;\n@@ -121,6 +123,13 @@ class ProofGame {\n     /** Initialize static data if not already done. */\n     static void staticInit();\n \n+    /** Compute forced moves at the end of the proof game. Update goalPos to be\n+     *  the position before the first of \"lastMoves\" is played. */\n+    static void computeLastMoves(const Position& startPos, Position& goalPos,\n+                                 bool useNonForcedCapture,\n+                                 std::vector<Move>& lastMoves,\n+                                 std::ostream& log);\n+\n     /** Check that there are not too many pieces present. */\n     static void validatePieceCounts(const Position& pos);\n \n@@ -235,7 +244,8 @@ class ProofGame {\n \n     /** Compute pieces that cannot move because they block each other.\n      *  If false is returned, it is impossible to reach goalPos from pos. */\n-    bool computeDeadlockedPieces(const Position& pos, U64& blocked) const;\n+    static bool computeDeadlockedPieces(const Position& pos, const Position& goalPos,\n+                                        U64& blocked);\n \n     /** Compute shortest path for a piece p to toSq from all possible start squares,\n      *  taking blocked squares into account. For squares that can not reach toSq,"
+    },
+    {
+      "sha": "9b04c409d4f0685d328c33f32f5d34d04c3f2fe8",
+      "filename": "test/texelutil/proofgameTest.cpp",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/f96a70c3af627009050fac46be0f54d91fa928a4/test%2Ftexelutil%2FproofgameTest.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/f96a70c3af627009050fac46be0f54d91fa928a4/test%2Ftexelutil%2FproofgameTest.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/test%2Ftexelutil%2FproofgameTest.cpp?ref=f96a70c3af627009050fac46be0f54d91fa928a4",
+      "patch": "@@ -1341,6 +1341,8 @@ void ProofGameTest::testFilter5() {\n           \"extKernel: bPb7-b5 wPc2-c4 bPb5xc4 bPe7-e5 wPf2-f4 bPe5xf4 bPh7-h5 wPg2-g4 \"\n           \"bPh5xg4 bPc4-c1 bPc7-c2 bNb8-c3 wPd2xc3\",\n           \" path: \", true },\n+\n+        { \"NN1b1K2/pQ3Qn1/2qQ1q1N/7k/2B4n/Nnb2rQR/r3RPr1/1qB4b b - - 0 1\", \"illegal:\", true },\n     };\n     testFilterData(v);\n }"
+    }
+  ]
+}

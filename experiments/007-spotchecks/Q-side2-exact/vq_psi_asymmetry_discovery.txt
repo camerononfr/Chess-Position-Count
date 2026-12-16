@@ -1,0 +1,50 @@
+﻿
+=== KRPvK: VQ_unreach=91,143 vs 035_unreach=91,138 (diff=+5) | asymmetric=5 ===
+  1. UNREACHED f   = 8/8/8/8/8/8/2P5/1KR2k2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5P2/2k2RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5P2/2k1K2R w K - 0 1'])
+  2. UNREACHED f   = 8/8/8/8/8/8/2P5/1KR3k1 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5P2/1k3RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5P2/1k2K2R w K - 0 1'])
+  3. UNREACHED f   = 8/8/8/8/8/8/2P5/1KR4k b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5P2/k4RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5P2/k3K2R w K - 0 1'])
+  4. UNREACHED f   = 8/8/8/8/8/8/4P3/1k2RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3P4/2KR2k1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/3P4/R3K1k1 w Q - 0 1'])
+  5. UNREACHED f   = 8/8/8/8/8/8/4P3/k3RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3P4/2KR3k b - -  (1-ply preds=1: ['8/8/8/8/8/8/3P4/R3K2k w Q - 0 1'])
+
+=== KRRvK: VQ_unreach=207,369 vs 035_unreach=207,364 (diff=+5) | asymmetric=5 ===
+  1. UNREACHED f   = 8/8/8/8/8/8/2R5/1KR2k2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5R2/2k2RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5R2/2k1K2R w K - 0 1'])
+  2. UNREACHED f   = 8/8/8/8/8/8/2R5/1KR3k1 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5R2/1k3RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5R2/1k2K2R w K - 0 1'])
+  3. UNREACHED f   = 8/8/8/8/8/8/2R5/1KR4k b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5R2/k4RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5R2/k3K2R w K - 0 1'])
+  4. UNREACHED f   = 8/8/8/8/8/8/4R3/1k2RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3R4/2KR2k1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/3R4/R3K1k1 w Q - 0 1'])
+  5. UNREACHED f   = 8/8/8/8/8/8/4R3/k3RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3R4/2KR3k b - -  (1-ply preds=1: ['8/8/8/8/8/8/3R4/R3K2k w Q - 0 1'])
+
+=== KQRvK: VQ_unreach=742,653 vs 035_unreach=742,648 (diff=+5) | asymmetric=5 ===
+  1. UNREACHED f   = 8/8/8/8/8/8/2Q5/1KR2k2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5Q2/2k2RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5Q2/2k1K2R w K - 0 1'])
+  2. UNREACHED f   = 8/8/8/8/8/8/2Q5/1KR3k1 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5Q2/1k3RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5Q2/1k2K2R w K - 0 1'])
+  3. UNREACHED f   = 8/8/8/8/8/8/2Q5/1KR4k b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5Q2/k4RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5Q2/k3K2R w K - 0 1'])
+  4. UNREACHED f   = 8/8/8/8/8/8/4Q3/1k2RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3Q4/2KR2k1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/3Q4/R3K1k1 w Q - 0 1'])
+  5. UNREACHED f   = 8/8/8/8/8/8/4Q3/k3RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3Q4/2KR3k b - -  (1-ply preds=1: ['8/8/8/8/8/8/3Q4/R3K2k w Q - 0 1'])
+
+=== KRvKN: VQ_unreach=2,245 vs 035_unreach=2,240 (diff=+5) | asymmetric=5 ===
+  1. UNREACHED f   = 8/8/8/8/8/8/2n5/1KR2k2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5n2/2k2RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5n2/2k1K2R w K - 0 1'])
+  2. UNREACHED f   = 8/8/8/8/8/8/2n5/1KR3k1 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5n2/1k3RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5n2/1k2K2R w K - 0 1'])
+  3. UNREACHED f   = 8/8/8/8/8/8/2n5/1KR4k b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/5n2/k4RK1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/5n2/k3K2R w K - 0 1'])
+  4. UNREACHED f   = 8/8/8/8/8/8/4n3/1k2RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3n4/2KR2k1 b - -  (1-ply preds=1: ['8/8/8/8/8/8/3n4/R3K1k1 w Q - 0 1'])
+  5. UNREACHED f   = 8/8/8/8/8/8/4n3/k3RK2 b - -  (1-ply preds=0: [])
+     REACHED   Psi = 8/8/8/8/8/8/3n4/2KR3k b - -  (1-ply preds=1: ['8/8/8/8/8/8/3n4/R3K2k w Q - 0 1'])
+
+TOTAL asymmetric positions across ALL 30 Arch-A families: 20 (full x2 = 40)

@@ -1,0 +1,32 @@
+=== D:/tools/runs/s6_paths
+selected candidates: 10
+stage-2 batches + retries: 8 files, 13 lines, statuses {'legal': 7, 'unknown': 6}; legal lines 7, replayed OK 7; illegal statuses 0
+fallback finals: 3 files, 3 lines, statuses {'unknown': 2, 'legal': 1}; legal lines 1, replayed OK 1; illegal statuses 0
+fallback predecessor runs: 54 files, 54 lines, statuses {'unknown': 53, 'legal': 1}; legal lines 1, replayed OK 1; illegal statuses 0
+replay.tsv: 8 entries (8 OK); mine on s2_results.txt: 8 (8 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_paths: PASS
+=== D:/tools/runs/s6_smoke
+selected candidates: 41
+stage-2 batches + retries: 11 files, 41 lines, statuses {'legal': 41}; legal lines 41, replayed OK 41; illegal statuses 0
+fallback finals: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+fallback predecessor runs: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+results/s2_results.txt: 1 files, 41 lines, statuses {'legal': 41}; legal lines 41, replayed OK 41; illegal statuses 0
+replay.tsv: 41 entries (41 OK); mine on s2_results.txt: 41 (41 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_smoke: PASS
+=== D:/tools/runs/s6_crash/A
+selected candidates: 41
+stage-2 batches + retries: 21 files, 41 lines, statuses {'legal': 41}; legal lines 41, replayed OK 41; illegal statuses 0
+fallback finals: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+fallback predecessor runs: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+results/s2_results.txt: 1 files, 41 lines, statuses {'legal': 41}; legal lines 41, replayed OK 41; illegal statuses 0
+replay.tsv: 41 entries (41 OK); mine on s2_results.txt: 41 (41 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_crash/A: PASS
+=== D:/tools/runs/s6_crash/B
+selected candidates: 41
+stage-2 batches + retries: 21 files, 41 lines, statuses {'legal': 41}; legal lines 41, replayed OK 41; illegal statuses 0
+fallback finals: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+fallback predecessor runs: 0 files, 0 lines, statuses {}; legal lines 0, replayed OK 0; illegal statuses 0
+results/s2_results.txt: 1 files, 41 lines, statuses {'legal': 41}; legal lines 41, replayed OK 41; illegal statuses 0
+replay.tsv: 41 entries (41 OK); mine on s2_results.txt: 41 (41 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_crash/B: PASS
+OVERALL: PASS

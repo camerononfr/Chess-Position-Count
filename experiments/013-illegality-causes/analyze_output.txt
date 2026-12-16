@@ -1,0 +1,83 @@
+n = 1000000; legal = 56011; sum 1/m over legal = 54898.3167; p_w = 0.054898
+status tally:
+    492045 static:Illegal Both Kings in Check
+    173401 static:Illegal Side not to move in Check
+    102541 static:Illegal Adjacent Kings
+     79019 static:Illegal Bishops Too Monochromatic
+     56011 legal
+     29962 static:Illegal Triple Check
+     27415 static:Illegal Double Check
+     20887 texel:No proof kernel
+     12983 texel:No possible last
+      4131 texel:Other
+       714 static:Illegal Double Knight Check
+       491 texel:Lossy FEN conversion
+       388 texel:No extended proof
+        12 texel:manual
+
+Soundness: feature fires on a legal position?
+  adjK       0
+  ntmChk     0
+  tm3        0
+  trompDbl   0
+  epBad      0
+  cornerB    0
+  budColour  0
+  budTrapped 0
+  pawnCap    0
+  retro1     0
+
+Marginal share of the space (fraction of 1M uniform draws where the rule fires):
+  rule          count    share  95%CI +- only rule
+  adjK         102541   0.1025    0.0006     14622
+  ntmChk       739411   0.7394    0.0009    337828
+  tm3          123214   0.1232    0.0006     17022
+  trompDbl      28129   0.0281    0.0003       163
+  epBad          5389   0.0054    0.0001        11
+  cornerB        8388   0.0084    0.0002       783
+  budColour    393349   0.3933    0.0010         0
+  budTrapped   396792   0.3968    0.0010     53408
+  pawnCap       33300   0.0333    0.0004      3002
+  retro1        59085   0.0591    0.0005      6969
+
+Side-not-to-move-in-check breakdown (shares of the space):
+  by pawn/knight                     254161 0.2542
+  by adjacent piece                  463145 0.4631
+  by P/N or adjacent ("local")       572635 0.5726
+  only distant sliders               166776 0.1668
+
+Greedy cumulative coverage (share of space removed, legal fraction p' of what remains):
+  + ntmChk     removes   739411 (0.7394); remaining   260589 (0.2606); p'_w = 0.2107
+  + budTrapped removes   103257 (0.1033); remaining   157332 (0.1573); p'_w = 0.3489
+  + retro1     removes    35615 (0.0356); remaining   121717 (0.1217); p'_w = 0.4510
+  + tm3        removes    19720 (0.0197); remaining   101997 (0.1020); p'_w = 0.5382
+  + adjK       removes    15385 (0.0154); remaining    86612 (0.0866); p'_w = 0.6338
+  + pawnCap    removes     3049 (0.0030); remaining    83563 (0.0836); p'_w = 0.6570
+  + cornerB    removes      783 (0.0008); remaining    82780 (0.0828); p'_w = 0.6632
+  + trompDbl   removes      163 (0.0002); remaining    82617 (0.0826); p'_w = 0.6645
+  + epBad      removes       11 (0.0000); remaining    82606 (0.0826); p'_w = 0.6646
+
+Residual after all rules (what still needs texel):
+     56011 0.0560 legal
+     20605 0.0206 texel:No proof kernel
+      5302 0.0053 texel:No possible last
+       388 0.0004 texel:No extended proof
+       288 0.0003 texel:Other
+        12 0.0000 texel:manual
+
+Texel-illegal positions (passed Legality.hs): caught by our extra rules?
+  total texel-illegal: 38892
+  epBad           491 (0.013)
+  cornerB         925 (0.024)
+  budColour         0 (0.000)
+  budTrapped      640 (0.016)
+  pawnCap        3451 (0.089)
+  retro1         7879 (0.203)
+  any rule     12297 (0.316)
+  by texel reason, caught / total:
+    texel:No proof kernel            282 /   20887
+    texel:No possible last          7681 /   12983
+    texel:Other                     3843 /    4131
+    texel:Lossy FEN conversion       491 /     491
+    texel:No extended proof            0 /     388
+    texel:manual                       0 /      12

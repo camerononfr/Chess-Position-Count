@@ -1,0 +1,17 @@
+﻿Python processes other than the big run's runner (read-only listing, 2026-12-07 23:53:16); runner = 29404/36688.
+pid 16600  parent 28008 colab-mcp.exe (its parent uv.exe)  started 12/6/2026 4:05:57 PM  cpu-s 0  priority Normal
+   "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\python.exe" "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\colab-mcp.exe"
+pid 16540  parent 16600 python.exe (its parent colab-mcp.exe)  started 12/6/2026 4:05:57 PM  cpu-s 1401  priority Normal
+   "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\python.exe" "C:\Users\eljay\AppData\Local\uv\cache\archive-v0\maoNXsDGzZOGTGH7\Scripts\colab-mcp.exe"
+pid 34804  parent 25904 powershell.exe (its parent language_server.exe)  started 12/7/2026 11:50:50 PM  cpu-s 0  priority Normal
+   "D:\tools\venv\Scripts\python.exe" -B -I -c " import ctypes, time ctypes.windll.kernel32.SetPriorityClass(-1, 0x00004000) def sq_fc(s): return (s%8, s//8) def on_b(f,r): return 0<=f<8 and 0<=r<8 def s
+pid 22948  parent 34804 python.exe (its parent powershell.exe)  started 12/7/2026 11:50:51 PM  cpu-s 141  priority Normal
+   "D:\tools\python\cpython-3.12-windows-x86_64-none\python.exe" -B -I -c " import ctypes, time ctypes.windll.kernel32.SetPriorityClass(-1, 0x00004000) def sq_fc(s): return (s%8, s//8) def on_b(f,r): ret
+pid 23600  parent 23704 powershell.exe (its parent language_server.exe)  started 12/7/2026 11:51:58 PM  cpu-s 0  priority Normal
+   "D:\tools\venv\Scripts\python.exe" -B -I "c:\Users\eljay\Music\Chess Positions\experiments\041-lower-bound\scripts\tier0_count.py"
+pid 16852  parent 23600 python.exe (its parent powershell.exe)  started 12/7/2026 11:51:59 PM  cpu-s 78  priority Normal
+   "D:\tools\python\cpython-3.12-windows-x86_64-none\python.exe" -B -I "c:\Users\eljay\Music\Chess Positions\experiments\041-lower-bound\scripts\tier0_count.py"
+
+experiments\041-* folders:
+  041-lower-bound
+  041-review-c36-c37

@@ -1,0 +1,11 @@
+=== STACKED 1-KING & 2-KING BOUND PROJECTIONS (50k strided) ===
+  033 BASE (case000 Bonf-2 + 17 local)         1.242099e+45  ( +0.00%)
+  1-KING: Mode A (case000) EXACT B2            1.005303e+45  (-19.06%)
+  1-KING: Mode B (case000) EXACT B2            9.944817e+44  (-19.94%)
+  1-KING: Mode A + A2 (all 18 cases) 1-RAY g_+ 1.019760e+45  (-17.90%)
+  1-KING: Mode B + A2 (all 18 cases) 1-RAY g_+ 1.010422e+45  (-18.65%)
+  1-KING: Mode A + A2 (all 18 cases) EXACT B2  9.959652e+44  (-19.82%)
+  1-KING: Mode B + A2 (all 18 cases) EXACT B2  9.847078e+44  (-20.72%)
+  1-KING: Mode B + A2 + N1 (maxW/B) EXACT B2   9.682143e+44  (-22.05%)
+  1-KING: Mode B + A2 + N1 + B1(p7) EXACT B2   9.587894e+44  (-22.81%)
+  2-KING: Mode B + A2 + N1 + B1 + B2(kloc<=1)  7.728523e+44  (-37.78%)

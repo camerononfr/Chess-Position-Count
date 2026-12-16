@@ -1,0 +1,29 @@
+{
+  "schema_version": "cert039-v1",
+  "tool": "experiments/039-hard-pos-certifier/certify.py",
+  "definition": "DECISIONS.md D1 (4-field FEN, historical castling, strictly legal EP)",
+  "config": {
+    "max_nodes": 20000000,
+    "max_kernels": 200000,
+    "max_retro_branch": 4,
+    "max_rank_branches": 64
+  },
+  "summary": {
+    "total": 1,
+    "illegal": 0,
+    "unknown": 1,
+    "elapsed_sec": 0.0617
+  },
+  "results": [
+    {
+      "index": 0,
+      "label": "pilot10k_last_unk",
+      "input_fen": "pilot10k_last_unk | 1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -",
+      "fen4": "1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 14.113,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[unchanged copy] compared 41 numbers with the pilot estimate.json: 0 differ []
+RESULT unchanged copy PASS
+[3 unknowns rewritten as texel illegal:] compared 41 numbers with the pilot estimate.json: 0 differ []
+RESULT 3 unknowns rewritten as texel illegal: PASS

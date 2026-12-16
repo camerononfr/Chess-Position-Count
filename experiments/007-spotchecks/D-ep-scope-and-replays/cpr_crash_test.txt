@@ -1,0 +1,2 @@
+FEN: qrrbbnn1/1p2p3/p1p1Pppp/3pP3/8/P1PP1P1P/1P6/KQRRBBNk w - d6 0 1 | exit=1 elapsed_s=2 | output: cpr.exe: src\Chess\Position\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp
+FEN: qrrbbnn1/8/P7/1PPpP3/3p4/p2ppPP1/3Pp3/KQRRBBNk w - d6 0 1 | exit=1 elapsed_s=0 | output: cpr.exe: src\Chess\Position\Ranking.hs:(389,5)-(398,39): Non-exhaustive patterns in function unplaceOpp

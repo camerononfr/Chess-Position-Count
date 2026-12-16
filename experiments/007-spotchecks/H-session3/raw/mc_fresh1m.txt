@@ -1,0 +1,9 @@
+file=D:/tools/tmp/vh/fresh1m_fens.txt n=1000000
+  cpr m'=0: 392675
+  head 0<m'<num1: 8153
+  head m'=0: 392663
+  head m'>num1: 1487
+  tromp-cpr m != reported num1 (C6 slice): 23
+mean m'/m = 0.604448  SE 4.9011e-04
+N' estimate = 5.274840e+45  95% CI [5.266457e+45, 5.283223e+45]
+exact N_BC(cpr) = 5.276902e+45; (exact - est)/SE = +0.48

@@ -1,0 +1,108 @@
+﻿=== 1. Exact Upper Bounds & Ratios (C6, C16, C19) ===
+[PASS] N_HEAD - N_CPR == DELTA_N
+[PASS] Exact comma-formatted N_CPR present in draft
+[PASS] Exact N_CPR matches CLAIMS.md
+[PASS] Exact comma-formatted N_HEAD present in draft
+[PASS] Exact N_HEAD matches CLAIMS.md
+[PASS] Exact comma-formatted DELTA_N present in draft
+[PASS] Exact DELTA_N matches CLAIMS.md
+[PASS] Exact comma-formatted N_BC_CPR present in draft
+[PASS] Exact N_BC_CPR matches CLAIMS.md
+[PASS] Exact comma-formatted N_BC_HEAD present in draft
+[PASS] Exact N_BC_HEAD matches CLAIMS.md
+[PASS] Exact comma-formatted N_WEB present in draft
+[PASS] BC_HEAD reduction vs HEAD = 39.53%
+[PASS] BC_HEAD reduction vs Tromp web = 31.71%
+[PASS] log2(N_BC_HEAD) = 151.887
+[PASS] DELTA_N / N_CPR = +0.013354%
+[PASS] N_BC_HEAD / N_HEAD = 0.604683
+[PASS] N_BC_CPR / N_HEAD = 0.604603
+[PASS] N_BC_CPR / N_CPR = 0.604684
+[PASS] N_WEB / N_HEAD = 0.885527
+[PASS] N_CPR / N_HEAD = 0.999866
+[PASS] Shannon 64!/(32!(8!)^2 2^6) = 4.6347e+42
+
+=== 2. Proof-Game Replays Printed in Draft (C9, C6) ===
+[PASS] C9 witness: 61 plies -> r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - == r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq -
+[PASS] C9 witness ply count == 61
+[PASS] C6 witness: 10 plies -> r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6 == r1bqkbnr/ppp2ppp/8/3pP3/4p3/5N2/PPP1PPPP/RNBQKB1R w KQkq d6
+[PASS] C6 witness ply count == 10
+
+=== 3. Osterlund, C7, C11, C21, C23, C26 Arithmetic ===
+[PASS] Osterlund figures match numlegal.md
+[PASS] Osterlund half-width = 0.0802%
+[PASS] Osterlund full width = 0.1604%
+[PASS] C11 Tromp part = 1.61e+40
+[PASS] C11 dU part = 4.30e+38
+[PASS] C11 total = 1.65e+40
+[PASS] C11 % of O_L = 0.0034%
+[PASS] C11 % of O_HW = 4.27%
+[PASS] Settled pilot CI low matches L - 1.959964*SE
+[PASS] Settled pilot CI high matches L + 1.959964*SE
+[PASS] Settled pilot diff vs Osterlund = -0.0143%
+[PASS] Settled pilot SE diff vs Osterlund = -0.11
+[PASS] Settled pilot full width = 0.512%
+[PASS] Auto-only pilot full width = 0.523%
+[PASS] 24/2851 = 0.842%
+[PASS] 1/2851 = 0.035%
+[PASS] 1/3127 = 0.032%
+[PASS] Poisson p(X>=1 | 2851*17e-5) = 0.3841
+  [INFO] C13 low half-width = +-8.002%; combined [4.497266, 5.288620] full width = 16.188%
+[PASS] V-H MC vs N_BC_CPR = 0.482 SE (vs HEAD: 0.646 SE)
+
+=== 4. Exact 3-Man Table & Representative FEN Legality/Unreachability Spot-Check (C24) ===
+[PASS] 3-man row KQ W balance
+[PASS] 3-man row KQ B balance
+[PASS] 3-man row KR W balance
+[PASS] 3-man row KR B balance
+[PASS] 3-man row KB W balance
+[PASS] 3-man row KB B balance
+[PASS] 3-man row KN W balance
+[PASS] 3-man row KN B balance
+[PASS] 3-man row KP W balance
+[PASS] 3-man row KP B balance
+[PASS] 3-man row KRc W balance
+[PASS] 3-man row KRc B balance
+[PASS] S3 no-castling static = 3,891,168
+[PASS] S3 castling static = 422
+[PASS] S3 total static = 3,891,590
+[PASS] D1(3) no-castling = 3,888,056
+[PASS] D1(3) castling = 194
+[PASS] D1(3) total = 3,888,250
+[PASS] D1(3) otm = 1,763,670
+[PASS] D1(3) opp = 2,124,580
+[PASS] D1(<=3) = 3,895,474
+[PASS] Unreachable share of S3 = 0.0858%
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/k7/1P6/K7 b - - 0 1
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/8/6k1/K6B b - - 0 1
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/1k6/B7/1K6 b - - 0 1
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/k7/8/RK6 b - - 0 1
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/8/P7/K1k5 b - - 0 1
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/8/B7/k1K5 w - - 0 1
+[PASS] Representative 3-man FEN statically valid: 8/8/8/8/8/8/2K5/kB6 w - - 0 1
+
+=== 5. Upstream GitHub #10 Exact Quote & Metadata Check ===
+[PASS] Issue #10 open
+[PASS] Issue #10 author camerononggg
+[PASS] Issue #10 created_at exact
+[PASS] Issue #10 exact title in draft
+[PASS] Comment ID 7438524486 by peterosterlund2
+[PASS] Comment created_at exact
+[PASS] author_association OWNER
+[PASS] Verbatim quote line in draft: 'Thanks, this is much appreciated.'
+[PASS] Verbatim quote line in draft: 'I can confirm that these are bugs and that the 2M sample is unaffected. I will also check my `rndfen` sample before pushing the fixes.'
+[PASS] texel HEAD SHA exact
+[PASS] texel HEAD author date exact
+[PASS] texel HEAD committer date exact
+[PASS] CPR HEAD SHA exact
+
+=== 6. Post-Fix Verification of Audited Items (A-D) ===
+[PASS] FIX-A: doc/proofgame.md (bfa470d, 2022-04-02) cleanly separated from code commit 389fb67 (2022-01-20)
+[PASS] FIX-B: Square colour parity explicitly specifies f in {0..7}, r in {1..8}
+[PASS] FIX-C: C13 10k-pilot table row aligned ([4.888414, 4.897141], 16.2% [low +-8.0%])
+[PASS] FIX-D: C15 V-H scope accurately lists adjK, ntmChk, #checkers, tm3, budColour (not budTrapped/retro1)
+[PASS] Zero big-run interim progress leakage (matches: [])
+[PASS] All claims C1..C26 covered (missing: [])
+
+Automated check failures: 0
+FINAL VERDICT FOR writeup-draft.md: PASS

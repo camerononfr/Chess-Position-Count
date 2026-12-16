@@ -1,0 +1,131 @@
+=== POSITIVE CONTROLS FOR PREDECESSOR ENUMERATOR ===
+  [PASS] quiet + all 5 caps      : found  127 preds, all required labels present ['cap_b', 'cap_n', 'cap_p', 'cap_q', 'cap_r', 'quiet']
+  [PASS] prom_quiet + prom_cap (W): found    5 preds, all required labels present ['prom_cap_b_to_b', 'prom_cap_n_to_b', 'prom_cap_q_to_b', 'prom_cap_r_to_b', 'prom_quiet_b']
+  [PASS] prom_quiet + prom_cap (B): found    5 preds, all required labels present ['prom_cap_b_to_b', 'prom_cap_n_to_b', 'prom_cap_q_to_b', 'prom_cap_r_to_b', 'prom_quiet_b']
+  [PASS] ep_capture (W)          : found   38 preds, all required labels present ['ep_capture']
+  [PASS] ep_capture (B)          : found   38 preds, all required labels present ['ep_capture']
+  [PASS] castle O-O              : found   71 preds, all required labels present ['castle_O-O']
+  [PASS] castle O-O-O            : found   66 preds, all required labels present ['castle_O-O-O']
+  [PASS] castle o-o              : found   71 preds, all required labels present ['castle_o-o']
+  [PASS] castle o-o-o            : found   66 preds, all required labels present ['castle_o-o-o']
+  [PASS] All 244 reachable GAP positions have >= 1 valid 1-ply predecessor (min=4)
+
+=== STEP 4: ZERO-FILTER EXHAUSTIVE PYTHON-CHESS CHECK OF ALL 3112 UNREACHED NC POSITIONS ===
+
+Zero-filter 1-ply scan of ALL 3,112 positions completed in 15.34 s:
+  Strictly 0 valid 1-ply predecessors (1-ply unreachable): 3100
+  >= 1 valid 1-ply predecessors (candidates for 2-ply)   : 12
+
+Taxonomy breakdown (all 3,112 no-castling unreachable):
+  1ply_corner_bishop_check                :  1196
+  1ply_corner_rook_check                  :    12
+  1ply_edge_blocked_bishop_check          :   252
+  1ply_home_pawn_check                    :  1552
+  1ply_opp_king_retro_stalemate_B         :    32
+  1ply_opp_king_retro_stalemate_N         :    32
+  1ply_opp_king_retro_stalemate_P         :    16
+  1ply_owner_king_retro_stalemate         :     8
+  2ply_B_B_otm                            :     6
+  2ply_B_W_otm                            :     6
+
+Per-class 1-ply and 2-ply unreachable (otm / opp):
+  KQ (W) vs K: 1-ply =   0 /    0   |   2-ply =  0 /  0
+  KQ (B) vs K: 1-ply =   0 /    0   |   2-ply =  0 /  0
+  KR (W) vs K: 1-ply =   0 /    6   |   2-ply =  0 /  0
+  KR (B) vs K: 1-ply =   0 /    6   |   2-ply =  0 /  0
+  KB (W) vs K: 1-ply =  16 /  724   |   2-ply =  6 /  0
+  KB (B) vs K: 1-ply =  16 /  724   |   2-ply =  6 /  0
+  KN (W) vs K: 1-ply =  16 /    0   |   2-ply =  0 /  0
+  KN (B) vs K: 1-ply =  16 /    0   |   2-ply =  0 /  0
+  KP (W) vs K: 1-ply =   8 /  780   |   2-ply =  0 /  0
+  KP (B) vs K: 1-ply =   8 /  780   |   2-ply =  0 /  0
+
+=== 2-PLY EXHAUSTIVE ZERO-FILTER BRUTE-FORCE CHECK (ALL 64 EMPTY SQUARES) ===
+
+  [ 1] X = 8/8/8/8/8/8/2K5/kB6 w - -  (1-ply predecessors: 5)
+       Y = 8/8/8/8/8/8/k1K5/1B6 b - -             --(a2a1, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/k1K5/QB6 b - -             --(a2a1, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/k1K5/RB6 b - -             --(a2a1, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/k1K5/BB6 b - -             --(a2a1, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/k1K5/NB6 b - -             --(a2a1, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 2] X = 8/8/8/8/8/8/5K2/6Bk w - -  (1-ply predecessors: 5)
+       Y = 8/8/8/8/8/8/5K1k/6B1 b - -             --(h2h1, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/5K1k/6BQ b - -             --(h2h1, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/5K1k/6BR b - -             --(h2h1, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/5K1k/6BB b - -             --(h2h1, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/8/5K1k/6BN b - -             --(h2h1, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 3] X = 8/8/8/8/8/1K6/B7/k7 w - -  (1-ply predecessors: 5)
+       Y = 8/8/8/8/8/1K6/B7/1k6 b - -             --(b1a1, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1K6/B7/Qk6 b - -             --(b1a1, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1K6/B7/Rk6 b - -             --(b1a1, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1K6/B7/Bk6 b - -             --(b1a1, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1K6/B7/Nk6 b - -             --(b1a1, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 4] X = 8/8/8/8/8/6K1/7B/7k w - -  (1-ply predecessors: 5)
+       Y = 8/8/8/8/8/6K1/7B/6k1 b - -             --(g1h1, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6K1/7B/6kQ b - -             --(g1h1, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6K1/7B/6kR b - -             --(g1h1, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6K1/7B/6kB b - -             --(g1h1, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6K1/7B/6kN b - -             --(g1h1, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 5] X = k7/B7/1K6/8/8/8/8/8 w - -  (1-ply predecessors: 5)
+       Y = 1k6/B7/1K6/8/8/8/8/8 b - -             --(b8a8, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = Qk6/B7/1K6/8/8/8/8/8 b - -             --(b8a8, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = Rk6/B7/1K6/8/8/8/8/8 b - -             --(b8a8, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = Bk6/B7/1K6/8/8/8/8/8 b - -             --(b8a8, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = Nk6/B7/1K6/8/8/8/8/8 b - -             --(b8a8, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 6] X = 7k/7B/6K1/8/8/8/8/8 w - -  (1-ply predecessors: 5)
+       Y = 6k1/7B/6K1/8/8/8/8/8 b - -             --(g8h8, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6kQ/7B/6K1/8/8/8/8/8 b - -             --(g8h8, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6kR/7B/6K1/8/8/8/8/8 b - -             --(g8h8, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6kB/7B/6K1/8/8/8/8/8 b - -             --(g8h8, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6kN/7B/6K1/8/8/8/8/8 b - -             --(g8h8, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 7] X = 8/8/8/8/8/1k6/b7/K7 b - -  (1-ply predecessors: 5)
+       Y = 8/8/8/8/8/1k6/b7/1K6 w - -             --(b1a1, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1k6/b7/qK6 w - -             --(b1a1, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1k6/b7/rK6 w - -             --(b1a1, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1k6/b7/bK6 w - -             --(b1a1, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/1k6/b7/nK6 w - -             --(b1a1, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 8] X = 8/8/8/8/8/6k1/7b/7K b - -  (1-ply predecessors: 5)
+       Y = 8/8/8/8/8/6k1/7b/6K1 w - -             --(g1h1, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6k1/7b/6Kq w - -             --(g1h1, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6k1/7b/6Kr w - -             --(g1h1, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6k1/7b/6Kb w - -             --(g1h1, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 8/8/8/8/8/6k1/7b/6Kn w - -             --(g1h1, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [ 9] X = K7/b7/1k6/8/8/8/8/8 b - -  (1-ply predecessors: 5)
+       Y = 1K6/b7/1k6/8/8/8/8/8 w - -             --(b8a8, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = qK6/b7/1k6/8/8/8/8/8 w - -             --(b8a8, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = rK6/b7/1k6/8/8/8/8/8 w - -             --(b8a8, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = bK6/b7/1k6/8/8/8/8/8 w - -             --(b8a8, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = nK6/b7/1k6/8/8/8/8/8 w - -             --(b8a8, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [10] X = Kb6/2k5/8/8/8/8/8/8 b - -  (1-ply predecessors: 5)
+       Y = 1b6/K1k5/8/8/8/8/8/8 w - -             --(a7a8, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = qb6/K1k5/8/8/8/8/8/8 w - -             --(a7a8, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = rb6/K1k5/8/8/8/8/8/8 w - -             --(a7a8, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = bb6/K1k5/8/8/8/8/8/8 w - -             --(a7a8, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = nb6/K1k5/8/8/8/8/8/8 w - -             --(a7a8, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [11] X = 7K/7b/6k1/8/8/8/8/8 b - -  (1-ply predecessors: 5)
+       Y = 6K1/7b/6k1/8/8/8/8/8 w - -             --(g8h8, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6Kq/7b/6k1/8/8/8/8/8 w - -             --(g8h8, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6Kr/7b/6k1/8/8/8/8/8 w - -             --(g8h8, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6Kb/7b/6k1/8/8/8/8/8 w - -             --(g8h8, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6Kn/7b/6k1/8/8/8/8/8 w - -             --(g8h8, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+  [12] X = 6bK/5k2/8/8/8/8/8/8 b - -  (1-ply predecessors: 5)
+       Y = 6b1/5k1K/8/8/8/8/8/8 w - -             --(h7h8, quiet  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6bq/5k1K/8/8/8/8/8/8 w - -             --(h7h8, cap_q  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6br/5k1K/8/8/8/8/8/8 w - -             --(h7h8, cap_r  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6bb/5k1K/8/8/8/8/8/8 w - -             --(h7h8, cap_b  , strict=True)--> X  |  2nd-ply preds Z: 0
+       Y = 6bn/5k1K/8/8/8/8/8/8 w - -             --(h7h8, cap_n  , strict=True)--> X  |  2nd-ply preds Z: 0
+
+2-ply summary: checked 12 X positions, 60 Y predecessors -> 0 Z predecessors found!
+Total elapsed: 15.71 s
+VERDICT: PASS

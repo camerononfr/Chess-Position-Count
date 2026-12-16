@@ -1,0 +1,21 @@
+seed=chess-positions-session2-pilot-10k-v1 n=10000 sha_rejections=17 survivors=842 time=22.1s
+  4967 illegal: Both Kings in Check
+  1730 illegal: Side Not To Move in Check
+  1007 illegal: Adjacent Kings
+   842 unknown: Passed sound static + 1-ply retro checks
+   378 illegal: Illegal Opposing Pawn Budget
+   330 illegal: No Possible Last Move (1-ply retro)
+   282 illegal: Triple+ Check
+   219 illegal: Illegal Capture-Promotion Budget
+   165 illegal: Illegal Promotion Budget Exceeded
+    25 illegal: No Strictly Legal EP Capture
+    20 illegal: Illegal Black Pawn Capture Budget
+    18 illegal: Illegal White Pawn Capture Budget
+     8 illegal: Illegal Corner Bishop (bBh8 with bPg7)
+     5 illegal: Illegal Corner Bishop (wBh1 with wPg2)
+     3 illegal: Illegal Corner Bishop (wBa1 with wPb2)
+     1 illegal: Illegal Corner Bishop (bBa8 with bPb7)
+
+real	0m22.386s
+user	0m0.015s
+sys	0m0.000s

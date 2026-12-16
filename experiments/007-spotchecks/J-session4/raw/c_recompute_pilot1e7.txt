@@ -1,0 +1,8 @@
+[pilot1e7] first-match rule totals: {'rule_survivor': 831706, 'rule_adjK': 1026789, 'rule_ntmChk': 6648071, 'rule_tm3': 299733, 'rule_budTrapped': 798766, 'rule_cornerB': 11107, 'rule_epBad': 6988, 'rule_pawnCap': 39976, 'rule_trompDbl': 266665, 'rule_retro1': 70199}; stage-1 statuses: {'unknown': 564026, 'illegal': 267680}
+[pilot1e7] draws n = 10000000; rank rejections 3082682 (0.235631, exact 0.235704); survivors 831706; candidates 564026; ranks re-drawn: True (831706 survivor ranks compared; python rejections 3082682)
+[pilot1e7] stage-2 selection: mine 2851, selected.tsv 2851, identical (chunk, draw, m_full, m_cpr): True
+[pilot1e7] stage-2 outcomes (own merge + own replays): {'legal': 2827, 'unknown': 24}; replay failures 0; legal-vs-illegal conflicts 0
+[pilot1e7] m_cpr + B_omit: low L = 4.784024e+44 SE 1.0316e+42 (ph1 6.251e+41, ph2 8.207e+41); high L = 4.823586e+44 SE 6.2749e+41; interval [4.763805e+44, 4.835884e+44]
+[pilot1e7] m_full + B (Tromp convention): low L = 4.784012e+44 SE 1.0316e+42 (ph1 6.251e+41, ph2 8.207e+41); high L = 4.823573e+44 SE 6.2749e+41; interval [4.763792e+44, 4.835872e+44]
+[pilot1e7] pipeline estimate.json: low L = 4.784024e+44 SE 1.0316e+42; high L = 4.823586e+44 SE 6.2749e+41; interval [4.763805e+44, 4.835884e+44]; outcomes {'legal': 2827, 'illegal': 0, 'unknown': 24}
+[pilot1e7] problems: 0

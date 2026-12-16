@@ -1,0 +1,7 @@
+﻿=== python-chess 1.11.2 Move-Gen Cross-Check ===
+file: D:\tools\tmp\s2_pawns32\verify_50k.tsv
+states_checked: 50000 (WTM=24911, BTM=25089)
+in_check_states: 5216 (with_staying_moves=0)
+total_legal_staying_moves_verified: 399437
+mismatches: 0
+elapsed_sec: 65.680

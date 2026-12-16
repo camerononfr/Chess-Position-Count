@@ -1,0 +1,19 @@
+03:14:16 processes matching before start: []
+03:14:22 R2 (second runner) rc=1; message: another runner is already working on D:/tools/runs/s6_lock (it holds D:/tools/runs/s6_lock\runner.lock). Nothing was changed. To watch it use status.cmd; to stop it use stop_big.cmd.
+03:14:22 R1 still running after R2: True
+03:14:25 processes before stop_big.cmd: 2 (['14104 python.exe', '26872 python.exe'])
+03:14:25 stop_big.cmd output: '' stderr: "'stop_big.cmd' is not recognized as an internal or external command,\noperable program or batch file."
+03:14:28 R1 exit code after stop: None; processes left: ['14104 python.exe', '26872 python.exe', '35228 texelutil.exe', '6256 texelutil.exe', '27120 texelutil.exe', '18352 texelutil.exe', '34784 texelutil.exe', '8464 texelutil.exe']
+03:14:28 R3 (resume) rc=1
+03:14:28 DIFF s2\batches\b00000\final.txt
+03:14:28 DIFF s2\batches\b00001\final.txt
+03:14:28 DIFF s2\batches\b00002\final.txt
+03:14:28 DIFF s2\batches\b00003\final.txt
+03:14:28 DIFF s2\batches\b00004\final.txt
+03:14:28 DIFF s2\batches\b00005\final.txt
+03:14:28 DIFF s2\batches\b00006\final.txt
+03:14:28 DIFF s2\batches\b00007\final.txt
+03:14:28 DIFF s2\batches\b00008\final.txt
+03:14:28 DIFF s2\batches\b00009\final.txt
+03:14:28 DIFF s2\batches\b00010\final.txt
+03:14:28 DIFF results\s2_results.txt

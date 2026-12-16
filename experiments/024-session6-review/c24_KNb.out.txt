@@ -1,0 +1,12 @@
+KNb: |U| = 429440 (owner to move 205496, opponent 223944)  [18 s]
+  seeds in this cell (proof games replayed here): 1 ['4k3/8/8/8/3n4/8/8/4K3 w']
+  closure from seeds: 429424  [117 s]
+  GAP certified by session-5 proof games (replayed here): 0; closure now 429424
+  static (otm, opp)        (205496, 223944)   C24 (205496, 223944)
+  1-ply unreachable        (16, 0)   C24 (16, 0)
+  2-ply unreachable        (0, 0)   C24 (0, 0)
+  reachable                (205480, 223944)   C24 (205480, 223944)
+  unsettled                (0, 0)  []
+  proof games replayed here: 1
+  partition check: 429424 + 16 + 0 + 0 = 429440 vs |U| 429440
+  CELL KNb: MATCHES C24  [117 s]

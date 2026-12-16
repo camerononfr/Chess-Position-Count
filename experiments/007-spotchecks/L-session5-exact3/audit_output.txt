@@ -1,0 +1,14 @@
+=== STEP 5: ADVERSARIAL SANITY CHECKS & RECONCILIATION ===
+1. Move-gen audit on 20,000 random 3-man states: 0 mismatches across 195,416 transitions!
+   Transition mix: {'king_quiet': 109482, 'pawn_double_push': 265, 'pawn_single_push': 1360, 'piece_quiet': 83241, 'quiet_promotion': 1068}
+2. Static legality random audit: 50000/50,000 exact matches with python-chess (valid=37065)
+3. Exhaustive 3-man en passant audit: tested 54,224 candidate KPK+ep boards -> 0 legal EP rights
+4. README per-class table verification: ALL 10 no-castling rows (100 cells) match 100% exactly!
+   Castling rows + Grand Total (3,891,590 = 3,888,250 + 3,328 + 12) match 100%!
+   C20 reconciliation: 3,891,168 - 2,768 + 194 = 3,888,594; minus 344 new unreachable (252+80+12) = 3,888,250 [OK]
+5. Post-hoc exact set-identity check against experiments/023-exact-3man-count/:
+   - Our 3,100 1-ply unreachable == 023 retro1_unreachable.txt (3,100/3,100 exact set identity!)
+   - Our 12 2-ply U 244 newly reached == 023 gap_positions.txt (256/256 exact set identity!)
+
+Elapsed: 6.48 s
+VERDICT: PASS

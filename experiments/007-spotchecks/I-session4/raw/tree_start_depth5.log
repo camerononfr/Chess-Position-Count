@@ -1,0 +1,58 @@
+{
+ "P_binding": 2924049,
+ "P_tight": 2850562,
+ "allmoves_cat": {},
+ "allmoves_checked": 0,
+ "allmoves_maxdec": {},
+ "cat": {
+  "PxP": 24850,
+  "PxPiece": 3603,
+  "ep": 258,
+  "piece": 2148163,
+  "piecexP": 44785,
+  "piecexPiece": 10833,
+  "push1": 1563946,
+  "push2": 1275774
+ },
+ "cat_dec_eq_allowed": {
+  "PxP": 24772,
+  "PxPiece": 3407,
+  "ep": 232
+ },
+ "cat_maxdec": {
+  "PxP": 2,
+  "PxPiece": 1,
+  "ep": 2,
+  "piece": 0,
+  "piecexP": 1,
+  "piecexPiece": 0,
+  "push1": 0,
+  "push2": 0
+ },
+ "dec_hist": {
+  "-1": 40,
+  "0": 4999270,
+  "1": 47898,
+  "2": 25004
+ },
+ "depth": 5,
+ "ep_positions": 5506,
+ "ep_tight": 5506,
+ "final_tight_games": 0,
+ "games": 0,
+ "games_with_prom": 0,
+ "mode": "start",
+ "plies": 5072212,
+ "proms_W+B_max": 0,
+ "seconds": 1331.2,
+ "table_filtered": 0,
+ "tight_L1g_c>0": 42231,
+ "viol_L1": 0,
+ "viol_L1g": 0,
+ "viol_L2": 0,
+ "viol_LBcover": 0,
+ "viol_LBvalid": 0,
+ "viol_P": 0,
+ "viol_cons": 0
+}
+examples: 0

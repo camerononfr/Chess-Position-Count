@@ -1,0 +1,52 @@
+=== INDEPENDENT 3-MAN STATIC ENUMERATION ===
+  KQ (W) vs K [-]: 144508 / 223944 = 368452
+  KQ (B) vs K [-]: 144508 / 223944 = 368452
+  KR (W) vs K [-]: 175168 / 223944 = 399112
+  KR (B) vs K [-]: 175168 / 223944 = 399112
+  KB (W) vs K [-]: 193284 / 223944 = 417228
+  KB (B) vs K [-]: 193284 / 223944 = 417228
+  KN (W) vs K [-]: 205496 / 223944 = 429440
+  KN (B) vs K [-]: 205496 / 223944 = 429440
+  KP (W) vs K [-]: 163328 / 168024 = 331352
+  KP (B) vs K [-]: 163328 / 168024 = 331352
+  Subtotal no-castling: 3891168
+  Castling 'K': 49 / 57 = 106
+  Castling 'Q': 48 / 57 = 105
+  Castling 'k': 49 / 57 = 106
+  Castling 'q': 48 / 57 = 105
+  Subtotal castling   : 422
+  GRAND TOTAL S_3     : 3891590
+
+Loaded verified seeds: castling=4, nc_seed=26, gap_seeds=244
+
+Castling 4-man BFS 'K': visited 4872 4-man states -> reached 49 / 49 otm 3-man castling positions
+Castling 4-man BFS 'Q': visited 4769 4-man states -> reached 48 / 48 otm 3-man castling positions
+Castling 4-man BFS 'k': visited 4872 4-man states -> reached 49 / 49 otm 3-man castling positions
+Castling 4-man BFS 'q': visited 4769 4-man states -> reached 48 / 48 otm 3-man castling positions
+Total reached castling positions: 194 (castling O-O/O-O-O landings into nc S_3: 188)
+
+=== NO-CASTLING BFS PASS 1 (26 nc_seed + castling landings) ===
+  Reached  : 3887812
+  Unreached: 3356
+
+=== NO-CASTLING BFS PASS 2 (26 nc_seed + 244 gap + castling landings) ===
+  Reached  : 3888056
+  Unreached: 3112
+  Pass 2 minus Pass 1: 244
+
+=== PER-CLASS BREAKDOWN (PASS 2 REACHED / UNREACHED) ===
+  KQ (W) vs K [-]: reached=144508 / 223944 (368452)  unreached=0 / 0 (0)
+  KQ (B) vs K [-]: reached=144508 / 223944 (368452)  unreached=0 / 0 (0)
+  KR (W) vs K [-]: reached=175168 / 223938 (399106)  unreached=0 / 6 (6)
+  KR (B) vs K [-]: reached=175168 / 223938 (399106)  unreached=0 / 6 (6)
+  KB (W) vs K [-]: reached=193262 / 223220 (416482)  unreached=22 / 724 (746)
+  KB (B) vs K [-]: reached=193262 / 223220 (416482)  unreached=22 / 724 (746)
+  KN (W) vs K [-]: reached=205480 / 223944 (429424)  unreached=16 / 0 (16)
+  KN (B) vs K [-]: reached=205480 / 223944 (429424)  unreached=16 / 0 (16)
+  KP (W) vs K [-]: reached=163320 / 167244 (330564)  unreached=8 / 780 (788)
+  KP (B) vs K [-]: reached=163320 / 167244 (330564)  unreached=8 / 780 (788)
+  Subtotal no-castling: reached=1763476 / 2124580 (3888056)  unreached=92 / 3020 (3112)
+  Castling (W+B)      : reached=194 / 0 (194)  unreached=0 / 228
+  GRAND TOTAL D1(3)   : reached=1763670 / 2124580 (3888250)
+
+Exported 20000 random states with full non-capture move lists to movegen_audit_20k.tsv

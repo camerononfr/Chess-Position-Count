@@ -1,0 +1,9 @@
+file=C:/Users/eljay/Music/Chess Positions/external/ChessPositionRanking/sortedRnd1mFENs n=1000000
+  cpr m'=0: 393366
+  head 0<m'<num1: 8053
+  head m'=0: 393349
+  head m'>num1: 1507
+  tromp-cpr m != reported num1 (C6 slice): 16
+mean m'/m = 0.603836  SE 4.9034e-04
+N' estimate = 5.269506e+45  95% CI [5.261119e+45, 5.277893e+45]
+exact N_BC(cpr) = 5.276902e+45; (exact - est)/SE = +1.73

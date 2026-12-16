@@ -1,0 +1,9 @@
+﻿[2026-12-09 19:39:50.373 +11:00] [Slot B] [independent_b2_attack] rc=1 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=15936 Name=python elapsed=0.943s
+[2026-12-09 19:40:30.069 +11:00] [Slot B] [independent_b2_attack] rc=1 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=31564 Name=python elapsed=1.653s
+[2026-12-09 19:51:04.616 +11:00] [Slot B] [independent_b2_attack] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=14064 Name=python elapsed=103.598s
+[2026-12-09 19:51:27.291 +11:00] [Slot B] [compile_independent_audit_ht] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=31424 Name=g++ elapsed=6.176s
+[2026-12-09 19:51:52.415 +11:00] [Slot B] [independent_audit_and_ht] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=21004 Name=independent_audit_and_ht elapsed=10.712s
+[2026-12-09 20:04:53.525 +11:00] [Slot B] [verify_theorist_m1] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=4260 Name=python elapsed=2.425s
+[2026-12-10 09:26:35.292 +11:00] [Slot B] [audit_final_045] rc=1 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=19308 Name=python elapsed=3.978s
+[2026-12-10 09:27:11.700 +11:00] [Slot B] [audit_final_045] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=11776 Name=python elapsed=4.022s
+[2026-12-10 09:29:19.343 +11:00] [Slot B] [audit_final_045_recheck] rc=0 PriorityClass=BelowNormal ProcessorAffinity=2 prePriority=BelowNormal(0x4000) preAffinity=2 PID=5848 Name=python elapsed=4.199s

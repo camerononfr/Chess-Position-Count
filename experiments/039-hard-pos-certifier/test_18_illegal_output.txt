@@ -1,0 +1,20 @@
+cert039-v1 summary: total=18 illegal=18 unknown=0 elapsed=4.616s
+--------------------------------------------------------------------------------------------------------------
+[    #0] ILLEGAL |   719.41 ms | KERNEL_EXHAUSTION            | 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - | kernels=4152 classes=64 nodes=671648 breakdown={'RANK_CSP_UNSAT': 576, 'TEMPORAL_CYCLE': 3576}
+[    #1] ILLEGAL |   175.59 ms | SPACE_TIME_CAGE_ENTRY        | 2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/bPP1nQ2/4QrR1 w - - | kernels=408 classes=1 nodes=157586 breakdown={'SPACE_TIME_CAGE_ENTRY': 408}
+[    #2] ILLEGAL |    96.05 ms | PROM_TYPE_MATCHING_UNSAT     | 3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nR1/3Q2P1/NKb2PPk/R2Nr1n1 b - - | kernels=72 classes=3 nodes=30840 breakdown={'PROM_TYPE_MATCHING_UNSAT': 72}
+[    #3] ILLEGAL |   145.62 ms | PROM_TYPE_MATCHING_UNSAT     | 8/2Q3P1/1BNNpb1n/np2bNRK/1r1b2bN/2q3P1/kPprPP2/4r2R w - - | kernels=132 classes=7 nodes=68672 breakdown={'PROM_TYPE_MATCHING_UNSAT': 132}
+[    #4] ILLEGAL |     0.02 ms | FORCED_SEALED_PROM_ROUTING   | 2NRB3/1b1prp1q/1p2p1Qb/1r2P1N1/2b1N1PK/1k4nb/1Q1R2rN/B4B2 b - - | sealed WB@e8 traps BR@e7
+[    #5] ILLEGAL |     0.01 ms | FORCED_SEALED_PROM_ROUTING   | B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/RP6/bN1kb1r1 b - - | sealed BB@a1 traps WR@a2
+[    #6] ILLEGAL |   197.82 ms | KERNEL_EXHAUSTION            | n4R2/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - - | kernels=216 classes=13 nodes=95655 breakdown={'PROM_TYPE_MATCHING_UNSAT': 168, 'RANK_CSP_UNSAT': 48}
+[    #7] ILLEGAL |  2342.62 ms | KERNEL_EXHAUSTION            | 3Qq1Qn/B4n2/1Q1rP1p1/1N1bq2n/KR1b1b2/5P2/3P1NPN/1bkb1r2 w - - | kernels=5160 classes=35 nodes=3882861 breakdown={'RANK_CSP_UNSAT': 3790, 'SPACE_TIME_CAGE_ENTRY': 1370}
+[    #8] ILLEGAL |     8.35 ms | KERNEL_EXHAUSTION            | b5n1/NPnR1q1p/K1p5/Np2k3/Q2pB2b/1Np2r1P/5n2/rBR1rr1R w - - | kernels=48 classes=11 nodes=28691 breakdown={'RANK_CSP_UNSAT': 24, 'TEMPORAL_CYCLE': 24}
+[    #9] ILLEGAL |   172.87 ms | KERNEL_EXHAUSTION            | QQ5Q/3ppbQr/B3Np2/1N1P2b1/1r2k3/Q3bNK1/qb1r1RP1/2B3B1 b - - | kernels=1080 classes=29 nodes=373412 breakdown={'RANK_CSP_UNSAT': 720, 'TEMPORAL_CYCLE': 360}
+[   #10] ILLEGAL |    38.79 ms | SPACE_TIME_CAGE_ENTRY        | qbB2n2/qbp1r1q1/Rp4kb/2Q3N1/5R2/pP3r1r/1R1R1p2/2NRBK1Q b - - | kernels=48 classes=1 nodes=19113 breakdown={'SPACE_TIME_CAGE_ENTRY': 48}
+[   #11] ILLEGAL |     0.02 ms | FORCED_SEALED_PROM_ROUTING   | Q1KBkq1B/1N1nr1pR/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - - | sealed WB@h8 traps WR@h7
+[   #12] ILLEGAL |    24.62 ms | KERNEL_EXHAUSTION            | 4bB1b/b1pq3r/1pR2B2/1bN1bpqr/Rq3k2/1Q2RPRn/1P1Q3K/1N6 w - - | kernels=48 classes=5 nodes=27253 breakdown={'RANK_CSP_UNSAT': 24, 'SPACE_TIME_CAGE_ENTRY': 24}
+[   #13] ILLEGAL |    34.23 ms | SPACE_TIME_CAGE_ENTRY        | 1qk1B3/b1p2ppB/1b2bBpR/1p4qN/1R1P2n1/1BK2r1N/N6r/2NQn3 w - - | kernels=48 classes=1 nodes=22059 breakdown={'SPACE_TIME_CAGE_ENTRY': 48}
+[   #14] ILLEGAL |   349.56 ms | KERNEL_EXHAUSTION            | 4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1R1/nqP5/1BkB2Bn w - - | kernels=960 classes=5 nodes=949574 breakdown={'RANK_CSP_UNSAT': 480, 'SPACE_TIME_CAGE_ENTRY': 480}
+[   #15] ILLEGAL |    87.29 ms | KERNEL_EXHAUSTION            | q2b1n1q/1pN2b2/b1nr1q2/1P1qqRB1/kpQ1N3/rnR1RB2/4K1P1/N7 w - - | kernels=408 classes=32 nodes=103983 breakdown={'RANK_CSP_UNSAT': 72, 'TEMPORAL_CYCLE': 336}
+[   #16] ILLEGAL |    15.03 ms | TEMPORAL_CYCLE               | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1bB/Nb1R2P1/1K4Nk b - - | kernels=72 classes=12 nodes=23333 breakdown={'TEMPORAL_CYCLE': 72}
+[   #17] ILLEGAL |    68.21 ms | RETRO_1PLY                   | bn1Rb1k1/r1n3pq/BB1pRqPb/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - - | preds=1 child_reasons=['KERNEL_EXHAUSTION']

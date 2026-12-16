@@ -1,0 +1,9 @@
+=== @verifier-audit MILESTONE 4 SUMMARY.md & REPOSITORY HYGIENE AUDIT (COMPUTED) ===
+1. SUMMARY.md & README.md structure: 0 [PENDING] placeholders, plain-English first, explicit D1 (m_R=1) vs urpositions,
+   all epistemic labels (PROVEN/COMPUTED/ESTIMATED/CONJECTURED), complete Draft C39/C40/C41 entries, honest limits -> PASS
+2. Exact 46-digit cross-check: all 14 headline/subcase integers, 10^45 & C35 margins, R_1/R_2 S_0..S_8 alternating sums,
+   exact Bonf-2 overshoots, and verify_m2/REPORT_M2.md sign-off match to the 46th digit -> PASS
+3. Repo hygiene & safety: git status 100% clean outside experiments/044-hybrid-bound/ (AGENTS/HANDOFF/LOG/CLAIMS/018/038/040 untouched),
+   0 .exe/.o/.pyc/__pycache__ files, 0 big9e8 code accesses -> PASS
+4. Live Get-Process BelowNormal & Affinity in {1,2} verified across all 5 worker logs: {'m1_gap/cpu_cap_confirm.txt': {'lines': 23, 'affinities_observed': [2]}, 'm2_exact/cpu_cap_verification.log': {'lines': 35, 'affinities_observed': [1]}, 'm3_estimator/cpu_cap_verification.log': {'lines': 10, 'affinities_observed': [2]}, 'verify_m2/process_cap_audit.log': {'lines': 38, 'affinities_observed': [1, 2]}, 'verify_m1_m3_m4/process_cap_audit.log': {'lines': 28, 'affinities_observed': [2]}} -> PASS
+ALL MILESTONE 4 & HYGIENE CHECKS PASSED.

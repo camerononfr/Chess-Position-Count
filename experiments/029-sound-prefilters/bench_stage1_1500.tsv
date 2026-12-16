@@ -1,0 +1,1501 @@
+sample_idx	chunk	chunk_idx	fen	s1_status	s1_reason	texel_ms	pf_rule_id	pf_rule	pf_us	f_N1	f_N2	f_N3a	f_N3b	f_N4a	f_union
+0	0	54	2BNRbbk/1R4rq/3Rp2B/N1K5/2rR2P1/rQ5r/2p1nR1q/1nbNr3 w - - 0 1	unknown	unknown	32.2249	0	PASS	1643.60	0	0	0	0	0	0
+1	0	85	8/bNQ1R3/R2B1nrb/1bP1pr1N/2rn2R1/r3B2Q/1pb4P/1k2N1nK b - - 0 1	unknown	unknown	11.6486	0	PASS	957.50	0	0	0	0	0	0
+2	0	88	4bb2/b1qPR3/4qPq1/2R1R3/1n1P1p1n/3QN2r/NrR1Q1B1/3BBKBk b - - 0 1	illegal	No possible last move, all moves rejected	7.0584	3	N3_CHAIN_DP	129.40	0	0	1	1	1	1
+3	0	92	2r1R3/1n1Qn3/3R1r2/q2N3k/r1b1Qr1P/1rq2Rbp/1rPn4/2N1NnK1 w - - 0 1	unknown	unknown	10.9541	0	PASS	192.80	0	0	0	0	0	0
+4	0	139	2B1n2k/P6B/2p1q2N/1r2bpn1/Np2nN2/1PrRNR2/N1b2pK1/2q1Qn2 b - - 0 1	unknown	unknown	20.2141	0	PASS	42.10	0	0	0	0	0	0
+5	0	144	3r3r/RkB1Bb1R/4r3/3b1q2/P4B2/1P3B2/qppQB2b/1NQb2BK b - - 0 1	unknown	unknown	13.1394	0	PASS	316.30	0	0	0	0	0	0
+6	0	177	k4bR1/n5B1/BKnn4/N3b1qQ/3R1N2/2B1rB2/nB1bqBb1/1r1nQR2 b - - 0 1	unknown	unknown	8.9073	0	PASS	33.50	0	0	0	0	0	0
+7	0	212	8/pNR3nQ/NBrP1Qn1/RpB1P1p1/1nq1Rp1N/1Kb5/2P5/5kNr w - - 0 1	unknown	unknown	14.8860	0	PASS	202.30	0	0	0	0	0	0
+8	0	334	3k3n/R1q3Nn/bnp5/KQ1B3N/1Q2qn2/1P1p1Q2/NN1b1BN1/2qR2rr b - - 0 1	illegal	No proof kernel	13.6639	3	N3_CHAIN_DP	358.50	0	0	1	1	0	1
+9	0	337	2n2Nr1/q7/NRp1b1R1/r2RK1N1/1NP5/1Qn5/1prrq2Q/r2Bk1rb w - - 0 1	unknown	unknown	12.4774	0	PASS	27.60	0	0	0	0	0	0
+10	0	372	3B1nqk/RRn5/4P1r1/2N2rpQ/1pnNBR2/2B2b2/2rbnKnb/1q5B b - - 0 1	unknown	unknown	10.9879	0	PASS	17.80	0	0	0	0	0	0
+11	0	384	5k2/1n6/2P2pKp/R1P3Pr/1b2r1Q1/BQ2b1Np/b1nP2q1/2NNqB1Q w - - 0 1	unknown	unknown	17.9007	0	PASS	226.60	0	0	0	0	0	0
+12	0	428	QrN1r3/2r3q1/3n1bqP/1PQB4/Q1r3RB/1pN1N3/1B2n2k/KRQq1b2 b - - 0 1	illegal	No proof kernel	13.4625	3	N3_CHAIN_DP	290.10	0	0	1	1	0	1
+13	0	467	1Rq1nr2/K2B4/1nQrPkP1/3pN3/1bRP1rp1/b3Q1r1/2bN1QR1/3Bb3 w - - 0 1	illegal	No proof kernel	23.0885	3	N3_CHAIN_DP	478.80	0	0	1	1	0	1
+14	0	520	2kb2B1/B1npN2K/r2b1bp1/2rPR1RP/3N2q1/1Q5N/1NRN4/rnq1Q3 b - - 0 1	unknown	unknown	10.2377	0	PASS	425.60	0	0	0	0	0	0
+15	0	558	K2QrQ1B/Rr1q3N/r3B1qr/1R3nqP/1r2N2b/3bn1k1/2Qq1p2/b5N1 b - - 0 1	unknown	unknown	11.4883	0	PASS	25.10	0	0	0	0	0	0
+16	0	615	nQ2bb2/3Prp2/n1k5/QB3QQ1/n2pqBN1/1rnB4/3K4/rrR1N1q1 b - - 0 1	unknown	unknown	27.9372	0	PASS	1409.30	0	0	0	0	0	0
+17	0	644	r1R1B3/3BBr1b/R4n1R/n1B1r1RP/1RQ4N/1Kb1r2q/3b2p1/2Bk2NR w - - 0 1	unknown	unknown	8.0976	0	PASS	24.00	0	0	0	0	0	0
+18	0	742	2N5/r1R3KB/1QQ1Pnb1/p2q2QN/1q2qbrb/n3Bp1N/1R1P4/1k1q3N b - - 0 1	unknown	unknown	10.3050	0	PASS	29.50	0	0	0	0	0	0
+19	0	758	1QQb1QR1/8/R1p1K1b1/1rN1q1Pr/1pBN2P1/2bN2Nk/2nRB3/q3q3 w - - 0 1	unknown	unknown	12.4674	0	PASS	424.90	0	0	0	0	0	0
+20	0	815	r2N1q2/1r1R1B1r/4P1BN/3nr1nP/pRN2kBK/2B1pQ1b/1r6/RN4b1 b - - 0 1	illegal	No proof kernel	10.6343	3	N3_CHAIN_DP	338.90	0	0	1	1	0	1
+21	0	823	B4bBQ/q2RpN2/b3b2r/3n2Q1/4K1B1/Q1pr1Q1q/3nPr1N/RqB1k3 w - - 0 1	unknown	unknown	7.5639	0	PASS	29.80	0	0	0	0	0	0
+22	0	904	1R1B1n2/1p2QN2/bR2q3/b2BB3/2N1rnBq/3Kn1P1/1NnQp2k/N3r1r1 w - - 0 1	unknown	unknown	8.2020	0	PASS	28.10	0	0	0	0	0	0
+23	0	975	r4R2/1p1rQR1Q/Brq2qPB/PB2B2b/8/1b1nNP2/1nRKN2P/7k b - - 0 1	unknown	unknown	17.2959	0	PASS	116.80	0	0	0	0	0	0
+24	0	1070	2Q3n1/2nbrrBk/P1QqR3/4p1R1/1b4K1/1r2q1R1/P1BnnB2/bQ1b4 b - - 0 1	unknown	unknown	25.7763	0	PASS	344.20	0	0	0	0	0	0
+25	0	1130	Q1BqN3/3Bn1r1/1Np1r3/n1Q1B1bn/K1Q2RP1/R3b2r/5pb1/1k1B3q w - - 0 1	unknown	unknown	9.8133	0	PASS	29.60	0	0	0	0	0	0
+26	0	1206	B5R1/N2rbpN1/2r3BP/5Qn1/pQ1q1p2/q1R2bqq/kn1K2B1/3QBN2 w - - 0 1	unknown	unknown	15.9576	0	PASS	33.10	0	0	0	0	0	0
+27	0	1211	4n3/1Qq1rPbP/1pn1Q1b1/PB4b1/2Rpb1R1/BP1k2nR/N5r1/3K1NN1 b - - 0 1	unknown	unknown	13.3387	0	PASS	21.50	0	0	0	0	0	0
+28	0	1252	2Q2B1Q/1N2qbPB/1knB1R1N/2n3b1/1npn2Q1/3QqNr1/3R3K/5rQR w - - 0 1	unknown	unknown	13.1966	0	PASS	19.70	0	0	0	0	0	0
+29	0	1295	3q3n/BnNpN2r/5Rb1/1b1P2Qq/1R2PPB1/3P2p1/2R2b1K/1q2bkrN w - - 0 1	illegal	No possible last move, all moves rejected	5.6030	3	N3_CHAIN_DP	334.30	0	0	1	1	1	1
+30	0	1301	6bN/bBq4B/2Qr1p1R/pBp1n1r1/2q1Pr2/2P1bbN1/Q2Rq3/1K2k1n1 w - - 0 1	illegal	No proof kernel	10.8328	3	N3_CHAIN_DP	153.80	0	0	1	1	0	1
+31	0	1410	r3r1R1/qN1PN1rn/qn1kB1B1/1nR1p1N1/6Qr/1Knn2Q1/1b4nP/8 b - - 0 1	unknown	unknown	9.6577	0	PASS	481.00	0	0	0	0	0	0
+32	0	1480	3knn2/P5B1/q1qb4/5N2/R1B2NN1/KQBn1q2/P2RNr1b/q1r1qbB1 w - - 0 1	unknown	unknown	25.7530	0	PASS	41.40	0	0	0	0	0	0
+33	0	1648	RR1n1N2/6k1/1P1n1qr1/R7/q2BPQqQ/1qB1NbQK/2Bb1q1p/3r3q w - - 0 1	unknown	unknown	8.2220	0	PASS	37.50	0	0	0	0	0	0
+34	0	1735	5K2/1b2P2P/n1N5/4p1NN/1p1rR2Q/kp1Q1Q1b/b1qqPqR1/B3r1B1 w - - 0 1	unknown	unknown	32.6744	0	PASS	844.80	0	0	0	0	0	0
+35	0	1738	3kq1q1/1R1PRPP1/3Nrn1q/1n6/n1QRQ1R1/pbp3r1/2n2b2/1nBK4 w - - 0 1	unknown	unknown	14.6780	0	PASS	400.60	0	0	0	0	0	0
+36	0	1855	n3N2b/RnRpppN1/b2B1PB1/1qNK1n2/8/3bQ1pr/1r2p1P1/1k1nQ1Q1 w - - 0 1	illegal	No proof kernel	14.6936	3	N3_CHAIN_DP	7.40	0	0	1	1	0	1
+37	0	1873	k3b3/n3Qp2/RBrQ2pb/P4rq1/q4PR1/2QPr1N1/2rbrNKn/7N w - - 0 1	unknown	unknown	7.4071	0	PASS	20.30	0	0	0	0	0	0
+38	0	1914	7k/b1b2n1P/r5qb/R1B3N1/1r1bb1N1/1R2RN1B/n2PQKRN/2QbQ3 w - - 0 1	unknown	unknown	9.1874	0	PASS	18.30	0	0	0	0	0	0
+39	0	1920	R1b5/n1NR4/1p1nqNP1/q2bNB1Q/1P3q1Q/4rQ1r/1B1P1Kn1/k2R1N2 b - - 0 1	illegal	No extended proof kernel	16.9193	0	PASS	26.80	0	0	0	0	0	0
+40	0	2017	2b2rQq/1Q1B1q2/br2b1bR/3N2R1/1PRkrNb1/K2p4/1B1qnbN1/8 b - - 0 1	unknown	unknown	21.2987	0	PASS	23.50	0	0	0	0	0	0
+41	0	2056	3NnB1b/4Q1r1/brPq1RBN/1n2n3/kB1RBK1R/2r5/3P1rRN/3r4 w - - 0 1	unknown	unknown	84.3155	0	PASS	18.90	0	0	0	0	0	0
+42	0	2153	6n1/bN3P1r/npn2kbR/n2P1B1R/5BBn/6rr/KP2P1b1/b2N1r2 b - - 0 1	unknown	unknown	7.7236	0	PASS	107.80	0	0	0	0	0	0
+43	0	2171	RN2kB1r/R2Rr3/1nN2Nbp/4rPRn/7b/r3qP2/BqQ2Q1R/4b2K b - - 0 1	unknown	unknown	14.2243	0	PASS	25.50	0	0	0	0	0	0
+44	0	2199	2NbQ2q/2Nb1rPp/1R4Np/KBBrn3/6b1/1q2B2n/1R1RQPk1/4b3 w - - 0 1	unknown	unknown	10.8035	0	PASS	27.30	0	0	0	0	0	0
+45	0	2227	R5r1/P1K1br2/5PPq/pp3qr1/PB4kP/Q1b3p1/bP2RpBQ/5NN1 w - - 0 1	illegal	No proof kernel	13.6926	3	N3_CHAIN_DP	134.10	0	0	1	1	0	1
+46	0	2263	1K5q/Q3br1n/5b1B/2Pb1QRN/3QR1R1/nQ1b3P/2pQB2k/N1rB3n w - - 0 1	illegal	No proof kernel	11.3985	3	N3_CHAIN_DP	660.90	0	0	1	1	0	1
+47	0	2424	RN2K3/4B2q/R1nR3n/Q1p1bb2/Q3bNPB/B3R1N1/3r1qp1/q1b3k1 b - - 0 1	unknown	unknown	11.5936	0	PASS	599.30	0	0	0	0	0	0
+48	0	2452	R6q/q1ppp2B/QB1bQ2R/2NR1K1k/5R2/1n2Prq1/2PP1q2/rqB4b b - - 0 1	unknown	unknown	5.1407	0	PASS	25.10	0	0	0	0	0	0
+49	0	2507	B2nb2k/2P1R2p/n1n4P/1r3Prp/N2pqRN1/p1R3Br/2n5/Q1KNQ3 b - - 0 1	illegal	No proof kernel	23.2477	3	N3_CHAIN_DP	425.20	0	0	1	1	0	1
+50	0	2548	B2q1r2/2r3Q1/2qR2B1/Pr3kr1/Kn3r1R/bQ1qPR2/1B2b1n1/1R4Nr b - - 0 1	unknown	unknown	7.8799	0	PASS	62.90	0	0	0	0	0	0
+51	0	2645	2Bb4/1P1rR1BB/7R/r1N1K2Q/1nkq2Qp/2nq1PN1/1P5p/1nn1Nb1B w - - 0 1	unknown	unknown	44.1136	0	PASS	28.70	0	0	0	0	0	0
+52	0	2679	6N1/3QrqRN/1qnbr3/1pk1pB2/2NNb3/1P2PQN1/1r3BRq/KB1n2q1 b - - 0 1	illegal	No proof kernel	6.2914	3	N3_CHAIN_DP	17.50	0	0	1	1	0	1
+53	0	2690	nb2N2r/1bB1pR2/p1Q2QR1/Q3q1nQ/3r1n2/3r3p/B1N3N1/Nn1KBk2 w - - 0 1	unknown	unknown	13.2599	0	PASS	26.30	0	0	0	0	0	0
+54	0	2692	1r2QB1k/3P1q2/bb2QpPN/2b1n1q1/1r4NR/2NRr3/5KbN/B1bb4 b - - 0 1	unknown	unknown	11.1631	0	PASS	577.10	0	0	0	0	0	0
+55	0	2759	1NK1kB2/2Rr1bnR/N2b2pR/6n1/QB2p2B/2p4b/3PPp2/3brbqQ b - - 0 1	unknown	unknown	15.7568	0	PASS	330.20	0	0	0	0	0	0
+56	0	2873	1R1q2n1/N2pR1bN/3Bn2r/3n2p1/r1b1Q1n1/Q1B5/1P1NbnKQ/4kBN1 w - - 0 1	unknown	unknown	7.1142	0	PASS	31.20	0	0	0	0	0	0
+57	0	3008	5r1r/KbrpN1b1/7n/Q1R2p1n/1Nr3B1/1R1p1PPR/3q1qR1/1NN1k1B1 w - - 0 1	unknown	unknown	19.1941	0	PASS	24.20	0	0	0	0	0	0
+58	0	3033	2bnb3/Qr1nB3/1Q2B1R1/KQBN4/5p1p/BB2r1RQ/p2nkb2/q4NB1 b - - 0 1	unknown	unknown	7.1213	0	PASS	30.30	0	0	0	0	0	0
+59	0	3068	2kb2B1/4BQr1/1b4b1/2n1Bb1R/3bpR1P/N2Rn1K1/2PN2Rr/b4qR1 b - - 0 1	unknown	unknown	14.5548	0	PASS	43.50	0	0	0	0	0	0
+60	0	3093	r4N2/prB2R2/1q1RQr2/1bk1K2Q/r2n2rB/7Q/P1BRP2N/Rn2Q3 b - - 0 1	unknown	unknown	7.7147	0	PASS	15.00	0	0	0	0	0	0
+61	0	3204	B5B1/Q1n1Q2K/1N4R1/R7/br2qp1P/1Bpp1N1n/rNBb1QB1/B1kr4 w - - 0 1	illegal	No proof kernel	8.2534	3	N3_CHAIN_DP	131.10	0	0	1	1	0	1
+62	0	3289	4b2n/b2Q4/Q1R1pRNB/RqqN4/1n2n3/1r2q2r/r1Q1PB1k/K1B1nB2 w - - 0 1	unknown	unknown	7.5839	0	PASS	37.80	0	0	0	0	0	0
+63	0	3353	qRQ3K1/1B1q3Q/n7/NrbNqR2/k2RB3/1pBb3b/1r2p1Rn/n4q1b b - - 0 1	unknown	unknown	22.4811	0	PASS	24.20	0	0	0	0	0	0
+64	0	3411	nNKBqr2/2Q1RR2/1k5p/p1r1B1b1/R3Qn2/2bBR1n1/2Q2N2/bb2rB2 b - - 0 1	illegal	No possible last move, all moves rejected	1.7950	4	N4_RETRO_ENH	48.80	0	0	0	0	1	1
+65	0	3441	b1QQR1q1/knP1Br2/n2pRN2/3P4/6qq/nK2P1rN/2B1p1R1/5NrB b - - 0 1	illegal	No proof kernel	24.8293	3	N3_CHAIN_DP	284.20	0	0	1	1	0	1
+66	0	3456	N2rB3/bb4RK/1nr2Q2/N2B2b1/QR1qN2k/6r1/RQNn1B2/NQ1r1r2 w - - 0 1	unknown	unknown	10.0722	0	PASS	24.90	0	0	0	0	0	0
+67	0	3499	n2N1k2/3P1b1B/P3Pnr1/pNN1K1B1/1r1rb1qR/3Q2qQ/2R3Bp/b1n5 w - - 0 1	illegal	No proof kernel	13.2926	3	N3_CHAIN_DP	207.30	0	0	1	1	0	1
+68	0	3522	rb3q1Q/6p1/1q1P2B1/p2b1nP1/Pb3Q2/nknRK1pR/rNp4b/3B1Q2 w - - 0 1	unknown	unknown	22.3157	0	PASS	19.80	0	0	0	0	0	0
+69	0	3530	2r2Qr1/2r5/2n1b2r/b2Pq2q/5k1B/R3R2B/KQQN2Pb/B2rbn1b b - - 0 1	unknown	unknown	9.4434	0	PASS	32.80	0	0	0	0	0	0
+70	0	3604	nN3N2/2rBKN1R/1p2P3/Bnn1n3/5Rp1/bP1bk2b/5nPN/NQ2Q2q b - - 0 1	unknown	unknown	10.5004	0	PASS	27.20	0	0	0	0	0	0
+71	0	3691	4rB1R/n1QBNq2/1N5R/2Q2N2/Rpp2Q2/3QbPK1/1n1p4/1rknbbr1 w - - 0 1	illegal	No possible last move, all moves rejected	3.2778	3	N3_CHAIN_DP	546.80	0	0	1	1	1	1
+72	0	3807	1k2B1KQ/N4N1p/n1bb2BB/Qb3Np1/Bn1n1QB1/4R3/R3Q3/1b1q2Q1 b - - 0 1	unknown	unknown	8.3210	0	PASS	298.80	0	0	0	0	0	0
+73	0	3808	3r1N2/1PPR1qn1/p4R2/1n1Q1PqP/n1K2b2/1Bp5/2BPNk2/1nb2rR1 w - - 0 1	unknown	unknown	105.4095	0	PASS	367.20	0	0	0	0	0	0
+74	0	3825	Q7/pP1rP1b1/1b2Nkr1/B4nq1/N1b5/3NQ1qr/2pB1Q1b/1rR4K b - - 0 1	unknown	unknown	18.8653	0	PASS	328.20	0	0	0	0	0	0
+75	0	3927	rB4r1/5N1b/PQ1R2PN/pn4Q1/2Pr2P1/1B1b1nKR/Pk4N1/q1R3qb b - - 0 1	illegal	No extended proof kernel	22.9217	0	PASS	32.90	0	0	0	0	0	0
+76	0	3935	1rR1BQ1b/2p1K3/6rN/b2q3b/1p2B3/nn1P1BRk/qB1Br2N/q2rn3 b - - 0 1	unknown	unknown	8.5407	0	PASS	20.00	0	0	0	0	0	0
+77	0	3956	QNK1NQ1r/BB1Nb1np/1RR2b2/2b3qN/2bn3Q/2Nn3B/3r2B1/2b3k1 b - - 0 1	unknown	unknown	11.4589	0	PASS	33.10	0	0	0	0	0	0
+78	0	3964	b4r1b/N2n1p2/2BPpp1r/3N2Q1/Qq2b2R/2B2b1p/1rBn1P1P/2k3rK w - - 0 1	unknown	unknown	11.6047	0	PASS	17.20	0	0	0	0	0	0
+79	0	3979	4k3/PR2N1q1/B3Bb2/2BQq2r/1q1N1qnN/K3b3/1BN3pR/2nB2NQ w - - 0 1	unknown	unknown	15.9130	0	PASS	168.40	0	0	0	0	0	0
+80	0	4029	3n1B2/q3nN1k/2P2rb1/5RpB/qbQq4/rN1qQQ1R/p2p1K1P/nN6 w - - 0 1	unknown	unknown	15.5286	0	PASS	25.60	0	0	0	0	0	0
+81	0	4147	1NR2b2/1b1nq3/3B1r1R/1nnr1BRQ/1bk1N3/4p3/q1P3P1/1QKQB2R w - - 0 1	unknown	unknown	6.6341	0	PASS	28.70	0	0	0	0	0	0
+82	0	4269	1K2q1Q1/1QbB1q1B/Nn1n4/4r1Nq/qQR1q3/6r1/N3k3/QRR1rr2 w - - 0 1	unknown	unknown	13.4663	0	PASS	71.70	0	0	0	0	0	0
+83	0	4289	r4nQb/RK1k4/p1b4Q/2rr2q1/q3n1rB/1qR1rBNP/1b3B2/1N1Q4 w - - 0 1	unknown	unknown	20.6307	0	PASS	33.50	0	0	0	0	0	0
+84	0	4292	n6B/1nQ3KR/Q2qk3/1nqr2pQ/Qb1RnR2/1rrP4/P3p2p/3b4 w - - 0 1	unknown	unknown	21.0079	0	PASS	220.70	0	0	0	0	0	0
+85	0	4336	q2r1b2/2nN3q/1Pr1pRB1/1r1N1RkN/1n1KQ3/3bQ1B1/2BP1b2/R2R3q b - - 0 1	unknown	unknown	9.9395	0	PASS	27.70	0	0	0	0	0	0
+86	0	4434	B1r5/3k4/K2B4/RB1b1Pq1/N3P1Qq/5R1N/BpbQ1RQ1/nnn1r3 b - - 0 1	unknown	unknown	15.1972	0	PASS	42.00	0	0	0	0	0	0
+87	0	4481	3N4/3PQr1n/N3r1pB/7B/2N1krN1/1qb2npn/Q3K1P1/R1b1bRbR w - - 0 1	illegal	No proof kernel	13.5269	3	N3_CHAIN_DP	523.70	0	0	1	1	0	1
+88	0	4484	1k3n2/1b1bn1np/nbR2r1P/3N1N2/Q3nKQ1/2Q1Q1BR/4R1q1/B1r3Rn b - - 0 1	unknown	unknown	8.0062	0	PASS	33.80	0	0	0	0	0	0
+89	0	4525	nK1b1B2/3N1b2/1B5B/pknQRp2/5r1r/1P1R1p2/6n1/1rBnNQnR w - - 0 1	unknown	unknown	14.2162	0	PASS	499.30	0	0	0	0	0	0
+90	0	4631	Q3B1RN/3r3P/3BN1Bn/n3p1r1/2q3qr/qk3N2/RBnK1Bb1/Q1r3b1 w - - 0 1	unknown	unknown	8.5274	0	PASS	40.30	0	0	0	0	0	0
+91	0	4688	1nB2r2/R1p3R1/1nBNbR2/1p1R1q2/5Bp1/K1N1N1P1/B1N4b/Qb1N1nk1 b - - 0 1	unknown	unknown	7.7429	0	PASS	33.70	0	0	0	0	0	0
+92	0	4714	B3rb2/Bqr1R1N1/1pp3K1/1b1kN3/1q4n1/1q1nqP2/2N4r/b2rQRQQ b - - 0 1	unknown	unknown	9.1807	0	PASS	31.70	0	0	0	0	0	0
+93	0	4729	k2B1b2/2pbN1N1/pP6/K1Q1P1pq/B1qN3P/3p2R1/Rr5n/2bnrNR1 b - - 0 1	illegal	No proof kernel	14.1221	3	N3_CHAIN_DP	313.00	0	0	1	1	0	1
+94	0	4777	N6N/r1Nrn1B1/b1r5/p4pkp/Kb3n2/1b1BR2p/nQ1P2Bq/1R1b4 w - - 0 1	illegal	No possible last move, all moves rejected	136.8211	4	N4_RETRO_ENH	3307.20	0	0	0	0	0	1
+95	0	4818	r3Nb1B/2pQ3P/2NP2Np/3q2b1/Qb2Pp2/qRR1nP1K/4Q3/1Rrk4 b - - 0 1	unknown	unknown	23.2041	0	PASS	362.00	0	0	0	0	0	0
+96	0	4821	B1R1nN1B/3p2pQ/1pP2n2/1bb2n1P/n2N1k2/2rr1b2/RP1rP3/2R2KN1 w - - 0 1	illegal	No proof kernel	14.4088	1	N1_SEALED_CAP	1.10	1	0	1	1	1	1
+97	0	4860	1QKN1N2/R2b1n2/5brQ/n2rNN2/6b1/1p1r2qP/PN2bp1B/1q2k1N1 w - - 0 1	unknown	unknown	16.2976	0	PASS	969.20	0	0	0	0	0	0
+98	0	4890	nB1nn1r1/2np3N/1n2n3/b3PBB1/Rq2QBK1/3PR1B1/3qk2P/Rr6 b - - 0 1	illegal	No possible last move, all moves rejected	56.8800	4	N4_RETRO_ENH	46.30	0	0	0	0	1	1
+99	0	4919	Kn1Q1qn1/r5Br/k3N1b1/1n3rN1/3B1R2/1B1r1P1b/n4R1R/bRRr3q w - - 0 1	unknown	unknown	7.4037	0	PASS	28.10	0	0	0	0	0	0
+100	0	5090	N1kb1K2/n4NP1/b2QpNbp/2B4R/2n2R1b/nn5P/P1NRb3/4r1qr b - - 0 1	unknown	unknown	7.2775	0	PASS	19.50	0	0	0	0	0	0
+101	0	5095	B1nB4/3p1N2/B1r2bQb/N2nq1Qq/1pN1r3/1N3R2/kPB2P2/3KRrN1 w - - 0 1	unknown	unknown	9.1277	0	PASS	12.40	0	0	0	0	0	0
+102	0	5104	4k3/B3q1PR/2r1R2r/3R1Pb1/1p1Qnp2/R2qNN2/bQ2QPKP/1r1B3n w - - 0 1	illegal	No proof kernel	14.3694	3	N3_CHAIN_DP	104.30	0	0	1	1	0	1
+103	0	5167	1B1r1BN1/rbQ1BBK1/nQp5/b1R2N2/p1Q4p/2P2q2/2BqRp2/2k2N1q b - - 0 1	unknown	unknown	8.3938	0	PASS	24.40	0	0	0	0	0	0
+104	0	5270	2k3NQ/2n2pbN/r4q1r/N1QQn2p/n1Q2R1b/R1n2Pb1/8/1bBQ1NK1 w - - 0 1	unknown	unknown	6.9453	0	PASS	26.70	0	0	0	0	0	0
+105	0	5281	3kRR2/1K1B1qBN/1Rn4n/rrQ3Rb/3p2pq/2Br1Q2/r3B3/Q5bQ b - - 0 1	illegal	No possible last move, all moves rejected	169.1518	4	N4_RETRO_ENH	46.30	0	0	0	0	1	1
+106	0	5323	3bn1B1/1nr4b/PQ3pk1/N2b2B1/Q3rnQn/2q5/BKpR1NQ1/4R1RB w - - 0 1	unknown	unknown	10.8643	0	PASS	26.20	0	0	0	0	0	0
+107	0	5403	3b1R2/2P2qBR/3N1rpP/3N3q/p1b1nnbK/Q1n1P3/NrB1k1Pp/7q w - - 0 1	illegal	No proof kernel	10.4640	3	N3_CHAIN_DP	313.50	0	0	1	1	0	1
+108	0	5505	nk4Bq/b4R1n/q1q3br/rN3qBP/Qr1Rn3/nBp1N2K/4N1Q1/7R w - - 0 1	unknown	unknown	9.8937	0	PASS	31.90	0	0	0	0	0	0
+109	0	5566	1nQ1RQNr/1B1N2r1/1n1KR2b/2B5/2r1n3/n3q1N1/k2p1n2/1qB2NbQ w - - 0 1	unknown	unknown	15.2963	0	PASS	24.80	0	0	0	0	0	0
+110	0	5620	2Q2n1r/K1Np1b1p/bBbbnR2/1P3Q1q/P3P1B1/4N2n/Rn4k1/NrR5 b - - 0 1	illegal	No proof kernel	11.7748	3	N3_CHAIN_DP	293.10	0	0	1	1	0	1
+111	0	6016	1N5b/1bq1q1PK/6B1/N3pR1Q/1rB2rp1/B1B1nNk1/3r1qR1/Bnq4n b - - 0 1	illegal	No proof kernel	11.5196	3	N3_CHAIN_DP	445.70	0	0	1	1	0	1
+112	0	6052	Nk1r1nB1/4B1RK/B2b2r1/1B2b3/1n4q1/Nbb1NrrN/1R2Q1P1/n1q4R w - - 0 1	unknown	unknown	6.5037	0	PASS	34.00	0	0	0	0	0	0
+113	0	6156	Q4rB1/B5BK/2NB1NN1/Bbrr1B2/1Rr1q1n1/2NR4/2pb1k2/2n1Rrn1 w - - 0 1	unknown	unknown	9.9042	0	PASS	25.40	0	0	0	0	0	0
+114	0	6251	2Q1r1r1/P2Nn1B1/1KP2Rqq/1P1RPNbk/2rR4/3Q2rb/P3q3/4n1R1 w - - 0 1	illegal	No proof kernel	92.9526	0	PASS	157.40	0	0	0	0	0	0
+115	0	6441	kRQ1K3/P1q5/3BN3/R1NQR2r/p2n2bP/n1R1q2q/qq1BP1B1/N7 b - - 0 1	illegal	No possible last move, all moves rejected	20.5293	4	N4_RETRO_ENH	98.00	0	0	0	0	1	1
+116	0	6565	2bb1q2/2Bq4/4pPbk/QR2rR2/1B2Rr2/4p1q1/1R1Q3n/1NNK1rrr w - - 0 1	illegal	No possible last move, all moves rejected	53.5711	4	N4_RETRO_ENH	425.20	0	0	0	0	1	1
+117	0	6665	1r3b1n/BqbR4/qNn1Q2Q/b3b1R1/1RQ1R1q1/rB3k1b/8/1NKN1bq1 b - - 0 1	unknown	unknown	5.7522	0	PASS	34.70	0	0	0	0	0	0
+118	0	6751	kr2B3/2Br1PK1/r1R2NbB/2q1b1N1/n4N1Q/n5q1/R1q2R1Q/B2N2qN w - - 0 1	unknown	unknown	18.1027	0	PASS	18.80	0	0	0	0	0	0
+119	0	6844	2kb4/p2N3B/4NR1p/1bn3nP/Rrb5/bqN1NpB1/P1R3p1/3QKRrN b - - 0 1	illegal	No proof kernel	10.2797	3	N3_CHAIN_DP	289.10	0	0	1	1	0	1
+120	0	6950	KB2b1k1/2b1P3/R1pN4/nP1BQ1P1/1N3N2/qNr1nN1n/qR4p1/5R1B b - - 0 1	unknown	unknown	21.0688	0	PASS	99.40	0	0	0	0	0	0
+121	0	6956	1K1rN1Rb/2R4Q/1R1r2br/4q2b/3kN2B/r4n1R/Qr1pB1pb/nQ5R w - - 0 1	unknown	unknown	12.6505	0	PASS	29.00	0	0	0	0	0	0
+122	0	6959	1Q5q/1P3p2/3b2B1/1Nq2R2/1nb1k1r1/pRb1Bppn/1BNB2Pb/2Kb3Q b - - 0 1	illegal	No proof kernel	21.5621	3	N3_CHAIN_DP	312.00	0	0	1	1	0	1
+123	0	7042	1rB5/kppn1bNQ/1NRB1Rq1/5n1n/4K3/r1NR2B1/5P2/qQ1n1Qbn b - - 0 1	unknown	unknown	6.2884	0	PASS	19.50	0	0	0	0	0	0
+124	0	7100	3R1KnB/NnNqr1PB/pn1q1B2/1np5/b4r2/2N2q1k/1R1P1b1b/Q1q5 w - - 0 1	unknown	unknown	7.3252	0	PASS	17.00	0	0	0	0	0	0
+125	0	7173	rR1n2q1/4p1Nb/BR3p2/b3RNN1/rBQKn3/3b1rq1/q3pkN1/1Q4R1 w - - 0 1	illegal	No proof kernel	29.8852	3	N3_CHAIN_DP	557.60	0	0	1	1	0	1
+126	0	7199	rB1bq1q1/1Rn1Nkbq/Pnrq1Q2/2N3Kb/2R2pQ1/2P2N2/P7/2Q2q2 b - - 0 1	unknown	unknown	24.5878	0	PASS	43.30	0	0	0	0	0	0
+127	0	7244	Q5n1/P3n3/1r1b4/2p2pN1/rp1QnKnB/2q1BPr1/4k1rR/3bBN1B w - - 0 1	unknown	unknown	22.5918	0	PASS	26.40	0	0	0	0	0	0
+128	0	7284	1N2b1b1/q5Nq/1R1N2r1/1NRBqP2/1K2nN2/2r3Q1/1nkNP3/1Nn1b1BR w - - 0 1	illegal	No proof kernel	8.0846	3	N3_CHAIN_DP	1522.90	0	0	1	1	0	1
+129	0	7321	rQQ4B/1p2b1Pq/2P1pRB1/7B/b2N4/nN1PRq1r/k2RbB2/1q1n2K1 b - - 0 1	illegal	No proof kernel	11.4476	3	N3_CHAIN_DP	307.20	0	0	1	1	0	1
+130	0	7392	rNBr2NN/5r1K/RN4p1/nqP2b2/R1qQqBn1/3P1Q2/1bn1N1b1/1k6 w - - 0 1	illegal	No proof kernel	15.3418	3	N3_CHAIN_DP	441.10	0	0	1	1	0	1
+131	0	7395	r1Bk1n1R/2R3RR/r1qb4/r1R3N1/1n2p3/q4QPn/nrR2N1n/1K1b4 w - - 0 1	unknown	unknown	40.2332	0	PASS	72.20	0	0	0	0	0	0
+132	0	7427	q2B4/6N1/kq2PKPp/Nr1brq2/4NnQ1/q3RbPP/1bQ3Q1/4R1qB w - - 0 1	unknown	unknown	16.9530	0	PASS	859.50	0	0	0	0	0	0
+133	0	7445	Q3q1q1/1pnn2R1/R1pQp1Q1/1q1n1B2/3N1bRK/3p3b/1R3rrB/1N1k2B1 b - - 0 1	illegal	No proof kernel	15.2143	3	N3_CHAIN_DP	300.20	0	0	1	1	0	1
+134	0	7538	B6r/k2NnK2/BQ1R1Q2/3B1r1p/2n1q1pr/1rQ2R1P/nqb1b1P1/1bB5 b - - 0 1	unknown	unknown	8.9772	0	PASS	438.80	0	0	0	0	0	0
+135	0	7544	kb6/bp1RQBBp/1B1qp3/2n1RNrp/1rKN3B/1Q1p3P/1b1p3n/5R2 w - - 0 1	illegal	No proof kernel	18.4146	3	N3_CHAIN_DP	253.80	0	0	1	1	0	1
+136	0	7575	b1N2N1r/3NpPRB/P3PN1n/p3p3/R1KRb3/5Qpn/r2b1k2/rQ6 b - - 0 1	unknown	unknown	33.4388	0	PASS	259.50	0	0	0	0	0	0
+137	0	7576	6qb/4rbq1/1n3PR1/3p1RQB/k1PB1B1q/6QB/r2N1bN1/N1bR2Kn w - - 0 1	unknown	unknown	10.1228	0	PASS	52.30	0	0	0	0	0	0
+138	0	7655	nK3BNr/5R1n/N2bpRB1/4b2Q/Q3q3/qRNqPBN1/r1R3n1/4N1k1 w - - 0 1	unknown	unknown	9.6461	0	PASS	19.40	0	0	0	0	0	0
+139	0	7710	n3B3/N1q5/Qr1B2P1/bn3R2/brr2BN1/1nqBPq1K/1k5B/Rbb1q3 w - - 0 1	unknown	unknown	6.7513	0	PASS	24.10	0	0	0	0	0	0
+140	0	7738	1nN2N2/2b2PRB/1p2Q1K1/4n1P1/1Bbq1k1r/B3p2b/n1NR3R/1b3r1r w - - 0 1	unknown	unknown	11.3183	0	PASS	22.90	0	0	0	0	0	0
+141	0	7746	rBBb3N/1r1n2QP/1p1pb1q1/1P1B2r1/Rr1R3p/4bN1P/1k5K/Q3r2R b - - 0 1	unknown	unknown	12.5457	0	PASS	26.30	0	0	0	0	0	0
+142	0	7854	r3R3/2N4K/P1q1n1PR/B5Np/1n1NQ3/R2BRP1b/B3rb1q/1r1Rrk2 b - - 0 1	unknown	unknown	14.3334	0	PASS	18.90	0	0	0	0	0	0
+143	0	7863	QNBR1Q1K/b1r1qp2/1nqN2r1/1q1bPN1R/5R2/2P4k/1BnbP3/B3r3 b - - 0 1	unknown	unknown	13.2474	0	PASS	26.20	0	0	0	0	0	0
+144	0	7866	4rR2/N1k1n3/2br1PPB/4q3/2bR1nQ1/1qQNp1r1/1b3p2/b1R1bKNB b - - 0 1	illegal	No proof kernel	18.2905	3	N3_CHAIN_DP	1695.00	0	0	1	1	0	1
+145	0	7886	3n1N1n/1pPqrB2/p1Pp1p2/k4P1B/NRBBB3/2nK4/2rbb1Q1/4r2N w - - 0 1	illegal	No proof kernel	18.2164	3	N3_CHAIN_DP	301.00	0	0	0	1	0	1
+146	0	7925	4N1KR/1RB5/BP3QQN/qn2R1np/bQ1r1rNn/1Rbk3q/1n1q4/5n2 b - - 0 1	unknown	unknown	16.6355	0	PASS	35.40	0	0	0	0	0	0
+147	0	7996	3R2K1/n2r2bB/rk2pP1B/p3q2Q/P2NRN2/4qr1Q/B4bn1/1NQ1B1R1 w - - 0 1	unknown	unknown	13.0200	0	PASS	18.70	0	0	0	0	0	0
+148	0	8011	RB2n1R1/r1Q4B/2q1b1q1/P2pBN2/bbB2kN1/1b1bq3/3P3r/Kb2Nn2 b - - 0 1	illegal	No possible last move, all moves rejected	2.3329	4	N4_RETRO_ENH	43.80	0	0	0	0	1	1
+149	0	8018	4b1k1/R1rq1q2/p1QQ1K1P/1p1r2rp/2RN3P/N4R1R/B3B2r/3nRr2 w - - 0 1	unknown	unknown	224.9588	0	PASS	562.90	0	0	0	0	0	0
+150	0	8037	1Q4r1/1kpn2bN/NnR1p1b1/1B1Nb3/5B1P/1KPQ4/1p2nN2/rR2qN1q b - - 0 1	unknown	unknown	61.1575	0	PASS	24.80	0	0	0	0	0	0
+151	0	8043	6r1/1QQ2R1P/Br1nb1Qb/4b2N/2PBB1b1/1bK2N2/rPn3p1/4B1rk b - - 0 1	unknown	unknown	13.0996	0	PASS	479.20	0	0	0	0	0	0
+152	0	8046	2B2R1R/1K2b2n/8/1p4PB/2NrNrBR/1r3P1r/1P1n2N1/krQB1rq1 b - - 0 1	unknown	unknown	13.7066	0	PASS	64.60	0	0	0	0	0	0
+153	0	8072	kN2Q1K1/1n1p1pnQ/BbNp2R1/8/1brP1R1r/2NBrP2/Pn2q3/3B1n2 w - - 0 1	unknown	unknown	9.7981	0	PASS	356.20	0	0	0	0	0	0
+154	0	8091	5n2/2bb3n/P2rp1R1/2B4K/P1QbNqn1/3nPr2/b2qNqR1/1N1k2B1 w - - 0 1	unknown	unknown	12.6281	0	PASS	40.70	0	0	0	0	0	0
+155	0	8102	bnR1N3/K7/QNP1B1rN/4R1Pn/n3R2B/3nPq1q/1N3bk1/Qrn2n2 b - - 0 1	unknown	unknown	16.5008	0	PASS	27.60	0	0	0	0	0	0
+156	0	8145	1R1QB3/2N1pR1B/2p4Q/b1R3n1/1b1N1pqr/n1N2p1q/3p3k/K1n1N2b w - - 0 1	illegal	No proof kernel	131.4413	3	N3_CHAIN_DP	290.40	0	0	0	1	0	1
+157	0	8210	n5K1/1N1Q4/p3p1pR/2PbR1b1/k6r/rR1NnPnq/r2B2Q1/Q2qb2B b - - 0 1	unknown	unknown	7.1435	0	PASS	37.70	0	0	0	0	0	0
+158	1	138	1r2kb2/1pN2R2/R3p1N1/B2bB1q1/1N2r1bb/P5n1/2q1nKNQ/r1r4Q b - - 0 1	unknown	unknown	8.4930	0	PASS	33.10	0	0	0	0	0	0
+159	1	158	8/P3pB1K/2qp1r2/N1q1PPPQ/5npN/qn2P3/b2Bk1N1/b2rQ2N b - - 0 1	unknown	unknown	19.4660	0	PASS	376.80	0	0	0	0	0	0
+160	1	278	krRQ1BB1/2bN2R1/1PpB3N/1Q2R3/bB2rn2/n1KB3Q/b2p4/1bN5 w - - 0 1	unknown	unknown	11.6181	0	PASS	182.60	0	0	0	0	0	0
+161	1	282	Q1R2K2/BnRn2N1/1p4N1/4rnk1/2r2n1p/1brq2NB/b2bBP1n/Q6q w - - 0 1	unknown	unknown	8.2245	0	PASS	28.40	0	0	0	0	0	0
+162	1	351	3rB3/b3QbN1/3n4/P1r5/1PB4K/1R1qb1nN/1r2kNnB/2qRqNBR w - - 0 1	illegal	No proof kernel	12.0843	3	N3_CHAIN_DP	509.30	0	0	1	1	0	1
+163	1	354	kQ3QNB/1N4b1/1pNp2r1/1b3q2/2pPqP1K/n2B1N1N/1N4Rb/1br2n2 b - - 0 1	illegal	No possible last move, all moves rejected	4.2468	4	N4_RETRO_ENH	640.00	0	0	0	0	1	1
+164	1	362	q1b2qr1/Nk1N3r/2r5/r1p1RQ1R/N1K1r1RN/1N3B1R/3b2P1/B2Q3Q w - - 0 1	unknown	unknown	8.2185	0	PASS	125.40	0	0	0	0	0	0
+165	1	400	n2Q4/q1R4n/QpRNp1RN/p7/1RQ1r1p1/rR2n1PB/1PK1n2r/4b1k1 w - - 0 1	illegal	No extended proof kernel	23.1049	0	PASS	28.80	0	0	0	0	0	0
+166	1	423	1r1q1N2/q3NNQ1/bpr2b1B/1k1n3P/1r1qQp2/3BP3/1n2Ppn1/K1Q5 b - - 0 1	unknown	unknown	18.4329	0	PASS	526.80	0	0	0	0	0	0
+167	1	556	B4r1k/qRnR3q/q1Nn1N2/4Kp1r/1Q4Q1/BbQbnnB1/3r1P1b/5q2 w - - 0 1	unknown	unknown	7.4455	0	PASS	23.50	0	0	0	0	0	0
+168	1	567	r1RN4/4Nr2/B1p2r2/k1r1Q2N/2Qpnq2/P1PK2qQ/P4PBn/6rR w - - 0 1	unknown	unknown	11.4911	0	PASS	108.30	0	0	0	0	0	0
+169	1	623	2n3b1/4nrr1/qp1pN1p1/3p3r/b1pB4/kNP2QbR/2B2KnR/3BR3 w - - 0 1	unknown	unknown	12.6102	0	PASS	27.40	0	0	0	0	0	0
+170	1	643	K3R2q/R2Br3/4n1N1/N3B2k/nQQ1RBNn/3nBNbn/1Q5b/1R3r1b w - - 0 1	unknown	unknown	8.9924	0	PASS	22.20	0	0	0	0	0	0
+171	1	690	2K5/2B3bR/r1PrpB1P/4R3/q2QNrbn/B4kP1/1n1N1P2/nn2R2r b - - 0 1	unknown	unknown	11.6194	0	PASS	369.30	0	0	0	0	0	0
+172	1	713	2Q1nKR1/R1Np4/1BknP1n1/B1b3p1/1Bb5/PRq2r1N/Qr1rB3/2r3Q1 w - - 0 1	unknown	unknown	9.8878	0	PASS	32.70	0	0	0	0	0	0
+173	1	824	QbB5/2N1nP1N/2rr3B/Kn2n2b/Rpb1r3/1Q1R2B1/R1qr4/1N2Rkq1 b - - 0 1	unknown	unknown	10.5806	0	PASS	29.70	0	0	0	0	0	0
+174	1	968	KR3Qr1/Nq1Q4/1QPPq3/1p1b2Pr/b1Pb2RQ/q3BnN1/1kB5/6rn w - - 0 1	illegal	No proof kernel	16.5279	3	N3_CHAIN_DP	277.60	0	0	1	1	0	1
+175	1	1193	B5B1/RR2B3/K1R5/R1b1p3/r4Nbk/1nq2q1q/QBrrQq1n/1NR2N2 b - - 0 1	unknown	unknown	8.8138	0	PASS	48.90	0	0	0	0	0	0
+176	1	1200	1N2r1n1/kb4B1/7b/NppN4/3Pb1P1/1rNBqQ1r/1qP1RnNq/2r2K2 w - - 0 1	unknown	unknown	10.2870	0	PASS	329.30	0	0	0	0	0	0
+177	1	1210	R2b2r1/2n1N1k1/1nrPbb2/1K5P/1R1pQB2/2P3nP/b3BbQ1/3B1Qq1 w - - 0 1	unknown	unknown	24.7300	0	PASS	591.70	0	0	0	0	0	0
+178	1	1301	2nBR3/r5Pr/b2qB2N/n5bK/Rb2PR2/1rQB2Q1/r1nk3N/3rN1b1 b - - 0 1	unknown	unknown	11.1239	0	PASS	38.40	0	0	0	0	0	0
+179	1	1353	1qQ5/1qnN1B1p/7P/R1r1r3/Bp1kPK1R/Nb2n1N1/2r1p3/qB4qB b - - 0 1	unknown	unknown	97.4814	0	PASS	325.30	0	0	0	0	0	0
+180	1	1570	k1NR2r1/B5PR/q1b5/NnQ1qK1b/n3Qp2/2Q3PP/PR6/2b1nBrQ w - - 0 1	illegal	No proof kernel	12.1017	3	N3_CHAIN_DP	130.60	0	0	1	1	0	1
+181	1	1588	1Q2N1n1/3Pn1R1/4R2r/5krR/RbQ2p1b/Q1pKpqN1/2B2p2/5nBr b - - 0 1	unknown	unknown	23.6265	0	PASS	246.70	0	0	0	0	0	0
+182	1	1618	2B2Rbr/B3npK1/6nR/2p2p2/Q2RRrrN/1Pb5/RB1q1k2/3RN1Nn b - - 0 1	unknown	unknown	15.3718	0	PASS	49.30	0	0	0	0	0	0
+183	1	1654	1bBrrb1B/1NQ1P3/pP5N/2r4k/1R1R3r/3Q3b/K1qNPqnB/5n1q w - - 0 1	unknown	unknown	37.6882	0	PASS	42.80	0	0	0	0	0	0
+184	1	1661	q4QQ1/Rbn1q1R1/Q1pBB1Kn/2N3nN/1Q1Nr1n1/2b3bk/2R3N1/3n4 w - - 0 1	unknown	unknown	10.3034	0	PASS	41.70	0	0	0	0	0	0
+185	1	1695	rR1n3B/3p1qBK/2r2NBQ/1p1P1b1n/pBB1P3/1QQ4p/3R2b1/kN1b4 b - - 0 1	illegal	No proof kernel	70.1486	3	N3_CHAIN_DP	357.50	0	0	0	1	0	1
+186	1	1763	1QbN1b2/r2pq1b1/1b6/n2n1N1Q/Rppp3R/n1Bk4/KPRP2n1/Q1r5 w - - 0 1	illegal	No proof kernel [forced]	16.7250	1	N1_SEALED_CAP	1.10	1	0	1	1	1	1
+187	1	1797	1bB1R1q1/1r1PQ2n/3Bp2R/3nK1r1/1NQ2Npn/1P1bBb2/4bNR1/k1r5 w - - 0 1	illegal	No proof kernel	12.0504	3	N3_CHAIN_DP	491.50	0	0	1	1	0	1
+188	1	1818	RbQ2r1N/N3p3/R3P1PP/n2Bn3/QBR5/N1Kbb1rk/b4p1p/N3n3 b - - 0 1	illegal	No proof kernel	26.2523	3	N3_CHAIN_DP	410.70	0	0	0	1	0	1
+189	1	1861	3N1BR1/2K1prnP/4rBQn/kN5r/n3B2r/4PNr1/QnR2P1r/3n4 w - - 0 1	illegal	No proof kernel	646.6181	0	PASS	743.90	0	0	0	0	0	0
+190	1	1894	qRQ5/2r1pNK1/2Bnb3/1Q1r1b2/1npBp3/1pQ1bP2/1NP3R1/1kB3Rb b - - 0 1	unknown	unknown	18.6829	0	PASS	24.50	0	0	0	0	0	0
+191	1	2017	2Rr1R2/6qN/r5Br/qn1b2B1/6np/bbBnN1kN/K1NPQ3/1N2r1q1 w - - 0 1	illegal	No possible last move, all moves rejected	2.6492	4	N4_RETRO_ENH	49.10	0	0	0	0	1	1
+192	1	2161	3NRr2/1qP5/P2bbbNn/K4rnR/1QR4b/3R1N1k/B2Q1qr1/2B1Qb2 w - - 0 1	unknown	unknown	14.1208	0	PASS	40.80	0	0	0	0	0	0
+193	1	2197	1n3b2/4NR1P/2PR4/PK2Q2B/1PP4n/2Bp1Nrb/bB1q3P/b1qrb1k1 b - - 0 1	illegal	No proof kernel	26.0950	3	N3_CHAIN_DP	165.90	0	0	1	1	0	1
+194	1	2264	1qBRq1r1/2q2Pbn/QbrNn2Q/R3RK2/R1N1pb2/N1npk3/b3P3/8 b - - 0 1	unknown	unknown	12.5088	0	PASS	275.00	0	0	0	0	0	0
+195	1	2384	nN2r1b1/1K2R1b1/N1Q5/QB1qB1b1/1p1pPn1n/4k1pR/1Pp3Pb/2R2N2 b - - 0 1	illegal	No proof kernel	13.6119	3	N3_CHAIN_DP	234.20	0	0	1	1	0	1
+196	1	2451	Q1Q4n/Nb1R4/3kr1R1/bn2b2b/1Pp1qPB1/4Q2P/3q1bR1/2Br1NNK b - - 0 1	illegal	No proof kernel	11.2051	3	N3_CHAIN_DP	368.80	0	0	1	1	0	1
+197	1	2469	k3n1Nb/3pNN1N/1R1bnp2/5PNR/8/1q2qb2/qQKR2rB/QB5B w - - 0 1	unknown	unknown	9.0360	0	PASS	27.50	0	0	0	0	0	0
+198	1	2494	1q3r2/Q1rR1Bqr/NQ1b3k/1RQ2P1q/4nrq1/q2bn1B1/K6n/bN5N w - - 0 1	unknown	unknown	6.2697	0	PASS	20.80	0	0	0	0	0	0
+199	1	2531	4K2b/k2nB2N/r2B1bB1/1Q2bQ2/2Q4r/Bb1q3b/5Q2/BqNRnQr1 b - - 0 1	unknown	unknown	7.0630	0	PASS	30.10	0	0	0	0	0	0
+200	1	2581	3rB1K1/p1P1q2P/2bkr3/1Bnqr1QQ/rB3b2/P3nqb1/4N3/1Qb2R2 b - - 0 1	unknown	unknown	8.6870	0	PASS	39.20	0	0	0	0	0	0
+201	1	2598	qN5n/R1rB1n2/q2r4/2B1N2N/Nb3q1b/R5bp/1b1PqP1R/1K1b1kQ1 b - - 0 1	illegal	No possible last move, all moves rejected	2.4065	4	N4_RETRO_ENH	32.00	0	0	0	0	1	1
+202	1	2620	R2r4/2K1P2B/b2PB1Br/3R2q1/2Ppr3/b3r1kQ/NNrn2q1/n4bBQ b - - 0 1	illegal	No proof kernel	13.1599	3	N3_CHAIN_DP	275.10	0	0	1	1	0	1
+203	1	2635	bBQ1Q3/7r/R3Bq2/bKn1b1R1/nq1rPN2/kp1Q1P2/1N4nq/bb1R4 w - - 0 1	illegal	No proof kernel	12.4614	3	N3_CHAIN_DP	355.00	0	0	1	1	0	1
+204	1	2857	2rNBR2/1BR3Bn/4nqQ1/Pr3R1q/1B1PP1Nk/5q1b/Q7/Kqb1n2N w - - 0 1	unknown	unknown	10.8737	0	PASS	24.10	0	0	0	0	0	0
+205	1	2898	Rb3R2/r2Ppp2/7K/b3bPQ1/BQN1qp2/2R1n2k/rP1N3Q/Q2n1bB1 b - - 0 1	illegal	No proof kernel	21.7425	2	N2_PAWN_PROM	11.30	0	1	1	1	1	1
+206	1	3163	b3Q3/3q1bbP/RKq2rN1/2p1n3/BB2NNpn/Qb6/1rP1nPr1/B2k4 w - - 0 1	illegal	No possible last move, all moves rejected	4.1728	4	N4_RETRO_ENH	318.20	0	0	0	0	1	1
+207	1	3247	q7/R1R1P1Nq/2nBNkN1/bp2N3/K1BR2r1/1n3N1q/3rbN2/Q3qQn1 w - - 0 1	unknown	unknown	23.3045	0	PASS	76.00	0	0	0	0	0	0
+208	1	3353	bbBKn1N1/4Q2n/Qq1Q4/b1b1Np2/5PB1/3rkB1R/1b1qN3/Q1r1Q2R w - - 0 1	illegal	No proof kernel	36.2964	3	N3_CHAIN_DP	570.80	0	0	0	1	0	1
+209	1	3418	2kN1Nnn/r3b1r1/1Br4R/R1rq1p1b/1RQ2R2/1Bp1pP1b/2PQ3N/B3K3 b - - 0 1	unknown	unknown	8.8937	0	PASS	30.00	0	0	0	0	0	0
+210	1	3517	1Q1N3Q/5b1R/1b1KQpb1/4NPp1/R1r2knQ/2B2Br1/1P1Qn1bQ/6qQ b - - 0 1	illegal	No proof kernel	12.8146	3	N3_CHAIN_DP	161.70	0	0	1	1	0	1
+211	1	3559	2r4Q/7N/1rQr1r1B/P1bR1P1b/q1p3Bn/1qB2kN1/Nn3B1r/K5nR b - - 0 1	unknown	unknown	10.4929	0	PASS	65.50	0	0	0	0	0	0
+212	1	3592	b1qRb3/2q4n/1rNP4/1B1B1r2/1N3pK1/k2P1Pq1/1RqrNr1B/3Qb2r w - - 0 1	illegal	No possible last move, all moves rejected	3.7293	4	N4_RETRO_ENH	533.90	0	0	0	0	1	1
+213	1	3626	N1rQ4/1Q2nq1r/1n3BP1/k1bBqR2/rN2N1p1/1P4pQ/1K2bR1b/B3n3 w - - 0 1	illegal	No proof kernel	14.6593	3	N3_CHAIN_DP	509.00	0	0	1	1	0	1
+214	1	3751	Q2n4/1NPR1n2/B1k1bb1r/1Nr3nQ/3Kbr1r/B2R4/1R1q1B1Q/3Q3b w - - 0 1	unknown	unknown	11.0309	0	PASS	34.60	0	0	0	0	0	0
+215	1	3756	R3b1r1/4n3/1rpb1r1p/2PB2p1/NQq3P1/n2qQK1N/1NQ4B/kN1B1RB1 w - - 0 1	illegal	No proof kernel	6.4898	3	N3_CHAIN_DP	15.30	0	0	1	1	0	1
+216	1	3794	2n1B1bb/2k3RQ/P1q1rPPR/2B2rr1/1R1Q2q1/2nNr3/NK6/r3Rqn1 b - - 0 1	unknown	unknown	11.3224	0	PASS	55.10	0	0	0	0	0	0
+217	1	3958	N1rNR1rq/3PPrnP/b1NR1Q2/1n4r1/3bK2q/1k3B2/1n3QQP/2B2b2 w - - 0 1	unknown	unknown	28.3850	0	PASS	21.90	0	0	0	0	0	0
+218	1	3998	2Rn1b2/B7/3Q2pn/2n2R2/3QrRbK/Q4NN1/2k1pqpR/rbNr2RB w - - 0 1	unknown	unknown	9.8918	0	PASS	24.30	0	0	0	0	0	0
+219	1	4094	B1qQb1BK/1N1n4/PP1NQ1R1/n4q2/P2n1ppN/q2p4/5R1B/2rrbk2 b - - 0 1	illegal	No proof kernel	13.1252	3	N3_CHAIN_DP	172.40	0	0	1	1	0	1
+220	1	4171	4q1Q1/Pq1Rp2q/2P4b/Br4N1/b2qnb2/r2QQN2/kB4RN/4KQ1N b - - 0 1	unknown	unknown	16.3213	0	PASS	372.20	0	0	0	0	0	0
+221	1	4203	3N1q2/QRn2QN1/B7/3NB1r1/1QrpKp2/Pr6/1kQP1b2/1qqn1BRN b - - 0 1	unknown	unknown	7.1584	0	PASS	22.30	0	0	0	0	0	0
+222	1	4235	1r2r1qK/B2b3R/3qN1Q1/3B1N1n/1r3q1b/k1Bnp3/1n1RR2P/q1Rq3r w - - 0 1	illegal	No possible last move, all moves rejected	4.1189	4	N4_RETRO_ENH	50.80	0	0	0	0	1	1
+223	1	4268	Nb1RQ3/n4pr1/5Ppk/3p2qb/2p1B1RK/2rNRQn1/1pPPb1Pb/3B4 w - - 0 1	illegal	No proof kernel	11.0823	3	N3_CHAIN_DP	160.00	0	0	1	1	0	1
+224	1	4338	1rn2Q2/4p3/r2k1r1q/2Rbn1nb/Np1KQP2/4rQNn/r1B3QN/4R3 w - - 0 1	unknown	unknown	8.9256	0	PASS	450.30	0	0	0	0	0	0
+225	1	4369	2K4N/2N3Q1/3ppPn1/1qk1q1p1/Q1nnQ1bB/2b2r1n/1NP2Q2/2N2N2 w - - 0 1	unknown	unknown	24.6763	0	PASS	377.60	0	0	0	0	0	0
+226	1	4395	2B4B/3n1NRn/rBb2pp1/RqB3b1/2Q2RK1/2RB2qr/B5bk/n1NN4 w - - 0 1	unknown	unknown	7.7151	0	PASS	39.00	0	0	0	0	0	0
+227	1	4404	b1BN2qN/kBpQ1R2/2Q2Kn1/1nn1B3/4q2R/q3N1N1/p1rb2rn/3bB3 w - - 0 1	unknown	unknown	8.3026	0	PASS	33.00	0	0	0	0	0	0
+228	1	4405	B2nQ3/3B1r1b/qk2N2N/2b3r1/1P1R1Prq/3qr1Bp/1nR3Qn/N1B3K1 w - - 0 1	unknown	unknown	9.4975	0	PASS	38.00	0	0	0	0	0	0
+229	1	4479	6B1/1rNn2qr/q2rPNrR/2k2R2/2r1R1bK/1Q1N1PN1/3r4/Q1R3bQ b - - 0 1	unknown	unknown	39.5215	0	PASS	585.60	0	0	0	0	0	0
+230	1	4483	B3RRnn/5Q1B/r1p4n/2KNp1q1/PNp5/k3B3/p1rQN2r/R2q3n b - - 0 1	unknown	unknown	14.5943	0	PASS	495.30	0	0	0	0	0	0
+231	1	4525	4KN1R/1B5R/n2Q2N1/2N3Bk/rNn2rqp/N1qQ4/bb1qnP1Q/b4B2 b - - 0 1	unknown	unknown	7.0015	0	PASS	59.60	0	0	0	0	0	0
+232	1	4536	B1B1N1QQ/B5pq/k2B1B1n/3P4/2b1r1P1/N2n1rbR/B2bP1Kp/1R5n b - - 0 1	illegal	No proof kernel	8.1577	3	N3_CHAIN_DP	129.50	0	0	1	1	0	1
+233	1	4586	NR4nn/1qq4p/rp3Bp1/1r1P2r1/4PR1n/2P1b1P1/K1N1R1b1/1nQn2k1 w - - 0 1	illegal	No proof kernel	7.6704	3	N3_CHAIN_DP	121.00	0	0	1	1	0	1
+234	1	4617	4R1R1/NBb1R3/P1q2Bn1/2rr1N2/p3N3/2r1bPpk/1NbQ3r/K1Br4 w - - 0 1	unknown	unknown	11.9945	0	PASS	608.10	0	0	0	0	0	0
+235	1	4646	1Qr2Q1b/bpb4q/Pb2r2b/2R1n1N1/QN2pr2/1B2Pn2/2K5/k1N2brR b - - 0 1	unknown	unknown	10.0793	0	PASS	20.70	0	0	0	0	0	0
+236	1	4762	3N3q/r1Knk2p/P1p5/2r1B2R/2pBrQ1r/1B2n1p1/pN1qPbR1/5B2 w - - 0 1	illegal	No proof kernel	89.3378	3	N3_CHAIN_DP	219.30	0	0	0	1	0	1
+237	1	4767	NnRbQbrq/3B1BnR/1R3Q2/nN6/KQ1B1k1n/1rq1p2n/2N1b3/2Q5 b - - 0 1	unknown	unknown	7.8013	0	PASS	72.30	0	0	0	0	0	0
+238	1	4768	Qn2N1b1/b1K2R1p/4k1b1/4NB2/rNR4r/1QrR2Bp/1q1p2pn/4N1Rb b - - 0 1	illegal	No proof kernel	22.4449	3	N3_CHAIN_DP	500.10	0	0	1	1	0	1
+239	1	4799	2b2b2/1Nn4b/1r2BR1B/N5p1/2NB3N/b2b1k1n/R3RNRr/q2nQK1n b - - 0 1	unknown	unknown	7.5741	0	PASS	39.00	0	0	0	0	0	0
+240	1	4802	1b2NN1B/kpnq2qp/2r1pp1Q/2N3bP/bPRn2q1/R1n4B/8/1KQ2rR1 w - - 0 1	illegal	No proof kernel	4.7908	3	N3_CHAIN_DP	10.80	0	0	1	1	0	1
+241	1	4972	n5rq/kB4Nb/rb1P2Br/4BQ2/qpp1B3/1PP5/3BNR1R/1nR1b1Kq w - - 0 1	illegal	No proof kernel	5.2376	3	N3_CHAIN_DP	12.70	0	0	1	1	0	1
+242	1	5097	4k1Bb/BB1R2R1/P3N1q1/pRp1R2n/p6n/1br4K/2NN1P2/1rb1Q1bR w - - 0 1	illegal	No proof kernel	9.2233	3	N3_CHAIN_DP	212.60	0	0	1	1	0	1
+243	1	5152	1nR1Kn1N/p1pn1B2/2RnPb1q/1k1qR3/1r4PN/2q1R3/qB3PQ1/7Q w - - 0 1	unknown	unknown	15.2064	0	PASS	332.90	0	0	0	0	0	0
+244	1	5165	5BB1/1b1nQ1b1/1r2pnQ1/1r2NPQP/P2K1RR1/pQ4B1/5pk1/NB2qb2 w - - 0 1	illegal	No proof kernel	12.9933	3	N3_CHAIN_DP	89.40	0	0	1	1	0	1
+245	1	5192	1R3NQ1/3N4/1nQ5/1Kn1QN2/1R1q3q/1b1Bq1Qr/r1bp1rb1/b1nNB2k w - - 0 1	unknown	unknown	11.4805	0	PASS	36.20	0	0	0	0	0	0
+246	1	5214	q1Bn4/5PQQ/3NR2N/R1npKRb1/4p1r1/3r4/qPk1b1n1/1b2Bq1N w - - 0 1	unknown	unknown	10.4623	0	PASS	24.40	0	0	0	0	0	0
+247	1	5254	1r2r2r/R7/BrRn2bk/1Q3Q1P/qK1B1RQN/2Nrn1p1/5b1p/r1B2B2 w - - 0 1	illegal	No proof kernel	12.8112	3	N3_CHAIN_DP	674.70	0	0	1	1	0	1
+248	1	5263	bB1rqn2/1N2r3/B1RR1pB1/r3kN1Q/pb4BN/2NQ1nn1/K2R3R/3b4 w - - 0 1	unknown	unknown	6.8872	0	PASS	30.50	0	0	0	0	0	0
+249	1	5340	r4Q2/1n2rrb1/1r1kr1R1/8/rBBpP3/b3b1r1/1BN1PQ1q/4nKN1 b - - 0 1	unknown	unknown	27.8621	0	PASS	1614.40	0	0	0	0	0	0
+250	1	5364	1qBNnb1R/1qr1r1p1/1r3pr1/P2R2N1/P1nN2K1/pqQ3B1/1NN5/1b5k b - - 0 1	illegal	No proof kernel	13.5745	3	N3_CHAIN_DP	244.10	0	0	1	1	0	1
+251	1	5381	q1Q1nR1R/q5r1/B1p3R1/Q1b2rp1/2Pr1N2/6kb/Qp1N3Q/1Knq1qq1 b - - 0 1	unknown	unknown	17.5730	0	PASS	30.40	0	0	0	0	0	0
+252	1	5539	1R4R1/N7/rRbbNB1q/4q1b1/4k2q/1PP1n1p1/Qb2KR1r/q2n3Q b - - 0 1	unknown	unknown	14.5279	0	PASS	33.60	0	0	0	0	0	0
+253	1	5564	1rQ1nrR1/2N1n2n/3p4/1PR1QQ2/krn2BK1/2BQbn2/bb1q2N1/1B3B2 b - - 0 1	unknown	unknown	8.9657	0	PASS	30.70	0	0	0	0	0	0
+254	1	5640	1r5R/1q1r2rN/N2n1Pp1/1b1Q1Nqr/k2NBB2/p1b1Q3/n3qp2/K5B1 w - - 0 1	unknown	unknown	19.5325	0	PASS	2136.70	0	0	0	0	0	0
+255	1	5669	1n1r1nB1/Nb2N1q1/1rb2N1p/2R5/pBK2B1p/2RN1R2/nb3q2/rb1k3Q b - - 0 1	unknown	unknown	10.6967	0	PASS	24.00	0	0	0	0	0	0
+256	1	5681	3b1B1r/ppR2q1r/3BQ1p1/8/1P1knNP1/nP1rN1Q1/R1Q5/1QrqrK2 w - - 0 1	illegal	No possible last move, all moves rejected	2.7279	4	N4_RETRO_ENH	53.80	0	0	0	0	1	1
+257	1	5701	3q1Nn1/2r1kR1K/Qp2B1Bp/2P1Q1Q1/Nn2pqR1/4rn1b/1Brb4/Nq6 b - - 0 1	unknown	unknown	14.1682	0	PASS	33.00	0	0	0	0	0	0
+258	1	5704	2Q5/R2r2k1/BQb1rbNn/2BNq1n1/4p1Nr/P4qNQ/4p2r/rR1RK3 b - - 0 1	unknown	unknown	12.5078	0	PASS	25.90	0	0	0	0	0	0
+259	1	5879	bN2Kb1Q/n1BQp1P1/1nn1R1NP/4P3/k1R3rq/4rP1R/bp1Q3p/4B3 b - - 0 1	illegal	No proof kernel	14.8534	3	N3_CHAIN_DP	372.60	0	0	0	1	0	1
+260	1	5968	2n5/1q1b3k/3Nb1n1/bB1n1NKb/1P1pQNQR/2b1Q2B/1P4QB/2r1r1R1 b - - 0 1	unknown	unknown	15.6520	0	PASS	24.40	0	0	0	0	0	0
+261	1	5970	1k1r4/2p2R2/Q1R1b3/Nb2nK1N/B2rpB1Q/5pbQ/RNN2b2/1nn1N2q w - - 0 1	illegal	No proof kernel	10.9276	3	N3_CHAIN_DP	397.30	0	0	1	1	0	1
+262	1	6070	2Nrr1RB/1N2Q1N1/qN6/p1bP1r2/P4n2/2KQ4/bN1b1p2/qq3Rrk w - - 0 1	unknown	unknown	14.2910	0	PASS	59.50	0	0	0	0	0	0
+263	1	6093	1n1RQb1b/Q2P4/b1PRK2k/BqRN2R1/8/1Nn1PB2/2r1pp2/2rrBn2 b - - 0 1	illegal	No proof kernel	16.4744	3	N3_CHAIN_DP	399.70	0	0	1	1	0	1
+264	1	6134	bqnb4/2P1N3/2n1bKpR/n1Rb1bB1/2b5/1P1R1pr1/Br1Nk3/4q2R w - - 0 1	unknown	unknown	13.1768	0	PASS	324.40	0	0	0	0	0	0
+265	1	6137	5n2/b2bN1P1/2N3b1/r1N1B1qb/n1RNnRQ1/1Rn5/BN3q2/K1NBk2r b - - 0 1	unknown	unknown	11.8821	0	PASS	46.30	0	0	0	0	0	0
+266	1	6188	1r1N1BN1/4P3/4Nn2/B1r1pb1r/5b2/1kBnQBrq/b2K3N/Rb2RQ2 w - - 0 1	unknown	unknown	15.6464	0	PASS	480.30	0	0	0	0	0	0
+267	1	6256	qBnk4/1b1bp3/5RB1/1pB2BBN/pbpr1NQb/6n1/rR1B1p2/2K1Q3 b - - 0 1	illegal	No proof kernel	12.2045	3	N3_CHAIN_DP	260.80	0	0	1	1	0	1
+268	1	6273	K1Q1n1n1/2n1NprQ/1k2n3/p4b2/Brb2r2/4NRP1/1QBBQ3/b3Q1R1 w - - 0 1	unknown	unknown	7.1692	0	PASS	28.40	0	0	0	0	0	0
+269	1	6429	Q1Nr1R2/2k4b/b1nbr3/1P1b1r2/Bq5Q/1p4N1/RK2nP2/rBr1q2q b - - 0 1	unknown	unknown	11.1858	0	PASS	97.00	0	0	0	0	0	0
+270	1	6466	2Q3B1/BR1N1qqB/K1n4N/Q2kp2R/4qr2/R1n1RP2/3b1r2/bBqb1B2 b - - 0 1	unknown	unknown	9.5478	0	PASS	40.80	0	0	0	0	0	0
+271	1	6474	QN6/3RbK1p/b1PP1p1k/q1B4Q/4rPB1/R1pP3q/1p1RR1r1/n2N2N1 b - - 0 1	illegal	No proof kernel	20.9998	3	N3_CHAIN_DP	86.20	0	0	0	1	0	1
+272	1	6514	1b1r4/2kP4/p1nPK2b/n1b3R1/Rn1R1B2/4N1P1/rb1pNP1Q/q1n1N3 b - - 0 1	illegal	No possible last move, all moves rejected	20.5771	4	N4_RETRO_ENH	329.90	0	0	0	0	1	1
+273	1	6518	1r2q2r/1r4P1/1N1RB2b/r2R1p2/bbqnB2R/2n1PQ1q/PK5B/4N1nk b - - 0 1	unknown	unknown	9.1584	0	PASS	33.70	0	0	0	0	0	0
+274	1	6519	1k2r2R/1qn1R3/r1RP2qR/bNnpKb1P/2pQ2B1/7N/8/NqBrr2r w - - 0 1	illegal	No proof kernel	13.0469	3	N3_CHAIN_DP	305.40	0	0	1	1	0	1
+275	1	6587	k3N1qN/2pBR3/3rp1Q1/1B1bB3/PQ1Np2Q/1K1pB1qp/8/N1b1Rn2 w - - 0 1	unknown	unknown	9.1819	0	PASS	760.90	0	0	0	0	0	0
+276	1	6631	4QRK1/1R1npp2/2b1N1nB/1q3PR1/3B1NBn/3B1kbn/1Bn1N1r1/3B3B b - - 0 1	illegal	No possible last move, all moves rejected	2.4016	4	N4_RETRO_ENH	192.60	0	0	0	0	1	1
+277	1	6647	1b2rRR1/5B2/q3BRQ1/2qN4/3n1q1r/2NNpp1n/1K2kP2/2Qbbnnn b - - 0 1	unknown	unknown	16.6628	0	PASS	169.20	0	0	0	0	0	0
+278	1	6661	1B1B4/1rp2bkN/p2n3b/Prq3r1/2B2R1p/Q1R2pbK/3R1Q1P/1n1R2R1 b - - 0 1	unknown	unknown	8.2965	0	PASS	1145.50	0	0	0	0	0	0
+279	1	6719	Q1kN1N2/3r1Ppq/2Bp1QR1/B1r1q1P1/1Bbb1N2/NQ1BrR2/K4n2/6n1 b - - 0 1	unknown	unknown	27.2848	0	PASS	21.00	0	0	0	0	0	0
+280	1	6806	7r/n1k1pKb1/QpNp3B/Qnpr4/6b1/1P2P3/2q1RQ1N/nN1qBb1b b - - 0 1	illegal	No proof kernel	14.5720	3	N3_CHAIN_DP	93.80	0	0	1	1	0	1
+281	1	6845	3Nrq1Q/r3k3/2bR4/B1R5/1Rq1Np2/B1NQ3Q/B1b1bb1P/K1R1N1r1 w - - 0 1	unknown	unknown	6.5114	0	PASS	159.10	0	0	0	0	0	0
+282	1	6889	R7/K2N2Pr/B2Rb2k/1BR1q2N/2r1rnq1/q1n2n1r/3Qb1Bp/6QN b - - 0 1	unknown	unknown	10.8680	0	PASS	716.20	0	0	0	0	0	0
+283	1	6922	2Nrq2n/BK1R4/4B3/BkbpQ3/r1R2qqn/1R2Q1r1/R1b1QN2/3R1bN1 b - - 0 1	unknown	unknown	6.3919	0	PASS	64.60	0	0	0	0	0	0
+284	1	6940	1Nnb3b/k1B4N/2pRB1Qp/2r3b1/1NRQBq2/N7/KQ1rpq2/2qn3b w - - 0 1	unknown	unknown	12.1503	0	PASS	25.10	0	0	0	0	0	0
+285	1	6998	1b1k1BQ1/1Qpp3R/4nR2/n5qn/2P1n2r/3N1KBP/B1bR1p2/1B3nNr b - - 0 1	unknown	unknown	7.8418	0	PASS	24.20	0	0	0	0	0	0
+286	1	7123	bQ1q1Q2/1PN3Q1/N7/qp3q1P/1rB2pnb/3r4/1k3PrQ/RNnR1KQ1 b - - 0 1	unknown	unknown	10.1733	0	PASS	309.50	0	0	0	0	0	0
+287	1	7178	6Qn/1b1n2R1/r1b4P/nR1Nrpk1/1B2B3/1N2b1Nq/5R1n/BBB1r1QK b - - 0 1	illegal	No possible last move, all moves rejected	3.0486	4	N4_RETRO_ENH	68.00	0	0	0	0	1	1
+288	1	7268	4bQRB/qp2r1q1/Q2Bpp1b/1P1BB1n1/3nP2r/2bnb1N1/1k2KPp1/4N3 w - - 0 1	unknown	unknown	7.8000	0	PASS	17.00	0	0	0	0	0	0
+289	1	7272	1RBQb3/1qn1b1p1/2rb1B2/n1NrB1Kp/B4r2/Nb2k3/6q1/N1R2Bbq w - - 0 1	illegal	No proof kernel	7.8691	3	N3_CHAIN_DP	152.80	0	0	1	1	0	1
+290	1	7299	1RBBn3/qr6/1Qq1b1nP/1K3b2/3PN1R1/rk1pbN2/qr3R2/n4b1N w - - 0 1	unknown	unknown	13.8497	0	PASS	489.50	0	0	0	0	0	0
+291	1	7304	nBQ5/1N1p2Pn/2r5/1b1NpBQR/p1B4r/k1r1K3/1N6/nr1BR1RR w - - 0 1	unknown	unknown	13.4199	0	PASS	348.20	0	0	0	0	0	0
+292	1	7310	2BqBkn1/1pnP4/B1q1R1bp/r1b1QBN1/1bQ2B2/7R/Q4Nq1/3K2N1 b - - 0 1	unknown	unknown	13.9944	0	PASS	59.00	0	0	0	0	0	0
+293	1	7419	6B1/BNB3N1/Pp1p1nnN/1Qn2N2/r5b1/b3R1Pr/PR1r2k1/2KRqn2 b - - 0 1	unknown	unknown	17.8441	0	PASS	41.80	0	0	0	0	0	0
+294	1	7445	3B4/kN6/1n1R1pp1/qqr3bb/B1r3P1/B2qNBKQ/B2b3r/nr2r1N1 b - - 0 1	unknown	unknown	9.0146	0	PASS	36.00	0	0	0	0	0	0
+295	1	7635	2B3Bn/Qq2NB1r/2pn2q1/1kNq1PR1/RB2rR2/Rb3n1N/3r4/1K2B3 b - - 0 1	unknown	unknown	11.0024	0	PASS	52.60	0	0	0	0	0	0
+296	1	7646	4nKnr/5R2/qRqNNBr1/1bN2N2/6qR/P4Q2/1r1k2qQ/N2Rr2b b - - 0 1	unknown	unknown	7.2199	0	PASS	620.90	0	0	0	0	0	0
+297	1	7691	4rB1R/q2B2q1/1R1Q1p2/n2bQ1rb/n1k1q1p1/6K1/R1N3Nb/1n1rn2B w - - 0 1	unknown	unknown	17.6539	0	PASS	38.80	0	0	0	0	0	0
+298	1	7710	2R1R2r/QpR2nn1/B2r1nbP/p1K3N1/1P2p2p/Q1BpP1N1/P5bR/2q2k2 b - - 0 1	illegal	No proof kernel	12.7190	3	N3_CHAIN_DP	339.80	0	0	0	1	0	1
+299	1	7750	5r1Q/2pKR3/b3Q2Q/1BPb2q1/1kQ1PnPQ/3PB1r1/3b2RN/1n1Nnr2 b - - 0 1	unknown	unknown	10.6608	0	PASS	28.30	0	0	0	0	0	0
+300	1	7788	2q3QQ/2k4N/1q2p3/2r1N1nN/KQp1qRrr/1n5r/1nN4p/4RB1b w - - 0 1	unknown	unknown	32.4133	0	PASS	34.10	0	0	0	0	0	0
+301	1	7827	1Knq2q1/BQ2Nbbp/N1q1n3/3P2qP/N4r2/4r2n/B2r2Rp/qN2Qk2 b - - 0 1	unknown	unknown	16.5340	0	PASS	25.60	0	0	0	0	0	0
+302	1	7901	RR2RRRN/3kq1b1/3PP3/4BK2/bNrPBn2/1q2q3/N1r1b2B/n1n1Q3 b - - 0 1	illegal	No possible last move, all moves rejected	8.9143	4	N4_RETRO_ENH	39.10	0	0	0	0	1	1
+303	1	7945	3BB1Qr/3Kq1Q1/Q1pp2Pb/1N1Pb3/1nb2P1r/1bR1q3/1N1R3b/1qn4k w - - 0 1	unknown	unknown	11.7629	0	PASS	27.90	0	0	0	0	0	0
+304	1	8007	4b1Q1/K1pNB1R1/5Bn1/bQ2RprN/2R4N/3Bp1q1/2PkbN1q/2Qq4 b - - 0 1	unknown	unknown	10.2863	0	PASS	341.20	0	0	0	0	0	0
+305	1	8066	5Q2/2Nn2n1/1RN3qn/4BQN1/2bbQ2K/N1RBq1BR/1rqk1Q1N/4br2 b - - 0 1	unknown	unknown	8.6285	0	PASS	174.30	0	0	0	0	0	0
+306	1	8106	R3Br2/QK1n3p/NpB3Q1/4kBp1/3qR1br/3n1rbp/Q1NBR2R/1r6 b - - 0 1	illegal	No possible last move, all moves rejected	10.1749	3	N3_CHAIN_DP	798.60	0	0	1	1	1	1
+307	1	8138	Q5r1/RPnr2n1/1P2QK1k/3R1nP1/r7/B2qNRq1/n1P3bq/2R3br b - - 0 1	unknown	unknown	55.5194	0	PASS	1203.90	0	0	0	0	0	0
+308	1	8184	2B1Q2R/1q5p/2N1nKpB/1P1NQ1Nb/1Nr1R3/2rn3k/1q2B3/1Nb1nR2 b - - 0 1	unknown	unknown	16.9823	0	PASS	30.90	0	0	0	0	0	0
+309	1	8213	1q4q1/6Q1/rr2n2p/1Rr1B3/qr1RBn2/1P1K4/N1N1RBQ1/1kNR1RQ1 w - - 0 1	unknown	unknown	8.2150	0	PASS	172.70	0	0	0	0	0	0
+310	2	101	3qnBBb/n3R1P1/P3rkq1/8/4Rr2/N3P1RN/nN1q1RKR/1r3b1B w - - 0 1	unknown	unknown	14.5640	0	PASS	61.30	0	0	0	0	0	0
+311	2	138	1q5n/p4bQP/RB4q1/2n1qQrk/Pr4rN/Q1n1n2N/2bRq3/2K1RB2 w - - 0 1	unknown	unknown	9.3057	0	PASS	392.80	0	0	0	0	0	0
+312	2	211	q2qRK2/NBb1R3/nQ6/NR1r3R/1r1q3Q/1bkQ1QRb/6r1/r5qq b - - 0 1	illegal	No possible last move, all moves rejected	271.7623	4	N4_RETRO_ENH	1238.20	0	0	0	0	1	1
+313	2	218	1KbrRB2/1P1BbP2/r5N1/2n2q1k/2QnrpRN/N2Q1P2/n3rP2/3n2b1 w - - 0 1	illegal	No proof kernel	22.5028	3	N3_CHAIN_DP	508.30	0	0	1	1	0	1
+314	2	225	q1KRbn1r/4bPBB/1qRNnQ1p/n1rB3n/2pb2p1/1k4P1/R7/1b6 w - - 0 1	unknown	unknown	32.2577	0	PASS	25.90	0	0	0	0	0	0
+315	2	248	3QN1nB/3p4/1R1Nb1K1/2nPb1n1/1k1n1P2/rBqP4/Rq1RN3/1n1r3r b - - 0 1	unknown	unknown	12.5559	0	PASS	28.30	0	0	0	0	0	0
+316	2	321	5rk1/pn1b4/N1rP2n1/NNpp1rBP/2B2pQ1/B1BPQ2Q/6RR/2K5 b - - 0 1	unknown	unknown	20.3702	0	PASS	24.20	0	0	0	0	0	0
+317	2	340	5r1r/2q1NQBr/4nrnn/R1QRn2K/b2Nk2b/B1n2p1B/5r1Q/4R1R1 b - - 0 1	unknown	unknown	11.6331	0	PASS	38.80	0	0	0	0	0	0
+318	2	369	6b1/1r1Q2PN/1Q3n2/1KP1n1n1/3rk1nR/P5R1/RB2P1Bp/b3bbqB b - - 0 1	unknown	unknown	60.2216	0	PASS	483.70	0	0	0	0	0	0
+319	2	384	3NnB2/q1q1q2n/p1N1p3/rnNr2r1/4Q3/P1B1P1R1/R1nB1b1k/1bR2K2 w - - 0 1	unknown	unknown	7.2819	0	PASS	32.20	0	0	0	0	0	0
+320	2	446	1b1R1q2/N1Pp2k1/1r2qb1n/2rb2q1/RQNQ3R/3R4/1Q1N1K2/Q1n3rN w - - 0 1	unknown	unknown	10.3516	0	PASS	1517.70	0	0	0	0	0	0
+321	2	566	Bbr2RqN/3qN3/qR1Pk1b1/B4b1n/2n3n1/2q3r1/pQ1B3b/qR1K1Q2 w - - 0 1	unknown	unknown	12.6289	0	PASS	41.70	0	0	0	0	0	0
+322	2	572	N2nQ3/NpN2PbQ/6b1/p2KR2q/r1r4B/r3N3/k1N1B1R1/nnbn1b2 w - - 0 1	illegal	No proof kernel	8.6119	3	N3_CHAIN_DP	317.90	0	0	1	1	0	1
+323	2	584	B1Bq1k2/r1RRr2q/2N1B2N/3p1RB1/1n1rQN2/n4N1n/r1b2b1K/br6 b - - 0 1	unknown	unknown	7.5544	0	PASS	71.20	0	0	0	0	0	0
+324	2	614	2b2R2/4b1bK/B2P3b/2rqrpn1/R3p3/B1R1N1q1/2P1PkBr/2rBn3 w - - 0 1	illegal	Other	0.3442	1	N1_SEALED_CAP	1.30	1	0	0	0	1	1
+325	2	644	Q1r1k2B/PPn5/Rpq2rp1/B2rN1P1/5R1K/N6B/1Q1Bb2q/bN2r2R b - - 0 1	illegal	No proof kernel	16.5309	3	N3_CHAIN_DP	118.20	0	0	1	1	0	1
+326	2	673	2Nk3b/r2rnRrr/2n3Nb/2r2R1N/5q1P/2b2QQ1/qP3B1q/3QrK2 w - - 0 1	unknown	unknown	6.6752	0	PASS	400.80	0	0	0	0	0	0
+327	2	685	B1n1B1kN/p1qb3p/bpQr1nB1/8/PKP3N1/BP2Q1b1/1rQ1RR1N/5n2 b - - 0 1	unknown	unknown	8.3258	0	PASS	29.00	0	0	0	0	0	0
+328	2	720	4Nnk1/1P5n/1Rp2Q2/nRPNR1pB/R1nq1nP1/r6B/b3K2b/2q1N1Br w - - 0 1	illegal	No proof kernel	6.3705	3	N3_CHAIN_DP	15.10	0	0	1	1	0	1
+329	2	723	1nB1r1k1/RQ2qNq1/2Rp1Pb1/1Kb2p2/3b2Q1/p3p3/Pr1Q3P/3bB1BN w - - 0 1	illegal	No proof kernel	24.5034	3	N3_CHAIN_DP	400.90	0	0	0	1	0	1
+330	2	788	2nQKBq1/4B3/P1r1rb1R/b3b1kB/p1Q4p/3b1N1b/RR3N2/r2rn1N1 b - - 0 1	illegal	No proof kernel	10.5480	3	N3_CHAIN_DP	280.20	0	0	1	1	0	1
+331	2	789	N4B1N/nn3rQR/BR2BN1K/3Q2Rn/3P4/n1q1kR2/2r4p/1brRbn2 b - - 0 1	unknown	unknown	7.5380	0	PASS	35.50	0	0	0	0	0	0
+332	2	842	N1n1n1r1/2qR2bp/nPp2r1R/6qP/4bNq1/1Q1Q2b1/pRBP4/1n3K1k b - - 0 1	unknown	unknown	11.2629	0	PASS	16.50	0	0	0	0	0	0
+333	2	876	2rb4/Qb2BNKP/1p4N1/rR1q1B2/1R2b2n/5q1p/Br2P2N/Nn1kB2R b - - 0 1	illegal	No proof kernel	8.7386	3	N3_CHAIN_DP	424.00	0	0	1	1	0	1
+334	2	943	1Q1BbBR1/pr1NqnQ1/qN5p/6Q1/BnB5/k1b1q3/P2BQ3/r2N1K1n b - - 0 1	unknown	unknown	6.6428	0	PASS	447.90	0	0	0	0	0	0
+335	2	1095	Bb4Bq/1K2R2n/3pn1N1/4B1rk/B1p2n1n/Qb3Q1Q/b2NPrn1/2R1R3 b - - 0 1	illegal	No proof kernel	8.9542	3	N3_CHAIN_DP	561.70	0	0	1	1	0	1
+336	2	1157	r2R4/BrqNQ3/qpR1p3/2Rn1Nb1/3KB3/k2P4/2bp1Pp1/b1qn1q1Q w - - 0 1	illegal	No proof kernel	17.1698	3	N3_CHAIN_DP	108.50	0	0	1	1	0	1
+337	2	1221	1k3br1/6nq/2rb2K1/2Pp2nr/3Q1N1Q/3B1PN1/B1RP4/BnBQ1nRQ w - - 0 1	unknown	unknown	8.6834	0	PASS	168.00	0	0	0	0	0	0
+338	2	1236	3q2b1/1R2qb1p/4r1Rb/3n2B1/rN4N1/Q1b1n2n/3P1BbQ/qkrRK3 w - - 0 1	unknown	unknown	8.4675	0	PASS	16.30	0	0	0	0	0	0
+339	2	1237	4n2B/QBBNpr2/1b1b2Q1/nN1NB2q/K5Bk/5Pr1/N6r/B1R2bq1 w - - 0 1	unknown	unknown	8.9137	0	PASS	25.60	0	0	0	0	0	0
+340	2	1309	5KQ1/r2p2r1/1n1R1nqP/2rRk3/nN2qpb1/b4BB1/1rnPBp2/4RB2 b - - 0 1	unknown	unknown	21.0286	0	PASS	130.40	0	0	0	0	0	0
+341	2	1330	N2R4/1QKp4/1Rp1B1bb/Qq1ppb1P/Q4prq/n1r2N1k/5nq1/2B4N w - - 0 1	illegal	No proof kernel	11.4494	3	N3_CHAIN_DP	74.10	0	0	1	1	0	1
+342	2	1372	1b2q3/1qp3q1/R1n1P1n1/n1K2rr1/QNNB1kN1/PB3b1b/4B3/3QR1QN w - - 0 1	unknown	unknown	8.8565	0	PASS	28.90	0	0	0	0	0	0
+343	2	1436	3q1B2/P3qr2/1nQN2B1/1N2N1RR/1B1br1bn/1N5b/kb2bQ1B/4K1rb w - - 0 1	unknown	unknown	8.4792	0	PASS	46.10	0	0	0	0	0	0
+344	2	1447	2r1qQ1Q/1R1R2Qp/rn4P1/B1NrB1K1/3RPr1N/2b2nkB/b3q3/2N1q3 w - - 0 1	unknown	unknown	10.9388	0	PASS	23.00	0	0	0	0	0	0
+345	2	1564	rQ2R2q/b1n1K2b/1PP5/1rkNq1B1/1n2n3/r5B1/1rBNP1r1/QNn2R2 w - - 0 1	unknown	unknown	8.7242	0	PASS	20.30	0	0	0	0	0	0
+346	2	1583	1rB5/1BN2R2/Kp1b1P2/p3n1q1/nPr1bRpB/2P1R1PN/P2k2nB/4rb2 w - - 0 1	unknown	unknown	10.2570	0	PASS	29.10	0	0	0	0	0	0
+347	2	1606	Q2B2qr/n3P3/2kp4/3rbP2/q1BPrR2/bpbrQ1R1/5NBn/N1R3K1 b - - 0 1	illegal	No proof kernel	29.3777	3	N3_CHAIN_DP	397.40	0	0	1	1	0	1
+348	2	1618	k1b2q2/1nK1BR1R/b1n5/nNrQ3Q/5R2/1R1p2RP/1b2NNrr/1Q1b3B w - - 0 1	unknown	unknown	7.7536	0	PASS	29.20	0	0	0	0	0	0
+349	2	1634	1N1Q4/2nnN1K1/1k2r3/1nR1B2P/4bbnN/1n1RrB1Q/1BRqpp2/4Bn2 w - - 0 1	illegal	No proof kernel	14.3904	3	N3_CHAIN_DP	487.50	0	0	1	1	0	1
+350	2	1709	1q3rR1/4brr1/q1RrRrN1/4BqnB/1q1B1KR1/2Q1p2Q/k1r5/nb6 w - - 0 1	unknown	unknown	41.4018	0	PASS	106.30	0	0	0	0	0	0
+351	2	1724	2bB4/3q4/1R1PnB1k/RN2bQ1b/P3P3/KN2qBN1/1N1nq1q1/3brr1q w - - 0 1	unknown	unknown	8.8880	0	PASS	75.00	0	0	0	0	0	0
+352	2	1805	1k6/2R2RN1/1n1pr1R1/PRB2Nqp/r4Pq1/Kb1B2p1/Q4p1b/1BB1B3 w - - 0 1	illegal	No proof kernel	281.8083	0	PASS	481.10	0	0	0	0	0	0
+353	2	1856	1R1b4/6B1/kbP3r1/r1Q1KB1p/4nPP1/NRpB1NBq/2b1n1b1/1r1n1Q2 b - - 0 1	illegal	No proof kernel	19.7660	3	N3_CHAIN_DP	358.20	0	0	1	1	0	1
+354	2	1917	k3n3/3nP2B/1QP3rr/4q2q/K1NQpbb1/1qRp4/1R1P1r1B/R1q2R1r w - - 0 1	illegal	No possible last move, all moves rejected	4.0123	3	N3_CHAIN_DP	251.80	0	0	1	1	1	1
+355	2	1924	q1R3N1/R1pr1b2/ppr2Q1Q/b1bR3n/P1qq4/1B1rnBK1/1PP2Q2/k3N3 w - - 0 1	unknown	unknown	5.5785	0	PASS	215.80	0	0	0	0	0	0
+356	2	2027	1nBK1k2/2n1Rq2/br3nQq/2N1rnrQ/1P4qB/N2R2b1/2QBP2b/1Q6 b - - 0 1	unknown	unknown	7.9705	0	PASS	54.30	0	0	0	0	0	0
+357	2	2028	2N2RNN/NK1qQq2/3N1r2/2qNn3/Bbrr1B1r/3k2n1/6NR/2BbQ2N w - - 0 1	unknown	unknown	10.8128	0	PASS	17.80	0	0	0	0	0	0
+358	2	2037	1Nq5/B2PKb2/1nN2p2/R3BQq1/1p2N2b/1r3q2/Pb3NB1/k2QbnRr b - - 0 1	unknown	unknown	10.6218	0	PASS	27.40	0	0	0	0	0	0
+359	2	2063	RK5b/3b1q2/R1bPPn2/1n3R2/q1Q1B1R1/B1QNB1q1/b1b5/1k1r2NQ b - - 0 1	unknown	unknown	20.9193	0	PASS	26.30	0	0	0	0	0	0
+360	2	2093	R3B1b1/p1n1N1K1/rQP5/NB4pQ/1p2rPpq/b1N2k2/2pR3n/qR6 b - - 0 1	unknown	unknown	20.5109	0	PASS	328.50	0	0	0	0	0	0
+361	2	2125	R1rRB2n/3p1R1p/2b3q1/2b1r1PN/2R2b1b/1N1P3k/1bNQ2R1/B2Nn2K b - - 0 1	unknown	unknown	8.0032	0	PASS	26.50	0	0	0	0	0	0
+362	2	2126	2n2r1n/1NR1b2Q/pNnqB1bP/2B1nP2/2R1K3/Q4Ppp/r5p1/k2R2b1 b - - 0 1	illegal	No proof kernel	13.6005	3	N3_CHAIN_DP	382.60	0	0	1	1	0	1
+363	2	2223	Rn1RRn2/q3n1pB/1n1r2r1/p3b1P1/b1RQ1b2/P1b2KBk/4BN2/Bn3N2 b - - 0 1	illegal	No proof kernel	7.0874	3	N3_CHAIN_DP	12.50	0	0	1	1	0	1
+364	2	2250	K1bn1rrQ/4b1Bp/4R2p/pn2b1P1/b5RP/1P2pR2/2nbPR2/2kN2N1 w - - 0 1	illegal	No extended proof kernel	18.6777	0	PASS	36.20	0	0	0	0	0	0
+365	2	2372	1rRB3r/2KRnn1n/1r1P3r/RBNk4/1Bnb1p2/R1b1n1R1/3Q4/5nq1 b - - 0 1	unknown	unknown	11.8118	0	PASS	750.10	0	0	0	0	0	0
+366	2	2452	nr4QN/1BRB1PPr/2pBNr2/1Rp4P/1rNn3r/3q1p1N/8/K2n2k1 b - - 0 1	unknown	unknown	44.1125	0	PASS	362.80	0	0	0	0	0	0
+367	2	2613	3b4/Bbq3PP/1NQP4/1R1B1qRb/1N1B3Q/k1P2n2/2K1rNb1/1n1r1rR1 w - - 0 1	illegal	No proof kernel	23.0049	3	N3_CHAIN_DP	116.80	0	0	1	1	0	1
+368	2	2687	2R4n/3B1r1K/2qQ3P/r1B1r3/bnNB4/1k1nn1B1/R2QrB1r/b2rN2N w - - 0 1	unknown	unknown	10.6950	0	PASS	34.10	0	0	0	0	0	0
+369	2	2830	2RqR2N/2B5/1BN2b2/3br1R1/1PBbr1q1/Q1nnPK2/1r3bQ1/n1Qrk3 w - - 0 1	unknown	unknown	12.5173	0	PASS	28.20	0	0	0	0	0	0
+370	2	2846	3N2B1/Q1q1b1Rb/p1qq2nr/n2R1KBP/P4Q2/k2R3B/1r1n4/r3BRN1 b - - 0 1	unknown	unknown	11.6203	0	PASS	73.40	0	0	0	0	0	0
+371	2	2897	1Nnn3k/R2b1nq1/1qQ3N1/1br5/2q1PKQ1/2B1P3/2rPB3/N1N1n1Qb b - - 0 1	unknown	unknown	8.6126	0	PASS	343.50	0	0	0	0	0	0
+372	2	2940	8/Bkpnq3/2nq1Br1/1BQbQ3/4p3/n1rBqNN1/1K1RPn2/r1b1q1N1 w - - 0 1	illegal	No possible last move	3.5135	4	N4_RETRO_ENH	111.60	0	0	0	0	1	1
+373	2	2960	k2n3K/8/R1RrBrB1/3bN2Q/1Q4pq/2BnN2N/R1R1Rpp1/2Q2bb1 b - - 0 1	unknown	unknown	46.4200	0	PASS	52.40	0	0	0	0	0	0
+374	2	3024	RB1b4/NK3P1R/5Pr1/2Rn3B/1n2N2n/p3Nq2/3bk1pq/N1nQr1r1 b - - 0 1	unknown	unknown	16.9569	0	PASS	35.50	0	0	0	0	0	0
+375	2	3304	1B2B1r1/prB1k3/Pbq1qq2/q5R1/P4BNb/3RR2b/1nRQ3K/3N3b b - - 0 1	unknown	unknown	9.0283	0	PASS	30.60	0	0	0	0	0	0
+376	2	3309	B2rNr2/2Kp1N1b/5B2/3b1N1R/1np2pN1/2b1Bq2/1n3q2/bq1RNkqQ b - - 0 1	illegal	No proof kernel	10.5662	3	N3_CHAIN_DP	86.60	0	0	1	1	0	1
+377	2	3375	3b1rR1/1b3N1P/1N3Qr1/2Qpq1p1/1p2bn1k/1KrRP2n/NB2N3/2qB4 w - - 0 1	unknown	unknown	13.4344	0	PASS	30.90	0	0	0	0	0	0
+378	2	3434	2Q3qR/2B1b2b/3N1nn1/b2PrKBN/2p2N2/N3b2B/knq1QP2/1N4Rr w - - 0 1	unknown	unknown	8.0452	0	PASS	23.80	0	0	0	0	0	0
+379	2	3569	2NqQ2n/5PnR/KNR5/5b1b/BkP3r1/1r1qq1q1/2r1pQ1p/3Nq3 b - - 0 1	unknown	unknown	25.4243	0	PASS	26.40	0	0	0	0	0	0
+380	2	3637	2B1N3/Q6b/1Br3QR/1b1BnPP1/q1NbKR2/1Bb5/1QpB1qk1/3r1rn1 b - - 0 1	unknown	unknown	11.4596	0	PASS	42.10	0	0	0	0	0	0
+381	2	3715	N2Qq1n1/3R2nr/1qPq2p1/Q2BB1RR/Q3p3/N2KPk1r/2R5/2b1b1q1 w - - 0 1	illegal	No possible last move, all moves rejected	29.0615	4	N4_RETRO_ENH	32.30	0	0	0	0	1	1
+382	2	3731	1NQ4b/3KnB2/1Bp1rR2/bP1bQ1B1/1bkn3p/3p1bbN/1qPP2Rr/r7 w - - 0 1	unknown	unknown	11.3426	0	PASS	28.90	0	0	0	0	0	0
+383	2	3805	5n2/1q2BQ1N/p3rp1B/n1q1kP1r/Q1N1qq2/5bpQ/3R2pN/R1K2BB1 b - - 0 1	unknown	unknown	26.3303	0	PASS	29.60	0	0	0	0	0	0
+384	2	3889	1q4B1/p1bBrN2/R2b4/1q1k1q1r/N2n3N/2R2P1n/q3pKR1/2QR1Rn1 w - - 0 1	unknown	unknown	12.0089	0	PASS	860.80	0	0	0	0	0	0
+385	2	3995	Q2R4/7r/BRRbKb1Q/1qNqbN1B/1n3B2/B3RnB1/k3nbr1/n4b2 w - - 0 1	unknown	unknown	7.4347	0	PASS	47.90	0	0	0	0	0	0
+386	2	4085	1K1brRR1/BQ2pPnp/1Nb2N1P/2QbPn2/1pp1b3/3b1R1p/1r5q/4kB2 b - - 0 1	illegal	No proof kernel	12.8649	3	N3_CHAIN_DP	9.60	0	0	1	1	0	1
+387	2	4228	1rQR1K1R/1R2n3/1R1r3k/RPbP4/1B5r/3Bbnr1/P4rbN/2q2r1R b - - 0 1	unknown	unknown	11.0400	0	PASS	1605.90	0	0	0	0	0	0
+388	2	4265	2B1NQKn/2qr2b1/5r2/1RqQ4/5k1N/1n2bq1B/pP1Bb1PR/br1Bn3 w - - 0 1	unknown	unknown	7.4513	0	PASS	1041.40	0	0	0	0	0	0
+389	2	4285	1Q4Q1/1q3N1K/P7/pNp2p2/N1knq3/1rn1Rb1R/Q1NqP3/1r1B1br1 b - - 0 1	illegal	No proof kernel	501.3625	0	PASS	733.80	0	0	0	0	0	0
+390	2	4289	5n2/n5BP/1R1P1N2/Rbr1n2Q/1KRqq1n1/4Q1bP/Q3R3/Qn1n2rk w - - 0 1	unknown	unknown	15.2905	0	PASS	1283.70	0	0	0	0	0	0
+391	2	4336	1b2R2b/3R1q2/NPBB2QK/8/2nNp1qR/3N2rQ/pR1kr1b1/B2n1QN1 b - - 0 1	unknown	unknown	10.5287	0	PASS	22.60	0	0	0	0	0	0
+392	2	4490	3R4/2P2n2/2k5/3B1pqR/rq4qq/Br2PbQQ/NP1pq2B/Knq3N1 b - - 0 1	unknown	unknown	14.2261	0	PASS	39.20	0	0	0	0	0	0
+393	2	4501	q5B1/4Qp1Q/b5Qb/1NN1b1q1/1rP2r1k/6nq/bq1BK2Q/Q2B3B w - - 0 1	unknown	unknown	8.4784	0	PASS	325.20	0	0	0	0	0	0
+394	2	4691	1Q1Q2Qr/2rr1P1R/kBN3K1/3B4/NPR3b1/2nrq2N/nbP3b1/rq1B4 b - - 0 1	unknown	unknown	11.0971	0	PASS	30.20	0	0	0	0	0	0
+395	2	4693	Bk2B3/Np1nr3/1b3QQ1/PRr3nB/1N1nRPb1/1Pb2r1P/N2K4/n3B3 w - - 0 1	illegal	No proof kernel	9.0087	3	N3_CHAIN_DP	147.90	0	0	1	1	0	1
+396	2	4715	n1B2qQ1/r5Nq/b2bN3/rP1k4/1Q3B2/1prbBnRK/1q1nB2R/3b2Q1 w - - 0 1	illegal	No proof kernel	15.6856	3	N3_CHAIN_DP	425.30	0	0	1	1	0	1
+397	2	4749	1nb3qB/rN2n1nP/4B2P/B3BbRB/K2b4/B1rbR3/2kNp3/b5Qb w - - 0 1	illegal	No proof kernel	13.1798	3	N3_CHAIN_DP	709.20	0	0	1	1	0	1
+398	2	4804	k4BN1/4B1P1/2rBpp2/bP1r1P2/bn2N3/ppN4n/Qn1n3b/1B2BK2 w - - 0 1	unknown	unknown	20.5907	0	PASS	547.60	0	0	0	0	0	0
+399	2	4812	K2B4/4P3/3n2Q1/1bp2rb1/2RB1P1q/n1q1qB1P/1RqqrNN1/n2nn2k b - - 0 1	illegal	No proof kernel	9.0457	3	N3_CHAIN_DP	200.10	0	0	1	1	0	1
+400	2	5009	2NR1NK1/bB6/2N3R1/P1B2rn1/1P5r/QpP1np2/1B1QNq1k/4Bbbr b - - 0 1	illegal	No proof kernel	15.0981	3	N3_CHAIN_DP	101.40	0	0	1	1	0	1
+401	2	5012	3r3q/1Nkb1NR1/2qQ4/p1nn4/1bn2b1N/3N1r1R/b4BNb/NQR4K b - - 0 1	unknown	unknown	7.6557	0	PASS	39.70	0	0	0	0	0	0
+402	2	5062	2R4B/pnR2N1k/2Q1R1bn/1pbq1pQ1/5nB1/P4Qb1/nK1r1P1B/3R2rN w - - 0 1	unknown	unknown	5.8344	0	PASS	23.70	0	0	0	0	0	0
+403	2	5092	4Rr1b/1rr5/B4prk/1R1q3B/pn6/Q4pQn/bNr2rp1/1N1KQQB1 w - - 0 1	unknown	unknown	23.9896	0	PASS	22.40	0	0	0	0	0	0
+404	2	5112	2B5/1B1K1nPr/N1N5/nr1Q2bR/Qq1B1QkB/4b2p/2n1R3/rbrR2r1 b - - 0 1	unknown	unknown	7.9035	0	PASS	42.00	0	0	0	0	0	0
+405	2	5144	B1B3bn/rpP1B2R/1rR2b2/p2P1KR1/NnNk2n1/2p1q1RR/6Q1/1B3b2 w - - 0 1	illegal	No proof kernel	19.7542	3	N3_CHAIN_DP	194.40	0	0	1	1	0	1
+406	2	5296	1Q2nB2/2N1nRpp/2Nk3b/3B1P2/1KR1qrN1/1Q2Br2/2p1b2b/R2NQ2n b - - 0 1	illegal	No proof kernel	12.0817	3	N3_CHAIN_DP	487.70	0	0	1	1	0	1
+407	2	5412	QBqR2n1/2nP2qk/2Q1qQ2/4N1r1/B2KPb1r/1N1QN2n/bR1N2b1/7n w - - 0 1	unknown	unknown	11.0783	0	PASS	31.20	0	0	0	0	0	0
+408	2	5504	5Knr/r1q1B1p1/kPR3Pb/n4p1N/QQ2Q3/B2N1n2/RP2b2R/N1n4q b - - 0 1	unknown	unknown	17.3744	0	PASS	916.00	0	0	0	0	0	0
+409	2	5529	NNN4B/1Q1n1N2/N1q1rn2/2r2PK1/rq1R1r2/R4qkB/1bB2rq1/1r5b w - - 0 1	unknown	unknown	9.0783	0	PASS	27.10	0	0	0	0	0	0
+410	2	5616	2B2r2/3b1b2/p1r1n1QQ/3n2q1/2Nb1RkB/q1qQ4/rB2K1b1/N1R1nB1R b - - 0 1	unknown	unknown	9.6070	0	PASS	22.10	0	0	0	0	0	0
+411	2	5717	4R3/6rR/2N1bn1p/b1r3B1/2n1Q1n1/1B1NN2R/1N2r1QQ/qkBK2Q1 b - - 0 1	unknown	unknown	8.0945	0	PASS	12.90	0	0	0	0	0	0
+412	2	5796	1b1R4/B2qn1B1/1Bb1q2Q/Nr2n2p/4PR1P/r1n3k1/2KQNpbn/Q2B4 b - - 0 1	unknown	unknown	13.8270	0	PASS	31.90	0	0	0	0	0	0
+413	2	5876	1Rq1b2Q/3b2r1/2qq4/PN3n2/rnq2BR1/pkqQ3B/1R2KRqp/3R4 b - - 0 1	illegal	No proof kernel	402.4442	0	PASS	406.60	0	0	0	0	0	0
+414	2	5880	rnB2Nbb/3q1R1B/3Qqr2/NPP1n3/1B6/qB6/Rb2qk2/R1qqN2K w - - 0 1	unknown	unknown	11.7993	0	PASS	26.00	0	0	0	0	0	0
+415	2	5885	2r1R2r/K1r4B/QQ2b2b/4NP1k/2p2R1q/3Pq3/qBB1q1bp/2R1N1b1 w - - 0 1	unknown	unknown	12.8988	0	PASS	467.20	0	0	0	0	0	0
+416	2	5925	6Qb/q2p1P1q/pkn5/n3Q2P/KB4r1/R2Q4/1rB1Q1bP/BB3Rn1 b - - 0 1	unknown	unknown	93.2955	0	PASS	30.70	0	0	0	0	0	0
+417	2	5986	kBBb4/1nq4n/2N1NR2/1r3NPn/1pP3r1/1P1rr1rQ/1R2qrb1/4Q2K w - - 0 1	unknown	unknown	45.4329	0	PASS	44.90	0	0	0	0	0	0
+418	2	5993	2RR1n2/B4r2/Bb2N1b1/PNq1npNk/B5pn/br2N2Q/2Pb4/2NKB3 w - - 0 1	illegal	No proof kernel	74.2093	3	N3_CHAIN_DP	351.90	0	0	1	1	0	1
+419	2	6136	1r1R1n1n/1r2Q2r/1q2prp1/2BpkNbN/3RP1P1/N5K1/3Q1B2/1b1n1R1B b - - 0 1	unknown	unknown	47.2640	0	PASS	37.70	0	0	0	0	0	0
+420	2	6196	3Q2Rn/1Q4R1/3r1p2/b2Bn1nN/KR4Nq/1R2N2q/1nbkPq1r/2N1n1B1 w - - 0 1	unknown	unknown	11.9384	0	PASS	34.10	0	0	0	0	0	0
+421	2	6228	1b1n1BQN/1r2B3/1B1R3R/1k1bpqK1/1rN5/2RB1q2/n3NP1P/1q1qN1R1 w - - 0 1	unknown	unknown	6.2578	0	PASS	17.90	0	0	0	0	0	0
+422	2	6230	6N1/n1NR1brn/n3rn2/3p1q1P/1qbb1B2/3P1nRR/P1QR4/kbK4R b - - 0 1	unknown	unknown	10.2275	0	PASS	995.50	0	0	0	0	0	0
+423	2	6320	b2B2QQ/1NPn1Bbb/1Rp3P1/K3n3/1RP3rp/b1r3p1/5N2/bBk1bb2 b - - 0 1	illegal	No proof kernel	15.5632	3	N3_CHAIN_DP	1581.30	0	0	1	1	0	1
+424	2	6603	2n1r1rQ/2B1N1rB/Nbp5/B1rqn3/B5br/nN2q3/K1n3kQ/2rR4 b - - 0 1	unknown	unknown	7.2969	0	PASS	30.50	0	0	0	0	0	0
+425	2	6633	rN6/2RN1B2/Pn3pr1/b1Kq3p/qN1P1NkP/5bB1/Q1n1bP2/1R1R2bn w - - 0 1	illegal	No proof kernel	7.6932	3	N3_CHAIN_DP	13.00	0	0	1	1	0	1
+426	2	6701	qbRQ2R1/p3q2n/rNB1Bp2/1Qb2n1b/R2b4/2Nbq1Qk/1K4R1/N7 b - - 0 1	unknown	unknown	27.2890	0	PASS	620.70	0	0	0	0	0	0
+427	2	6720	1k1n3B/1BbNNn2/K2N4/Rr1p1BRn/1qR3NP/3P3b/1p1b3b/1R1rR3 b - - 0 1	unknown	unknown	32.2687	0	PASS	34.30	0	0	0	0	0	0
+428	2	6944	2rr2b1/b1b1P3/K1BpQR1p/B2P1qNn/nR1Nb2P/n2b2R1/kp5b/6B1 w - - 0 1	illegal	No proof kernel	14.6646	3	N3_CHAIN_DP	8.30	0	0	1	1	0	1
+429	2	7048	2R4r/1PB3n1/1Qq1B3/1ppB2N1/2p5/PP1NN1Pq/4b1p1/KBB1q1nk w - - 0 1	illegal	No proof kernel	98.7664	3	N3_CHAIN_DP	225.40	0	0	0	1	0	1
+430	2	7083	5RB1/1NP1Rp1N/1Rb5/prbBr3/1qR2BKq/5N2/n1P1pR2/3kb1nQ w - - 0 1	illegal	No proof kernel	19.7611	3	N3_CHAIN_DP	192.80	0	0	1	1	0	1
+431	2	7087	rBB2b2/1K2q3/1nn3Pq/N3qn2/1N1qNR1R/2p4B/2n2QBn/1kN4Q w - - 0 1	unknown	unknown	33.5138	0	PASS	1296.10	0	0	0	0	0	0
+432	2	7096	1k1n1bK1/1rN1P3/2BbNp2/P2R4/1rR1rp1p/qQn2B2/B2Pr1b1/Q3B3 w - - 0 1	unknown	unknown	12.9165	0	PASS	27.40	0	0	0	0	0	0
+433	2	7100	4QN1N/K1kBR2B/6bP/1N1qr3/2p2Q1q/nbnQ1n2/3b2B1/3QB1rq b - - 0 1	unknown	unknown	13.0254	0	PASS	42.50	0	0	0	0	0	0
+434	2	7112	B1kbB3/1n1bb1K1/2b1P2N/3bB1B1/rN1n1Q2/p2Bb3/PR3RN1/1qQ1r3 b - - 0 1	unknown	unknown	11.6859	0	PASS	41.50	0	0	0	0	0	0
+435	2	7136	2b5/1n1RrBqb/q1NpbqRp/5k1P/n3Q2b/4B3/1qPRn1N1/Q2B3K b - - 0 1	unknown	unknown	7.3446	0	PASS	28.30	0	0	0	0	0	0
+436	2	7189	2n1BbRQ/R2b1Q1B/Bn6/pqB5/8/q2p1r2/R2br1b1/KNnqnkN1 b - - 0 1	unknown	unknown	14.4128	0	PASS	19.70	0	0	0	0	0	0
+437	2	7237	1rR2b2/1Q1r4/pQ3P2/q1R1P3/1P2nR2/nb2pBBQ/kr3Nbr/2K2N2 w - - 0 1	unknown	unknown	15.5197	0	PASS	367.30	0	0	0	0	0	0
+438	2	7272	4QR1N/B4BR1/2n5/PNbrBn1r/1B2Bnr1/p2p2B1/p7/R2bKbkq w - - 0 1	illegal	No proof kernel	12.2583	3	N3_CHAIN_DP	322.30	0	0	1	1	0	1
+439	2	7439	4BBnB/B1QP3k/2p1qN1N/1R1Qb2R/5B2/1bP1K2N/1Nq1n2p/1br2r2 b - - 0 1	unknown	unknown	15.1142	0	PASS	196.50	0	0	0	0	0	0
+440	2	7552	7q/Q3N1B1/k1BbqQ2/1p1pr1bq/rq1RN3/bP1p2P1/KP4Rn/1n5B b - - 0 1	unknown	unknown	23.9641	0	PASS	30.90	0	0	0	0	0	0
+441	2	7587	2rN3k/2Q3p1/b3b1K1/n1ppR3/B4BPp/1Pn1Pb1n/4P1NP/R1q4R w - - 0 1	unknown	unknown	40.4233	0	PASS	297.10	0	0	0	0	0	0
+442	2	7608	B1b2RN1/4bQ2/4N3/1PnR2K1/rBpbbnQB/n3k1NB/q1r5/RB2N3 w - - 0 1	unknown	unknown	30.2284	0	PASS	41.80	0	0	0	0	0	0
+443	2	7623	4r3/NB6/2Rb1R1p/2bN1QNn/n1BRBp2/1P1R1p1b/4b2k/K1n2R1q b - - 0 1	unknown	unknown	17.9423	0	PASS	664.70	0	0	0	0	0	0
+444	2	7740	2q3BB/bpNb1R1b/2P2BB1/pq1n3Q/1P2bk2/1N1prB2/4n2K/b2n1r2 b - - 0 1	illegal	No proof kernel	36.7933	3	N3_CHAIN_DP	130.80	0	0	1	1	0	1
+445	2	7755	BQ4QN/1Rb1Kp2/4RP1r/1b3rRp/3b2q1/p2k2n1/q2n2QP/RN3r1q w - - 0 1	unknown	unknown	31.5161	0	PASS	45.90	0	0	0	0	0	0
+446	2	7756	2RK4/pqn3N1/4pkrr/qp2pr2/rRq2B2/1n1NQQ2/4B3/NbbQ2B1 b - - 0 1	illegal	No proof kernel	41.0452	3	N3_CHAIN_DP	106.80	0	0	1	1	0	1
+447	2	7801	1Q2r1Nb/1BK1Bb2/R1R1B3/R2n1rQ1/1bP5/2qPn3/2PqNQN1/1k3r1b w - - 0 1	illegal	No proof kernel	24.4337	3	N3_CHAIN_DP	106.70	0	0	1	1	0	1
+448	2	7993	R3BR1n/R2K4/r1pQ3n/BnP3qN/3P1rp1/3b1kN1/2nB1B2/qrN5 w - - 0 1	unknown	unknown	26.1986	0	PASS	36.80	0	0	0	0	0	0
+449	2	8029	1BN2N1R/1qK1b1N1/1p3Q1Q/3pn1b1/B2P2Nb/n1k1r1P1/1r1R1rN1/3b2r1 w - - 0 1	unknown	unknown	26.2191	0	PASS	24.80	0	0	0	0	0	0
+450	2	8253	2n2Q1R/1n2n1b1/r1k2N1n/1RPr4/1qQb2bN/q5BQ/p1bR2B1/1b1qK3 w - - 0 1	unknown	unknown	23.8780	0	PASS	26.40	0	0	0	0	0	0
+451	2	8336	3N3N/1P1Bbb1k/K2Q2bN/2P4b/RB1N1b1q/1NN2rpr/2R4n/3NnB2 w - - 0 1	unknown	unknown	13.4379	0	PASS	28.40	0	0	0	0	0	0
+452	2	8391	3qk2r/q1P3P1/2Nq4/N2NBR2/p7/p3qK2/1N2NBBQ/qrNn1b1R w k - 0 1	illegal	No proof kernel	97.9932	0	PASS	762.00	0	0	0	0	0	0
+453	3	26	KNR2n2/1p1RB1n1/3Pp2r/2R1Bq1R/b1Rq1Q2/1P3b1p/2N1n3/1BkR4 b - - 0 1	unknown	unknown	29.8240	0	PASS	338.60	0	0	0	0	0	0
+454	3	157	k3K2b/1r6/NQ1b1RB1/2p2qPN/Rp1R1qPP/5Rnr/1P1B2P1/3r1b1N w - - 0 1	illegal	No proof kernel	13.2134	3	N3_CHAIN_DP	643.60	0	0	1	1	0	1
+455	3	190	RR3n2/nPBQ1RQr/3bq1Bq/pN2Pn2/3rb1R1/5kb1/1K4R1/2b3Q1 w - - 0 1	unknown	unknown	14.8884	0	PASS	56.30	0	0	0	0	0	0
+456	3	207	2N1b1NR/B3B2Q/4K1B1/b1qB2p1/r2qR1rb/1n4rQ/1P3npP/bN1k4 w - - 0 1	unknown	unknown	7.1803	0	PASS	31.40	0	0	0	0	0	0
+457	3	219	N2B1NR1/K1p2R1r/R3Nn2/2P1Nkbb/5q1Q/1q1Bn3/1RP1q1q1/1n5N b - - 0 1	unknown	unknown	11.8093	0	PASS	30.30	0	0	0	0	0	0
+458	3	293	Q1rNB3/1Q2K3/b2rR1q1/k2Bqq2/1n1BPpbq/1R1r1P1N/4R3/3Nb2b w - - 0 1	unknown	unknown	10.9494	0	PASS	441.30	0	0	0	0	0	0
+459	3	387	b1N5/QQ5N/R3rRK1/pB2Q3/1kPq2Bq/3n2pQ/P1nPN2b/r4qn1 w - - 0 1	unknown	unknown	8.3417	0	PASS	228.20	0	0	0	0	0	0
+460	3	396	KNRr3b/q1Qq4/3p2QP/5B2/q2bRR2/n4nBQ/bk1NB3/rbR2R2 w - - 0 1	illegal	No possible last move, all moves rejected	3.0422	4	N4_RETRO_ENH	58.90	0	0	0	0	1	1
+461	3	410	N2qN2b/N2bP3/3qk2r/K2b1R2/2BQ4/2pPnB1P/2P2P1b/B1qrBR2 w - - 0 1	illegal	No proof kernel	11.3938	3	N3_CHAIN_DP	86.10	0	0	0	1	0	1
+462	3	601	Q2qnQ1k/b2qr3/2PQ1N2/n3nB1K/N1b4N/1Pb3rn/1N6/R1Qn1Q2 b - - 0 1	unknown	unknown	14.4092	0	PASS	644.10	0	0	0	0	0	0
+463	3	613	1nq1R1N1/r1b3N1/b1R2b1n/q3N1rp/3Qr1q1/kBnPK2B/2R4N/4BN2 w - - 0 1	unknown	unknown	7.9471	0	PASS	42.80	0	0	0	0	0	0
+464	3	692	b1n1R2n/2r2R2/2Nb4/R1R2QBk/pn1RN2q/Q2KPq1P/4B3/1r2Br1B w - - 0 1	unknown	unknown	6.7858	0	PASS	22.60	0	0	0	0	0	0
+465	3	762	Kr4Q1/QN2Q1pn/2PqR1Rr/5BNR/q1nb4/1b1r2N1/1Nr4b/k1b1B3 w - - 0 1	illegal	No possible last move, all moves rejected	2.2430	4	N4_RETRO_ENH	48.50	0	0	0	0	1	1
+466	3	775	bq6/k2K1NRp/2bp1RP1/n2PR2n/1Br5/1Rb1p2n/3BP2p/2bnr3 w - - 0 1	unknown	unknown	38.3953	0	PASS	190.20	0	0	0	0	0	0
+467	3	787	1B3br1/1b1RRP2/3Nr3/1pqppR1P/5P2/Bk1n4/nP2Nrn1/K3n1r1 b - - 0 1	unknown	unknown	25.2707	0	PASS	579.20	0	0	0	0	0	0
+468	3	800	Q1r1Qn2/n2P1b1N/R2R2qn/3Q1n2/K2Bq2P/2r1QrP1/R1P4k/2N4r b - - 0 1	unknown	unknown	25.3254	0	PASS	399.60	0	0	0	0	0	0
+469	3	816	rr1n2k1/3Qn2p/1nQ1qp1R/1PN2b2/B3p3/3NQB2/1p3NR1/bKBq3n b - - 0 1	illegal	No proof kernel	13.8926	3	N3_CHAIN_DP	351.50	0	0	1	1	0	1
+470	3	967	Kbkb2NQ/1b1q1NN1/3r1np1/rB1r4/R3b1p1/2BR1b2/2R2r2/RRbn4 w - - 0 1	unknown	unknown	10.4296	0	PASS	44.30	0	0	0	0	0	0
+471	3	1022	N5QN/b2rkP1q/1q1q2PN/1P2qRn1/q2Nn1n1/1R1r4/bN1Q3Q/6K1 b - - 0 1	unknown	unknown	14.1404	0	PASS	602.00	0	0	0	0	0	0
+472	3	1109	2kbRQ1r/1N1NNp1r/K5n1/bP2Np2/1b3Q1n/1BQ3Qq/7B/bN2Rb2 b - - 0 1	unknown	unknown	18.1863	0	PASS	23.40	0	0	0	0	0	0
+473	3	1145	2BB2QN/bN3n1b/2KB1rrk/3n2r1/QRN3nB/6Qb/1R1n2RP/1B6 b - - 0 1	unknown	unknown	9.1194	0	PASS	26.50	0	0	0	0	0	0
+474	3	1169	2B3R1/1nR1bprN/b1pRN3/3p4/2P1bK2/2B2Np1/Nq3bPR/Qn3kB1 b - - 0 1	unknown	unknown	10.5431	0	PASS	33.60	0	0	0	0	0	0
+475	3	1227	1q3B2/7Q/3r1Q2/2p1RBrn/rbbRNP1B/pR4qN/KRq1k1P1/5bn1 w - - 0 1	illegal	No proof kernel	11.8310	3	N3_CHAIN_DP	641.50	0	0	1	1	0	1
+476	3	1297	KB6/1p3N1p/1Pbp4/k1pP1Nqr/1N2n1RP/2QR2qB/1r1N3P/1Bn1N2b w - - 0 1	illegal	No proof kernel	8.6128	3	N3_CHAIN_DP	11.60	0	0	1	1	0	1
+477	3	1327	BQRr1b2/1R2qN1N/1b2r1Qq/1k1p3q/R3Q3/B3n1P1/n1N4r/nB4K1 b - - 0 1	unknown	unknown	9.5033	0	PASS	33.80	0	0	0	0	0	0
+478	3	1345	nb1k4/1n3q1N/r1QR2PB/R6K/Q2r1qP1/qR1BQ3/1n1B2Q1/qBb5 b - - 0 1	unknown	unknown	13.6454	0	PASS	439.00	0	0	0	0	0	0
+479	3	1446	1qkb2rn/2PR1K2/2p1N2B/P2N3N/2PB2Nb/n7/1Q4bn/nrRrqb2 w - - 0 1	illegal	No proof kernel	10.4588	3	N3_CHAIN_DP	335.50	0	0	1	1	0	1
+480	3	1491	4kq2/8/1bQ1bqb1/b2r1B1r/q2BB1Nr/3NRPPB/p2B2R1/n1n1K2Q b - - 0 1	unknown	unknown	7.4932	0	PASS	29.10	0	0	0	0	0	0
+481	3	1612	Q1b5/B2pKn2/4pB1Q/R2q1B2/2Nrr2R/1rRpR1r1/1b2bPr1/3k2n1 w - - 0 1	unknown	unknown	20.0073	0	PASS	32.70	0	0	0	0	0	0
+482	3	1684	1Rb2r2/BR3P2/2R1p2Q/r2B2B1/K1RR2b1/3r2rp/kN1BQP2/b3qN2 w - - 0 1	unknown	unknown	18.6280	0	PASS	132.20	0	0	0	0	0	0
+483	3	1708	3k4/b1p1RK2/n1rBbRNb/nq1BR3/R1P2P1N/1B4q1/1p1Pp1qP/1Q6 w - - 0 1	illegal	No proof kernel	13.5371	3	N3_CHAIN_DP	211.70	0	0	0	1	0	1
+484	3	1802	KQB3qR/2r2bBb/1r4n1/QNn1pBP1/n2r3p/3r2kP/2P2BB1/1NR5 b - - 0 1	unknown	unknown	11.6188	0	PASS	544.30	0	0	0	0	0	0
+485	3	1850	1nN1N2B/1NB1qp2/1Q1QRpb1/6rq/k2B4/b1QK2QN/3pp2n/5N1r w - - 0 1	illegal	No proof kernel	257.1695	0	PASS	315.80	0	0	0	0	0	0
+486	3	1930	N3R2r/2n2pkb/B3r3/1Q1P4/1q1n1Rp1/NrbPQ3/b4p1K/r1BN1bB1 w - - 0 1	unknown	unknown	19.6060	0	PASS	19.70	0	0	0	0	0	0
+487	3	1944	3r3n/2prQp2/NbR1QKn1/2np1P1q/1pPP3B/1Pnk1p1N/3b1Q2/3RR3 b - - 0 1	unknown	unknown	25.3648	0	PASS	20.80	0	0	0	0	0	0
+488	3	1970	NN3qBK/1n4P1/b3q3/3BNq2/1qq2B1p/3QPRbB/1r4nr/Rqk3r1 w - - 0 1	unknown	unknown	12.6098	0	PASS	30.40	0	0	0	0	0	0
+489	3	2114	1rbn1N2/2n1Q2n/1n1b3q/k7/1N1qqR1B/1KprrPBN/3pB2R/Q3B3 b - - 0 1	illegal	No proof kernel	25.8441	3	N3_CHAIN_DP	349.30	0	0	1	1	0	1
+490	3	2129	R1Q1b1nb/2rr2Qb/7n/B1bq1B1Q/1NpNpK1P/b6k/1N1nP1q1/R7 b - - 0 1	unknown	unknown	22.8863	0	PASS	75.20	0	0	0	0	0	0
+491	3	2139	r1rk1K1R/8/2R1RpbN/n1N1N3/1RR5/3R1bqn/1Qr1p1bn/bNB2B2 b - - 0 1	illegal	No proof kernel	11.0827	3	N3_CHAIN_DP	536.80	0	0	1	1	0	1
+492	3	2150	N2Q2r1/n4Q1Q/8/KrQNrBB1/p1Qp1q2/N3qpPq/1b1R1Pk1/3bR3 w - - 0 1	unknown	unknown	9.4687	0	PASS	26.30	0	0	0	0	0	0
+493	3	2197	BBK3k1/bBn3NQ/1R2r3/1QQ1N1Bb/QrP4N/2p2Nqp/1R1np3/3b4 b - - 0 1	illegal	No proof kernel	9.3589	3	N3_CHAIN_DP	105.10	0	0	1	1	0	1
+494	3	2295	5R2/Q1Bnb2k/nB2N3/b2nP2b/1RN1pbNq/2R5/1p1Q3n/2N1NB1K w - - 0 1	unknown	unknown	11.4204	0	PASS	386.20	0	0	0	0	0	0
+495	3	2383	1q1nnbRn/rN1r2B1/2R4q/2N4r/3RNk1R/3BR1b1/3N4/1BKn1B1r b - - 0 1	unknown	unknown	7.9031	0	PASS	649.50	0	0	0	0	0	0
+496	3	2551	rB6/p1b3Qn/nqp3Q1/Rr3bQ1/3P1p2/1P1Qqq2/3RNk1r/2KBn3 b - - 0 1	unknown	unknown	10.4662	0	PASS	30.10	0	0	0	0	0	0
+497	3	2558	1qq3B1/2Q1P1Bn/kp2rbK1/5R1N/Nq2B2R/rQ1Rb3/2p4n/1N1B3R w - - 0 1	unknown	unknown	14.6925	0	PASS	25.80	0	0	0	0	0	0
+498	3	2570	r7/1rq1Bpbr/B2n1b1k/1b6/nb1pPP1N/B3QR2/1RNKpn2/6Bb w - - 0 1	illegal	No proof kernel	20.2546	3	N3_CHAIN_DP	110.80	0	0	0	1	0	1
+499	3	2653	Q2r2N1/N4K1N/2B2r1b/5Pp1/2Bnqk2/BN3rn1/2rPr3/q2n1rqb w - - 0 1	unknown	unknown	8.3498	0	PASS	149.00	0	0	0	0	0	0
+500	3	2713	4nq2/r2Q3Q/1nqNr2n/Rb2Q3/b1B3n1/k1rPQ2R/2Q3BK/B2n3N w - - 0 1	unknown	unknown	8.5128	0	PASS	66.70	0	0	0	0	0	0
+501	3	2830	2Q4N/2pPq2n/1b1RNQnP/RN2r3/p1N3r1/n1NB2k1/1q1K3n/3Nn3 w - - 0 1	unknown	unknown	17.5538	0	PASS	917.10	0	0	0	0	0	0
+502	3	2840	1n1rbb1Q/1p4rq/3n1K1N/1bqRrP1k/5R1p/2BB3P/n2b4/3bRQ1Q b - - 0 1	unknown	unknown	10.4642	0	PASS	18.70	0	0	0	0	0	0
+503	3	2868	1R2b3/3N1RR1/2Q1b3/2K1B1N1/3Bpprp/R4rn1/n1QqPPqP/bR4kn b - - 0 1	illegal	No proof kernel	10.9027	3	N3_CHAIN_DP	247.60	0	0	1	1	0	1
+504	3	2895	4R2b/1rp1qK2/r1rR4/N2BN3/3B1P1n/RRn3nk/4pp2/3b1RnB w - - 0 1	unknown	unknown	15.9248	0	PASS	243.50	0	0	0	0	0	0
+505	3	2920	1R1R4/1NB1q1b1/1N3rkr/pN1p2N1/Q2p2q1/3Pnbr1/3QB1qQ/KNR5 w - - 0 1	illegal	No proof kernel	11.2311	3	N3_CHAIN_DP	320.50	0	0	1	1	0	1
+506	3	2955	3n4/q4pbK/P1pRP2P/b3Qn1q/q1R5/1NP2NN1/1nPn2kb/4Br2 b - - 0 1	unknown	unknown	10.5438	0	PASS	294.20	0	0	0	0	0	0
+507	3	2974	3RN3/1rRBk1p1/7n/2b2b2/3BNrPr/r4NQb/1rq1pN1K/1BBN2r1 b - - 0 1	illegal	No proof kernel	19.1464	3	N3_CHAIN_DP	940.50	0	0	1	1	0	1
+508	3	3163	k1b2bb1/r3BBP1/pB2nN2/2p5/PrP1n1KN/qb2pN2/2RBb3/3Rq2Q b - - 0 1	illegal	No proof kernel	6.4138	3	N3_CHAIN_DP	18.00	0	0	1	1	0	1
+509	3	3279	q3R1Q1/n1bR4/3R3n/r3K2p/1ppNP3/1r2Nb1B/2RP2N1/kNBrRQ2 w - - 0 1	unknown	unknown	8.2599	0	PASS	17.20	0	0	0	0	0	0
+510	3	3324	nqRr3n/Ppb1k2Q/B2q1R1N/3b2p1/Qrb3B1/3p1bP1/1P3Kn1/3Qn3 b - - 0 1	illegal	No proof kernel	12.5918	3	N3_CHAIN_DP	92.30	0	0	1	1	0	1
+511	3	3359	1RBn4/krb1p3/rp4N1/1KnBBRPQ/PP1N1pBb/1BR4n/8/1q1n4 w - - 0 1	illegal	No proof kernel	13.4597	3	N3_CHAIN_DP	323.40	0	0	1	1	0	1
+512	3	3379	1n2nQ2/pbb1q2k/1n1B2b1/P4nB1/r2R2Qp/1Q2Np2/1R1K1RRP/2B1r3 b - - 0 1	unknown	unknown	11.0469	0	PASS	1054.20	0	0	0	0	0	0
+513	3	3423	2q1qbrQ/1nB1P1RQ/p3k1rb/5b2/PQ4N1/rP3K2/nn4RQ/2qN2R1 b - - 0 1	unknown	unknown	9.5652	0	PASS	83.10	0	0	0	0	0	0
+514	3	3451	bn2b3/P1B1n1rb/B1bKNnPP/4n3/N6k/6Rb/4R2b/1r1nBRN1 w - - 0 1	unknown	unknown	12.7140	0	PASS	2566.40	0	0	0	0	0	0
+515	3	3494	6q1/R2RBQ1n/pbkN2bp/8/3q1RPb/2qBQn1B/5Pp1/1KN1rrq1 b - - 0 1	illegal	No proof kernel	13.1451	3	N3_CHAIN_DP	624.60	0	0	1	1	0	1
+516	3	3531	1QK1n3/Nrn4p/3R1bQR/3PrQ2/2bBNp2/B6r/4pBpP/2NBk2R b - - 0 1	illegal	No proof kernel	15.5522	3	N3_CHAIN_DP	169.80	0	0	0	1	0	1
+517	3	3601	2bnR2R/rBn5/1r1npN2/3q1qk1/1qn2p2/NR3P2/2PQN1r1/1Q1bB1K1 w - - 0 1	unknown	unknown	11.2754	0	PASS	41.90	0	0	0	0	0	0
+518	3	3655	1r2r1qR/rq2bR1R/2N2Qk1/p7/q1nBqpBK/4B2N/4r2B/4BnRb b - - 0 1	unknown	unknown	21.4483	0	PASS	33.80	0	0	0	0	0	0
+519	3	3731	Rr2bN1r/B1K3bR/1P3n2/b2B1Pqr/rk1Prb1N/q1p3B1/8/3Q1nq1 w - - 0 1	unknown	unknown	11.1609	0	PASS	81.10	0	0	0	0	0	0
+520	3	3810	2n2Q2/R3B1np/2B3nQ/b1p3Rq/BR3bP1/1qb2BN1/1k1b1K2/3rNbr1 b - - 0 1	unknown	unknown	8.7885	0	PASS	28.60	0	0	0	0	0	0
+521	3	3911	RrqbqQ2/1Rn1n1p1/P2R4/1p4N1/7b/bBQnk2R/r1n2b1K/N1R5 b - - 0 1	unknown	unknown	20.7337	0	PASS	444.30	0	0	0	0	0	0
+522	3	3970	r1bRb2Q/4R1Kn/1r2qB2/RP1p3p/1nr1Q1N1/1B5q/b6N/kbb1Q2r b - - 0 1	unknown	unknown	10.1962	0	PASS	35.90	0	0	0	0	0	0
+523	3	3999	BK4nr/2B1bQpB/1Nb5/2P1r3/2P2Rqq/3Q1Nqk/r1N1n1RR/1r3r2 b - - 0 1	illegal	No possible last move, all moves rejected	3.5176	4	N4_RETRO_ENH	42.10	0	0	0	0	1	1
+524	3	4005	1b6/2rn1n1R/r1Q3rn/q3Nk2/1Rpr2N1/B2n1n2/1r1RNP1K/q3BB1b w - - 0 1	unknown	unknown	10.8044	0	PASS	22.70	0	0	0	0	0	0
+525	3	4011	q1r5/r2Br1B1/p1N4N/pR1nB2r/N3r2q/PK1P1Q2/P3RP1b/2k1B3 b - - 0 1	illegal	No proof kernel	107.4451	0	PASS	559.40	0	0	0	0	0	0
+526	3	4102	2b2N2/RQnB2bq/Qn1K1q1Q/bN2P2B/1p3N1k/1rnP1Q2/3Br3/3Rb3 w - - 0 1	unknown	unknown	14.0825	0	PASS	35.50	0	0	0	0	0	0
+527	3	4118	2QRK1NQ/4P3/k1r2Q1q/bnp1bpq1/4B1BR/2Qq4/4nbr1/3Nqq2 b - - 0 1	unknown	unknown	11.0090	0	PASS	524.50	0	0	0	0	0	0
+528	3	4152	Q1Bq1r1k/bbq4p/1RP3bQ/1Rb2rQ1/1bQnN3/4bn1P/3N1P2/2K2R2 b - - 0 1	unknown	unknown	10.6117	0	PASS	34.20	0	0	0	0	0	0
+529	3	4237	2b2BrN/1k2BB1b/nP2q1Rn/2p1N3/N7/1p5B/3BKQnb/1qQQ1r2 b - - 0 1	unknown	unknown	18.0139	0	PASS	3114.40	0	0	0	0	0	0
+530	3	4285	3Q3N/KN4PQ/1pRnp1R1/1P3q2/5q1n/2bB2Rr/pq1b1Br1/1rk1R1q1 b - - 0 1	unknown	unknown	12.9011	0	PASS	35.30	0	0	0	0	0	0
+531	3	4327	q3k1B1/BR3q2/r2qP2b/2qN2p1/pR1n1p2/2Qb1b1n/1BB2nPr/2K4N b - - 0 1	unknown	unknown	12.5921	0	PASS	79.60	0	0	0	0	0	0
+532	3	4336	QBQRB3/pR1rnb2/k4K2/3q3q/pb2P1q1/Q2n1B2/8/R1nBBnr1 b - - 0 1	unknown	unknown	22.1041	0	PASS	898.70	0	0	0	0	0	0
+533	3	4365	3R2N1/1B1RbBB1/K4bP1/2q5/1QN2rr1/1nr2pkn/n1BQ2n1/bb2n2B w - - 0 1	unknown	unknown	17.8888	0	PASS	66.10	0	0	0	0	0	0
+534	3	4479	R1n4k/b1qbn2p/2r1QpnK/NRPB4/p1QR1b2/1r6/q1b2N2/3Q1B2 w - - 0 1	unknown	unknown	9.4709	0	PASS	44.90	0	0	0	0	0	0
+535	3	4567	N4qKn/2R4N/2Rn3r/5Nbr/1QN2k2/Prb1pb2/4qB2/nr1B1nn1 w - - 0 1	unknown	unknown	19.3099	0	PASS	17.60	0	0	0	0	0	0
+536	3	4628	1n3n2/1Rpp2r1/QB2pR1p/N3Qb1r/2pB3B/bB2Pk1n/BKb4r/5q2 w - - 0 1	illegal	No proof kernel	11.6469	3	N3_CHAIN_DP	82.40	0	0	1	1	0	1
+537	3	4682	5RKN/1N1NQP1p/1nnq4/p1bQ2p1/3r1rN1/q1R1b1P1/P2k2bB/b1NB4 w - - 0 1	illegal	No proof kernel	4.2689	3	N3_CHAIN_DP	12.50	0	0	1	1	0	1
+538	3	4750	1k3rrb/1bN1nB2/1P1PrP2/1pK2b2/3qp1n1/N1p3P1/4p2Q/R1NR1r2 w - - 0 1	unknown	unknown	21.4951	0	PASS	242.30	0	0	0	0	0	0
+539	3	4767	1b4q1/1krp1B1p/rBq1nR2/R6Q/qBbrK3/q4Q2/qN1PQ2N/q3B3 w - - 0 1	unknown	unknown	8.5745	0	PASS	317.00	0	0	0	0	0	0
+540	3	4815	1rRQ1Brn/r3np2/1R4Qn/N4bBR/2p3BK/4B3/N1q4N/2RNB1bk b - - 0 1	unknown	unknown	7.8997	0	PASS	21.10	0	0	0	0	0	0
+541	3	4860	7Q/1rpnRN2/R4bP1/bQq1r3/b1B1k1bR/B1PNr3/1R1K1n2/2R1R2q w - - 0 1	unknown	unknown	8.7019	0	PASS	25.50	0	0	0	0	0	0
+542	3	4876	7b/4BNqB/RK2b3/2q1R2R/3Rp1Np/bbn1PNr1/4k1rQ/nR2b3 w - - 0 1	unknown	unknown	13.2900	0	PASS	21.60	0	0	0	0	0	0
+543	3	4947	n2n1n1b/8/P1R2p1N/3Q1Rq1/2Br3P/RQ2BPbR/1Pq3Q1/q2k3K b - - 0 1	unknown	unknown	12.3430	0	PASS	301.60	0	0	0	0	0	0
+544	3	4964	1Rn5/BqR1r1q1/4N3/1rR2n1N/1nQ2B2/r4k2/Rn2bQpb/KB1qB2q b - - 0 1	unknown	unknown	9.9614	0	PASS	32.90	0	0	0	0	0	0
+545	3	4985	Q2b1N1n/1bN1P1r1/3QQ3/1Kb1pn2/3P1n1k/RRq1n2p/1Bq2r2/nB2n3 b - - 0 1	illegal	No proof kernel	12.2567	3	N3_CHAIN_DP	110.80	0	0	1	1	0	1
+546	3	5153	6bk/r7/R1N2r1b/bq1NK1n1/1R2B2q/1NQB3q/5bpR/1RB1B1br w - - 0 1	unknown	unknown	9.6278	0	PASS	76.20	0	0	0	0	0	0
+547	3	5163	k1b3nr/2b2p2/3Q1p2/p1B1p1rp/PnnKnQ1P/5q2/Q1R1PRN1/1N1N3B w - - 0 1	unknown	unknown	24.6014	0	PASS	35.10	0	0	0	0	0	0
+548	3	5168	1q3rqB/1k2BB1q/b2R3N/3Rpp1n/1Np2bR1/Q3P3/1r3RKQ/br1b4 b - - 0 1	unknown	unknown	12.8982	0	PASS	48.50	0	0	0	0	0	0
+549	3	5230	nR2bK2/2qNr2r/2p1k3/BNbp2Q1/2b3NB/1pQ2pR1/3P1np1/Qr6 w - - 0 1	unknown	unknown	22.9016	0	PASS	20.90	0	0	0	0	0	0
+550	3	5271	1RBR1NB1/1b1p3n/5Rp1/n3KQ1N/1R2br1Q/1R1N3p/B3rq1n/kn6 w - - 0 1	unknown	unknown	11.7395	0	PASS	2310.20	0	0	0	0	0	0
+551	3	5383	N3B1q1/1p4p1/3bb3/rK4N1/1pnB1RB1/3QRPr1/1b1rRq2/rn1kqR2 w - - 0 1	unknown	unknown	11.4719	0	PASS	16.10	0	0	0	0	0	0
+552	3	5427	5bR1/qbn2Pp1/RP2q3/NnP1B3/1N1B4/4K1n1/RRp2N2/Q1rB2kn w - - 0 1	unknown	unknown	19.4750	0	PASS	478.60	0	0	0	0	0	0
+553	3	5437	3r2kr/1n5p/r1p2PNr/Q1B3R1/4N2n/Q1Q1N1Q1/bRB2N2/b1nqN1K1 w - - 0 1	unknown	unknown	9.9695	0	PASS	28.30	0	0	0	0	0	0
+554	3	5461	7b/q2nRb2/1r3RP1/NBN1r2P/N1Q1RP2/n1K3k1/NBq2Nq1/r3n2Q w - - 0 1	illegal	No proof kernel	13.4449	3	N3_CHAIN_DP	155.20	0	0	1	1	0	1
+555	3	5480	1n6/1n2R2B/8/1pNpq2P/RP1PB1Np/nRB1bkN1/n1b1nr2/2Q3BK b - - 0 1	illegal	No proof kernel	43.4786	3	N3_CHAIN_DP	457.90	0	0	1	1	0	1
+556	3	5537	1Q2B3/1pnNk1Nr/1BbR1N1q/1n2b3/B1pBq2q/NP6/2r5/1nQN1BK1 b - - 0 1	unknown	unknown	8.6472	0	PASS	29.40	0	0	0	0	0	0
+557	3	5546	5nQ1/r2R2b1/QBK3bR/Pn1QbPp1/q1N4r/3n1n2/1q2k1PP/R4Nb1 b - - 0 1	illegal	No proof kernel	10.5154	3	N3_CHAIN_DP	490.90	0	0	1	1	0	1
+558	3	5631	N4nQ1/bbPRB2r/3B2b1/Nqr5/1nnBr3/1KQ4B/QN3br1/1n3Rk1 b - - 0 1	illegal	No possible last move, all moves rejected	2.8946	4	N4_RETRO_ENH	58.60	0	0	0	0	1	1
+559	3	5658	k1n2qb1/1R4rr/1PqbN1Q1/2Pn1QK1/3b4/B2n2b1/n1R2n2/1r2bNNB w - - 0 1	unknown	unknown	6.2378	0	PASS	23.20	0	0	0	0	0	0
+560	3	5700	n3qk2/qN1KbN2/r2p2B1/p3R1B1/6Rn/b2R1PqB/2b1q3/2nrnQR1 w - - 0 1	unknown	unknown	10.2036	0	PASS	17.00	0	0	0	0	0	0
+561	3	5710	1N4B1/QbNPr1b1/1b2Nn2/RP1rb2k/4p1Nq/1KB3Qn/5p2/qR2b1B1 w - - 0 1	illegal	No proof kernel	19.2390	3	N3_CHAIN_DP	424.70	0	0	1	1	0	1
+562	3	5885	2k5/Pn1B3P/2K2B1b/r1p2PQr/3Rn1P1/6br/NqnQn1B1/2Nb2NR b - - 0 1	illegal	No proof kernel	17.5241	3	N3_CHAIN_DP	435.00	0	0	1	1	0	1
+563	3	6098	nb1r1N1R/1Qp3p1/4p2b/p4q1N/PP1kPpP1/2R1n3/K1PbPP2/r3r1N1 w - - 0 1	unknown	unknown	10.4380	0	PASS	21.40	0	0	0	0	0	0
+564	3	6285	RNRKbB2/1BQ2r1p/q3P1N1/2N4N/3brq2/nPN1b3/2R4R/1n2kQ1n b - - 0 1	unknown	unknown	12.8839	0	PASS	27.20	0	0	0	0	0	0
+565	3	6391	nQ5r/n1p1P3/KPqr2Bp/1NP1p1bQ/k2p2q1/6qR/q6P/q2b2B1 w - - 0 1	unknown	unknown	14.8744	0	PASS	70.40	0	0	0	0	0	0
+566	3	6417	3n1qQ1/1Q3Q2/2nr2B1/2PNR3/1p1qR2B/QR2b1pQ/pr1kbNK1/5B1N b - - 0 1	illegal	No proof kernel	10.8931	3	N3_CHAIN_DP	118.50	0	0	1	1	0	1
+567	3	6462	2R4B/2n1PBBb/1r3QpR/k2NN1K1/b1n3bQ/q1B3r1/Bb1B2Bq/2B5 b - - 0 1	unknown	unknown	14.6571	0	PASS	21.10	0	0	0	0	0	0
+568	3	6463	rq2N3/1bB1P3/2bNRn2/5K2/q1pb1bP1/1n5B/q2k1rPp/B1RnR1Q1 b - - 0 1	unknown	unknown	18.1977	0	PASS	27.70	0	0	0	0	0	0
+569	3	6474	1Nr2n2/kr4q1/1bQ2bBB/B3R2R/2rrRp1P/3Qn1n1/R3NKq1/1n5b w - - 0 1	unknown	unknown	11.4324	0	PASS	31.40	0	0	0	0	0	0
+570	3	6542	7Q/1n3bR1/2q1n1b1/NrbB1Rbb/1Q4QB/KQ3P1r/N2Qpq1R/k1N5 b - - 0 1	unknown	unknown	10.4694	0	PASS	23.30	0	0	0	0	0	0
+571	3	6586	RRQ3rB/3P1Nq1/1N1bq1q1/r5P1/5P1q/rQp3pP/1N4kn/1Kbb4 w - - 0 1	unknown	unknown	18.1592	0	PASS	564.60	0	0	0	0	0	0
+572	3	6635	1R3r2/4nr2/1qP1Q1N1/3P4/n1Q1BpPp/K1k2p2/bRN1B1p1/1b1br2r b - - 0 1	illegal	No proof kernel	128.1680	3	N3_CHAIN_DP	484.10	0	0	1	1	0	1
+573	3	6646	2QBQb1r/3b1bNN/R1N4p/3nqq2/p6P/1KB3b1/P2ppk1b/1R3n1r w - - 0 1	unknown	unknown	41.2971	0	PASS	47.10	0	0	0	0	0	0
+574	3	6687	r3N1k1/B7/4nrp1/KN6/r3q1Pn/q2bBrrp/B1Q2RQP/1R2B1BR w - - 0 1	illegal	No possible last move, all moves rejected	86.8674	4	N4_RETRO_ENH	51.40	0	0	0	0	1	1
+575	3	6747	bRnkb3/2n5/4q1r1/rqP4n/1B1b2br/1NNQ1B2/1Q2NR2/1NbN1K1N b - - 0 1	unknown	unknown	7.6421	0	PASS	39.30	0	0	0	0	0	0
+576	3	6785	2k1KN2/4BR1b/1qBqb2N/r5Q1/1RqN2n1/1Q1Pr2b/2BqB3/bn1r2q1 w - - 0 1	unknown	unknown	7.8299	0	PASS	23.30	0	0	0	0	0	0
+577	3	7024	2n4K/2B3p1/p4b1N/bR2b1Q1/2QBP3/2QR1rRb/PpBpq3/1rqk1N2 b - - 0 1	illegal	No possible last move, all moves rejected	9.3901	4	N4_RETRO_ENH	581.40	0	0	0	0	1	1
+578	3	7062	R2QqrbN/1b6/1N2b2p/PB4bn/1n5R/1P1k1BRP/Q2b1b2/K1Bq2q1 b - - 0 1	unknown	unknown	9.9945	0	PASS	2130.40	0	0	0	0	0	0
+579	3	7070	Nrnr1B2/5PB1/pn4QB/p2qN3/2r1Q3/RR1K1nqk/Bb3p2/q5Rb w - - 0 1	illegal	No proof kernel	14.7138	3	N3_CHAIN_DP	346.50	0	0	1	1	0	1
+580	3	7086	2Q1nb2/2p1rb2/K1P2rQ1/NRR3rb/1N1Pr1B1/4B2n/1P3qk1/2RnR1q1 b - - 0 1	unknown	unknown	7.6358	0	PASS	30.20	0	0	0	0	0	0
+581	3	7102	5nk1/nQPN1p1b/1q1PpPr1/2R1K1pB/3Q4/p2R2BR/1N2q1P1/rN5r w - - 0 1	unknown	unknown	17.7749	0	PASS	25.60	0	0	0	0	0	0
+582	3	7106	q2Q4/N4qb1/1p2pn1K/2pn2n1/NN1p1BPR/3Rr1p1/5qr1/kb1NN3 w - - 0 1	illegal	No proof kernel	146.3189	3	N3_CHAIN_DP	133.10	0	0	0	1	0	1
+583	3	7133	2q5/2PN4/4pQb1/n3RBK1/1NpqPpp1/bqkrrB1N/1NPB2nP/4R3 b - - 0 1	illegal	No proof kernel	15.6228	3	N3_CHAIN_DP	12.90	0	0	1	1	0	1
+584	3	7185	6r1/3bQ2B/qR2b2q/1p1PnNPN/1KB2R2/2Nq2P1/2k4n/r5QQ b - - 0 1	unknown	unknown	19.1290	0	PASS	35.50	0	0	0	0	0	0
+585	3	7186	n2RNK1q/pr3npb/3R1qP1/P2R1R2/2pN1pn1/2PB4/kN3b2/4r1qr w - - 0 1	unknown	unknown	14.1860	0	PASS	34.00	0	0	0	0	0	0
+586	3	7210	B1Q1NK2/1Rr4P/1B2qP1n/2p1b2R/2N5/1rnb2Rn/2p2b1q/1k1RRQ1Q b - - 0 1	illegal	No possible last move, all moves rejected	6.5120	4	N4_RETRO_ENH	43.10	0	0	0	0	1	1
+587	3	7335	R6r/Pq1b1k2/2N2r1q/3PrNRn/R2R2nr/K1n1nQbR/P7/1r2Q3 w - - 0 1	unknown	unknown	32.9583	0	PASS	515.10	0	0	0	0	0	0
+588	3	7379	5r2/Rp4rq/4bpb1/BPrQ2Pk/1nN4b/R1r1R3/P2nKP1Q/B1b2r2 b - - 0 1	unknown	unknown	12.4063	0	PASS	290.80	0	0	0	0	0	0
+589	3	7451	b2k3B/2bn1QK1/p7/2p1n3/1B1p3r/b4Pnn/PRQb1B2/QNNB1b2 w - - 0 1	unknown	unknown	13.3580	0	PASS	846.30	0	0	0	0	0	0
+590	3	7592	2Q5/r3R2K/rp3B2/2QBR3/1B2pbp1/1q1B2PB/Pkp3R1/n2nrNqN b - - 0 1	unknown	unknown	11.4595	0	PASS	22.20	0	0	0	0	0	0
+591	3	7603	B3b3/1q1pQNqQ/2NnR1B1/2b2kp1/1R1rrbrp/K2n2B1/3P1NN1/5n2 b - - 0 1	illegal	No possible last move, all moves rejected	3.5286	3	N3_CHAIN_DP	360.00	0	0	1	1	1	1
+592	3	7643	rR3r2/1p1BRBB1/PnN1Pr2/1KbbQ3/p2q2qn/1PBNB2k/4Q3/4q3 b - - 0 1	illegal	No proof kernel	20.4438	3	N3_CHAIN_DP	399.60	0	0	1	1	0	1
+593	3	7701	6Q1/4q1rb/1P1qN1nN/1bb1Q2n/4qP1R/2qqk2B/3RPpKQ/3rB3 w - - 0 1	unknown	unknown	25.3928	0	PASS	397.70	0	0	0	0	0	0
+594	3	7738	1r4b1/nNr4B/B1B1qPK1/2np1R2/1r4Q1/2bN4/2kQ1b1q/B1qrrn1R b - - 0 1	unknown	unknown	27.1005	0	PASS	28.10	0	0	0	0	0	0
+595	3	7882	Q3B3/rq2N1r1/2n1KNb1/QR2P3/q2kb3/rP1bn2P/1R2nq1n/4B2n b - - 0 1	unknown	unknown	10.4759	0	PASS	25.30	0	0	0	0	0	0
+596	3	8014	8/3P4/nBp1r3/q2n1bk1/q1Rr1b1p/Q1P1Q1n1/b1pB2Nq/1Rb1K1RB b - - 0 1	unknown	unknown	16.6566	0	PASS	32.50	0	0	0	0	0	0
+597	3	8016	5bb1/R3P3/3BNQNP/R2B2K1/Q1nN2Nn/3k1nq1/1PrN2qP/n6n w - - 0 1	unknown	unknown	27.4252	0	PASS	18.50	0	0	0	0	0	0
+598	3	8160	1NR1Nk2/1n1p4/1N3P2/bq2PN1P/3K2rq/2n2BbP/6bp/b1B2Qnr w - - 0 1	illegal	No proof kernel	617.5076	0	PASS	1799.80	0	0	0	0	0	0
+599	3	8206	3B1nnR/p1QNP3/B4p2/3RQr1R/3Qp2b/kq1b2Br/4n3/q1NK1Bn1 w - - 0 1	illegal	No proof kernel	27.5847	3	N3_CHAIN_DP	635.60	0	0	1	1	0	1
+600	3	8255	2Br1n2/p7/1r1B1bQb/1RP1RK2/brN1N2p/2qNbq1r/2N1kB2/n5q1 w - - 0 1	unknown	unknown	33.4201	0	PASS	38.20	0	0	0	0	0	0
+601	3	8258	2Q2N2/n2Qb1br/1KB1r2n/Q1B3Bq/r2Rb1kp/2p1N1P1/1N6/3nQ2n b - - 0 1	unknown	unknown	14.5109	0	PASS	53.10	0	0	0	0	0	0
+602	3	8372	k3r2Q/1RBp2BK/1bN1b3/1qb1nR1p/2RQ4/r2NQ3/3NB3/n1B1Bqn1 w - - 0 1	unknown	unknown	9.4854	0	PASS	75.60	0	0	0	0	0	0
+603	3	8388	2q2b2/QPRpkq2/1rRB2b1/2r2R2/1qr3q1/1Q2nNN1/r1r1n3/3qNB1K b - - 0 1	unknown	unknown	7.2800	0	PASS	35.10	0	0	0	0	0	0
+604	4	33	BRNr1B1B/2Bp3B/3PQr2/K4n2/n2P2r1/1RNq1r1P/Rr2B3/2k2qb1 b - - 0 1	unknown	unknown	11.8297	0	PASS	38.80	0	0	0	0	0	0
+605	4	58	1kq2Q2/4rnKB/1Nb1P2n/1B1R2qp/1ppQ1nR1/2Q3bP/N1r4Q/4n3 w - - 0 1	unknown	unknown	19.7344	0	PASS	31.10	0	0	0	0	0	0
+606	4	67	r3N2R/1NKRr1bR/2pQpq2/2n2N1k/4P2P/5r1b/3B1qRn/1q1Q3q b - - 0 1	unknown	unknown	11.2194	0	PASS	29.30	0	0	0	0	0	0
+607	4	216	2q1nn2/QR1BRP2/3p2pn/R1N1K3/b1BPNp2/5Pp1/2r4B/1b1kB1qb w - - 0 1	illegal	No possible last move, all moves rejected	5.6864	4	N4_RETRO_ENH	39.40	0	0	0	0	1	1
+608	4	344	2BQB3/b1B1bBN1/1brR2P1/4k2q/qn1q1r2/p1qB3n/b2qN2N/K6R w - - 0 1	illegal	No possible last move, all moves rejected	2.8628	3	N3_CHAIN_DP	635.10	0	0	1	1	1	1
+609	4	410	1r6/k1bPP3/n1RB2Bn/3q1bnr/qQ1R1Kb1/1Q1N3b/qNqB4/2N2r2 w - - 0 1	unknown	unknown	8.0936	0	PASS	37.20	0	0	0	0	0	0
+610	4	484	1r3Nr1/RpbqBr2/4nQb1/q1Q2bq1/r2RNB2/1R2NB2/k2K3B/5b2 w - - 0 1	unknown	unknown	13.5897	0	PASS	35.50	0	0	0	0	0	0
+611	4	545	N4B2/pB1nR1rQ/1r6/P1b2n2/Br1b1kqR/1bP2p2/1r1K1N2/1Nn1Q3 w - - 0 1	unknown	unknown	15.7731	0	PASS	37.10	0	0	0	0	0	0
+612	4	554	1BR5/1KN2qqb/Pn5P/1N1n2nN/1n3r2/2b3Rn/1rr1B1n1/1Q1b1RBk b - - 0 1	unknown	unknown	7.8918	0	PASS	39.00	0	0	0	0	0	0
+613	4	589	b2b4/r3rn1R/Q3kN2/2qRq1P1/R1n2q2/q5P1/R1Np1Q1K/2RQ1Rr1 b - - 0 1	unknown	unknown	16.4880	0	PASS	641.00	0	0	0	0	0	0
+614	4	603	3b1rBK/1p3p1P/8/1kb1B1R1/1N1r4/n2b3b/P1Q1b1nB/qbnq3Q b - - 0 1	unknown	unknown	7.3017	0	PASS	76.20	0	0	0	0	0	0
+615	4	624	3r3q/qpQ1NKrN/1n1B1BnR/P5Q1/N4qq1/2r3k1/4bpP1/1q3rb1 w - - 0 1	unknown	unknown	35.6999	0	PASS	87.10	0	0	0	0	0	0
+616	4	636	1qbQB3/1Nn1bqQ1/2K1k2r/1NR4Q/2P3rQ/1Rn3n1/PQn2B2/2n1r2N w - - 0 1	unknown	unknown	9.1537	0	PASS	28.50	0	0	0	0	0	0
+617	4	666	1rnR4/2r1Bk2/b1Q4p/NBnRQ2P/3b2RP/P1nK1pN1/4BP2/2bB2nq w - - 0 1	illegal	No proof kernel	5.5006	3	N3_CHAIN_DP	9.50	0	0	1	1	0	1
+618	4	710	2QN3q/2pP1RQ1/b1B2p1Q/Br2pR1p/N2RQr2/1Kb2n1p/5n1k/B3b3 w - - 0 1	illegal	No proof kernel	15.6350	3	N3_CHAIN_DP	348.10	0	0	1	1	0	1
+619	4	749	5Qb1/3k4/2pNr1pP/1rqN1p2/b2RN1BK/N1r1PRn1/1Q4Bb/1qr5 b - - 0 1	unknown	unknown	13.3952	0	PASS	1978.90	0	0	0	0	0	0
+620	4	762	Q1N4n/2Q2rPq/2BQR1B1/B1pP1N1p/1PN2q2/1rp1b1K1/1q2b1R1/2kn4 w - - 0 1	unknown	unknown	16.2274	0	PASS	28.40	0	0	0	0	0	0
+621	4	790	B5R1/nbQB1BK1/QB1b4/1b2B3/1kBRn2N/3pq2R/1rrRr1B1/1r3N2 b - - 0 1	unknown	unknown	7.1535	0	PASS	19.90	0	0	0	0	0	0
+622	4	794	q3rQb1/b1kB1r1n/1R1npn2/3r4/1r4NB/3rR1Q1/n1Q1P3/2nnK2Q b - - 0 1	unknown	unknown	8.9019	0	PASS	30.70	0	0	0	0	0	0
+623	4	939	3BBbbR/1nR3R1/3rR1Nb/2n1B1p1/2K3Bq/3q1R1r/Q2N1Q2/1n1B2Bk w - - 0 1	unknown	unknown	7.6347	0	PASS	17.10	0	0	0	0	0	0
+624	4	1063	1K2QN2/1BN4p/b1p4r/q1b3N1/2N1N3/N3rN1n/1rPp3P/kqBN1b2 w - - 0 1	unknown	unknown	10.2875	0	PASS	471.20	0	0	0	0	0	0
+625	4	1085	2k3r1/1Rbbp3/P1q5/1n3QQN/2N3RK/RP1n1QrQ/1B3r1p/1Q1B2bB w - - 0 1	illegal	No proof kernel	10.4376	3	N3_CHAIN_DP	113.40	0	0	1	1	0	1
+626	4	1269	B1Nn4/NQ4R1/2bpr3/1P2QpRB/1bb1r1rb/Q3KB1k/q3Pnp1/6B1 w - - 0 1	unknown	unknown	10.8273	0	PASS	23.60	0	0	0	0	0	0
+627	4	1339	1QN1b1r1/4pq1n/2bP1p2/B1Qpq3/QQ2p1q1/nrNk4/K3R1p1/5RR1 b - - 0 1	unknown	unknown	22.9960	0	PASS	258.70	0	0	0	0	0	0
+628	4	1368	b2q1n2/k3R3/2b2b1P/qpN2RnN/P1r3RN/2P1Kn2/2qrN3/1nNB4 b - - 0 1	unknown	unknown	13.3067	0	PASS	554.50	0	0	0	0	0	0
+629	4	1473	qQR5/4nP2/r2q2nK/1p1P1p1r/1P2b1Q1/BkNr1qNB/R3n1b1/4r1N1 w - - 0 1	illegal	No proof kernel	10.8568	3	N3_CHAIN_DP	335.20	0	0	1	1	0	1
+630	4	1501	R3n1rk/B4Bn1/1Qr1QrB1/1b2Bq1N/4r2q/2qpKP2/6rr/N3N1Q1 w - - 0 1	unknown	unknown	13.6562	0	PASS	1087.40	0	0	0	0	0	0
+631	4	1596	2bb3k/b7/1B2R1np/2nq3P/1P1n2rB/Q1P1R2B/3pNKR1/1N2NNBr w - - 0 1	unknown	unknown	11.5633	0	PASS	29.50	0	0	0	0	0	0
+632	4	1683	QNn4r/3R3b/b1qrb3/Bk1pn3/RN2Bp1K/bQq1Q3/2B2pR1/1q5N w - - 0 1	unknown	unknown	12.8607	0	PASS	24.70	0	0	0	0	0	0
+633	4	1692	b5b1/qbr5/1rNn2qR/P3Rpr1/4N1P1/k1nRPP2/2R2r1n/1BbKB3 w - - 0 1	unknown	unknown	21.9367	0	PASS	36.00	0	0	0	0	0	0
+634	4	1712	RKQq4/3q1p2/p4p2/3pp2P/QpQN2R1/1n2Pn1N/1b1B4/2rkB1Rq b - - 0 1	unknown	unknown	14.8601	0	PASS	289.40	0	0	0	0	0	0
+635	4	1743	Kb2Brb1/BbP1k3/3R3n/R2Qb2n/rNnb4/1r6/BPrN2qr/1Q3N2 w - - 0 1	unknown	unknown	8.1399	0	PASS	47.70	0	0	0	0	0	0
+636	4	1751	3Bbqk1/3bBb2/Rq2n1B1/1bB1r2P/PPNn3b/1N1nN3/4qQ1K/5b2 w - - 0 1	unknown	unknown	238.8808	0	PASS	754.70	0	0	0	0	0	0
+637	4	1759	k2B4/bqP2q1P/p2KnR2/n3pQp1/R2nr1R1/2nr4/N2Nn1r1/4N1R1 b - - 0 1	unknown	unknown	10.9711	0	PASS	2445.50	0	0	0	0	0	0
+638	4	1798	K1q3r1/R1b1B1n1/B1n5/RB1R1N1p/n2RN1kB/3b1rqR/BB2P1n1/Q7 w - - 0 1	unknown	unknown	7.9506	0	PASS	40.50	0	0	0	0	0	0
+639	4	1801	QRb1NR2/1Qq2N1p/3P1Rb1/1Qb1Kn2/2qp4/1p2R3/3k2b1/2rr1B1r w - - 0 1	unknown	unknown	19.3316	0	PASS	864.90	0	0	0	0	0	0
+640	4	1842	qk3q2/3R1B2/2rRr2b/N4B2/1KqqP2P/1N6/3PQpNn/2Bq1BBr w - - 0 1	illegal	No possible last move, all moves rejected	78.9207	4	N4_RETRO_ENH	381.30	0	0	0	0	1	1
+641	4	1878	Q1nQ4/b4b1B/n1bBB1kN/8/Q1Bq2b1/r1N1q1Rr/pnKR1r2/1n5N b - - 0 1	unknown	unknown	8.4388	0	PASS	66.30	0	0	0	0	0	0
+642	4	1885	3RB2N/K7/2bQnn2/pPN2NQq/r1n4n/7b/PBR1N1rn/R1Q1n2k w - - 0 1	unknown	unknown	9.4587	0	PASS	709.70	0	0	0	0	0	0
+643	4	1900	2b3N1/b2Q1qn1/n1Nrp2p/QB1qPqbr/2bn1N2/3RR2r/1K6/2QB3k b - - 0 1	unknown	unknown	8.0556	0	PASS	22.40	0	0	0	0	0	0
+644	4	1937	2k4K/Rp2n3/BRrQR2P/Bb1np2B/3N2Br/1q3r2/N1b5/b1N3QQ b - - 0 1	unknown	unknown	10.2680	0	PASS	27.40	0	0	0	0	0	0
+645	4	1976	BB5N/1qrP1q2/p6R/QBq1B1k1/n2Rqb2/1p2np1K/PB3N1q/3Qr3 w - - 0 1	unknown	unknown	13.8908	0	PASS	40.40	0	0	0	0	0	0
+646	4	2183	2n1Q1r1/N4Kn1/B3Q3/Qn1PRB2/Pnb1n2B/kq1R4/qpNR3b/3n1r2 b - - 0 1	unknown	unknown	9.6738	0	PASS	38.80	0	0	0	0	0	0
+647	4	2430	k1r5/nr3B1n/R1b4P/3KNQ1q/b2PPN1r/Q3bB1R/1r3B1B/1n1R1r2 w - - 0 1	unknown	unknown	14.3758	0	PASS	58.20	0	0	0	0	0	0
+648	4	2431	n2n3k/1pN2r2/1RPB1ppB/1p1B1pb1/P5bR/1Prr1PK1/2P2NNq/8 w - - 0 1	unknown	unknown	28.4594	0	PASS	18.50	0	0	0	0	0	0
+649	4	2542	3R4/1NB2nr1/r1R2pKp/p2B4/Rb1q1B2/1q1QQb2/1k2N1bq/1N1QQ3 w - - 0 1	unknown	unknown	69.9100	0	PASS	33.80	0	0	0	0	0	0
+650	4	2563	R1K1b1n1/2b1P1Bb/r2p2n1/nr3bN1/N5B1/2Q2pR1/1P5b/RrR3rk w - - 0 1	unknown	unknown	14.4063	0	PASS	58.60	0	0	0	0	0	0
+651	4	2575	K1BRb3/2qb2QN/P2NBRQ1/1rp1qRnn/8/Bp2kn2/1P1NB3/3B1r2 b - - 0 1	illegal	No proof kernel	8.4874	3	N3_CHAIN_DP	182.10	0	0	1	1	0	1
+652	4	2611	K1Rbk1Nb/R2bbp2/B2n4/1bN1R3/qB4n1/4rb1n/1N4p1/B1NQr2r w - - 0 1	unknown	unknown	10.7121	0	PASS	29.20	0	0	0	0	0	0
+653	4	2631	4R3/1K2R1Nb/B2NR2n/bp1NpN1B/4Q3/P2rB2p/1Q1Q1qn1/1b1rrk2 w - - 0 1	unknown	unknown	9.9483	0	PASS	59.60	0	0	0	0	0	0
+654	4	2661	2Q5/B2qr2q/5N2/QBPp3B/R1BqN1pb/1b2RB1R/r2nR1Rn/4k1K1 b - - 0 1	illegal	No possible last move, all moves rejected	2.5598	4	N4_RETRO_ENH	46.70	0	0	0	0	1	1
+655	4	2697	1NNRRN2/1qr1q1P1/6P1/BnrBr3/k1P1r2n/1P4bK/n3b2Q/1n2N3 b - - 0 1	unknown	unknown	32.7606	0	PASS	64.10	0	0	0	0	0	0
+656	4	2735	6Qr/1b3n2/R4NBr/2b2Q2/P3RrnP/qn1P1pkB/n4N1R/1n3n1K b - - 0 1	unknown	unknown	16.3968	0	PASS	41.30	0	0	0	0	0	0
+657	4	2739	4Bkq1/q1nBB3/1N3P2/1r2PR1r/1RQ1Q3/Rr3rQP/2b2r1N/bb2Kn2 b - - 0 1	illegal	No proof kernel	14.7725	3	N3_CHAIN_DP	617.60	0	0	1	1	0	1
+658	4	2841	1n1NrN2/3qqQQ1/1p6/1pb1r2b/2B3q1/q3Nrk1/n1N1Pr1n/B1R2R1K w - - 0 1	unknown	unknown	7.2208	0	PASS	24.00	0	0	0	0	0	0
+659	4	2959	1r1qb2n/2NNpn1b/1q1NR2N/QP3Q2/Bn1kNR2/1q2b2r/n3KB2/7b b - - 0 1	unknown	unknown	8.4488	0	PASS	28.40	0	0	0	0	0	0
+660	4	2986	nRk1b2N/2N3p1/3RN2r/Q2N4/Qb2n1rq/q3r1B1/2nqq2N/b2B2K1 b - - 0 1	unknown	unknown	5.8321	0	PASS	18.40	0	0	0	0	0	0
+661	4	3147	Q5qB/2K1bkn1/q1B2N1n/5qq1/p2NRB2/rN2QB1b/1RPQR3/1R2r3 b - - 0 1	unknown	unknown	6.9271	0	PASS	16.20	0	0	0	0	0	0
+662	4	3274	4nB2/1p1P4/1P2r1b1/pbR4p/1n1k1p2/RQ3PbN/Ppb1r1Bq/4NKQR b - - 0 1	illegal	No proof kernel	29.7878	3	N3_CHAIN_DP	270.20	0	0	1	1	0	1
+663	4	3383	6N1/2p2rKp/n3bp1P/N5k1/1n1R4/1PQb1BN1/1N1P2B1/1Q1QR1Bq w - - 0 1	unknown	unknown	10.2839	0	PASS	125.20	0	0	0	0	0	0
+664	4	3638	N4br1/1R1p1Rb1/1P1Qp3/2p2P2/n1R1BrBB/pp1P3b/qk2qNn1/5K2 w - - 0 1	illegal	No proof kernel	17.8979	3	N3_CHAIN_DP	144.10	0	0	0	1	0	1
+665	4	3735	2Q2R1r/r3B1r1/b1pq4/PB2NRnp/PB1N4/Q1Rqk3/K1p1n3/2q2r2 w - - 0 1	unknown	unknown	12.3594	0	PASS	25.90	0	0	0	0	0	0
+666	4	3737	K2n3r/2N1Np2/BQp2b1P/kqbbpn1p/pRR2Pqp/Q1P5/N7/B3r3 b - - 0 1	illegal	No proof kernel	13.2678	3	N3_CHAIN_DP	122.50	0	0	1	1	0	1
+667	4	3740	N2n1B2/b2Q1N2/7P/prN4B/b4bNP/q1n2NRr/1P1R1Bn1/1kn1KR2 w - - 0 1	unknown	unknown	10.2907	0	PASS	23.60	0	0	0	0	0	0
+668	4	3769	KB1kBq2/br3q1r/bN3Rb1/Nn2B1R1/3b2p1/1QrQ3r/R4n2/1Q1b3R w - - 0 1	unknown	unknown	12.5051	0	PASS	50.20	0	0	0	0	0	0
+669	4	3786	2q3R1/n1nQb1qp/8/3r1bNK/1Q1pr2P/1N1N1PrN/1Q1BQ2R/1k2rb2 b - - 0 1	unknown	unknown	13.1482	0	PASS	39.10	0	0	0	0	0	0
+670	4	3797	RnNn1knN/5brp/Rq1b1q2/b5R1/R2p3Q/2n2RK1/2n3RB/R3n3 w - - 0 1	unknown	unknown	12.1774	0	PASS	999.40	0	0	0	0	0	0
+671	4	3833	r1BN2bK/1b1N3Q/Nrr2Qqn/B1R2Nr1/B4r1N/5R1k/2QbR3/4n2N b - - 0 1	unknown	unknown	6.3707	0	PASS	36.40	0	0	0	0	0	0
+672	4	3848	b1r1b1R1/3qQ1Kn/1B3R1b/QQn2P2/B1P1nn2/6kN/4BNp1/4qrRr w - - 0 1	unknown	unknown	9.2808	0	PASS	70.20	0	0	0	0	0	0
+673	4	3853	1q2b3/p4NR1/1NpN2B1/P3RPNp/2P2pqr/4Bp2/nR1Q1r1k/4Kb1b w - - 0 1	illegal	No proof kernel	24.8369	3	N3_CHAIN_DP	415.20	0	0	0	1	0	1
+674	4	3938	QR3NR1/KPnp4/2Bbnp1Q/R6Q/BNk1p3/1R1b4/r2B1N1n/B2q4 w - - 0 1	unknown	unknown	14.7435	0	PASS	131.50	0	0	0	0	0	0
+675	4	4185	1Rn4n/3q1RNN/2qp3Q/N3q2Q/P5pN/pbk1RN2/2bN2KB/2r2r2 b - - 0 1	illegal	No proof kernel	1052.4989	0	PASS	515.20	0	0	0	0	0	0
+676	4	4254	1bn1K1qk/pnrpQrR1/N1p2R2/Q1p5/Rp5B/3q1N2/1R2Nbb1/2Q4B w - - 0 1	illegal	No proof kernel	9.5059	3	N3_CHAIN_DP	35.80	0	0	1	1	0	1
+677	4	4275	N1qQB3/1b1r1R1p/N1r2Q2/1kbn4/2P1P2q/2RNP1nr/5R1B/1r1Rb1K1 b - - 0 1	illegal	No possible last move, all moves rejected	2.9779	4	N4_RETRO_ENH	37.40	0	0	0	0	1	1
+678	4	4281	2B3RB/6B1/qN4NQ/kbrR1N2/1bRq1Bn1/n6q/1rBb1P2/Nr1Q3K w - - 0 1	unknown	unknown	8.3098	0	PASS	22.70	0	0	0	0	0	0
+679	4	4313	NnK2N1b/8/1Q1N2b1/1rq1nnn1/2RQP1qn/RpB1Q2p/r6n/2R2B1k w - - 0 1	unknown	unknown	12.8326	0	PASS	31.80	0	0	0	0	0	0
+680	4	4435	1N1rNb1q/1PR1pB2/3Q4/k3N1KB/R1r2p1N/BrrN1P1r/Q2q2n1/7n b - - 0 1	unknown	unknown	13.4387	0	PASS	25.80	0	0	0	0	0	0
+681	4	4514	1Qn1QBKQ/pQ2r2p/B3nNB1/N1r3R1/Pq4Rb/3p1p2/2n2r2/1r1k1r2 b - - 0 1	unknown	unknown	12.7017	0	PASS	2266.80	0	0	0	0	0	0
+682	4	4548	QN3n2/3r1B2/QKbB1RRp/R1Nq1n2/6Nk/4br2/P1Q1p3/rrnN4 w - - 0 1	unknown	unknown	9.8872	0	PASS	41.00	0	0	0	0	0	0
+683	4	4598	N1qn1b1r/p2Rbp1K/2P3Nn/4P1kB/2b2nP1/1pQ2P2/N2P1q1r/2bR4 w - - 0 1	illegal	No proof kernel	12.1960	3	N3_CHAIN_DP	117.40	0	0	1	1	0	1
+684	4	4608	1Brb4/r1nBrp2/R3p1PR/2p4K/P2r1PQ1/2Pk1B1B/1n6/Q2bb1n1 w - - 0 1	unknown	unknown	74.8459	0	PASS	262.70	0	0	0	0	0	0
+685	4	4635	1bBb1NQR/BN1n2R1/K2P1N1R/2n2Pnq/Q3b3/1PkrrbQ1/3p4/4q3 w - - 0 1	illegal	No proof kernel	15.1101	3	N3_CHAIN_DP	217.20	0	0	1	1	0	1
+686	4	4817	NB1r4/b3RRQ1/P2Rq1b1/1K1N4/2PRr1rb/4qr2/kn2pqQ1/q1Q5 w - - 0 1	unknown	unknown	12.9748	0	PASS	461.60	0	0	0	0	0	0
+687	4	4926	NRKb1Nb1/1P1B1nPR/4NR2/q2q3b/b1pn2rk/1R6/2RnB3/2BrQ3 b - - 0 1	unknown	unknown	12.5792	0	PASS	34.20	0	0	0	0	0	0
+688	4	4997	qN1R4/k1B3N1/p3p3/1r3q1n/1q1K2bB/5p2/2b1pP2/N1bnRnBR w - - 0 1	unknown	unknown	20.3404	0	PASS	196.90	0	0	0	0	0	0
+689	4	5029	BK5b/np5k/QP1QbqR1/r3BQ1N/2q4N/1bqnqP1p/pR2r2P/6b1 w - - 0 1	illegal	No proof kernel	6.0001	1	N1_SEALED_CAP	1.40	1	0	1	1	1	1
+690	4	5055	1N2N2q/bn1bq1q1/B2q3P/bnpbr3/1k1r4/2p3RR/2PR1Q1b/N2K2Q1 b - - 0 1	unknown	unknown	12.4172	0	PASS	21.20	0	0	0	0	0	0
+691	4	5081	2n1n2q/Bbbb3P/b4pR1/r3N3/NQ2K1nN/q2r2rR/4p1r1/2B2kN1 w - - 0 1	unknown	unknown	22.0036	0	PASS	110.20	0	0	0	0	0	0
+692	4	5099	1K6/1bQ1rbkr/rq2q2n/1B3N2/3b1Rqn/N1BR1bB1/1n3bPN/1R3Q2 b - - 0 1	unknown	unknown	6.6230	0	PASS	38.10	0	0	0	0	0	0
+693	4	5169	5b2/r6B/1r3Nn1/pB3bRK/2rqQ2B/q1BnkB1b/NRPR3q/2N3b1 b - - 0 1	unknown	unknown	5.8880	0	PASS	24.20	0	0	0	0	0	0
+694	4	5178	N3NN1r/Rnr2Q1b/PBP2n2/1bp4r/3b1B2/N1kB1PK1/n2q1p2/5RN1 b - - 0 1	illegal	No proof kernel	11.4646	3	N3_CHAIN_DP	233.50	0	0	1	1	0	1
+695	4	5225	2nr1Q2/1BBN4/Qb1BrNK1/p2r4/5q2/Pbkn2BR/r2b1bPr/R5R1 w - - 0 1	unknown	unknown	7.8961	0	PASS	21.10	0	0	0	0	0	0
+696	4	5309	Bb5R/qn1pBn2/n2PnQ1r/QN1B2n1/1Pr5/1N4r1/3bk1b1/N3rN1K w - - 0 1	unknown	unknown	13.4995	0	PASS	41.90	0	0	0	0	0	0
+697	4	5341	2rBR1NR/Bn6/2qQq2R/1bQqn3/4nb2/1N3R2/1q1nR1Kp/B1r1k3 b - - 0 1	unknown	unknown	95.2173	0	PASS	44.50	0	0	0	0	0	0
+698	4	5430	3B1B2/n1p1qNbN/bRN2RKP/7B/2nN2p1/3Nbp2/2P2r1q/1Bk2R2 b - - 0 1	unknown	unknown	28.7994	0	PASS	383.20	0	0	0	0	0	0
+699	4	5470	bBr2n2/NR2qBR1/pN4r1/2Rb3B/N2n2N1/KN2nNpk/4P3/1b2n3 w - - 0 1	unknown	unknown	7.2174	0	PASS	611.00	0	0	0	0	0	0
+700	4	5494	5Br1/3P1qp1/b1R3RN/nB1kr3/1KR2p1n/2QNn1Pp/PQ2qP2/1R2R1b1 w - - 0 1	illegal	No proof kernel	6.2188	3	N3_CHAIN_DP	10.30	0	0	1	1	0	1
+701	4	5498	NB2r2R/K1N2b2/1R3Nkq/5qb1/1Qr1nn2/B1bB1Nr1/2Qn3r/1b1r2b1 b - - 0 1	unknown	unknown	7.4456	0	PASS	29.90	0	0	0	0	0	0
+702	4	5543	R2bK1nb/1q3rNN/1RPPq1r1/Q1BPb2R/4qr1Q/8/4kBNn/5b1B w - - 0 1	illegal	No proof kernel	14.1303	3	N3_CHAIN_DP	359.30	0	0	1	1	0	1
+703	4	5548	KrRnR3/2q5/1P1rq3/bRb3q1/pqp1rNR1/5bP1/3QR3/1B3nNk w - - 0 1	unknown	unknown	36.0991	0	PASS	41.10	0	0	0	0	0	0
+704	4	5700	rn2k2n/2rR2PB/p2N2r1/2n2R1K/1pB2P2/Ppq1Bp1P/1P4Nr/qQ6 b - - 0 1	illegal	No proof kernel	18.0448	3	N3_CHAIN_DP	1901.80	0	0	0	1	0	1
+705	4	5746	8/3RQ1nQ/5bQ1/2b1r1Rq/3nQ1q1/rr1R2B1/QR1pbKB1/Bnqk4 b - - 0 1	unknown	unknown	12.7097	0	PASS	515.80	0	0	0	0	0	0
+706	4	5793	b2qBR2/4N1N1/b1rBb2Q/b3RQb1/k5Q1/2Q1p1b1/5n1n/N1B1K1RR b - - 0 1	unknown	unknown	8.4033	0	PASS	54.40	0	0	0	0	0	0
+707	4	5799	NbnR4/BB2K3/1Qr2PQP/rR2N3/B2Q1r2/p5BQ/n1qnb1p1/r1k5 w - - 0 1	unknown	unknown	12.7731	0	PASS	25.90	0	0	0	0	0	0
+708	4	5812	2k2b2/pNp1rq2/1rn3np/r6P/P1nQ1P1R/1b1R3q/1BP2Q2/K2NB1BR b - - 0 1	unknown	unknown	9.5508	0	PASS	16.90	0	0	0	0	0	0
+709	4	5837	4Brb1/2p2rR1/nk1Qp2K/2N1n1R1/3R4/2P1B1rN/qPQb2Q1/nQ1nQ3 b - - 0 1	unknown	unknown	8.9575	0	PASS	30.70	0	0	0	0	0	0
+710	4	5867	2K5/p3r3/kq1pn2n/Nqr3B1/2NP3N/2QRnPR1/r1rb1q2/2rbQ1Q1 w - - 0 1	unknown	unknown	8.9789	0	PASS	20.30	0	0	0	0	0	0
+711	4	5891	K2N1B2/pp1b1pn1/bP6/1n3nr1/q2B2NN/1R1pp3/N2PRbp1/3kr1B1 w - - 0 1	illegal	Other	0.4456	2	N2_PAWN_PROM	3.50	0	1	1	1	1	1
+712	4	5935	6B1/1q1Q1P2/2pb1QrP/PNnr1b1b/n2R3B/1N4pn/Kbn3k1/R5Rq b - - 0 1	unknown	unknown	13.3632	0	PASS	29.80	0	0	0	0	0	0
+713	4	5956	2nbB1q1/BB1n1N2/QR2bP2/2R1Q1K1/2R1r1n1/4n3/2bN2Nb/1bbk1rN1 w - - 0 1	unknown	unknown	8.6634	0	PASS	35.10	0	0	0	0	0	0
+714	4	5985	5b2/qb2QQ1P/3qbqbR/1B1r1Pk1/3rbQ2/1N1rBR2/1N2n1n1/1N2NK2 b - - 0 1	illegal	No possible last move, all moves rejected	2.7813	4	N4_RETRO_ENH	48.00	0	0	0	0	1	1
+715	4	6005	1K3R1r/N7/P2knb1Q/1qb5/1qn3nQ/1bbn1R2/bNr1BpP1/Bn3Q2 w - - 0 1	unknown	unknown	11.1090	0	PASS	34.80	0	0	0	0	0	0
+716	4	6017	2bNrR2/BN1nbqr1/2BR4/Q7/P5bk/2rR3r/n2PbN1b/q2Q1K1n w - - 0 1	unknown	unknown	9.0170	0	PASS	40.50	0	0	0	0	0	0
+717	4	6113	k7/Bp3K2/1pBr4/Pr2p2N/BPNnPnR1/2bQ3b/1RPq2q1/2q2N1r w - - 0 1	unknown	unknown	22.3823	0	PASS	23.90	0	0	0	0	0	0
+718	4	6178	2b5/B3qp1r/6r1/k2B2p1/B1bb1RQQ/b1Q4p/3nB2P/qb2NQNK b - - 0 1	unknown	unknown	21.0117	0	PASS	33.20	0	0	0	0	0	0
+719	4	6236	R2K1n1n/4R2Q/1k1P1rn1/3p2BQ/n2bR2B/2P4r/6Qp/2nNNrQB b - - 0 1	unknown	unknown	65.7331	0	PASS	429.30	0	0	0	0	0	0
+720	4	6328	1q2Nkb1/1r1B2N1/1r2bBBK/Q1b1B3/5P1N/1B3np1/4rRb1/q1n1r2b w - - 0 1	unknown	unknown	15.5439	0	PASS	43.10	0	0	0	0	0	0
+721	4	6391	1b2kqR1/1nr1rPbr/1r2Q3/N4Q2/2B1P2p/2qB3N/QP1BN3/4R1BK b - - 0 1	unknown	unknown	80.9047	0	PASS	315.60	0	0	0	0	0	0
+722	4	6394	5RR1/QN5r/p1r5/1b1QnK2/1qBNpPQN/N2P3P/5kP1/B1rb1n2 b - - 0 1	unknown	unknown	21.3615	0	PASS	63.90	0	0	0	0	0	0
+723	4	6414	b2B1nb1/3p1n2/6rb/2prQ2B/1N2BrQb/KR1P2rR/6NP/1q2qb1k w - - 0 1	unknown	unknown	17.1566	0	PASS	25.20	0	0	0	0	0	0
+724	4	6416	1B6/2Rb1PKb/2rB3p/3p2Q1/3B1qb1/N2BRb2/Rr1pPB2/1nknb1N1 w - - 0 1	illegal	No proof kernel	15.5653	3	N3_CHAIN_DP	443.80	0	0	1	1	0	1
+725	4	6455	2Q5/bR4Q1/1PN2r2/5qn1/NbPB1Q1r/1bpkB2B/BQN1nR2/2K1b1r1 w - - 0 1	illegal	No proof kernel	22.3721	3	N3_CHAIN_DP	110.80	0	0	1	1	0	1
+726	4	6470	3Q3b/7Q/Bp1Nn1KR/1b1Q1npr/pRPrQ3/2k1B1n1/B1rNR3/n4q2 w - - 0 1	illegal	No proof kernel	22.1683	3	N3_CHAIN_DP	486.90	0	0	1	1	0	1
+727	4	6477	1r3nk1/R3R1N1/1RnP1b1p/2BNP1R1/2q2n2/K7/bR1Q2Nb/1Nr1r2q w - - 0 1	unknown	unknown	22.9952	0	PASS	34.50	0	0	0	0	0	0
+728	4	6515	3q1nb1/1rp3r1/3Pq3/b4kp1/NQP1pn2/4rn2/Q1PQ1N1R/RKrQ4 w - - 0 1	illegal	No possible last move, all moves rejected	30.2471	4	N4_RETRO_ENH	553.10	0	0	0	0	0	1
+729	4	6571	1R1r3n/2P1Nk2/1Q1R1r2/3br2P/P1Br1n2/PqB2NQ1/1R1R1b2/1Nqn1K2 b - - 0 1	unknown	unknown	19.6851	0	PASS	23.80	0	0	0	0	0	0
+730	4	6618	1q3nK1/1k1b3B/r3p1QB/1bBRBN2/p2B4/b6n/P1bB3p/N1r1RB1N b - - 0 1	unknown	unknown	9.3800	0	PASS	49.90	0	0	0	0	0	0
+731	4	6667	QNBn1R1n/4rb2/1Q1KBP2/1PPn4/RqrP1r1b/Pkr2p2/1BN5/2Q5 w - - 0 1	illegal	No proof kernel	22.0350	3	N3_CHAIN_DP	187.40	0	0	1	1	0	1
+732	4	6673	2N5/PBbq3n/q2Nnk2/5nn1/1NB5/RqB2R2/PQ2p2r/Kb1Rqr1r b - - 0 1	unknown	unknown	29.3522	0	PASS	26.20	0	0	0	0	0	0
+733	4	6850	1q1QR1QN/3r1bN1/n1q1N2n/5pQ1/3r2BK/bk2b1N1/bN1B1B2/2r3q1 w - - 0 1	unknown	unknown	9.1043	0	PASS	37.50	0	0	0	0	0	0
+734	4	6861	8/pPn2n2/1PqnNq2/2Qnq1B1/4NBKn/1B4B1/rNn1r3/k2b2bR b - - 0 1	unknown	unknown	8.4696	0	PASS	22.70	0	0	0	0	0	0
+735	4	6983	2RbrQ1B/q2qPN2/k1b5/3Bn1QR/b2pN3/1Q1n1P1Q/r1b2bQ1/KB6 w - - 0 1	illegal	No proof kernel	15.9290	3	N3_CHAIN_DP	822.60	0	0	1	1	0	1
+736	4	6990	2N4k/P3bR2/N1B2r2/nbQ1Bp1K/2Qp1bp1/2N2P2/n1r2BqQ/3N1Q1b b - - 0 1	unknown	unknown	20.0025	0	PASS	380.80	0	0	0	0	0	0
+737	4	7013	QN1K1B2/1b5q/pn1N3R/2r1n1p1/1p2Pb1R/pP1n2k1/2PqB1R1/1r1r2R1 b - - 0 1	illegal	No possible last move, all moves rejected	6.4200	3	N3_CHAIN_DP	164.00	0	0	1	1	1	1
+738	4	7023	2R3b1/2q1rp2/1bRP2bq/N1rn1p2/QBr4k/1K1NrP2/nnB2N2/4Nn2 b - - 0 1	unknown	unknown	12.3559	0	PASS	19.00	0	0	0	0	0	0
+739	4	7164	B2N2NB/pQ2N2N/b6q/n2r2R1/R1b1nK1n/1n2QP1R/2n1pB2/1k1Q4 b - - 0 1	unknown	unknown	11.4747	0	PASS	433.90	0	0	0	0	0	0
+740	4	7211	Q7/R2nQ1nk/rNB5/1RBpq2q/P2N2q1/1QQq1N1R/q3Q3/4Qb1K b - - 0 1	unknown	unknown	10.6445	0	PASS	217.90	0	0	0	0	0	0
+741	4	7290	nKBn4/N1r1rP1p/2B1q2B/1NPb1Q2/4QR1n/2nk2BR/3N3b/Bq4R1 b - - 0 1	illegal	No possible last move, all moves rejected	7.0695	4	N4_RETRO_ENH	41.80	0	0	0	0	1	1
+742	4	7305	4r3/8/R2PRRQb/N4Q1q/KB3BB1/nQ1bN1rr/rp1Nk3/3q1qQ1 b - - 0 1	unknown	unknown	43.2774	0	PASS	31.50	0	0	0	0	0	0
+743	4	7352	1r2BB2/2K1ppN1/4PP1q/k1Q2bQb/r1P5/1b2n2Q/p1Brp2Q/5bN1 b - - 0 1	unknown	unknown	35.7050	0	PASS	1351.30	0	0	0	0	0	0
+744	4	7389	kq1QRn2/2Pnrn1K/q1b2p1p/3NR3/4PQB1/3n2r1/2Rb1n2/2Q1r1q1 w - - 0 1	unknown	unknown	9.2955	0	PASS	517.10	0	0	0	0	0	0
+745	4	7418	4b1q1/N4P1B/2bKQBR1/7k/2rb2Rb/2N2pn1/B2Rnr1b/NqB1n2n w - - 0 1	illegal	No proof kernel	12.3289	3	N3_CHAIN_DP	391.60	0	0	1	1	0	1
+746	4	7425	r3B3/r1b3pB/b1n1k1N1/q1n4q/3BRr2/2Qp1Rrb/1QN2pR1/1r2QK2 b - - 0 1	unknown	unknown	16.4141	0	PASS	18.70	0	0	0	0	0	0
+747	4	7437	1b1b4/4N3/P2rQKb1/1B5q/1B3QBp/2N1NBR1/1p1prqN1/R1q1r1k1 b - - 0 1	unknown	unknown	12.6406	0	PASS	1170.00	0	0	0	0	0	0
+748	4	7551	3rBQ2/1rBNb1b1/1Kp1qR2/4R1nR/2NnR3/3P1pp1/b1R4p/1n2Bkr1 w - - 0 1	illegal	No proof kernel	15.1619	3	N3_CHAIN_DP	521.90	0	0	1	1	0	1
+749	4	7633	1BQ2N2/2B1p3/NpnR1r1p/1nnqP1Q1/1R5b/r1nb2P1/b2R1R2/K3n1k1 w - - 0 1	unknown	unknown	8.8230	0	PASS	33.30	0	0	0	0	0	0
+750	4	7651	3qn3/1pPr3p/1b2kB1n/nNR2nR1/B5b1/1N2r2R/B3b2K/qR2RQR1 b - - 0 1	unknown	unknown	26.3053	0	PASS	62.00	0	0	0	0	0	0
+751	4	7668	5n1r/QbNN1q1B/qPR1nR1Q/2p5/1B4kR/1p2b3/1Kn3r1/r1Bq1Bn1 b - - 0 1	illegal	No proof kernel	13.3983	3	N3_CHAIN_DP	383.40	0	0	1	1	0	1
+752	4	7701	q1R5/Br4kb/1PRB2B1/1Qp1N3/1Nrn1n2/1n1n1P2/1KP2Pr1/2B2rBn w - - 0 1	illegal	No proof kernel	20.7853	3	N3_CHAIN_DP	311.50	0	0	0	1	0	1
+753	4	7746	1rnn1K2/br3pr1/1N1P1P1b/1Q4N1/2RpRN2/2p1B2b/1qPP1B2/2q1k1NQ b - - 0 1	illegal	No possible last move, all moves rejected	5.1714	3	N3_CHAIN_DP	171.00	0	0	1	1	1	1
+754	4	7849	4Q2Q/rB4B1/1Q1NPRpq/b1R2Q2/1pPk4/2r2n1n/1nbb3R/K2b2NR b - - 0 1	unknown	unknown	11.8996	0	PASS	32.20	0	0	0	0	0	0
+755	4	7914	Rqrb3Q/B1bB2n1/N1nb4/2q2nN1/2r4P/1N2R2p/kBQq3P/r4K1R w - - 0 1	illegal	No possible last move, all moves rejected	34.9697	0	PASS	42.50	0	0	0	0	0	0
+756	4	8064	B1k3RN/R1qnRR2/7B/b1NQBb1r/Pr6/nb6/2b1RB1P/Kb1n2n1 b - - 0 1	unknown	unknown	7.5991	0	PASS	24.60	0	0	0	0	0	0
+757	4	8072	2R1kN1Q/1Qp4b/1p1R1KbB/2r3B1/2q3B1/nN3QQ1/1n1n2B1/br4Rr b - - 0 1	unknown	unknown	18.3743	0	PASS	46.20	0	0	0	0	0	0
+758	4	8073	rQ2NRNr/1n1bqrqp/1K1b3P/1RR5/3r1qk1/1n1pb1B1/2NN3Q/2b5 b - - 0 1	unknown	unknown	14.3657	0	PASS	117.50	0	0	0	0	0	0
+759	5	121	1rqb3R/p4rN1/q1q2P1N/B1n1K3/4N1B1/2n1bQnn/1kn3N1/3R2NN w - - 0 1	unknown	unknown	7.9370	0	PASS	29.20	0	0	0	0	0	0
+760	5	178	N2B2n1/3P1BK1/1Q1R1BpP/1R6/3rPkqb/2pr2qb/2r3n1/1qRNb2Q w - - 0 1	unknown	unknown	10.0357	0	PASS	24.30	0	0	0	0	0	0
+761	5	181	2kb2Bn/p1p2PB1/r1b5/2P1Bp1K/qR5p/R6N/1bB1PPb1/BQ1R2N1 b - - 0 1	illegal	No proof kernel	13.6467	3	N3_CHAIN_DP	74.10	0	0	1	1	0	1
+762	5	217	Q2q4/RK1Nn2r/1pB3BQ/R7/1r1Rn3/5nqP/b2PBP1q/N2n2Nk w - - 0 1	unknown	unknown	6.7446	0	PASS	324.90	0	0	0	0	0	0
+763	5	288	N4r2/p1PrRP1b/3r1nRN/1KNBn2b/1bp4k/1Q3q2/PP2q3/2R2BB1 b - - 0 1	unknown	unknown	10.7812	0	PASS	248.50	0	0	0	0	0	0
+764	5	386	b1R4K/rbP2q1R/qp2N1qn/3nN3/2B1qQ2/B2RnNb1/1rn1Nk1P/8 b - - 0 1	unknown	unknown	8.0934	0	PASS	31.30	0	0	0	0	0	0
+765	5	430	q1BR1B1B/3q3b/Nkbbq2n/4Nn1P/3q3b/Pr2qnQ1/1rb2K2/3R2Q1 w - - 0 1	illegal	No possible last move, all moves rejected	1.8378	4	N4_RETRO_ENH	53.70	0	0	0	0	1	1
+766	5	564	nq1Q4/1Rr1N2r/1P1B1n2/1b4pr/3qq2b/Nq1B3B/p1RBB3/1rKN2k1 w - - 0 1	unknown	unknown	10.3894	0	PASS	31.10	0	0	0	0	0	0
+767	5	581	RNr5/Qqp2BP1/3N3p/p7/2BrQ1QK/Nn1R1pbP/r4p2/B1R2bk1 w - - 0 1	unknown	unknown	30.3120	0	PASS	558.40	0	0	0	0	0	0
+768	5	598	N1RrBr2/1P2p2p/R3B1N1/q5qP/2r1N1P1/1r2n3/1N2r1qk/2KNB2b w - - 0 1	unknown	unknown	14.9245	0	PASS	298.70	0	0	0	0	0	0
+769	5	701	b1N2nk1/B4RPR/pN1br1q1/B1r3RQ/3Q2r1/pPn5/3p1Bq1/3B1KB1 w - - 0 1	illegal	No proof kernel	13.8293	3	N3_CHAIN_DP	307.00	0	0	1	1	0	1
+770	5	704	Bb3R2/Qpnnpp2/1r2n3/K3kb2/2Q1PRr1/4r3/3RRPNN/1q1B2rn b - - 0 1	unknown	unknown	7.0222	0	PASS	16.20	0	0	0	0	0	0
+771	5	720	1n1NB1r1/q1rq3p/1B1P4/1N1P3K/rqk3R1/q1P2nPQ/N1P2rP1/b7 b - - 0 1	illegal	No extended proof kernel	183.9940	0	PASS	265.90	0	0	0	0	0	0
+772	5	800	4n1B1/kp2r3/4BRnN/2R2R1p/3Rp1Q1/1P1rb1n1/3B2N1/2bKnbBB w - - 0 1	unknown	unknown	12.1746	0	PASS	120.80	0	0	0	0	0	0
+773	5	825	1Q1n2nN/1b3n2/BP3pRR/2kNr2N/4PB2/5PQp/qb2rp1P/qn3K1B b - - 0 1	illegal	No proof kernel	5.9708	3	N3_CHAIN_DP	9.80	0	0	1	1	0	1
+774	5	900	1q4RR/nr4Q1/3KNP1r/Pr1Q1R2/k3b1NB/3B2Q1/q3B1b1/1qb1n2b w - - 0 1	unknown	unknown	16.1550	0	PASS	22.70	0	0	0	0	0	0
+775	5	951	1qnK1R2/2RRP1q1/1r3QPq/p4B1R/1B1B3r/1kN2r1b/b6b/rrr5 b - - 0 1	unknown	unknown	9.7859	0	PASS	1142.10	0	0	0	0	0	0
+776	5	994	B2k4/1Bb1n2n/QR5Q/BR2Bn1p/K1p2B2/pB3q1r/NB1Nr2N/1b5R b - - 0 1	unknown	unknown	7.5510	0	PASS	33.70	0	0	0	0	0	0
+777	5	1059	b2b4/1PR2qq1/B2QR3/1PQnn2P/Nrn5/5pB1/N1R3B1/1n1KnQrk b - - 0 1	unknown	unknown	14.2423	0	PASS	49.10	0	0	0	0	0	0
+778	5	1235	2R1rbnr/b3pbP1/k3q2p/B1B2P2/pB1Q3B/RBN1KN2/r1QQ4/n7 w - - 0 1	unknown	unknown	10.9239	0	PASS	24.20	0	0	0	0	0	0
+779	5	1254	Q4NnQ/P1kp2B1/1b1q1N1b/B1pP3R/2p1pR1r/2Pb3n/bq3Q1N/5K2 w - - 0 1	illegal	No proof kernel	15.2909	3	N3_CHAIN_DP	331.60	0	0	0	1	0	1
+780	5	1288	2nBnr1N/2Q1P1k1/1b3Nr1/4pP1Q/1b1QPQR1/3q2nK/PR4b1/2qn1b2 w - - 0 1	illegal	No possible last move, all moves rejected	4.1578	3	N3_CHAIN_DP	357.60	0	0	1	1	1	1
+781	5	1330	1N3Q1K/2N4b/p2n1BRR/P2p2p1/rbnn4/QP5p/3r2kN/n2n1RB1 w - - 0 1	unknown	unknown	17.3407	0	PASS	630.20	0	0	0	0	0	0
+782	5	1378	2k1q2r/b1N5/qBb3BN/2NRP3/1r3p1K/2qr1q2/2PPnR2/2bnQB1R w - - 0 1	illegal	No proof kernel	15.3558	3	N3_CHAIN_DP	252.60	0	0	1	1	0	1
+783	5	1441	2rn1QK1/3qp1RQ/QBRB4/5N1b/RP2Bk2/p2R2p1/B2bB3/4nbb1 b - - 0 1	unknown	unknown	71.5626	0	PASS	684.30	0	0	0	0	0	0
+784	5	1540	1bN2BrQ/n1P5/NR1b4/P4KPq/2P3n1/1bqR1kB1/n1q5/r2qb1Q1 b - - 0 1	unknown	unknown	24.2637	0	PASS	34.00	0	0	0	0	0	0
+785	5	1625	4k2N/bNr1q3/q3N2n/1p1np3/6b1/BBBNN1K1/1R1RNrPq/4n1QN w - - 0 1	unknown	unknown	11.1444	0	PASS	1559.10	0	0	0	0	0	0
+786	5	1660	qq1B1Q1n/2n4p/2Pr1bB1/1B2pR2/n1pp1P1B/2N1N2k/Q1N1b3/K3q3 w - - 0 1	unknown	unknown	202.3652	0	PASS	756.90	0	0	0	0	0	0
+787	5	1739	1N1r2q1/q2p1P2/2rRB1p1/pQ2RBr1/1N3Bq1/Np2QQP1/3P1nn1/2k3K1 w - - 0 1	unknown	unknown	9.1167	0	PASS	244.20	0	0	0	0	0	0
+788	5	1763	rR2Kr1Q/1N2BNB1/Q1Q2R1N/1B1p1nnp/2bkN3/2r4P/1n1p2q1/1r2b3 w - - 0 1	illegal	No possible last move, all moves rejected	3.6319	4	N4_RETRO_ENH	37.30	0	0	0	0	1	1
+789	5	1777	6bb/pQB1r3/Q3PqrN/2rb2Q1/3krb1P/P2N1P2/Bp1Q1n1n/R2K4 w - - 0 1	unknown	unknown	11.2070	0	PASS	320.50	0	0	0	0	0	0
+790	5	1843	b1B1R1b1/5BP1/5qQ1/q1nQ4/2npNp2/1rrB1rB1/4B1P1/R2Kqq1k w - - 0 1	illegal	No possible last move, all moves rejected	70.1360	4	N4_RETRO_ENH	438.40	0	0	0	0	1	1
+791	5	1856	nb1b4/qB6/p1Qq4/1NbP3P/1Pn2nP1/2Rr4/kN2b1bq/2Kr1bQ1 w - - 0 1	unknown	unknown	37.2817	0	PASS	129.30	0	0	0	0	0	0
+792	5	1858	1k1q4/3Bp1NP/2PQ1bRN/p2p1Q1N/1q3r2/1RprQ1K1/2PP3n/q3B2r b - - 0 1	unknown	unknown	14.8980	0	PASS	203.60	0	0	0	0	0	0
+793	5	1942	4b1qB/r2B2bk/3nQ3/1PrQKR2/r1Q2n2/bbR3NB/1Q1b4/1NB1n1N1 w - - 0 1	unknown	unknown	10.1060	0	PASS	51.30	0	0	0	0	0	0
+794	5	1983	1nqB1b2/Np1P3r/1q1Q2nN/kBQ3n1/6q1/Bb2BB1R/2RN4/r1qb2K1 w - - 0 1	unknown	unknown	7.8624	0	PASS	27.30	0	0	0	0	0	0
+795	5	2056	R1rbB2N/B4n2/4B3/Pp1rbr1K/n1kpr1pp/7Q/1q1P2PQ/RB4n1 w - - 0 1	unknown	unknown	14.6468	0	PASS	500.30	0	0	0	0	0	0
+796	5	2150	3RB2n/P1pPrB2/2kb2RK/2r1nb2/1PP2p1n/1pr3RR/1Qq2B2/2N3R1 b - - 0 1	illegal	No proof kernel	18.3897	3	N3_CHAIN_DP	204.40	0	0	1	1	0	1
+797	5	2171	Q3bnN1/3BPk1r/1N1BbpR1/3r1N1B/nbr2P2/Rrb5/1RQ1BP2/6K1 w - - 0 1	illegal	No proof kernel	16.1992	3	N3_CHAIN_DP	125.50	0	0	1	1	0	1
+798	5	2199	6N1/2Nb1kQ1/pbn2bq1/rb1r1R2/B6P/2q1B3/R3bBpP/1KRrBn2 b - - 0 1	unknown	unknown	17.9838	0	PASS	33.20	0	0	0	0	0	0
+799	5	2300	1nQQNbr1/Qr2Q2p/6R1/3q2BB/1n1kpb1q/5QRB/3pP1NP/1b1Q2K1 b - - 0 1	unknown	unknown	7.0891	0	PASS	17.00	0	0	0	0	0	0
+800	5	2449	3nn1r1/B2r4/nR2qr1n/nP4p1/2B1B2b/p2bK2N/PQNr1Qr1/1k3B2 b - - 0 1	unknown	unknown	10.8887	0	PASS	122.80	0	0	0	0	0	0
+801	5	2503	1N6/1p2B1P1/PNQb2Kn/1R4b1/5Nr1/R1Rn1B1P/R1r2rqk/r4nN1 b - - 0 1	unknown	unknown	18.0436	0	PASS	392.70	0	0	0	0	0	0
+802	5	2521	1R1BRr2/5Q1N/P2P4/1Bp1B1B1/r2B2K1/3b2pp/bn1nPP1b/1Rq1k1N1 w - - 0 1	illegal	No proof kernel	14.5843	3	N3_CHAIN_DP	85.20	0	0	1	1	0	1
+803	5	2629	2k1B1KN/1ppn3p/Q1p2qr1/4pQ1n/nP5P/rQN5/p2Br2N/2R1b2Q w - - 0 1	illegal	No proof kernel	10.4051	3	N3_CHAIN_DP	2073.90	0	0	0	1	0	1
+804	5	2635	RQ3kN1/pb2r3/1B3p2/3PQ2q/qqBrN2n/3rb1QK/1Bq2P1Q/4b2n b - - 0 1	unknown	unknown	8.0216	0	PASS	1277.90	0	0	0	0	0	0
+805	5	2695	2b1K3/1B5n/1bQ1k1P1/4nR2/3q4/b1Q1n1rb/NNrpP1Nb/1nrQ2R1 b - - 0 1	unknown	unknown	13.5921	0	PASS	33.80	0	0	0	0	0	0
+806	5	2698	1n1bb1Rr/1Br2N1R/2bP1qRQ/2b4p/2pbPn1B/2P3nB/K1R4P/5kN1 b - - 0 1	illegal	No proof kernel	10.3089	3	N3_CHAIN_DP	230.80	0	0	1	1	0	1
+807	5	2703	3n2qQ/4rN1Q/2q1B1RN/1rRn2b1/BQ3B2/BnN2q1b/K3pNn1/2B3k1 w - - 0 1	unknown	unknown	7.0995	0	PASS	33.20	0	0	0	0	0	0
+808	5	2780	3bk2n/1P1rqq1N/1b3q2/1R1PpB2/Q2BB3/K2N1P1p/B3Nr2/B3nN2 w - - 0 1	unknown	unknown	14.3007	0	PASS	367.00	0	0	0	0	0	0
+809	5	2985	1Bn3K1/r5bN/B1Q4p/3Q2Q1/Q1Bq1N2/2rb4/1n1PqkNn/RbN2Q1R b - - 0 1	unknown	unknown	8.3146	0	PASS	26.70	0	0	0	0	0	0
+810	5	3355	3Kb3/1Np5/1N1b2qQ/rnRB4/1B1BpQ2/pQ2R1b1/R1NN2RQ/1nk1r3 w - - 0 1	unknown	unknown	9.5515	0	PASS	38.00	0	0	0	0	0	0
+811	5	3356	r5QR/1B1Bkrr1/6Nq/2P1bP2/3nBp2/1n5p/R1q1Qb1N/1bn2Kn1 b - - 0 1	unknown	unknown	13.8146	0	PASS	489.60	0	0	0	0	0	0
+812	5	3378	2Q1QQ1N/K1p3pB/N3nqQN/3RB3/1pn2r1k/4N3/bQp1N1n1/8 w - - 0 1	unknown	unknown	29.1359	0	PASS	26.90	0	0	0	0	0	0
+813	5	3546	Nqr1b1n1/3P1q1B/2bP1Q1P/3PNnP1/1r1b4/1P1nR3/2kB1NbK/1Q2R3 b - - 0 1	illegal	No proof kernel	30.9642	3	N3_CHAIN_DP	108.30	0	0	1	1	0	1
+814	5	3582	N1BQN2n/2b1P2b/1pb2B2/P2b3b/1B5P/2N1Q3/1nRK2bk/2rR1bb1 b - - 0 1	illegal	No proof kernel	314.8605	0	PASS	1155.50	0	0	0	0	0	0
+815	5	3605	B2nq1B1/p1q1R1p1/3B4/4Q2B/bqbq2PK/N2QQ1n1/kp3bq1/N2R1r2 w - - 0 1	illegal	No proof kernel	20.6573	3	N3_CHAIN_DP	437.50	0	0	1	1	0	1
+816	5	3627	2kN3q/p3R2p/RR3R1Q/1np2nB1/rr1Nr1b1/1PrK2Q1/1r2R3/B4Q2 w - - 0 1	unknown	unknown	15.8960	0	PASS	805.10	0	0	0	0	0	0
+817	5	3650	n2qq3/kpRq3p/4rN1R/1Q1b2BQ/2b4q/bq2B1N1/R2KB3/n4R1N b - - 0 1	unknown	unknown	8.8319	0	PASS	39.20	0	0	0	0	0	0
+818	5	3668	KB2k3/R4NQ1/2p1NQ2/1b2bBRr/QPbQ1nP1/2P2b2/1n3pP1/2q2br1 b - - 0 1	illegal	No proof kernel	23.2230	3	N3_CHAIN_DP	337.10	0	0	0	1	0	1
+819	5	3688	N1Bn4/2p1N1p1/qRB1N1K1/r2pN3/1q1p4/2r1Q1BR/1pP3k1/RR6 b - - 0 1	unknown	unknown	10.1512	0	PASS	29.40	0	0	0	0	0	0
+820	5	3710	1r1N1BRQ/3qb1bn/Q4p2/8/N2nbK1Q/qN3QPb/QNq4q/r6k b - - 0 1	unknown	unknown	8.4611	0	PASS	592.60	0	0	0	0	0	0
+821	5	3727	1NKNR2Q/R2N2Pp/1k2pN2/5p2/BnPq1R2/4P2q/3QRr2/2b1br2 b - - 0 1	unknown	unknown	17.7693	0	PASS	30.10	0	0	0	0	0	0
+822	5	3842	q2K4/1b2r1NR/rBp5/N1N1P1n1/b2kPQR1/RB2bb2/1n3nB1/N1N1b3 w - - 0 1	unknown	unknown	9.6017	0	PASS	29.60	0	0	0	0	0	0
+823	5	4040	1b1B4/2q3R1/P1R1p1K1/Np1Npn1N/1b1n1BB1/k1n4q/2Q1Nb1Q/5r1Q b - - 0 1	unknown	unknown	12.7515	0	PASS	846.80	0	0	0	0	0	0
+824	5	4110	N1NnqNr1/rB2Qn2/1rQR4/q4r2/1Rrnrk2/2R4p/r1Q5/BK3R2 b - - 0 1	unknown	unknown	10.1690	0	PASS	737.40	0	0	0	0	0	0
+825	5	4132	4Q1rk/1np2r2/n1p2NnK/R1q3Q1/2q5/p3b1p1/r1RRbBR1/BN2R3 b - - 0 1	unknown	unknown	14.5188	0	PASS	28.70	0	0	0	0	0	0
+826	5	4157	3qB3/N1Bbnpbq/b2r1pNN/5nrK/1Rr5/Q1P4R/N2b1P2/4kbr1 w - - 0 1	unknown	unknown	6.7040	0	PASS	22.30	0	0	0	0	0	0
+827	5	4163	4B1qQ/B1BB2nQ/2n2RP1/Q2qp1bR/1N6/r2Nn1Nb/1Nr3pk/K6n w - - 0 1	illegal	No proof kernel	14.7315	3	N3_CHAIN_DP	478.70	0	0	1	1	0	1
+828	5	4175	3n1N2/2PNnqQP/1r2B2K/2q3n1/n1pq2Rb/1b1Pp3/pbP4R/4k1BR b - - 0 1	illegal	No proof kernel	26.1231	3	N3_CHAIN_DP	237.30	0	0	1	1	0	1
+829	5	4189	1r1Rb3/2bnp1b1/8/Qq2pk1n/3QR1R1/Q3r1Qp/K1NqrN1R/4rq2 w - - 0 1	unknown	unknown	17.2240	0	PASS	137.90	0	0	0	0	0	0
+830	5	4252	2b1qRN1/1B1rN1bR/N1b1r3/q3r1BN/p2K2p1/q3n1Q1/P1kB4/r3n2Q w - - 0 1	unknown	unknown	9.5708	0	PASS	28.60	0	0	0	0	0	0
+831	5	4272	Q5br/1N2BRp1/2Nr2RN/b7/npk1NQ1b/5PQ1/p2B4/1bKR1n1n w - - 0 1	unknown	unknown	207.1484	0	PASS	1046.90	0	0	0	0	0	0
+832	5	4347	2r1Qrk1/2B2P2/2Q1R1N1/1b1pPnb1/BNpP2RN/K1P2p2/1r2QnPq/1q6 b - - 0 1	illegal	No possible last move, all moves rejected	11.9618	3	N3_CHAIN_DP	127.80	0	0	1	1	0	1
+833	5	4372	q1r2b2/Qbn4K/P2kpR2/p3nPNp/nq1N1Q2/B1BB4/rn2P3/1R1Q4 b - - 0 1	illegal	No proof kernel	16.4915	3	N3_CHAIN_DP	226.90	0	0	1	1	0	1
+834	5	4565	1Q1bRn1q/1B2nB1N/5pq1/p3Q3/1Qbr2rq/1P3r2/3Bk3/bNKRq2b b - - 0 1	unknown	unknown	8.6377	0	PASS	28.90	0	0	0	0	0	0
+835	5	4599	6B1/3qn1q1/2BB1Qk1/PN1rQn1q/2n2R2/B7/3q1q1P/Br3BNK b - - 0 1	unknown	unknown	11.1243	0	PASS	35.80	0	0	0	0	0	0
+836	5	4690	1Q4KB/2r1knp1/N1nqNR1p/Q5qR/2r1B3/1Qb2Q2/1r2b1np/2q4B b - - 0 1	illegal	No proof kernel	901.1680	0	PASS	427.10	0	0	0	0	0	0
+837	5	4722	nN1r1B1b/3N2P1/K2nrQn1/1NppQ1q1/4P1P1/1P2Bq2/3r1n2/3k1n2 w - - 0 1	unknown	unknown	38.0195	0	PASS	343.60	0	0	0	0	0	0
+838	5	4727	7R/RQN2kn1/5bB1/4qNqP/p2R1q2/r2Pb2Q/4b1QB/RKb1R1b1 b - - 0 1	unknown	unknown	70.0258	0	PASS	924.90	0	0	0	0	0	0
+839	5	4790	4b1r1/3NBR2/2Pr1rQR/1RK3Q1/p2N3n/P1PQN2p/k2n4/1n1qb2n b - - 0 1	unknown	unknown	24.9653	0	PASS	30.90	0	0	0	0	0	0
+840	5	4848	8/p5K1/1r1RR2P/qP2nk2/1qqR1q2/1rp1pB2/1N1Qq2B/R2R1bBn w - - 0 1	unknown	unknown	31.1594	0	PASS	616.90	0	0	0	0	0	0
+841	5	4921	5b2/1q1nr2R/n1r5/1b2B2P/qnRK1B1p/P1qQ2NP/1Nr1P3/1kB2N1N w - - 0 1	illegal	No proof kernel	19.9916	3	N3_CHAIN_DP	436.00	0	0	1	1	0	1
+842	5	5024	Q6B/1kp1Nn2/r2RPPP1/rN3R2/Nb5n/qNb1P2n/B4rbK/1B5n b - - 0 1	illegal	No proof kernel	27.1788	3	N3_CHAIN_DP	288.00	0	0	1	1	0	1
+843	5	5051	3bn3/6BN/QBr3BN/qp2Q3/k1q2npp/8/b1pn1K1P/r1nQRQq1 w - - 0 1	unknown	unknown	65.8626	0	PASS	148.70	0	0	0	0	0	0
+844	5	5138	B1B1kb1b/bN5p/3BBn2/qP1Q1BNb/qR4Q1/RnP3rN/1K4n1/4r3 b - - 0 1	unknown	unknown	16.1041	0	PASS	30.00	0	0	0	0	0	0
+845	5	5166	3q1Q1K/R1p1nN2/2QR2n1/n1rNr1b1/b1BN1b2/n4PQQ/Br3B2/k7 w - - 0 1	unknown	unknown	25.8554	0	PASS	27.00	0	0	0	0	0	0
+846	5	5189	R2BnQ1B/p1N3Pn/7K/PqB3pR/NRk2q2/8/r2n2BQ/rbnB2N1 b - - 0 1	unknown	unknown	18.3843	0	PASS	148.20	0	0	0	0	0	0
+847	5	5231	2B1BR2/1rp2p1N/6p1/n2nk1q1/r1Q1N1rR/2Qb2q1/1BQ2nq1/3NK1bQ b - - 0 1	illegal	No possible last move, all moves rejected	3.1684	4	N4_RETRO_ENH	48.90	0	0	0	0	1	1
+848	5	5232	8/q1bQ4/1r2BPkr/2KR1N2/1pnrQqNq/b1n4b/2r1p1RQ/4n1N1 b - - 0 1	unknown	unknown	32.0607	0	PASS	21.90	0	0	0	0	0	0
+849	5	5265	7r/p3Bp1n/2rr1RB1/PKb5/1B1k2Br/1QN4B/nbq1R1QQ/3br3 w - - 0 1	unknown	unknown	15.4067	0	PASS	22.10	0	0	0	0	0	0
+850	5	5384	Q2RRnBB/bN1kr1q1/5pN1/2r2R2/2r1r1n1/3NNPnn/1Q1b2b1/K5B1 b - - 0 1	unknown	unknown	7.2011	0	PASS	26.00	0	0	0	0	0	0
+851	5	5409	KNqbr2q/nR1NBr1b/3p4/3RrN1p/q2r1QR1/1kPPBn1r/8/7B b - - 0 1	unknown	unknown	10.9604	0	PASS	24.80	0	0	0	0	0	0
+852	5	5495	1q5R/nb1R1K1B/4Q2k/q3q1BB/qN1bP1Qb/1qB3B1/4nQ2/1rQ1N1r1 b - - 0 1	illegal	No possible last move, all moves rejected	3.0709	4	N4_RETRO_ENH	47.00	0	0	0	0	1	1
+853	5	5530	2R1B2r/Qqbb1q2/3pbr1B/P1p4P/b7/2n1Rqk1/5RBb/NQ1nK1N1 w - - 0 1	illegal	No proof kernel	12.5187	3	N3_CHAIN_DP	384.50	0	0	1	1	0	1
+854	5	5570	3b4/Q1R2n1K/2qq4/q2N1P2/BP3Bpp/Nprbn1Pk/1RPQ3Q/2N4Q b - - 0 1	illegal	No possible last move, all moves rejected	5.2117	3	N3_CHAIN_DP	612.40	0	0	1	1	1	1
+855	5	5624	1r2n1r1/nBRb4/BK2n1r1/BR2R1P1/4R2P/3N2pp/r2k2P1/Nb1qbr2 b - - 0 1	illegal	No proof kernel	23.1582	3	N3_CHAIN_DP	1436.90	0	0	1	1	0	1
+856	5	5703	2BNQ3/4qpNR/2n1p1P1/1NpQ4/3r1bbB/2RrPBb1/4K1b1/2br2kR b - - 0 1	unknown	unknown	11.2099	0	PASS	34.90	0	0	0	0	0	0
+857	5	5710	B1nr1b2/2K5/2n3rP/P2pq1q1/1n1bNr2/pp4NQ/b1kB2N1/RRq1B3 w - - 0 1	illegal	No proof kernel	15.8707	3	N3_CHAIN_DP	772.90	0	0	1	1	0	1
+858	5	5712	bB1N1R1b/1q2P3/1r4R1/n1PB1n2/1Q1qPrpk/4r3/nn2r1B1/KB2n3 w - - 0 1	unknown	unknown	10.8771	0	PASS	651.00	0	0	0	0	0	0
+859	5	5725	r3q1Bb/1n4k1/1RpR4/pn1QN2p/2Pq1p2/2R1r2B/2p2PNK/n1N2BB1 w - - 0 1	unknown	unknown	12.7103	0	PASS	29.90	0	0	0	0	0	0
+860	5	5904	qb1kQ1r1/2nBpK1p/3NB2r/NR1Rr3/5Rb1/qQ1Npr2/7B/N1r2n2 b - - 0 1	illegal	No possible last move, all moves rejected	14.0730	4	N4_RETRO_ENH	47.80	0	0	0	0	1	1
+861	5	5943	q1N1R3/3n1rNr/3B3k/P1b4r/RnQrKbR1/rb5q/B2rR3/5NNQ w - - 0 1	unknown	unknown	10.4400	0	PASS	38.70	0	0	0	0	0	0
+862	5	5977	8/2B1nBkB/1BrpP3/Q1b1n1N1/5Q1q/r1NrN1NK/b5rn/4qnB1 w - - 0 1	illegal	No possible last move, all moves rejected	47.2682	4	N4_RETRO_ENH	705.70	0	0	0	0	1	1
+863	5	5998	r4n2/2qnP3/Nb4K1/Q1pq2b1/qq3R2/1P1Br1kq/2Q1rp2/Q3Rb1Q w - - 0 1	unknown	unknown	20.5127	0	PASS	152.90	0	0	0	0	0	0
+864	5	6040	qRB1r3/2NNq3/b4B1R/1QB3p1/BR1p1b2/b2PnbQ1/rRP1KQ2/k7 w - - 0 1	unknown	unknown	8.2818	0	PASS	215.50	0	0	0	0	0	0
+865	5	6041	r2N1qR1/R2b2N1/B4PR1/Q5KQ/2b3nb/p1BkrN1N/PbN3r1/4b1N1 w - - 0 1	unknown	unknown	11.6449	0	PASS	33.30	0	0	0	0	0	0
+866	5	6059	2N2b1Q/N1KQB1r1/b1B3R1/4Rpq1/1Rbr1Q2/3nb1bQ/n2Brn1k/4R3 b - - 0 1	illegal	No possible last move, all moves rejected	17.5006	4	N4_RETRO_ENH	86.00	0	0	0	0	1	1
+867	5	6201	r1Q1q3/N5Q1/1BK5/RR1BP1p1/1NNbb1p1/2N3bp/5Q1r/nnkb1RQ1 w - - 0 1	illegal	No proof kernel	73.6182	3	N3_CHAIN_DP	390.30	0	0	1	1	0	1
+868	5	6324	NK3Q1B/1bR5/2pNBbNn/3Bnr2/2Q1qrP1/R4b2/5Pbk/2nb2Qb b - - 0 1	unknown	unknown	59.2790	0	PASS	26.70	0	0	0	0	0	0
+869	5	6374	n1nNRn2/b3B2R/N3pKbP/rpp1P1N1/p1n1N1k1/N3p3/Q1r5/bB6 b - - 0 1	illegal	No proof kernel	146.0949	3	N3_CHAIN_DP	165.50	0	0	1	1	0	1
+870	5	6556	rk1n1B2/p2NRR2/r1b3Nb/PP6/Q2n2BB/q2bB3/P3Rr2/2QB1bK1 b - - 0 1	illegal	No proof kernel	37.8388	3	N3_CHAIN_DP	64.60	0	0	1	1	0	1
+871	5	6855	2nB2qn/3B1nR1/1n1q2N1/N2qR1R1/8/1B1P1RQ1/b1rqrb1K/1nqk2b1 w - - 0 1	unknown	unknown	63.2441	0	PASS	47.70	0	0	0	0	0	0
+872	5	6860	2NB1qN1/3B2bk/1n1np3/q4qn1/N1Rp1pQ1/R3n2r/2r1PB1R/K1R2R2 b - - 0 1	unknown	unknown	33.7974	0	PASS	50.50	0	0	0	0	0	0
+873	5	6894	qrN1nK1B/5N2/2b1b3/N1Bk2q1/2pn2RR/2p1N2r/pr2Qb1R/1B1n3R b - - 0 1	unknown	unknown	31.0566	0	PASS	21.50	0	0	0	0	0	0
+874	5	6970	2B1Bb2/2P1qrB1/n1n2Q2/1B2prN1/b1Q3bK/RQ2R3/3Prr2/rBN4k w - - 0 1	illegal	No proof kernel	20.4499	3	N3_CHAIN_DP	250.00	0	0	1	1	0	1
+875	5	7010	3n4/3R1KNr/RrBbQR1p/RN3bpP/N5k1/P2B4/1B2r2B/q1b3qn w - - 0 1	unknown	unknown	23.1825	0	PASS	23.10	0	0	0	0	0	0
+876	5	7050	1n1K2n1/6N1/kpQpNN2/1b3n1R/n2Q1P1R/1rn1b1NR/5rp1/Bn4qB w - - 0 1	unknown	unknown	18.3747	0	PASS	26.30	0	0	0	0	0	0
+877	5	7060	b2B1N1Q/k3p1B1/ppPr1bRK/Q1br1bQ1/1n1NPrp1/2Q5/Pn6/6q1 b - - 0 1	unknown	unknown	15.5909	0	PASS	793.50	0	0	0	0	0	0
+878	5	7078	4N1B1/4n1r1/N2R1Br1/1q6/2bKp1kp/qNRn3r/1RPQP1q1/2rQNr2 w - - 0 1	unknown	unknown	13.6754	0	PASS	37.20	0	0	0	0	0	0
+879	5	7107	1b6/1bQR1r1Q/rbQb2qP/1B5k/3BB3/N4Nrr/bnQn2B1/2K2Rr1 w - - 0 1	unknown	unknown	15.5817	0	PASS	53.30	0	0	0	0	0	0
+880	5	7201	1n2R3/1NqNP1Rb/n2r4/r1ppb1r1/qr1PNbqB/NB6/2K2b2/3R2k1 b - - 0 1	unknown	unknown	21.1659	0	PASS	126.20	0	0	0	0	0	0
+881	5	7258	2b1RQB1/Q1q4R/1N1nnp2/1R1q1k2/5B2/P3bNr1/NK3n2/2rrNqnR b - - 0 1	unknown	unknown	7.9605	0	PASS	25.80	0	0	0	0	0	0
+882	5	7349	3QbQNb/2pP1Q2/2r1q3/3q3N/nqP2B1R/3B4/k1rRP1N1/qN2rB1K b - - 0 1	illegal	No proof kernel	75.9153	3	N3_CHAIN_DP	93.60	0	0	0	1	0	1
+883	5	7490	2nB4/3B2Q1/4PP1R/1pPrnqkp/1RqB3N/2bp2NB/3rb3/b5QK b - - 0 1	unknown	unknown	35.9438	0	PASS	22.20	0	0	0	0	0	0
+884	5	7522	2QBkBNR/1b4KB/1N1b1n2/NQ4n1/5b1b/1r1Nn1qq/2q3Rr/5bBB b - - 0 1	unknown	unknown	15.5772	0	PASS	29.00	0	0	0	0	0	0
+885	5	7523	N3qb2/1P1K3P/1RnQn1RR/n1P1b3/q2rk1pB/R2b1qP1/1N5b/4r2Q w - - 0 1	unknown	unknown	19.3643	0	PASS	23.50	0	0	0	0	0	0
+886	5	7582	5qQ1/P2rn2p/n2k1r2/N2B2Nn/1n4qK/3pNb2/1bR2RR1/BB1N1qQ1 w - - 0 1	unknown	unknown	16.5674	0	PASS	23.30	0	0	0	0	0	0
+887	5	7636	1K4bq/4BNrn/1p6/Pb2NBB1/2NQ1P1b/1R1B3b/kr3pnR/1b1qQ3 w - - 0 1	illegal	No proof kernel	13.2160	3	N3_CHAIN_DP	746.10	0	0	1	1	0	1
+888	5	7748	R5r1/7P/1r2BK1B/P1PRN3/k2Qp3/NqQ2bPR/Bnbn3n/bB5n b - - 0 1	illegal	No proof kernel	16.6692	3	N3_CHAIN_DP	155.80	0	0	1	1	0	1
+889	5	7773	r1BQQ1Rq/7p/n1nPq3/pbb3RP/PB2r2p/1b1N1q1P/2NR2N1/1k1K4 w - - 0 1	illegal	No proof kernel	18.8440	3	N3_CHAIN_DP	8.90	0	0	1	1	0	1
+890	5	7791	Rq3QN1/Pp2KP2/k2rBp2/1N2RP1n/q4Bp1/pP3Nq1/R1N2b2/2b4r w - - 0 1	illegal	No proof kernel	15.0560	3	N3_CHAIN_DP	168.70	0	0	1	1	0	1
+891	5	7793	k4qN1/B2P3b/5qpK/Nq3b1R/3B3n/QQb1Qr2/1r2n1Pq/1r1rR1R1 w - - 0 1	illegal	No proof kernel	12.3899	3	N3_CHAIN_DP	387.60	0	0	1	1	0	1
+892	5	7861	N1b4R/n2Nk2r/Nrb1B1qq/N2Pr3/Rq1Q4/1BrQ4/4nK2/1R3Q1Q b - - 0 1	unknown	unknown	12.2883	0	PASS	487.30	0	0	0	0	0	0
+893	5	7862	1Rnnq1Qb/RB1NQp2/1Pb2Pb1/NB4Q1/5r2/K7/b1Bbq2k/RB5r b - - 0 1	unknown	unknown	13.3095	0	PASS	33.60	0	0	0	0	0	0
+894	5	7881	1B2R1q1/pP2N1rn/Bk1Pq2q/1N1qbbB1/3n4/n1B2b1r/1K3P1Q/2b2R2 w - - 0 1	illegal	No proof kernel	8.8872	3	N3_CHAIN_DP	322.70	0	0	1	1	0	1
+895	5	7928	N3Br2/1nPr1NbP/N7/1nk5/4b1K1/qnB1r2r/RqQ3b1/1NnrN1R1 b - - 0 1	unknown	unknown	7.3321	0	PASS	32.30	0	0	0	0	0	0
+896	5	7964	4Qb2/k1nb3P/n2nB2B/3Q1bRR/1bq1NB2/Q1NrP1r1/1pK1R3/4br2 b - - 0 1	unknown	unknown	8.5702	0	PASS	25.20	0	0	0	0	0	0
+897	5	7991	Q1Rb3R/3pN1r1/nQ1B4/3P1K2/p1b3N1/P1pPRN1n/PpqBk1p1/5b2 b - - 0 1	illegal	No possible last move, all moves rejected	5.2413	3	N3_CHAIN_DP	245.60	0	0	1	1	1	1
+898	5	8085	RB4N1/2K2nQR/1nRnq1pb/1brN1n1B/N1k1B3/p1B3R1/2r1PQ1n/8 b - - 0 1	unknown	unknown	8.2132	0	PASS	30.90	0	0	0	0	0	0
+899	5	8150	2b5/2r1Q1Br/B1B1n2R/b1p3p1/1n2N3/KR1n1pN1/1Nq1q1kp/1R3q1b b - - 0 1	unknown	unknown	22.1625	0	PASS	22.00	0	0	0	0	0	0
+900	5	8189	4RRr1/1B1p4/QQ4r1/1Rp3BB/Qn2b3/pq1k3B/n2bN1qQ/5N1K w - - 0 1	unknown	unknown	59.8144	0	PASS	53.90	0	0	0	0	0	0
+901	5	8230	1N4K1/1r4r1/Qq2N2k/1Q2rp1P/3RQ3/bnp2rbR/2PP1nBp/3n1BB1 w - - 0 1	illegal	No proof kernel	17.9771	3	N3_CHAIN_DP	405.00	0	0	0	1	0	1
+902	5	8245	1R1Rr2N/1Kq1p3/RP2B1q1/4q1bb/Rp3n1k/3R1n2/P1bB3P/2Q2rr1 w - - 0 1	unknown	unknown	76.5965	0	PASS	523.90	0	0	0	0	0	0
+903	5	8263	1QB1n1RK/1R2rp1N/2P5/5bpk/3RrpN1/1rq2p1B/1B1n1bQ1/B1qb4 w - - 0 1	illegal	No proof kernel	25.7578	3	N3_CHAIN_DP	325.40	0	0	1	1	0	1
+904	5	8330	2q1b1q1/b3Knq1/1p4QB/qn4N1/nB2N1b1/B4R1B/PPrrP3/n5rk b - - 0 1	illegal	No proof kernel	7.4822	3	N3_CHAIN_DP	1564.30	0	0	1	1	0	1
+905	6	88	1n2rRrk/1b4rB/1BN2KP1/3Brq2/R1NnP2N/Qrq5/1p1b4/R3q2Q w - - 0 1	unknown	unknown	14.4162	0	PASS	138.70	0	0	0	0	0	0
+906	6	121	5N2/1Nk2N2/1NQ1R1Pb/2Rqq1BN/1Pr2P2/nn4Q1/b1B2pn1/3Rb2K b - - 0 1	illegal	No possible last move, all moves rejected	67.7007	4	N4_RETRO_ENH	1394.90	0	0	0	0	0	1
+907	6	123	3rbnb1/4RRB1/3r2p1/1P2q3/kpQ1q3/1qqQ3K/brQbB3/Nn2R3 w - - 0 1	unknown	unknown	9.9325	0	PASS	110.50	0	0	0	0	0	0
+908	6	190	rn1nk3/1nQ2rNq/2P4b/2p1R2b/2Np3R/3Q3K/1PN1PQ1p/QB1B2B1 b q - 0 1	illegal	No proof kernel	8.9907	3	N3_CHAIN_DP	38.70	0	0	1	1	0	1
+909	6	200	q3n1Qr/1B1R1N2/R3Bkrb/2bb1r2/3Np2p/pbb1BP1n/8/2N2KnR w - - 0 1	unknown	unknown	16.5819	0	PASS	19.40	0	0	0	0	0	0
+910	6	248	bk4nq/b2B2p1/1p2B2p/p1BrP1R1/P3NNr1/1Kr1P3/NN2nn2/6bQ w - - 0 1	illegal	No proof kernel	16.5065	3	N3_CHAIN_DP	278.20	0	0	0	1	0	1
+911	6	256	B1nk1N2/2pn2Qr/r7/2p1R2b/1B1rq3/pP1Bq1r1/1RP2QN1/1N2nKb1 b - - 0 1	unknown	unknown	12.7122	0	PASS	33.40	0	0	0	0	0	0
+912	6	365	N5r1/1NN2nb1/2brq1Bp/5ppK/4B1NP/k4PQ1/nR1rP2q/3n1Q1n w - - 0 1	illegal	No proof kernel	49.1812	3	N3_CHAIN_DP	321.20	0	0	0	1	0	1
+913	6	472	1B3B2/2Q3q1/1pN1N1Rn/1r2N2r/1RRK4/1P1bp1n1/1n2PbPn/BkN2B1b b - - 0 1	illegal	No proof kernel	3.5906	3	N3_CHAIN_DP	8.20	0	0	1	1	0	1
+914	6	535	3R1k1n/BRn1r1b1/3NnB2/1R2R1q1/3n4/PR1n4/NnB1n1rn/2b1B2K b - - 0 1	unknown	unknown	10.8504	0	PASS	506.50	0	0	0	0	0	0
+915	6	568	Q3b1n1/rB3p2/1bN5/3Bnk2/R3RPp1/K1Pr1nrQ/pb1qpP2/2Q5 w - - 0 1	unknown	unknown	41.1813	0	PASS	466.40	0	0	0	0	0	0
+916	6	574	q1b1q1r1/3RrR1P/5R2/4pBBp/3Rn1R1/2Bq1k1N/Q1N1nb1K/R1n1R3 b - - 0 1	illegal	No proof kernel	11.7350	3	N3_CHAIN_DP	537.30	0	0	1	1	0	1
+917	6	705	1Rn2Q1R/2Q1Q3/2qBN3/q1B1KR2/b1pp4/2brpP2/1n1P1P1N/2krqr2 b - - 0 1	unknown	unknown	13.5081	0	PASS	373.80	0	0	0	0	0	0
+918	6	838	B2RR3/Bpr1Rbqp/Pr3rr1/P5n1/3R1p1Q/1knRN3/5bK1/1b4bN w - - 0 1	illegal	Other	0.6502	1	N1_SEALED_CAP	1.30	1	1	1	1	1	1
+919	6	941	2B1r1N1/Bq1b1RN1/2p3pR/1qP4Q/3pQpqN/n2b3B/1k2n1rB/n3K3 w - - 0 1	unknown	unknown	14.0438	0	PASS	33.10	0	0	0	0	0	0
+920	6	974	bn3q2/nr1N3B/1n5b/kp6/P2QnP1P/3PKp2/RP1Nb1q1/2brN1B1 w - - 0 1	illegal	No proof kernel	17.5754	3	N3_CHAIN_DP	271.90	0	0	1	1	0	1
+921	6	1062	NQ3R2/rb1bK3/1b1b1NN1/3bPB1b/q6r/2n5/1k1rP1NB/3qN1n1 w - - 0 1	unknown	unknown	23.7695	0	PASS	49.70	0	0	0	0	0	0
+922	6	1071	3q2kB/4B2r/N3NK1p/rq1P4/1qP2R2/1bB1Q2b/pppRnq2/3B3Q b - - 0 1	unknown	unknown	43.9822	0	PASS	1405.80	0	0	0	0	0	0
+923	6	1131	3B1bn1/1n2QpNr/p1n1p3/Q1rk2NR/1p3p2/1RRb1Pr1/1N3q2/K3q2R w - - 0 1	illegal	No proof kernel	13.3375	3	N3_CHAIN_DP	109.60	0	0	1	1	0	1
+924	6	1222	n2N4/1NbR3B/KR1B1nR1/1ppbrr2/2rpQ3/3Rrrq1/n7/R1r1k1N1 w - - 0 1	illegal	No proof kernel	13.7104	3	N3_CHAIN_DP	101.40	0	0	1	1	0	1
+925	6	1301	1n2QQn1/B1rpBp1k/4R1r1/Q3B3/P1B1p2q/2p1KB2/1R3NNn/6nN w - - 0 1	illegal	No proof kernel	247.5478	0	PASS	274.60	0	0	0	0	0	0
+926	6	1336	1R6/Rn5K/1rp1bbNb/Qp4r1/QP1q1Qq1/1qN2Rn1/pNBb2B1/2k5 w - - 0 1	illegal	No proof kernel	15.1647	3	N3_CHAIN_DP	3678.00	0	0	1	1	0	1
+927	6	1386	B4Q2/1Q1N1qBq/3b1Rb1/1NRnKpQ1/3pbNQR/b1Pr4/k6n/r5q1 w - - 0 1	unknown	unknown	8.3741	0	PASS	108.70	0	0	0	0	0	0
+928	6	1432	r1n1rQBR/6P1/n1r1P2B/2q3q1/3n3N/1P1b3Q/2n1pR1R/Nkb1K1nb w - - 0 1	illegal	No proof kernel	15.2059	3	N3_CHAIN_DP	370.00	0	0	1	1	0	1
+929	6	1508	br1N1q2/8/QKpNQNrB/nQ1RnBRB/1b6/ppp2r2/B4kPp/8 w - - 0 1	illegal	No proof kernel	12.1324	3	N3_CHAIN_DP	217.40	0	0	1	1	0	1
+930	6	1598	1N1rBr2/RQP2Q1K/2p5/bR5Q/R1Q1k1b1/nn1N2qp/p1n4P/1R4Bn b - - 0 1	illegal	No proof kernel	34.5305	3	N3_CHAIN_DP	282.80	0	0	0	1	0	1
+931	6	1621	3Nb3/bb1PnB1q/1ppBb1n1/2Nq2b1/1Q2pP1k/2N1P3/1R1Pr3/RK4n1 w - - 0 1	illegal	No proof kernel	26.1891	3	N3_CHAIN_DP	194.70	0	0	1	1	0	1
+932	6	1628	Nb2n2b/bp3P1Q/5r2/1qRQnPP1/p7/1b1B2Rp/P4N2/2nk1rRK b - - 0 1	unknown	unknown	11.5815	0	PASS	18.20	0	0	0	0	0	0
+933	6	1634	2NRR2Q/6Q1/1BNb1rN1/4PQ2/nb3K1q/QbrBP2Q/1p1q4/b3k1nR w - - 0 1	unknown	unknown	9.9557	0	PASS	22.00	0	0	0	0	0	0
+934	6	1654	1Bnn1r1r/1b4p1/1QQb3N/1RN2Qb1/5P1B/B1b1n1K1/qr2rr2/2r3k1 w - - 0 1	unknown	unknown	70.2182	0	PASS	493.90	0	0	0	0	0	0
+935	6	1776	2nrQ2q/1BP1n2n/qB4PR/4kn2/r1B1Nbq1/3BR3/n1KNn1b1/1b2B3 w - - 0 1	unknown	unknown	19.1498	0	PASS	67.10	0	0	0	0	0	0
+936	6	1805	b2bNRk1/3B2nb/r2p1bN1/pqqb1P2/P1B3nN/r4Rn1/6K1/1N1Q2N1 b - - 0 1	unknown	unknown	8.5767	0	PASS	29.40	0	0	0	0	0	0
+937	6	1822	Q1N1bqQ1/1K2PP1R/4Bk2/5r2/N2bq3/4Q2p/b2R1n1P/nRq1brnq w - - 0 1	unknown	unknown	8.9628	0	PASS	1267.60	0	0	0	0	0	0
+938	6	1920	8/qpNn4/2N1RB2/1KB2R2/B2RrBn1/1PR1q1nk/q1q2B1Q/2B1n1b1 b - - 0 1	illegal	No possible last move, all moves rejected	30.7519	4	N4_RETRO_ENH	647.10	0	0	0	0	0	1
+939	6	1927	Nk2N2n/rn3r1N/b7/1b1RN2q/1b3PB1/3PBr2/3nR2q/nNN1K2Q w - - 0 1	unknown	unknown	8.7528	0	PASS	29.60	0	0	0	0	0	0
+940	6	2019	1bq1R1B1/7q/B6n/1N1b2r1/KN6/P2bn1Pk/2Q1bBnr/rBQ1RR1r w - - 0 1	unknown	unknown	7.0178	0	PASS	44.00	0	0	0	0	0	0
+941	6	2042	qqBb4/pBPR2B1/2R2b2/kN1Q1pn1/R4B1n/nKn3rb/P6b/NR6 b - - 0 1	unknown	unknown	8.0603	0	PASS	479.40	0	0	0	0	0	0
+942	6	2054	1q1R2B1/1Q5Q/1n1N1k1B/Nr1Q4/Rpr4q/N1r4b/R1BpN2K/2b1Q1nq w - - 0 1	unknown	unknown	7.2113	0	PASS	41.80	0	0	0	0	0	0
+943	6	2267	nB4b1/1nqBK2k/4N3/1qQ2P2/q1Rpr1Q1/4Rq1p/3P1qp1/1NBr1Bb1 w - - 0 1	illegal	No proof kernel	26.5097	3	N3_CHAIN_DP	502.40	0	0	1	1	0	1
+944	6	2293	b2n2n1/K2RP3/4nRk1/P1P4N/rQNBBq1Q/bbr5/b3Qb2/Q1b3n1 b - - 0 1	unknown	unknown	9.6192	0	PASS	35.70	0	0	0	0	0	0
+945	6	2328	8/kBr3NQ/1Rr2qB1/Bn3rp1/1rR2pqq/2n2B2/bN1K1NPR/n4q2 w - - 0 1	unknown	unknown	10.8251	0	PASS	33.00	0	0	0	0	0	0
+946	6	2352	1r1q4/1r1R2n1/nkbBn1Qq/1qp3R1/N1bQ1p1r/3N1R2/Nn4R1/5QK1 b - - 0 1	unknown	unknown	11.0120	0	PASS	486.70	0	0	0	0	0	0
+947	6	2378	2bb3N/P4q2/2n2N1p/1QBp1Bkr/4Qp1B/K1P1n2r/2pBR1PP/2r2Q2 b - - 0 1	illegal	No proof kernel	14.3416	3	N3_CHAIN_DP	564.20	0	0	0	1	0	1
+948	6	2425	2K5/rR2Q1R1/1n1qbNRN/1nk3bp/Q4B2/1nnp4/1Qqb1R2/1n3Rq1 w - - 0 1	unknown	unknown	36.7724	0	PASS	1005.70	0	0	0	0	0	0
+949	6	2448	kr3q2/2BNqnbb/4Nr1N/b3B1Rn/2KQ3q/R1B1q3/1nN5/1B1nQR2 w - - 0 1	unknown	unknown	7.6895	0	PASS	40.30	0	0	0	0	0	0
+950	6	2455	B2kr3/2R3R1/N2pQ1Kn/1bq1RQ2/6rp/q2N4/RQ1bR2n/b2Nb2R w - - 0 1	unknown	unknown	8.2126	0	PASS	30.00	0	0	0	0	0	0
+951	6	2496	r1k1R2Q/b1BN4/1QNrP1r1/r7/R1B2n2/Q3p1Bb/R1QN4/q1nr1N1K b - - 0 1	illegal	No proof kernel	13.6716	3	N3_CHAIN_DP	101.20	0	0	1	1	0	1
+952	6	2559	b3rBNN/1Q1RN2Q/B1qr1P1N/b3q2k/3pn3/1RPK4/Q1pq2b1/1nQ5 w - - 0 1	illegal	No proof kernel	11.8329	3	N3_CHAIN_DP	1993.30	0	0	1	1	0	1
+953	6	2568	4B1Q1/NN1RBrb1/7r/B2Rr1q1/nnq1N1N1/NR1B1pK1/2b3r1/1R1q3k w - - 0 1	unknown	unknown	8.0230	0	PASS	32.70	0	0	0	0	0	0
+954	6	2602	k1rn1K2/5b1R/NbR1bB1Q/7N/Bp1PP3/3n1qBN/5rPn/1R2rB1Q b - - 0 1	unknown	unknown	8.8624	0	PASS	17.10	0	0	0	0	0	0
+955	6	2626	1Rb1k2n/1R1RP2q/1Bp5/Q2B2p1/q1r1n3/1Q1rNrBK/1RQ2P1b/2r5 w - - 0 1	unknown	unknown	12.9581	0	PASS	326.30	0	0	0	0	0	0
+956	6	2742	Q1b1rnrR/8/qNrq2pk/n2r3p/N2B1r1Q/2B1B2P/1r4P1/1Q1B2RK b - - 0 1	illegal	No possible last move, all moves rejected	6.3129	4	N4_RETRO_ENH	850.20	0	0	0	0	0	1
+957	6	2743	1r1B4/PpB2pB1/bq5p/5QP1/1Rp1N2P/2PkNR1N/1K1q3q/3Qr1r1 w - - 0 1	illegal	No possible last move, all moves rejected	4.9780	4	N4_RETRO_ENH	482.00	0	0	0	0	1	1
+958	6	2762	1q1n2bN/1B2p2R/1Pnk2Pr/5QR1/4B3/2RK3p/nqbRR1B1/rr4B1 w - - 0 1	unknown	unknown	13.4295	0	PASS	1198.40	0	0	0	0	0	0
+959	6	2826	r2bN3/1R1p4/nnnPB1Np/3Rq2p/k6P/b1NB4/rQPp3b/2bR1K2 b - - 0 1	illegal	No proof kernel	25.8117	3	N3_CHAIN_DP	584.20	0	0	1	1	0	1
+960	6	2864	nk1NR3/q2r3r/n1BpK3/B2Qb3/nQN1R3/5BN1/1r1b2Qb/B1r4q b - - 0 1	unknown	unknown	9.1437	0	PASS	215.10	0	0	0	0	0	0
+961	6	2889	1KR2b2/1rp5/3r1q1b/1BN1q2k/1qbr1B1N/Q4r2/1NPRnn1N/b2q2N1 w - - 0 1	unknown	unknown	8.6898	0	PASS	24.90	0	0	0	0	0	0
+962	6	2900	2r5/K1B1P3/n1p2Pq1/q3P3/BqqQr2B/B5N1/kNRpb1br/b2n1R2 b - - 0 1	illegal	No proof kernel	17.7510	3	N3_CHAIN_DP	364.20	0	0	1	1	0	1
+963	6	2971	1r1q4/1P4Q1/K4QNq/2r1p1r1/B2N2b1/1B1nQ1R1/2R1np2/nR2Bqkb b - - 0 1	unknown	unknown	12.2050	0	PASS	428.70	0	0	0	0	0	0
+964	6	3222	R1RNn1Nr/1B2Q3/n4bbP/BQQqbk1P/b7/1R3n1p/3b1r2/q2R3K w - - 0 1	illegal	No proof kernel	10.5177	3	N3_CHAIN_DP	685.70	0	0	1	1	0	1
+965	6	3232	3r4/rrN1RQ2/1kBR1N1K/4Q2P/Q1p1nrP1/n2b4/1rnNq1br/1b6 b - - 0 1	unknown	unknown	14.8440	0	PASS	503.40	0	0	0	0	0	0
+966	6	3247	bRK2k1r/1R6/2Q2Nr1/1N2bNQn/2nr4/1RR4n/1r2BQ1N/br4q1 w - - 0 1	unknown	unknown	7.8344	0	PASS	34.00	0	0	0	0	0	0
+967	6	3256	1R3r2/2n3Rq/1N2N1B1/3n2rP/pqn1RNN1/br1p3K/PQ1B1nQ1/2qk4 w - - 0 1	unknown	unknown	16.5398	0	PASS	32.60	0	0	0	0	0	0
+968	6	3266	1Kn3B1/2r1b3/1n4p1/2N2rP1/pRq1Q1b1/2PRB1NP/P2rp1P1/N1bk1q1r b - - 0 1	illegal	No proof kernel	16.2848	3	N3_CHAIN_DP	12.80	0	0	1	1	0	1
+969	6	3370	1Qnb3N/2bnr1PK/p6B/1q1N1rb1/k3pP1R/1R2Rp1q/2n2B2/6bB w - - 0 1	unknown	unknown	21.9367	0	PASS	439.20	0	0	0	0	0	0
+970	6	3458	K2n4/bQ5R/3NQb1B/b2nq3/N1b1R3/1b1NB2R/2R1Pn1r/k2BR1n1 b - - 0 1	unknown	unknown	11.2004	0	PASS	35.30	0	0	0	0	0	0
+971	6	3572	1b3nkB/6Pq/Q2pp2n/RP1q2Nn/4PRRr/N1K2BB1/1nP2rP1/6b1 w - - 0 1	unknown	unknown	24.0184	0	PASS	42.00	0	0	0	0	0	0
+972	6	3788	2nQ1r2/4RR2/Pn1N1b2/KN1bn2R/1pB1b3/Bq2R1nr/Nb3k1n/2r4R w - - 0 1	unknown	unknown	8.0721	0	PASS	30.00	0	0	0	0	0	0
+973	6	3795	bB1nK1R1/1N1Q4/b1Nb1qnp/3B4/1R1B2rk/r4N1n/rrn3Q1/N4Q1R b - - 0 1	unknown	unknown	9.1902	0	PASS	32.60	0	0	0	0	0	0
+974	6	3814	q2n2Bq/2k2rRQ/nNp1R3/1N3q1R/2B2Qb1/2B5/KR3N2/1R1Qr1Bn b - - 0 1	unknown	unknown	38.0550	0	PASS	18.70	0	0	0	0	0	0
+975	6	3901	3Q4/prq2BBq/1qRKPn1B/3N1bQq/P5Pr/1B4k1/1b5q/r2Qr3 w - - 0 1	unknown	unknown	223.6853	0	PASS	387.50	0	0	0	0	0	0
+976	6	4014	1rqB4/Kb1R1r1B/1P3p2/nb4N1/8/4P1Qp/1P1bRq2/bknbNbBQ b - - 0 1	illegal	No proof kernel	20.3537	3	N3_CHAIN_DP	309.80	0	0	1	1	0	1
+977	6	4042	4Q3/N5bB/nRQr2Q1/R4K2/knr5/n2n1b2/P2Nb1nB/RQ1r1Nn1 b - - 0 1	unknown	unknown	12.9149	0	PASS	39.70	0	0	0	0	0	0
+978	6	4063	rb2Nk2/1PQ1q1RQ/2K1B1pr/Bn1p1B1B/3p4/5pbn/6N1/3Bnnn1 b - - 0 1	unknown	unknown	18.3467	0	PASS	351.40	0	0	0	0	0	0
+979	6	4064	4Qnb1/r1B4r/1R1qbq2/1B1p1Q1r/B2kb3/3N1qb1/pb1P4/K1N1BQR1 w - - 0 1	unknown	unknown	10.2646	0	PASS	54.10	0	0	0	0	0	0
+980	6	4147	1k2qB1q/RB2Np2/1nRp4/2Pb2K1/r2P1B1N/NRnn3p/1b1R2b1/5Q1r b - - 0 1	unknown	unknown	8.5245	0	PASS	50.10	0	0	0	0	0	0
+981	6	4154	1K1bN2B/pn2rb1N/4p1B1/Q2n2r1/r1q3N1/5B1p/b3Q2B/1k1Nr1Q1 b - - 0 1	unknown	unknown	19.9523	0	PASS	70.40	0	0	0	0	0	0
+982	6	4224	1kRB3Q/R4rQ1/5RN1/2RKnQnN/bp3r1r/Rr1B2P1/q3N3/brR5 b - - 0 1	unknown	unknown	7.9807	0	PASS	19.80	0	0	0	0	0	0
+983	6	4248	3R1B1n/Q1r1nNn1/1R1K4/Q1B1Nb1n/n1B1B2R/3P1bq1/1b1nP1B1/4k2r b - - 0 1	unknown	unknown	7.8437	0	PASS	23.50	0	0	0	0	0	0
+984	6	4254	3N4/p1R1P1rB/N1q5/N1b1pr1R/1Q1q1RBR/1QBbP1Kb/2k2n2/Rq6 b - - 0 1	unknown	unknown	14.6618	0	PASS	19.20	0	0	0	0	0	0
+985	6	4299	1n2n3/K2b2n1/1Bq1BBQ1/B1b2R2/4b1pp/k1NNBbPb/2Pr1q2/b4r2 w - - 0 1	illegal	No proof kernel	10.5366	3	N3_CHAIN_DP	161.80	0	0	1	1	0	1
+986	6	4335	1q2r3/3b1pb1/2KQ3p/B1B1r3/nQR1RqPn/rBp2BkP/nN2rn2/8 w - - 0 1	unknown	unknown	10.7466	0	PASS	29.60	0	0	0	0	0	0
+987	6	4383	6B1/p1RrpqP1/1n1bK3/n2B1N1k/2RQPr1q/4r1P1/3B1pp1/Nq3N1Q w - - 0 1	illegal	No proof kernel	22.4011	3	N3_CHAIN_DP	558.30	0	0	0	1	0	1
+988	6	4635	nK1N4/2QBpnRp/q5B1/rqR1P1n1/rn5R/kNBr1b2/3N3P/2br3B w - - 0 1	unknown	unknown	10.9938	0	PASS	30.50	0	0	0	0	0	0
+989	6	4639	6qn/Qq3p1n/1bpB4/2p1RBk1/K2QQqpQ/3P1R1r/2r1N1P1/4n2N b - - 0 1	unknown	unknown	10.8279	0	PASS	28.70	0	0	0	0	0	0
+990	6	4657	K1nr4/2BnQ3/k1qB4/BNp5/qRNrr1B1/R1nB3b/R1P4P/q4B1R w - - 0 1	unknown	unknown	15.1038	0	PASS	22.00	0	0	0	0	0	0
+991	6	4697	Q2q2k1/1qr2Rpq/1Q3bP1/1nr2NN1/4RQb1/1pQ2K2/rb3P1Q/2Q2N2 w - - 0 1	unknown	unknown	20.7415	0	PASS	1206.50	0	0	0	0	0	0
+992	6	4737	q3r1n1/b1R1PN2/3qnPq1/1KPr1k2/2Q2P2/N1Rqq3/1n1BbbB1/1B6 b - - 0 1	unknown	unknown	83.9322	0	PASS	32.00	0	0	0	0	0	0
+993	6	4907	2b2k2/1q2p1r1/1NRPnp2/nK1NQnB1/2B3P1/1Nb1q1Pr/2P2R2/1B2QB2 b - - 0 1	illegal	No proof kernel	12.8235	3	N3_CHAIN_DP	97.50	0	0	1	1	0	1
+994	6	4964	1n3r2/1R2PBnk/N1bqnB2/4P3/1QNRq2K/Q3p3/2P1BPb1/bR1Q2r1 w - - 0 1	illegal	No proof kernel	14.4449	3	N3_CHAIN_DP	94.80	0	0	1	1	0	1
+995	6	5080	6K1/pk1R4/2rn1Q2/1nr1qn2/N1n1P2b/2R1Bbpn/6PQ/QnN1B1BQ b - - 0 1	illegal	No proof kernel	11.8972	3	N3_CHAIN_DP	588.10	0	0	1	1	0	1
+996	6	5194	1b1KR2B/qNRN4/1Rb4N/4p1P1/nQq5/1qnrk3/P2r4/1BqnNB1b b - - 0 1	unknown	unknown	9.3476	0	PASS	31.40	0	0	0	0	0	0
+997	6	5221	6Qn/QnN2P2/2NB2R1/1Br5/N2kNr2/b1q2pBP/1B2b1R1/K1bbq1N1 b - - 0 1	illegal	No proof kernel	12.4506	3	N3_CHAIN_DP	159.90	0	0	1	1	0	1
+998	6	5267	1K2Q1N1/P2NnqnB/NBr3pr/Q2p2RB/2Qp3N/8/pr1q1R1k/4B3 b - - 0 1	unknown	unknown	10.6500	0	PASS	637.20	0	0	0	0	0	0
+999	6	5283	4B2K/1Q1qpRb1/6b1/2B1b1nk/r1RNNR2/3qP2P/Qb1pp2n/1R2N3 w - - 0 1	illegal	No possible last move, all moves rejected	91.9368	4	N4_RETRO_ENH	4509.60	0	0	0	0	0	1
+1000	6	5383	n1Q1RKn1/R2kNB2/R2P1n2/3r2n1/1N5N/rR2B1B1/qn3n2/bbrn2Q1 b - - 0 1	illegal	No possible last move, all moves rejected	12.0368	4	N4_RETRO_ENH	551.40	0	0	0	0	0	1
+1001	6	5491	1B1n3r/N3rnr1/2NRk3/3n2Bn/1Q2Kn2/1B2NrR1/b2q1br1/R2Rr2n b - - 0 1	unknown	unknown	10.7437	0	PASS	17.20	0	0	0	0	0	0
+1002	6	5769	Qrb5/PpP2n1P/Nr5N/2rb1Ppk/K7/R2qrn1p/1Rn2Rn1/1B6 w - g6 0 1	illegal	No possible last move, all moves rejected	143.5599	0	PASS	632.90	0	0	0	0	0	0
+1003	6	5796	2qb1BR1/B1Prpp1R/r1K2Ppr/1n2pr1p/R1bQP1B1/N1R5/k1N4P/8 w - - 0 1	illegal	No proof kernel	12.9702	3	N3_CHAIN_DP	11.00	0	0	1	1	0	1
+1004	6	5825	2nb1B2/k1qN2bp/N7/2Q1p1pr/7R/2qqnPP1/1n1BbQ2/RBq3BK b - - 0 1	unknown	unknown	8.8059	0	PASS	34.90	0	0	0	0	0	0
+1005	6	5862	1n5Q/RB4R1/3nbBn1/1kBB3q/qBp1p2N/1QKr1p1N/3nrP2/5Q1B w - - 0 1	unknown	unknown	8.1210	0	PASS	22.90	0	0	0	0	0	0
+1006	6	5905	1Nb1r3/B7/rNpnqR2/4Br1Q/B1r1r1b1/N2bpk2/1R3N1R/b1q1n2K b - - 0 1	unknown	unknown	11.7649	0	PASS	29.60	0	0	0	0	0	0
+1007	6	5975	1rb3Qn/b1Rq1q1q/2Q4n/2BQ2P1/QB1Np3/q1nBb1r1/3K1k2/4n2n w - - 0 1	illegal	No possible last move, all moves rejected	40.8347	4	N4_RETRO_ENH	234.50	0	0	0	0	1	1
+1008	6	5982	1b1qb2B/1pn1kn1R/1pr1p3/3qPQ2/P4NnK/1R2q3/2R1N2B/1Qnr1q2 b - - 0 1	unknown	unknown	7.9261	0	PASS	31.80	0	0	0	0	0	0
+1009	6	6020	2k5/2q3Nr/K1npb2b/Rn1NpBnQ/B2qR1NN/nr4r1/PN6/1qB5 b - - 0 1	unknown	unknown	8.5953	0	PASS	31.50	0	0	0	0	0	0
+1010	6	6111	B1KQrqk1/1nRr4/bb4nB/NQ1p4/1N2qNP1/3r1b2/bRp1p3/N3b3 w - - 0 1	illegal	No proof kernel	20.4910	3	N3_CHAIN_DP	109.80	0	0	1	1	0	1
+1011	6	6129	1RQ2kb1/N3BNr1/2B2B1q/3rnbrB/1r2p3/1Q3Q1p/2N2Q1q/3RK2R b K - 0 1	unknown	unknown	56.4410	0	PASS	1095.20	0	0	0	0	0	0
+1012	6	6303	Rnq3n1/2bnr3/q1r4N/B2QpbPP/N1Pr2nk/8/q3n2r/R3KBQ1 w - - 0 1	illegal	No proof kernel	8.7324	3	N3_CHAIN_DP	149.10	0	0	1	1	0	1
+1013	6	6341	3Nq2b/1rqB4/2R2n2/3P1Np1/2BRB1kn/1rpQp2N/K5Rb/2r2bBr b - - 0 1	unknown	unknown	14.1761	0	PASS	37.20	0	0	0	0	0	0
+1014	6	6388	2B5/1p2QQ2/2bB1N2/1pKBr3/1PP1rR1N/1b2NrRR/1n1q1k2/1Q1bq3 w - - 0 1	unknown	unknown	15.4384	0	PASS	810.30	0	0	0	0	0	0
+1015	6	6477	2rqb3/bnnQpr1k/2N4p/1Q1RB1Q1/Bqp2RK1/Q1b3P1/R6b/1N5n w - - 0 1	unknown	unknown	10.0137	0	PASS	33.70	0	0	0	0	0	0
+1016	6	6503	1n2rq2/kn1rQBn1/2pR4/B5R1/1bq1p3/Qn2P1B1/PNB2Bn1/1K3Nr1 w - - 0 1	unknown	unknown	9.3263	0	PASS	32.40	0	0	0	0	0	0
+1017	6	6681	1R1Nb3/1NNnBnBq/B3bN1p/1R4R1/3n1b1r/2q1kr2/1KR1rp2/4B2Q w - - 0 1	unknown	unknown	9.0718	0	PASS	34.70	0	0	0	0	0	0
+1018	6	6783	1B5n/2pN3K/B5R1/3bqBPN/1pBR1B2/q2Rb3/1P1b3P/r2krRbQ w - - 0 1	illegal	No proof kernel	7.7791	3	N3_CHAIN_DP	123.00	0	0	1	1	0	1
+1019	6	6909	2k1q3/b4p1R/r1NrbQqb/1n1q2Pn/1RK2NQ1/2N2R1p/1B1q1n2/n6B w - - 0 1	illegal	No possible last move, all moves rejected	3.0901	4	N4_RETRO_ENH	43.90	0	0	0	0	1	1
+1020	6	6990	1Q2K3/1B2Q2B/2Bb3B/kB1qrr2/N1Np1n2/1brP3n/3bn1RB/3QR2R b - - 0 1	unknown	unknown	7.0069	0	PASS	24.90	0	0	0	0	0	0
+1021	6	7076	1K3bq1/2P1nbr1/p5rQ/qP2Pp2/QR3B2/P1n1pp2/Bn4kN/1R2BR2 w - - 0 1	illegal	No proof kernel	24.5935	3	N3_CHAIN_DP	348.40	0	0	1	1	0	1
+1022	6	7153	2n2r1q/p1n1N3/QPbnB2p/5Bb1/Q1RpB3/K1b1kr2/2R3B1/3Br1q1 w - - 0 1	unknown	unknown	11.6548	0	PASS	481.40	0	0	0	0	0	0
+1023	6	7272	4N3/N3pN2/1q1bbrN1/q6b/q1n4K/RRBn1PQ1/1b1NBR2/1kn1r1n1 b - - 0 1	unknown	unknown	8.0501	0	PASS	36.30	0	0	0	0	0	0
+1024	6	7403	KNRRRbbQ/2NN1k2/2Qp1B1q/1rB2b1n/P5n1/6b1/pNBP4/1Qn5 b - - 0 1	illegal	No proof kernel	10.3515	3	N3_CHAIN_DP	67.50	0	0	0	1	0	1
+1025	6	7555	2r1Q1RB/Q2r1b2/1p5R/2RQ1kqb/qPK5/1Pn1b3/1NPN2n1/N2Rbn2 b - - 0 1	illegal	No proof kernel	12.2913	3	N3_CHAIN_DP	364.70	0	0	1	1	0	1
+1026	6	7565	1b3K1B/b1NBpR2/1r6/2q1N1bb/2NkP3/1b3RbP/BnN1rR1R/n1r5 b - - 0 1	unknown	unknown	6.6752	0	PASS	39.20	0	0	0	0	0	0
+1027	6	7652	BNrB2n1/b1pq1P2/1nb2QK1/6qR/2r2r2/Pk2qRQ1/1q1b1p2/3b2QN w - - 0 1	illegal	No proof kernel	13.9966	3	N3_CHAIN_DP	121.40	0	0	1	1	0	1
+1028	6	7723	1QRKn2n/1b3pb1/Pk1P3p/2r2qb1/1B5N/1BR1nP1Q/n1N2N1p/2b2b2 w - - 0 1	unknown	unknown	11.2919	0	PASS	354.20	0	0	0	0	0	0
+1029	6	7788	3bNK2/N2b1n1r/3n2N1/n1Prr2q/kQB1n1b1/B3R3/p5n1/1qN1q1QR b - - 0 1	unknown	unknown	10.6868	0	PASS	27.50	0	0	0	0	0	0
+1030	6	7808	QrnnB1R1/8/3p2Q1/Q2qp3/rR1qn2Q/p1bPpb2/NR4P1/3NBK1k b - - 0 1	unknown	unknown	9.3526	0	PASS	26.20	0	0	0	0	0	0
+1031	6	7848	KQQ1r3/B1B1br2/2r2r2/1b1N1N1r/pqQN1n2/1q2R3/Pqp1r1Q1/k7 w - - 0 1	unknown	unknown	18.5262	0	PASS	381.10	0	0	0	0	0	0
+1032	6	7857	2rRKB1n/B2Q1p2/1nN5/PnnbNP2/2kB3n/b3qB2/pp3P2/B1r1Q3 b - - 0 1	illegal	No possible last move, all moves rejected	22.2063	3	N3_CHAIN_DP	278.10	0	0	1	1	0	1
+1033	6	7931	BR2N3/n1pqnqr1/2R1BR1B/2rQ1RNk/3KP3/2Pp2p1/N2Pb3/bnq5 b - - 0 1	unknown	unknown	10.5208	0	PASS	48.00	0	0	0	0	0	0
+1034	6	7970	3N1q1Q/4Bq2/n5QR/2bk1B1P/qq1q4/1b1R1rN1/1rQR1Q1K/2q1qr2 b - - 0 1	unknown	unknown	8.6231	0	PASS	43.70	0	0	0	0	0	0
+1035	6	7994	8/N2b2kn/B2bbpp1/KNPP1q1n/1prb1PP1/1PrrB3/Pn5q/1R3R2 w - - 0 1	illegal	No proof kernel	5.5942	3	N3_CHAIN_DP	16.30	0	0	1	1	0	1
+1036	6	7998	b2R4/R3QQN1/p3pB1Q/bk6/3P4/2n1rK1p/b1b1PN1P/1qNBRrq1 w - - 0 1	unknown	unknown	24.1952	0	PASS	29.50	0	0	0	0	0	0
+1037	6	8059	Q1q4k/1B5N/2q1Bq2/KB1n2R1/1n2p1r1/2n1bN2/PN4rN/R2RbQ1b w - - 0 1	unknown	unknown	9.1229	0	PASS	43.10	0	0	0	0	0	0
+1038	6	8060	1K4Bb/1Br1NN2/3n1bQ1/pPpQ1b2/N1Q5/3B1Bn1/RR1kb1P1/4r2b b - - 0 1	illegal	No possible last move, all moves rejected	312.8362	4	N4_RETRO_ENH	809.60	0	0	0	0	1	1
+1039	6	8216	6QR/kpbb1B1K/r2bN3/1n1p3B/1PQP3N/R1n1Bq2/1QQpnr2/1b5N w - - 0 1	illegal	No proof kernel	5.4890	3	N3_CHAIN_DP	14.80	0	0	1	1	0	1
+1040	6	8268	QN4b1/1nb2NK1/B1P4B/B1bPN1B1/nrB4b/Rb2kp1q/3p1p2/2N5 b - - 0 1	illegal	No possible last move, all moves rejected	99.8758	4	N4_RETRO_ENH	486.80	0	0	0	0	1	1
+1041	6	8299	4Q3/1qN4q/B2rbp1r/1B1NqP2/7k/N2R1BP1/1bpKP2n/2BBQRb1 b - - 0 1	illegal	No possible last move, all moves rejected	7.9238	3	N3_CHAIN_DP	1943.10	0	0	0	1	1	1
+1042	7	114	4R1n1/8/bB2Q1Bq/Kn1NB1r1/3q4/R1PBRQ2/R1pBr3/rkNn2R1 b - - 0 1	unknown	unknown	21.1696	0	PASS	119.70	0	0	0	0	0	0
+1043	7	203	1k1N1Nb1/Rrb2r2/b4Qp1/2R1bN2/5Q1n/K3b1nQ/1p3Pqn/1r3Nq1 w - - 0 1	unknown	unknown	29.0800	0	PASS	245.30	0	0	0	0	0	0
+1044	7	209	3K1B1R/rQR4B/q2B2N1/kq1R4/1b3n1N/1r1NPRPb/1b4Pr/n3n1R1 b - - 0 1	unknown	unknown	16.1479	0	PASS	22.60	0	0	0	0	0	0
+1045	7	257	kn4R1/p5nB/PR1P2K1/2q3R1/1rN1rb2/1QN1b2b/2RBN1QQ/3Rn1n1 w - - 0 1	unknown	unknown	27.8800	0	PASS	26.40	0	0	0	0	0	0
+1046	7	277	2n1k3/2Qp2R1/B1p2Pq1/br3rNK/1B1PbR2/5Bp1/PB2NrRp/4qb2 w - - 0 1	illegal	No possible last move, all moves rejected	6.6699	3	N3_CHAIN_DP	453.00	0	0	1	1	1	1
+1047	7	336	bNNN1Bk1/R2R4/1br2BNN/4Q1N1/2Np1r1n/b3pn1B/K1b1B3/6Rq b - - 0 1	unknown	unknown	13.2035	0	PASS	36.40	0	0	0	0	0	0
+1048	7	364	B2n3B/1N1r2Qb/1NN1N3/N3prbN/n1b5/7p/3QN1R1/1r3kbK w - - 0 1	unknown	unknown	16.5634	0	PASS	26.80	0	0	0	0	0	0
+1049	7	409	1b2Bk2/5BpP/1Q3N2/5NPq/7b/5p1Q/rR1r1Nn1/1RrRNbQK b - - 0 1	unknown	unknown	17.6179	0	PASS	34.80	0	0	0	0	0	0
+1050	7	416	1B3q1n/r2PBprn/4b1p1/2bpn1bk/pQ1RR1R1/Rn6/3P4/K1B4B w - - 0 1	unknown	unknown	62.4823	0	PASS	220.30	0	0	0	0	0	0
+1051	7	542	3b2q1/2PPr2k/1Q1nN1nb/4q3/2p1b1BP/bQRq2q1/r2qB3/r3BK2 b - - 0 1	unknown	unknown	11.0958	0	PASS	177.80	0	0	0	0	0	0
+1052	7	567	BRq1b2b/B1PB1r1n/pQq5/RQ6/P1rrN3/K1N3NP/3p1k2/N5rq b - - 0 1	unknown	unknown	18.3311	0	PASS	34.40	0	0	0	0	0	0
+1053	7	665	3R2qR/nB2bPBp/2rP3N/2Nb2Q1/2bb2n1/3qNk1Q/8/N1BbK1Br b - - 0 1	unknown	unknown	11.8149	0	PASS	30.50	0	0	0	0	0	0
+1054	7	684	4nk2/1n5P/pbQ2rR1/1QN4r/1r2nN2/p1pQNq2/RPK1Q2R/4qb2 w - - 0 1	unknown	unknown	17.6496	0	PASS	685.00	0	0	0	0	0	0
+1055	7	687	3rQ3/b1q3B1/k2N4/1rBp2p1/2pQN1QR/K2np1BP/R4P2/1bQ2Brn b - - 0 1	illegal	No proof kernel	10.0014	3	N3_CHAIN_DP	456.70	0	0	1	1	0	1
+1056	7	783	nr1k1bb1/3PQ1R1/N1np3N/4qpr1/4NnB1/4KQ1n/3p2NB/1B2Q1RQ b - - 0 1	illegal	No proof kernel	12.0268	3	N3_CHAIN_DP	1759.00	0	0	1	1	0	1
+1057	7	786	k1q2Nbr/B1qQ4/qp1Qnp1p/Nn5B/6RP/N1b1PKr1/1P1B3p/5R1n w - - 0 1	illegal	No proof kernel	6.6948	3	N3_CHAIN_DP	10.00	0	0	1	1	0	1
+1058	7	903	QQbk1NQ1/1nqn1r2/1p2q3/1QPq4/4N3/nR2p1B1/2q2RP1/2b1b2K b - - 0 1	unknown	unknown	17.0384	0	PASS	33.10	0	0	0	0	0	0
+1059	7	946	1bn2K2/brb5/rr3B1Q/1n2qPbN/RRB2N1B/1n4Q1/2pkNR2/Rb6 w - - 0 1	unknown	unknown	9.2431	0	PASS	29.30	0	0	0	0	0	0
+1060	7	1008	bKBknr1r/NP1R4/2rp3p/4N3/N2Rb3/2N1Qp2/r5Qb/BR2bB2 b - - 0 1	unknown	unknown	13.0067	0	PASS	2205.90	0	0	0	0	0	0
+1061	7	1060	1R6/b1nPK2R/Q1N1B3/2B2NR1/1r1Nr1p1/rB1bBq2/2RnPQ2/2qkq3 b - - 0 1	unknown	unknown	10.8964	0	PASS	193.10	0	0	0	0	0	0
+1062	7	1189	3q3Q/k1p1Nn1R/b1rb1qN1/1Rbn1r2/2Pr1bP1/1R3QR1/B1K5/2Q3nN w - - 0 1	unknown	unknown	10.2538	0	PASS	39.80	0	0	0	0	0	0
+1063	7	1207	4NrR1/Q1bBbN2/4R1rr/1R3b1K/2b1n1R1/r2N3B/1N1n3k/1n3Rrr w - - 0 1	illegal	No possible last move, all moves rejected	81.2518	4	N4_RETRO_ENH	1617.20	0	0	0	0	1	1
+1064	7	1271	1N2n1B1/1nR2rB1/P2rq3/2b1R2b/Rr1r2b1/Q3RQB1/1b2K1PN/b1b4k b - - 0 1	unknown	unknown	7.4601	0	PASS	37.10	0	0	0	0	0	0
+1065	7	1329	1RB1N1N1/q1BQr1Qr/1nR1R3/2b3Bp/1r1p4/pQ2rbk1/1p3N1n/1K1N4 b - - 0 1	illegal	No proof kernel	11.5927	3	N3_CHAIN_DP	628.10	0	0	1	1	0	1
+1066	7	1416	b2n1R2/4Nrn1/R1q1N2b/bN1BnN1b/2B2B1K/r3R2N/3Pn2k/1Q1Q3B b - - 0 1	unknown	unknown	6.1766	0	PASS	21.70	0	0	0	0	0	0
+1067	7	1418	BkN4n/8/3Kr2n/3RP1Qq/QNbR4/2Q2p2/nBr1B3/bR1nnQrQ w - - 0 1	unknown	unknown	14.2622	0	PASS	460.70	0	0	0	0	0	0
+1068	7	1430	3k2rn/1Q3RB1/Q1nnKbN1/q2p4/R3NrP1/3P1RP1/2R2n2/bbB2BR1 b - - 0 1	unknown	unknown	7.7909	0	PASS	19.20	0	0	0	0	0	0
+1069	7	1485	n2rn2B/3pQQBQ/R2npn2/3p1p2/4Pr1b/2n5/N1BN2PR/n1K1k3 b - - 0 1	unknown	unknown	12.6846	0	PASS	19.10	0	0	0	0	0	0
+1070	7	1523	7k/p1R3q1/R4n1n/2p1RnN1/Q3Nq1B/b2rrNP1/q1B3bQ/1BKb3r w - - 0 1	unknown	unknown	11.5532	0	PASS	42.70	0	0	0	0	0	0
+1071	7	1565	2nr3k/7N/qNrbr1Q1/Q2p1BBP/2rn4/N6R/K1rPr2n/3bQR2 w - - 0 1	unknown	unknown	11.5550	0	PASS	33.70	0	0	0	0	0	0
+1072	7	1770	1b1r3r/pK1Bb2k/rp6/1qb1B2p/R2R2QN/pNnQ1p2/P1Pn1Q2/2Q5 b - - 0 1	illegal	No proof kernel	18.3967	3	N3_CHAIN_DP	5231.40	0	0	1	1	0	1
+1073	7	1855	2RqNKNb/2N5/8/1b2qB1Q/q1nqn2r/n1N2BP1/3rPbk1/NB1B4 b - - 0 1	unknown	unknown	27.0936	0	PASS	1430.00	0	0	0	0	0	0
+1074	7	1865	1r6/bb1q3k/n3P2q/1n1RBr2/3N1P2/qq2bKQB/b1BrP3/1NRq3R w - - 0 1	illegal	No proof kernel	15.7920	3	N3_CHAIN_DP	448.50	0	0	1	1	0	1
+1075	7	1931	qB3q2/1R1K2kN/3Q3r/Nnb2rRB/1Q1R1r2/rp1n1Q1P/1P1r4/1rnq4 b - - 0 1	unknown	unknown	15.1651	0	PASS	51.00	0	0	0	0	0	0
+1076	7	1962	3r1Q2/1rb2Kn1/1b1P4/3r1bBk/1P2BbB1/rRqR2q1/3BnNb1/5NBq b - - 0 1	unknown	unknown	6.9549	0	PASS	45.30	0	0	0	0	0	0
+1077	7	2029	Bn1Qr2R/2r2BBP/1K4N1/1b1pn2r/prQ5/kq1N1bp1/3rR3/r5B1 w - - 0 1	unknown	unknown	19.7650	0	PASS	34.00	0	0	0	0	0	0
+1078	7	2093	n1R2b1r/Q7/rnNN2Rp/BB2Kp1B/Q2N2b1/r1Np4/Q3r2r/4kq1r w - - 0 1	unknown	unknown	14.3036	0	PASS	27.50	0	0	0	0	0	0
+1079	7	2250	2QK1b2/4pr2/2BBb2r/2BBNPr1/2N3NQ/nR1r2b1/qn6/RB2b1kB b - - 0 1	unknown	unknown	9.6774	0	PASS	48.60	0	0	0	0	0	0
+1080	7	2286	N3b1QR/p5Qp/P4bQB/QR2N1n1/q7/3N1qp1/1pR1k1nr/2Q2NK1 b - - 0 1	unknown	unknown	12.5674	0	PASS	213.80	0	0	0	0	0	0
+1081	7	2293	2r5/2nPB2p/2n5/k1QqbBN1/r7/1RNRBb1K/p1b2P1P/n1NQ1Qr1 b - - 0 1	unknown	unknown	9.7850	0	PASS	23.00	0	0	0	0	0	0
+1082	7	2381	1B3rBn/3p1PRN/4q1pK/b3q3/1Rk1prPB/2B2QB1/3b3b/1NB2N2 b - - 0 1	unknown	unknown	19.7324	0	PASS	361.60	0	0	0	0	0	0
+1083	7	2432	3N1q1b/1b3qN1/1bQp2Rb/Q3qB2/B1pP1k1n/Q2K2bR/4Q3/2rnq2r w - - 0 1	unknown	unknown	20.0799	0	PASS	8973.60	0	0	0	0	0	0
+1084	7	2437	2N4R/n4R1B/1p1bK1pp/1N1Rn3/bp1Qb2p/3rp2k/BN1n1r1P/2B2R2 w - - 0 1	illegal	No proof kernel	14.4707	3	N3_CHAIN_DP	1714.30	0	0	1	1	0	1
+1085	7	2438	B3qq1B/2KQn2r/1r1R1B2/4BN1r/q4N2/1B1R1n1n/pPb2Q2/bkBQ4 w - - 0 1	illegal	No proof kernel	9.3529	1	N1_SEALED_CAP	1.50	1	0	1	1	1	1
+1086	7	2488	1b3R2/1n4nk/1P3bN1/K1BQq1Rb/B2rNpP1/1b1ppQ2/2N5/n2QB1r1 w - - 0 1	illegal	No proof kernel	11.9658	3	N3_CHAIN_DP	837.00	0	0	1	1	0	1
+1087	7	2523	3n2Rn/k2N4/P3Nb2/rq1bb1R1/4b3/2r1PBnq/1q2Q3/N1NKBNQQ w - - 0 1	unknown	unknown	7.8015	0	PASS	37.10	0	0	0	0	0	0
+1088	7	2527	6B1/2p3b1/PRn2pn1/2k1p1Q1/bRrQ1Bp1/r1p1NQq1/2N2rN1/1K3Q1n b - - 0 1	illegal	No proof kernel	19.7123	3	N3_CHAIN_DP	367.70	0	0	1	1	0	1
+1089	7	2535	1b6/bp1B1bN1/q3p3/5QQB/nqNR1r1N/Pk1p2KB/r1RPP3/Q1n5 b - - 0 1	unknown	unknown	8.2098	0	PASS	509.40	0	0	0	0	0	0
+1090	7	2648	4r3/q3N1Qp/2Q2rrr/K2PN2P/2b2bp1/1P2b2k/1BR1nRq1/bQ4Bn w - - 0 1	unknown	unknown	8.1119	0	PASS	422.00	0	0	0	0	0	0
+1091	7	2724	3b1n2/R2BN2B/3bpr2/2B1nN1k/K2P4/1n3q2/1p2n1rp/NR1qBQ2 b - - 0 1	unknown	unknown	18.9257	0	PASS	35.40	0	0	0	0	0	0
+1092	7	2752	1q1b2nb/3PQ1QB/K3NbB1/q1q2Rn1/4qr2/4nN2/2b1R1BR/Nk3q2 w - - 0 1	unknown	unknown	9.7455	0	PASS	2132.40	0	0	0	0	0	0
+1093	7	2834	n2b1N2/2PB3R/2Kb1n1B/1Pb1N1R1/krR1p1p1/b2R1NQ1/6BB/n2q4 b - - 0 1	illegal	No proof kernel	290.4352	0	PASS	488.00	0	0	0	0	0	0
+1094	7	2877	1RBB1K2/qqNrB2B/1Rr5/2n1nQ1b/1P2Q1pb/6rQ/kPb3Nn/6N1 b - - 0 1	unknown	unknown	10.8166	0	PASS	36.20	0	0	0	0	0	0
+1095	7	2883	B2N2B1/np5R/bP2NRQ1/1k1n1brq/3b1qQP/r3n3/r1B1K1p1/1r3R2 b - - 0 1	unknown	unknown	11.6770	0	PASS	36.50	0	0	0	0	0	0
+1096	7	2910	1R4r1/2P2rBR/3PQ1B1/1rb4P/k1Pnpn2/4q2Q/2qqP2K/1rbbQ3 b - - 0 1	unknown	unknown	12.3946	0	PASS	327.10	0	0	0	0	0	0
+1097	7	2959	2kB2BN/pbb4q/PB2N3/R3n2r/1Kq3QB/N1R2r2/Bp1nr1Nb/6R1 w - - 0 1	unknown	unknown	7.2316	0	PASS	32.70	0	0	0	0	0	0
+1098	7	2974	4n2K/rn3QQ1/1N1p2R1/N1r3bP/1R2QN2/1r2bbq1/B3nnrn/4kbB1 b - - 0 1	unknown	unknown	6.7929	0	PASS	23.20	0	0	0	0	0	0
+1099	7	2991	N2N1K1N/2q2Q1r/P4R2/k2qRPR1/n2n2b1/NPP2BB1/p2b1r2/Q3q1q1 w - - 0 1	illegal	No proof kernel	12.3760	3	N3_CHAIN_DP	86.00	0	0	1	1	0	1
+1100	7	3003	1bK5/1bQ3bq/n1Prk3/R2q1N2/4N1B1/Bb1qnrb1/P1r2Np1/1b3R1Q w - - 0 1	unknown	unknown	12.1458	0	PASS	39.90	0	0	0	0	0	0
+1101	7	3044	b2R2n1/Rn3B1k/2qN3r/2P1r2R/rq1BNn2/4P1QN/n4N1b/1q1B1K1B b - - 0 1	unknown	unknown	8.7081	0	PASS	34.60	0	0	0	0	0	0
+1102	7	3124	1NBqrR2/1p1q2P1/b4n1B/1q1NR3/kPpn1R2/2rpb1P1/K1P1Bq2/3Q3Q b - b3 0 1	illegal	No possible last move, all moves rejected	2.9115	3	N3_CHAIN_DP	14.00	0	0	1	1	0	1
+1103	7	3127	2n1Rrq1/2p2BBR/NnKPB1Nb/2Pp4/2rP3B/2q1pbN1/1n3Qqb/2k5 b - - 0 1	illegal	No proof kernel	5.5916	3	N3_CHAIN_DP	12.70	0	0	1	1	0	1
+1104	7	3164	1N4Rb/3N1B1k/6q1/1b1n2Qn/1Bbb2bK/3Q1r1R/pp1Q1p1N/2q2Bb1 b - - 0 1	unknown	unknown	19.4538	0	PASS	519.30	0	0	0	0	0	0
+1105	7	3265	Qq1R1b2/N2nN1pK/pn6/P3QRb1/2p5/1N1rBq2/k1RbN2P/b4R2 b - - 0 1	unknown	unknown	25.1051	0	PASS	323.80	0	0	0	0	0	0
+1106	7	3278	R1R3Kr/1qN1Bn2/1n6/2n1kB2/b2p3R/4n1P1/b1nn3Q/QbRB1Nr1 w - - 0 1	unknown	unknown	9.9683	0	PASS	38.00	0	0	0	0	0	0
+1107	7	3319	7r/1NRQkr2/3b3p/q6P/P1rbP3/3P1RPR/1RRnp1N1/K4Bnn b - - 0 1	illegal	No possible last move, all moves rejected	197.8272	4	N4_RETRO_ENH	6968.80	0	0	0	0	0	1
+1108	7	3321	kn3r1R/p1pp4/4n3/P1q1BrpK/4R1B1/N2b4/R2PNbbB/1rR1b2B w - - 0 1	unknown	unknown	8.0977	0	PASS	33.80	0	0	0	0	0	0
+1109	7	3349	1QB2B1r/KpB1P2p/2P1B1rP/n3R1N1/N4P1r/qk5b/2R1n1p1/1q2N3 b - - 0 1	unknown	unknown	21.3555	0	PASS	51.40	0	0	0	0	0	0
+1110	7	3662	3r3R/NbBb1RPN/2p1k3/2Kb2p1/2n3BN/1Q2pqP1/1nB3Q1/n1r2q1q b - - 0 1	unknown	unknown	18.0136	0	PASS	27.10	0	0	0	0	0	0
+1111	7	3698	2K1bRn1/P1R4b/B3nb1B/1NbPqr2/1k2b2r/p2Q3n/1N2q3/3BQb1Q b - - 0 1	illegal	No proof kernel	9.6498	3	N3_CHAIN_DP	223.80	0	0	1	1	0	1
+1112	7	3743	R3N3/bb1KnN2/n2BB1BN/r2r4/2bpkN2/1B1N4/b1pQNqR1/1R2q3 b - - 0 1	illegal	No proof kernel	10.7521	3	N3_CHAIN_DP	458.80	0	0	1	1	0	1
+1113	7	3756	Bq6/2qb1Np1/B1Rn1B1n/3BqQR1/1q1R1QQr/k2K4/4bbp1/3n1R2 w - - 0 1	unknown	unknown	47.1751	0	PASS	1231.90	0	0	0	0	0	0
+1114	7	3824	2Rn1q1q/2QqP2R/1p1r4/6Kn/BQ3R2/Bb2rNNQ/1R1pN2b/q2k2r1 w - - 0 1	unknown	unknown	10.4346	0	PASS	31.10	0	0	0	0	0	0
+1115	7	3963	nb3r1B/pRbKnRQ1/3n1Qp1/rrb3N1/1p5Q/5B2/N3bq2/1N2kB1r w - - 0 1	illegal	No proof kernel	11.5572	3	N3_CHAIN_DP	151.10	0	0	1	1	0	1
+1116	7	3980	n3N3/Q2rq3/4B3/P4N1k/1Bn3bN/2KRBNB1/b4Rrp/Nb2n1RR w - - 0 1	unknown	unknown	11.1595	0	PASS	55.30	0	0	0	0	0	0
+1117	7	4019	n1k1Q1N1/rb1p2B1/B1qP1rR1/4b1PN/r2rq3/1Qn2Nb1/pK5Q/6br b - - 0 1	unknown	unknown	9.0713	0	PASS	20.60	0	0	0	0	0	0
+1118	7	4105	1B6/KQ1Q4/p2N3R/Q1Rr2p1/b7/1Q1rNpbq/1npp1P1Q/1nk2rrR b - - 0 1	unknown	unknown	17.7139	0	PASS	533.10	0	0	0	0	0	0
+1119	7	4166	1qRN4/3q1R1q/1k1Rq1Br/2q1qq2/3N2n1/Q6R/R4B1P/b1BKb1rq b - - 0 1	unknown	unknown	8.4329	0	PASS	733.50	0	0	0	0	0	0
+1120	7	4194	4RbNQ/rb1p1KbP/1np2b2/2Bp4/1n2B1k1/6r1/1RqP4/1bqRN1QR w - - 0 1	illegal	No proof kernel	11.6139	3	N3_CHAIN_DP	311.30	0	0	1	1	0	1
+1121	7	4296	2nQNBk1/1q1b4/1N2n3/pP1B2pp/3Q2Rr/P4NNP/1P1Kp1b1/1b4bq w - a6 0 1	unknown	unknown	29.3138	0	PASS	724.40	0	0	0	0	0	0
+1122	7	4316	k2bbrRr/2P2N1b/7P/1R2brq1/1QqBr1nN/K4B2/QbN5/R4q1n w - - 0 1	unknown	unknown	6.6476	0	PASS	69.80	0	0	0	0	0	0
+1123	7	4380	3n1qbr/B4rNB/p1n1p3/5P1R/Qb6/1R3brP/1KNnk3/BrRN2b1 w - - 0 1	illegal	No possible last move, all moves rejected	3.2955	4	N4_RETRO_ENH	51.80	0	0	0	0	1	1
+1124	7	4448	1n2B2b/1n1pN3/1qP1P2R/n3Pqn1/5K1N/2p3Nr/krQ1rb2/2B3rQ w - - 0 1	illegal	No proof kernel	141.0457	0	PASS	323.00	0	0	0	0	0	0
+1125	7	4450	1B4bn/1N1KpPBp/nr3Nq1/4RBR1/p5Rq/1b1pb1Qb/4P2p/5k2 w - - 0 1	unknown	unknown	22.3537	0	PASS	339.10	0	0	0	0	0	0
+1126	7	4468	2n1b2K/4NN2/RNbB2b1/QRB2B2/2N1k3/b2r2q1/qR1r1r1P/B2rb1n1 b - - 0 1	unknown	unknown	7.3965	0	PASS	94.00	0	0	0	0	0	0
+1127	7	4518	1qr1n2Q/3r3n/2nR2K1/N1b1qp2/1R2P1Rk/3p1q1b/rBp1QP1Q/5nN1 b - - 0 1	unknown	unknown	19.7619	0	PASS	118.70	0	0	0	0	0	0
+1128	7	4547	6Q1/1Bp3RB/1BK1P1b1/b3P1rn/N1rbnP2/pk2br2/RB2N3/3RN2q w - - 0 1	illegal	No proof kernel	15.2396	3	N3_CHAIN_DP	262.70	0	0	1	1	0	1
+1129	7	4556	r4q2/2NP3k/B1q2rbR/b1bP2R1/1PP1n1qp/1Qn2P2/2q2nQ1/2BN1K2 b - - 0 1	illegal	No possible last move, all moves rejected	5.2127	3	N3_CHAIN_DP	1476.70	0	0	1	1	1	1
+1130	7	4559	1BBb2R1/1B1p2r1/2Bnk2p/5RBr/r1n1BrN1/4Q2P/3Pb1KB/rN4b1 b - - 0 1	unknown	unknown	6.1455	0	PASS	41.90	0	0	0	0	0	0
+1131	7	4582	n1B3q1/k1p1BnPr/N1p2q2/1p6/nQ6/PR2b2B/K1B2Rb1/BNr1r2q b - - 0 1	unknown	unknown	10.0460	0	PASS	30.40	0	0	0	0	0	0
+1132	7	4643	1B6/Bnq2p2/n2Nn1br/1BQ1P2R/Qp1b3q/2r5/pKPnb2B/7k w - - 0 1	unknown	unknown	20.4093	0	PASS	201.90	0	0	0	0	0	0
+1133	7	4712	nB2N2n/1p1Nb2b/rB4P1/2n1n2B/3P2Pr/q1pQR1Kn/q1P2R2/1Nk5 w - - 0 1	unknown	unknown	9.5198	0	PASS	24.40	0	0	0	0	0	0
+1134	7	4749	1n4Kr/4bQ2/rr6/1pNP1Qp1/qQ3r1n/1BR1B2B/3pbn1N/R3B1kq w - - 0 1	illegal	No proof kernel	12.5968	3	N3_CHAIN_DP	377.30	0	0	1	1	0	1
+1135	7	4889	1N6/1K1N4/1n1P2B1/R4P2/rQbpB1kp/R1Rq1n1p/rQrb2r1/1n1q4 w - - 0 1	unknown	unknown	21.2072	0	PASS	354.20	0	0	0	0	0	0
+1136	7	4903	3B4/1pNK2k1/1PRb2Pb/1Q3BqN/4q1N1/1Q2Bnr1/2qn1N1R/b2r2rn b - - 0 1	illegal	No proof kernel	13.6153	3	N3_CHAIN_DP	611.00	0	0	1	1	0	1
+1137	7	4917	2QR1NbQ/p2rqQ2/2q3Qb/prk5/3pq1Br/P1n2Nq1/P1K1n3/2R5 w - - 0 1	unknown	unknown	17.2145	0	PASS	313.80	0	0	0	0	0	0
+1138	7	5000	B1R2q2/2B3r1/Qb1PQ2B/qRr4B/5K2/1Nnbp3/p1k1BR1B/B4qn1 w - - 0 1	unknown	unknown	12.9167	0	PASS	37.50	0	0	0	0	0	0
+1139	7	5037	4Q2K/6P1/N2Rqkr1/RBbbN2Q/B1rR1n2/qP1p2BN/2r2n1P/rr6 w - - 0 1	illegal	No proof kernel	9.4495	3	N3_CHAIN_DP	432.40	0	0	1	1	0	1
+1140	7	5172	5RrB/4P3/prBPKn1b/q1q4b/qN1r1PP1/b7/nQ1b3k/B4RNB w - - 0 1	illegal	No proof kernel	11.7566	3	N3_CHAIN_DP	421.30	0	0	1	1	0	1
+1141	7	5280	1NnK1Q2/4p1n1/1Q1r1pr1/Nq1Bpq2/qN3R2/2NNb2q/1b2qP1k/1b3R2 w - - 0 1	unknown	unknown	9.2578	0	PASS	126.20	0	0	0	0	0	0
+1142	7	5304	N1rb1B2/1R1Rn1Pb/1PpPb1nQ/K2q3Q/R7/2R1n2r/3Q3q/Nq3k2 w - - 0 1	unknown	unknown	14.4569	0	PASS	46.00	0	0	0	0	0	0
+1143	7	5338	4n3/B1R1q1rB/Q1K3R1/1pPRRpPN/1b3Pp1/rnPbn2N/1P1b1k2/7Q b - - 0 1	illegal	No proof kernel	10.5291	3	N3_CHAIN_DP	14.30	0	0	1	1	0	1
+1144	7	5369	n5K1/bnb5/NQ3pQp/2p2P1B/p2rPR2/2Bq1RQn/P2P1N1P/1bk4r b - - 0 1	illegal	No proof kernel	9.4245	3	N3_CHAIN_DP	214.10	0	0	1	1	0	1
+1145	7	5392	1q2B3/b5K1/rpn3bQ/1Q1RpbR1/2k1bQ2/BN1r2P1/1Q1Pqn1q/2q5 b - - 0 1	unknown	unknown	27.5670	0	PASS	38.50	0	0	0	0	0	0
+1146	7	5509	1B1b2r1/n1NBk3/1B1R2p1/PqP1Kp2/2Q2nPn/2R5/r2PR2Q/1N3nrB w - - 0 1	illegal	No proof kernel	10.3816	3	N3_CHAIN_DP	112.60	0	0	1	1	0	1
+1147	7	5581	3R2Q1/1pb3KN/k2nrN2/4nPR1/1Qp2Np1/1rpbb2P/r4Qq1/R2R4 w - - 0 1	unknown	unknown	49.9506	0	PASS	1016.60	0	0	0	0	0	0
+1148	7	5663	3Br2N/bnR1nN2/BN3q1N/5N1k/1bbqp3/P2R4/1q4n1/R1qQ1K1B b - - 0 1	unknown	unknown	10.2912	0	PASS	40.90	0	0	0	0	0	0
+1149	7	5786	3r2r1/1k2NbB1/RP4K1/4PnN1/nr1qr3/QnNRp3/q2b3N/1b3brB w - - 0 1	illegal	No proof kernel	12.2607	3	N3_CHAIN_DP	1241.20	0	0	1	1	0	1
+1150	7	5828	B4rb1/Q1q2kq1/K1N1R1n1/2np4/pbp3R1/2B1r1Bq/4Q1R1/1NqBq2N w - - 0 1	illegal	No proof kernel	13.3239	3	N3_CHAIN_DP	308.50	0	0	1	1	0	1
+1151	7	5890	1q2rR2/nb2PQ1q/R2N2b1/b6P/Q1Pn2k1/2prQ2R/Kpb2B2/3n2N1 b - - 0 1	unknown	unknown	30.9192	0	PASS	320.80	0	0	0	0	0	0
+1152	7	5935	bQ1QNR1B/1N6/3n1rBp/1K6/Q3pqbr/2q1bbRr/q7/1N2nnBk w - - 0 1	unknown	unknown	10.0604	0	PASS	21.10	0	0	0	0	0	0
+1153	7	6003	2K1krb1/2Q1p2p/RN4Pb/P4br1/P5qN/2b2B2/N3RQNP/b1b4q w - - 0 1	illegal	No possible last move, all moves rejected	118.7918	4	N4_RETRO_ENH	181.50	0	0	0	0	1	1
+1154	7	6018	kb3B1K/Np1P2Q1/2p1qN2/Q2nR3/QBp1R1bp/nrP1N2P/1n6/1R1b4 b - - 0 1	unknown	unknown	14.2315	0	PASS	35.50	0	0	0	0	0	0
+1155	7	6049	2B3QN/1k3pRK/6R1/1n3NrB/1r3rB1/q2n2N1/1QN4Q/1nQrbb1b b - - 0 1	unknown	unknown	6.5013	0	PASS	48.60	0	0	0	0	0	0
+1156	7	6064	n1q2N1r/2Brq2p/4Q1n1/N3bn2/K1Q1b1qk/B1P2n2/n2P2R1/r1Q1R2B w - - 0 1	illegal	No proof kernel	8.6709	3	N3_CHAIN_DP	293.80	0	0	1	1	0	1
+1157	7	6161	Br1rrb2/4NnNQ/R1Qn3R/1qB1r1Qb/1N6/Prbb1np1/k5P1/3K4 b - - 0 1	unknown	unknown	9.0299	0	PASS	31.80	0	0	0	0	0	0
+1158	7	6169	2nq3r/1k2PBQB/4q2P/Bq1r1Q1K/1r1r1r1b/2bB4/q2b1RN1/1b6 w - - 0 1	unknown	unknown	11.6810	0	PASS	335.80	0	0	0	0	0	0
+1159	7	6298	1N2B1k1/1B1B2pN/2r1nBq1/4R3/2K1B3/RRQQpbnp/4qrP1/r2b2q1 w - - 0 1	illegal	No proof kernel	10.4108	3	N3_CHAIN_DP	645.50	0	0	1	1	0	1
+1160	7	6369	Q1QB3q/1R2QNr1/5r1Q/Pn2b3/nr1R2nK/1b6/B1rn1pB1/QN1k3B w - - 0 1	unknown	unknown	8.1714	0	PASS	36.80	0	0	0	0	0	0
+1161	7	6478	B7/PNQN1Bb1/b2nn1R1/1r2rk2/3BqPb1/p1b4q/n4K2/BN1RQb2 b - - 0 1	illegal	No proof kernel	10.0398	3	N3_CHAIN_DP	295.10	0	0	1	1	0	1
+1162	7	6534	1q4rn/5Rrr/3P1K2/npq5/nRbN2b1/3RRP2/1b2pNB1/1Q2krN1 b - - 0 1	unknown	unknown	14.1021	0	PASS	31.80	0	0	0	0	0	0
+1163	7	6579	1N2k3/2n5/1nQR1N1b/PQ5K/Bp1Bq1r1/1B5R/b1NPb1R1/Qbr2R1q b - - 0 1	unknown	unknown	9.1150	0	PASS	22.10	0	0	0	0	0	0
+1164	7	6634	1q1n1n1n/R4nrb/Bk2p3/2p4K/6R1/B3r2R/n1r1QB1B/R1NNbq2 w - - 0 1	unknown	unknown	8.1640	0	PASS	27.00	0	0	0	0	0	0
+1165	7	6963	rN3n1R/B3pBn1/3RP1N1/k3brNp/n5pn/K4B2/bQ2rBNP/n7 b - - 0 1	unknown	unknown	9.0159	0	PASS	28.80	0	0	0	0	0	0
+1166	7	6964	5R2/kb6/qq1pqr2/2QrP2N/pBn1BPB1/2b1N1NN/3pQK2/R2B4 w - - 0 1	unknown	unknown	14.5711	0	PASS	349.90	0	0	0	0	0	0
+1167	7	7010	QN1bb3/r1n2RKB/q3p2r/N5RB/1n3R1Q/n2pR3/3pB1q1/4krBB b - - 0 1	unknown	unknown	8.9701	0	PASS	34.70	0	0	0	0	0	0
+1168	7	7033	b1K1Q1Q1/p1B1N3/3R3Q/1n4rq/1r5B/3R1p1B/Pb1Qqq2/kQQ1bN2 b - - 0 1	unknown	unknown	20.7409	0	PASS	775.30	0	0	0	0	0	0
+1169	7	7049	R2KQb1B/P2RN3/1B6/P2r4/b3rQQN/1rn1n3/kp1B2nB/n2rqB2 b - - 0 1	unknown	unknown	10.3818	0	PASS	29.20	0	0	0	0	0	0
+1170	7	7119	1QNQ4/3PPbb1/3BK3/NN5B/1bn1p2R/nP1pr1B1/r2qRN2/1qk3q1 w - - 0 1	illegal	No proof kernel	15.0204	3	N3_CHAIN_DP	334.60	0	0	1	1	0	1
+1171	7	7191	2NRnQr1/Br1n1kq1/2B5/N2K4/2R3n1/1b1QNr2/r3qPr1/2NN2Bq b - - 0 1	unknown	unknown	6.7846	0	PASS	45.00	0	0	0	0	0	0
+1172	7	7245	n6k/p6r/3B1N1p/QB4n1/P1RK1NrR/qNB1Q1b1/B1p1b2n/1N1N2R1 b - - 0 1	unknown	unknown	8.0602	0	PASS	33.20	0	0	0	0	0	0
+1173	7	7246	Q1r3Qn/1NRqRB2/2N1N3/brbrnn2/2k2n2/q1N1K3/1B3B1q/2B4r w - - 0 1	unknown	unknown	56.8770	0	PASS	36.90	0	0	0	0	0	0
+1174	7	7317	1Qqn3n/B1q4P/1r2Q1RN/1q3B1Q/q2PKRPN/B2rn3/5qnk/7q b - - 0 1	unknown	unknown	10.8138	0	PASS	705.30	0	0	0	0	0	0
+1175	7	7325	1Q1Q2RK/b1pPbr1N/3N1Bq1/n5N1/b4npk/2Rp2r1/1bnb3N/3b1B2 b - - 0 1	illegal	No proof kernel	12.0177	3	N3_CHAIN_DP	118.10	0	0	1	1	0	1
+1176	7	7348	2qkRbQ1/3qN3/R2b2Kn/r2RPn2/1rrnN3/3n2R1/1N3B2/1bb1NB1R b - - 0 1	illegal	No possible last move, all moves rejected	3.3467	4	N4_RETRO_ENH	65.70	0	0	0	0	1	1
+1177	7	7399	6qQ/2QpK2n/4n1R1/1nRp1pPP/1N4b1/n2NN1N1/1p1B1P2/Nk2B1r1 b - - 0 1	illegal	No proof kernel	219.7472	3	N3_CHAIN_DP	320.70	0	0	0	1	0	1
+1178	7	7421	B1k1r1QR/1NnNpPr1/P1bPN3/4P3/1K2nbBb/2Rn4/p7/1B2B1Nq w - - 0 1	illegal	No proof kernel	22.6704	3	N3_CHAIN_DP	305.80	0	0	1	1	0	1
+1179	7	7451	QB1b1R2/1B1n1R2/7N/3BrP1N/1K2N1b1/1bNq4/q2NBbnb/k1B1R1r1 b - - 0 1	unknown	unknown	8.9912	0	PASS	27.60	0	0	0	0	0	0
+1180	7	7480	3QQ2q/1nK1PNn1/Bp1P2Qr/1r1N4/3P1R2/1Pb2PB1/R2bqp1r/2k3q1 w - - 0 1	illegal	No proof kernel	19.3533	3	N3_CHAIN_DP	286.10	0	0	1	1	0	1
+1181	7	7485	7r/1N2rn1n/1R1r2bn/1Q2r1B1/2Kb3B/BR1PbB2/1N1b1p1q/1nk2b1R b - - 0 1	unknown	unknown	11.3921	0	PASS	25.60	0	0	0	0	0	0
+1182	7	7613	N5br/k1BR1Q1q/n1P2q2/1K1N1n2/2pbRr1B/bN4r1/3rnBQ1/5B1R b - - 0 1	illegal	No proof kernel	11.3541	3	N3_CHAIN_DP	352.40	0	0	1	1	0	1
+1183	7	7669	N1R4r/1pBnR1k1/1Bn3bN/n2B4/4qQ2/2K1R2B/3RQp1P/4BrQb b - - 0 1	unknown	unknown	7.4490	0	PASS	141.80	0	0	0	0	0	0
+1184	7	7691	2B5/N1Pq2b1/n2b4/qR1Rq1R1/2bnR1N1/kr1Q4/2Kb2nR/Bn1QB2r w - - 0 1	unknown	unknown	8.6797	0	PASS	41.50	0	0	0	0	0	0
+1185	7	7717	3q1N1n/B2Qq1kr/BP3N1N/3K3r/Rp2Rq2/2R1nR2/2PRP1b1/2r3r1 w - - 0 1	unknown	unknown	23.2539	0	PASS	274.10	0	0	0	0	0	0
+1186	7	7813	N2n2rN/1q1N1RNR/1rr1R1P1/pQnkn3/B2r2N1/P4Nq1/2bb4/B4K2 w - - 0 1	unknown	unknown	10.6822	0	PASS	150.60	0	0	0	0	0	0
+1187	7	7818	5kbQ/1q1RRr2/QN3bp1/2B2N1B/3b1bKN/nnB1r2r/P3pn2/4Q2Q w - - 0 1	unknown	unknown	7.9147	0	PASS	29.20	0	0	0	0	0	0
+1188	7	7837	3k4/2nn1rrr/1R5b/2Rq2rN/1p1P2B1/R3n1P1/1QQBR1RK/2B1bq2 b - - 0 1	unknown	unknown	12.2996	0	PASS	577.30	0	0	0	0	0	0
+1189	7	7887	2Q5/p1qpbb2/bkB3PQ/5b1B/1nQP2Rn/r1q3b1/PR2R1N1/N3QK2 w - - 0 1	unknown	unknown	11.0610	0	PASS	337.30	0	0	0	0	0	0
+1190	7	7916	8/5RBp/1p1p1n1K/R3r2P/p1p1BP2/3bNNqQ/R4p1R/1kq1nrbb w - - 0 1	illegal	No proof kernel	18.3316	3	N3_CHAIN_DP	75.50	0	0	1	1	0	1
+1191	7	7921	kqN1b3/1nBB1p1R/4pPqb/4r1n1/1Nq1P3/1pK1BB2/r1N3RP/1R1Q3Q w - - 0 1	unknown	unknown	8.8020	0	PASS	22.30	0	0	0	0	0	0
+1192	7	8095	kBqB1n2/1b1n4/nq1b1Q1q/Q4r2/p4N1P/b3q3/2Rp2b1/KB1N1RRr w - - 0 1	unknown	unknown	15.3464	0	PASS	23.00	0	0	0	0	0	0
+1193	7	8140	3QnB2/Kn4QN/PpQ2n2/4n1rr/1brkbNQ1/4RB2/4pPBR/1q3q2 b - - 0 1	unknown	unknown	8.0830	0	PASS	25.80	0	0	0	0	0	0
+1194	7	8172	1N1rb3/3NPRb1/1pn1np1b/pnN2r2/K3pN2/4Qq1b/P1B2Pb1/1k5B b - - 0 1	unknown	unknown	9.5587	0	PASS	156.90	0	0	0	0	0	0
+1195	7	8247	3Q1BR1/pp1r3R/1n4b1/1bN1NBN1/Pkq3P1/1Q2Q2K/3bNp2/1B1n2Rn b - - 0 1	unknown	unknown	7.6402	0	PASS	107.40	0	0	0	0	0	0
+1196	7	8253	3Rkn1r/N1P1r1bb/4qr2/q1B2n2/4BQ2/2nK2P1/bNQ1rbRR/2N4N b - - 0 1	unknown	unknown	8.3612	0	PASS	39.70	0	0	0	0	0	0
+1197	8	113	qnR1Rr2/1P2RprQ/1k1rb3/6RR/3p1p2/1qr5/1B2KRq1/4N2b b - - 0 1	unknown	unknown	21.4335	0	PASS	639.10	0	0	0	0	0	0
+1198	8	162	r1k3b1/2n1R3/1p3rb1/NN2r1pq/1p5P/NRPKr1P1/3pP2P/2q2B1Q w - - 0 1	illegal	No proof kernel	138.3849	0	PASS	302.60	0	0	0	0	0	0
+1199	8	167	1b2RR2/qP5N/b2R1nR1/KN5B/r1bN2Nr/Qp6/1Brb4/nn1kB1B1 w - - 0 1	illegal	No proof kernel	16.4495	3	N3_CHAIN_DP	400.80	0	0	1	1	0	1
+1200	8	172	1q2K2B/1bR2Qbp/q1n2B1q/B1k3bN/2BR2P1/pp4r1/5P2/r1n1Nb2 w - - 0 1	unknown	unknown	37.9689	0	PASS	21.40	0	0	0	0	0	0
+1201	8	288	r1Q1N3/r1p1Q2P/3q2B1/kQPN2R1/1n1rp3/2prQ3/n4PRr/b2bKR2 b - - 0 1	unknown	unknown	20.3338	0	PASS	23.60	0	0	0	0	0	0
+1202	8	313	Q1br2rn/5R1k/B3PP2/RQqb1rB1/1bP1N3/2p1R3/Q2pnRQ1/5N1K b - - 0 1	illegal	No proof kernel	16.3853	3	N3_CHAIN_DP	87.20	0	0	1	1	0	1
+1203	8	349	nB1KR2N/2NBQQ2/3q4/1Rqn3Q/2bN2pp/bP1kb3/1PR1r2R/3br3 b - - 0 1	illegal	No proof kernel	13.3386	3	N3_CHAIN_DP	384.50	0	0	1	1	0	1
+1204	8	360	n3qn2/QQ2k1b1/K3Pnq1/Q4Q1N/2BPrB1n/1r5q/1P2bR1n/R2n2N1 b - - 0 1	unknown	unknown	8.2317	0	PASS	58.60	0	0	0	0	0	0
+1205	8	463	1B4r1/nq1N4/5QNp/B1Bp3B/2p3pR/nnp1KRP1/5b1n/b1B2krb w - - 0 1	illegal	No possible last move, all moves rejected	11.4721	3	N3_CHAIN_DP	112.00	0	0	1	1	1	1
+1206	8	510	Q2b2Qn/8/Prpk4/1p2qqB1/3nRrp1/1p1p2R1/NK3BPp/1RnN3b b - - 0 1	illegal	Other	1.0868	1	N1_SEALED_CAP	1.20	1	1	1	1	1	1
+1207	8	567	n2B1N1r/p1p4p/1q1N4/P6b/n2N1B2/Qp1R1P1Q/KRq2k1r/1B1q2bR w - - 0 1	unknown	unknown	18.6358	0	PASS	35.40	0	0	0	0	0	0
+1208	8	811	6n1/2rn4/NR5p/N1bpNn1N/R1N2n1B/p1k4B/r4R2/RB2KbBN w Q - 0 1	unknown	unknown	13.7346	0	PASS	303.90	0	0	0	0	0	0
+1209	8	912	Qn2NbN1/nbK5/2Rn1p2/Q1pQpPp1/3q3r/6q1/1Q1q1kpR/BNr5 w - - 0 1	unknown	unknown	14.0087	0	PASS	128.40	0	0	0	0	0	0
+1210	8	988	RBQ2N2/1pbN3b/1nPpN1N1/r3rNr1/q2K1R2/q6P/3B3k/Nr4R1 w - - 0 1	unknown	unknown	29.8464	0	PASS	469.20	0	0	0	0	0	0
+1211	8	989	N3nB1b/R1RP1K2/q3P3/qNqRpN1N/8/1B1n3Q/brrr2b1/1Rk1r3 b - - 0 1	illegal	No possible last move, all moves rejected	3.7610	3	N3_CHAIN_DP	449.80	0	0	1	1	1	1
+1212	8	1001	R3n1k1/1q1QP3/n3NBpQ/3qR2q/K1q4R/QRB3Pr/q2n2b1/4br1B w - - 0 1	unknown	unknown	11.0234	0	PASS	46.40	0	0	0	0	0	0
+1213	8	1072	q1Bb4/B2QB1p1/3R2KR/q3p1Rn/2NPrp1q/R1nQNB2/2b4k/5nr1 b - - 0 1	illegal	No proof kernel	10.8265	3	N3_CHAIN_DP	484.70	0	0	1	1	0	1
+1214	8	1106	Q3rbBR/K1p1BpPq/3k1PR1/7P/bPP2n1b/rBN1B3/rbNn4/1b6 b - - 0 1	illegal	No proof kernel	17.7442	3	N3_CHAIN_DP	294.40	0	0	1	1	0	1
+1215	8	1198	6R1/Kn1Q2PR/2npBQ2/BQBn2n1/2nq1Qb1/Q1n2N1r/N4n1b/2rk4 w - - 0 1	unknown	unknown	10.3985	0	PASS	45.00	0	0	0	0	0	0
+1216	8	1219	n2R3q/p2rN1b1/K2bb1Q1/PP2Q1bB/3p1n2/1q1rRN2/2B1k3/1RRn2r1 b - - 0 1	illegal	No possible last move, all moves rejected	3.1847	4	N4_RETRO_ENH	46.20	0	0	0	0	1	1
+1217	8	1258	2B3K1/5Pb1/4qp2/1Rqr2kP/R1R1n2n/R3p1Rn/1B1bQ1rR/5N1q b - - 0 1	unknown	unknown	35.4188	0	PASS	340.90	0	0	0	0	0	0
+1218	8	1283	3R1R1r/6Br/nk2b2P/2q2N2/bNq1pqK1/R1b3Qp/b1bq1P2/5n1R w - - 0 1	unknown	unknown	12.0188	0	PASS	190.10	0	0	0	0	0	0
+1219	8	1290	1N2QnQ1/1R1rppK1/1r2BnbP/b1R1B3/2N3k1/3Rp3/qn1r3R/Qr2R3 b - - 0 1	illegal	No proof kernel	24.9453	3	N3_CHAIN_DP	442.50	0	0	1	1	0	1
+1220	8	1409	3k2b1/6p1/1PRNn1qB/Q2P1B2/2R3P1/2pr3K/1QrNbqpR/3nnNN1 w - - 0 1	illegal	No proof kernel	45.6966	3	N3_CHAIN_DP	393.40	0	0	1	1	0	1
+1221	8	1411	8/n1Rr1QN1/B1P3Rp/3nKn2/2p1bq2/2B2N1n/1P2Qnq1/r1Bnb1Bk w - - 0 1	illegal	No proof kernel	11.1479	3	N3_CHAIN_DP	237.90	0	0	1	1	0	1
+1222	8	1479	1R2nn2/NQnn2q1/R1R2P1k/K1BQ3r/1B1q1R2/2Nrp1bb/2B3q1/1B2B3 w - - 0 1	unknown	unknown	9.1366	0	PASS	30.40	0	0	0	0	0	0
+1223	8	1492	1QN3Rb/1np5/2Nn4/B1R2r1Q/5R1R/2Qrrn2/Pp3kqP/K1Q3rQ w - - 0 1	unknown	unknown	12.1291	0	PASS	666.90	0	0	0	0	0	0
+1224	8	1501	1R1q4/B1r1Q3/N1rRnr2/kPRrq2q/p3B1B1/3NK2R/bbr2RR1/6n1 b - - 0 1	unknown	unknown	7.7663	0	PASS	33.40	0	0	0	0	0	0
+1225	8	1506	1KB5/2q5/NkBQr1P1/1p1nq1QP/bP4nb/4N1r1/2r1n3/1NB1qr1R w - - 0 1	unknown	unknown	11.1933	0	PASS	26.30	0	0	0	0	0	0
+1226	8	1626	N3n1r1/B3NbBr/1nKn3N/2n3R1/R1bN4/2qnp1pq/1B1Pb1B1/6k1 b - - 0 1	unknown	unknown	17.1891	0	PASS	440.20	0	0	0	0	0	0
+1227	8	1656	q1n1Q3/r1n2q1n/1b3B1Q/2NBR3/1Bq1Rr1N/2Rq2QK/n3b2p/r1r3k1 b - - 0 1	unknown	unknown	11.2100	0	PASS	26.60	0	0	0	0	0	0
+1228	8	1688	1N1N2BN/p3NPp1/qR2qr2/5bn1/q7/1nkN3b/rbB4K/nq2nQ2 w - - 0 1	unknown	unknown	7.5887	0	PASS	138.70	0	0	0	0	0	0
+1229	8	1703	qb1NbbN1/nB3rr1/P1QR2P1/1k4N1/2n2bQB/4R3/4R1rb/1B2KR1Q b - - 0 1	illegal	No proof kernel	17.0118	3	N3_CHAIN_DP	149.50	0	0	1	1	0	1
+1230	8	1725	B4BbN/k1K5/3b2QN/n2q3n/R2q4/1P2RQ1n/p1B3Rn/1Bn1b1r1 w - - 0 1	unknown	unknown	12.3255	0	PASS	40.30	0	0	0	0	0	0
+1231	8	1818	2n2q2/1n1PN1p1/q1Q1p1b1/r2bRb2/1N3K1B/2rQn1r1/2n2k2/N3N1bB w - - 0 1	unknown	unknown	7.9630	0	PASS	14.70	0	0	0	0	0	0
+1232	8	1964	1R3n1k/1r1BN1p1/1Q2nrQ1/B1K1b2P/r4Q1r/1N4P1/1R1PRR1Q/4q1nb w - - 0 1	unknown	unknown	8.2905	0	PASS	14.20	0	0	0	0	0	0
+1233	8	1990	1br5/bbR5/2RqnP1q/1K4R1/3Nr1p1/1n1Q2N1/P4R1b/rnr2qkN w - - 0 1	unknown	unknown	10.8991	0	PASS	537.40	0	0	0	0	0	0
+1234	8	2051	2Nr2Q1/1R1b2q1/2B1nnB1/K1nR4/1P1rQ3/2k3nR/2qR1rN1/3QrQb1 w - - 0 1	unknown	unknown	9.0000	0	PASS	34.70	0	0	0	0	0	0
+1235	8	2064	n5q1/1b1np2R/2P2n2/2N2brN/1pR5/3Q1RrB/1PNBKB1R/1kbn3B w - - 0 1	unknown	unknown	7.6625	0	PASS	21.90	0	0	0	0	0	0
+1236	8	2094	1B1RNK2/pp6/P1Q1q3/k2prp1Q/1b1Q4/r1Q2rn1/P2P2pq/1N2r2b w - - 0 1	unknown	unknown	38.0281	0	PASS	538.60	0	0	0	0	0	0
+1237	8	2114	QbnB1K2/R2Pn1N1/2B1R1P1/1NrQ1b1q/1rqq1Q2/2k5/2qN1Qp1/4Q2b b - - 0 1	illegal	No proof kernel	12.7776	3	N3_CHAIN_DP	822.70	0	0	1	1	0	1
+1238	8	2207	1K6/B1r5/2N1B2Q/1kbB3n/4b1pN/n1PR2nn/RpnqR3/1rrB3q w - - 0 1	unknown	unknown	15.5849	0	PASS	26.20	0	0	0	0	0	0
+1239	8	2214	n1k2RR1/2qBr3/1b1BN1R1/2b2R1b/1RN3Nr/K1Q1n2n/P1N1b3/1r1B3b b - - 0 1	unknown	unknown	8.0015	0	PASS	46.90	0	0	0	0	0	0
+1240	8	2262	B1r1qn1K/5BBb/6R1/1P2Rnr1/3b1P1R/k4Pp1/p1nn1Q1p/b1RN1N2 b - - 0 1	illegal	No proof kernel	11.7494	3	N3_CHAIN_DP	728.70	0	0	1	1	0	1
+1241	8	2335	r4b2/2R1N3/qb2R1nB/Q2n1N2/q1Q3nn/R1BB1k2/bK1Q1N1q/2Br1R2 b - - 0 1	unknown	unknown	8.5224	0	PASS	38.60	0	0	0	0	0	0
+1242	8	2384	2R2K2/3RRb1b/rb6/2p3Bq/1nq1P3/1NnnB2k/Rbpr1Pb1/1Nq5 b - - 0 1	unknown	unknown	18.9858	0	PASS	135.10	0	0	0	0	0	0
+1243	8	2405	6R1/B1Q2PNB/RK1Bpq1n/PP1pP2n/r7/1N3RpN/b1rbn3/1N3k2 b - - 0 1	illegal	No proof kernel	19.8071	3	N3_CHAIN_DP	114.10	0	0	1	1	0	1
+1244	8	2512	n4R2/1K1Rq2N/5r1b/1Qr1p3/r2Q1BQP/n1kNP3/Pnb4r/2Nq1n1n b - - 0 1	unknown	unknown	8.7386	0	PASS	33.70	0	0	0	0	0	0
+1245	8	2610	qq3r1N/1Nq1N3/1Qn1R2K/1Br1RR2/1B1R3N/3p1nkP/2N3bp/3nN1b1 b - - 0 1	illegal	No proof kernel	7.8476	3	N3_CHAIN_DP	476.10	0	0	1	1	0	1
+1246	8	2795	k2q1RRQ/7P/2B1p2q/1b1Q1N2/1BR1br1Q/1brPbp1b/2B1N3/1K5R b - - 0 1	illegal	No possible last move, all moves rejected	37.2912	4	N4_RETRO_ENH	506.50	0	0	0	0	1	1
+1247	8	2804	1bR1n2K/3rB2Q/2Qpp1Br/3NP2B/bbN1b1n1/1NBQ3B/5p1q/2k4n b - - 0 1	unknown	unknown	11.6443	0	PASS	531.80	0	0	0	0	0	0
+1248	8	2807	8/nKR1n1pR/Qb1Pq2P/2bp2B1/1N3b1Q/Qq2q2r/4qp2/rk1B1Q2 b - - 0 1	unknown	unknown	18.2481	0	PASS	389.80	0	0	0	0	0	0
+1249	8	2909	2B2N1n/b1r4B/6n1/1nQ4r/rp1qPNk1/3b4/Bnrp3q/KnNR2B1 b - - 0 1	unknown	unknown	21.0765	0	PASS	43.20	0	0	0	0	0	0
+1250	8	3118	BNRK4/BP6/2rn3N/1qb2rk1/1rPnb3/3q2NR/1R2b1nB/QQ3q1N w - - 0 1	unknown	unknown	10.9941	0	PASS	34.20	0	0	0	0	0	0
+1251	8	3184	6bn/1R1NN1P1/1nK1p1Bk/3p1PRR/3PB3/1p1NNpr1/Qb1b3r/2Bb4 b - - 0 1	illegal	No possible last move, all moves rejected	6.7144	3	N3_CHAIN_DP	426.40	0	0	1	1	1	1
+1252	8	3224	2n5/bKBq1bpB/RN1p1P2/2N5/P3QrPP/pQ3p2/1bN2k1r/R4nN1 w - - 0 1	illegal	No proof kernel	12.6473	3	N3_CHAIN_DP	213.50	0	0	1	1	0	1
+1253	8	3253	2nrbnr1/nnq1bp2/N1RQ1P2/5QkB/1qB1KnN1/2RP3B/R6q/2R5 b - - 0 1	unknown	unknown	10.9638	0	PASS	37.80	0	0	0	0	0	0
+1254	8	3297	4rN1K/bQq1rR2/2N1B3/N3k2B/4n2N/1RQnBr2/3bn3/qbbBQn2 b - - 0 1	unknown	unknown	6.5128	0	PASS	39.60	0	0	0	0	0	0
+1255	8	3455	b4b2/BPRQ1nQN/5Pr1/N3nKn1/Nq2B2q/1r2pPRR/5p2/1k1n2Q1 b - - 0 1	illegal	No proof kernel	12.8501	3	N3_CHAIN_DP	432.90	0	0	1	1	0	1
+1256	8	3477	2R4r/q1P2N2/b2pn2r/1bB2k2/2N1q1N1/Q2Rr3/2nPnBq1/1K1N1r1N w - - 0 1	unknown	unknown	8.9626	0	PASS	490.40	0	0	0	0	0	0
+1257	8	3479	q1r5/1kp2qB1/1p1q2rn/1Kn2RP1/QPnR1B2/r1Q2N1b/Q1PN1b2/1B3n2 w - - 0 1	illegal	No proof kernel	7.8311	3	N3_CHAIN_DP	17.30	0	0	1	1	0	1
+1258	8	3485	b1BQK2n/1k1nNRN1/3p1p2/1qq3pP/3pn1n1/2Pb3Q/2R1PQr1/2b5 b - - 0 1	illegal	No possible last move, all moves rejected	79.0630	4	N4_RETRO_ENH	432.90	0	0	0	0	1	1
+1259	8	3506	Q3B1k1/Q4R2/6pR/2q4R/qnRr1KnQ/2Q1B2P/1np2bNN/qq1B4 w - - 0 1	unknown	unknown	9.5555	0	PASS	584.80	0	0	0	0	0	0
+1260	8	3624	1BBQ1q1q/2r5/1R4n1/2qb2QP/KBPq1rnb/Pr4B1/3RNN2/2N1rk2 b - - 0 1	unknown	unknown	8.7923	0	PASS	69.30	0	0	0	0	0	0
+1261	8	3642	2BkNn2/2p2K2/2Pp4/p1r2P1P/b1qP1R1R/1Nqn4/1N2rB2/QQbq1R1Q w - - 0 1	unknown	unknown	14.0188	0	PASS	23.80	0	0	0	0	0	0
+1262	8	3741	qq6/R1n2p1B/k3Pq2/2QP1N2/B4qr1/RP1pq2B/4QBpn/3K1b2 b - - 0 1	unknown	unknown	297.0693	0	PASS	414.10	0	0	0	0	0	0
+1263	8	3755	Nb1R2b1/1rB1rn2/B1NRr1Qr/1pN4N/NQ6/3p2b1/1p1P4/q1bk1K1Q w - - 0 1	unknown	unknown	10.9213	0	PASS	43.20	0	0	0	0	0	0
+1264	8	3785	2RnB3/4bKp1/1r2N1p1/4b1bn/QN1q4/P1QRb3/3BRbbk/2Rr1r1N w - - 0 1	unknown	unknown	9.2245	0	PASS	24.10	0	0	0	0	0	0
+1265	8	3800	3B1r1q/pNpnrBP1/2N3q1/N3RQ1b/1kPrn2p/5BNQ/1P1N4/4K1R1 b - - 0 1	unknown	unknown	11.2907	0	PASS	95.20	0	0	0	0	0	0
+1266	8	3804	NB5B/2K2pRp/2n1RbQ1/1n2pb1Q/rP3PR1/k1Nn1b1P/1qbr4/1r6 w - - 0 1	unknown	unknown	8.9421	0	PASS	25.30	0	0	0	0	0	0
+1267	8	3948	1nrR4/3P4/q1N1Bpbp/4R3/2rbnp1r/2Q2R1N/np2p3/k1n2KBR w - - 0 1	unknown	unknown	55.3140	0	PASS	35.10	0	0	0	0	0	0
+1268	8	3970	4B2N/3NQ1n1/b5RB/Q4r2/kq1r1n1r/3p1b2/nq1bPKBN/q3R1nB b - - 0 1	unknown	unknown	12.9218	0	PASS	30.30	0	0	0	0	0	0
+1269	8	3989	B2K2Qn/2r1Rr2/pN3P2/b1P1R3/q4nnQ/1R2QPp1/2kNb1q1/2B1r2Q b - - 0 1	unknown	unknown	12.5824	0	PASS	40.00	0	0	0	0	0	0
+1270	8	4014	2b1R3/2rb1r1b/1RQ2Q1b/Bb2nP1k/Q1q2b2/pbN2R1r/2b1Nn2/1K1B4 w - - 0 1	illegal	No possible last move, all moves rejected	4.3533	3	N3_CHAIN_DP	171.20	0	0	1	1	1	1
+1271	8	4116	4nBRQ/2B5/2KR1b2/1r1r1Nnb/b1P3n1/2rkNp2/1R1qNQB1/4QrB1 w - - 0 1	unknown	unknown	8.3165	0	PASS	28.00	0	0	0	0	0	0
+1272	8	4119	2N1B1r1/nn5N/8/Q1b1bbN1/2k2pBq/1Rb1p2p/b1r1K2B/RrQ1Rn2 w - - 0 1	illegal	No proof kernel	16.7009	3	N3_CHAIN_DP	413.80	0	0	1	1	0	1
+1273	8	4132	8/rB3rR1/3K2BB/k1n1Q3/q2r1bQn/rrp3NB/b1RqN2p/3rQ1r1 w - - 0 1	illegal	No possible last move, all moves rejected	6.1798	4	N4_RETRO_ENH	159.10	0	0	0	0	1	1
+1274	8	4150	1N1q4/PqPpbB1B/KRb4r/1NQ5/b1N2pnn/2Br1kbR/4q2p/r7 w - - 0 1	illegal	No proof kernel	12.7707	3	N3_CHAIN_DP	125.10	0	0	1	1	0	1
+1275	8	4155	B3r1kr/3pP1qB/B2Nn3/3b1N1n/1b2r1nQ/4B3/PR2Q1q1/RK1nB2Q b - - 0 1	unknown	unknown	14.1057	0	PASS	85.50	0	0	0	0	0	0
+1276	8	4283	n3b3/6qn/q2B1n2/1bn2K1R/PkrN2Qn/RB2Q1bB/r1R2b2/1n3Nq1 w - - 0 1	unknown	unknown	6.7997	0	PASS	133.70	0	0	0	0	0	0
+1277	8	4315	K4R2/Bq6/RR2rRB1/1qNN3b/4P1b1/1q1Q1nN1/1Prb3b/r2bn1kq w - - 0 1	unknown	unknown	5.8882	0	PASS	26.40	0	0	0	0	0	0
+1278	8	4357	1q2n1N1/R3N3/Nrq2Br1/pp1r1Q2/Q2P3K/3Rn2B/2P4R/kNqB3n b - - 0 1	unknown	unknown	105.4612	0	PASS	358.00	0	0	0	0	0	0
+1279	8	4384	1nk5/1bB3QN/1P1Bn3/1nr2r2/Nq1qRp2/2rP1RbN/q1Q3BR/3N2K1 w - - 0 1	unknown	unknown	8.7551	0	PASS	38.20	0	0	0	0	0	0
+1280	8	4414	Nb4Qr/3B4/2q1P2N/4Nn1P/2nNR1K1/2qQ1np1/qp1BN3/rbR1Bk2 w - - 0 1	unknown	unknown	11.1651	0	PASS	44.30	0	0	0	0	0	0
+1281	8	4492	6br/3b1RP1/2B3p1/Nnq2NBP/1RN3k1/2b3N1/1n1B1q1n/Kq2QbrN w - - 0 1	illegal	No proof kernel	14.1554	3	N3_CHAIN_DP	776.80	0	0	1	1	0	1
+1282	8	4493	2bnN1nr/QPKp4/4r2p/rpPr4/kQq1PR2/q7/Qb6/B1BN3N b - - 0 1	unknown	unknown	98.8067	0	PASS	584.00	0	0	0	0	0	0
+1283	8	4520	2b2Kn1/r1RN1Q1Q/b1b1r2R/2pN1p1b/1b2BPq1/5pk1/r7/nRRR1r2 w - - 0 1	illegal	No extended proof kernel	22.5878	0	PASS	36.70	0	0	0	0	0	0
+1284	8	4595	N3Br2/q7/P1R3Q1/1R1b1r1K/2q1qP2/1NBNB3/q1pB1q1k/bn2n3 w - - 0 1	unknown	unknown	13.1362	0	PASS	40.30	0	0	0	0	0	0
+1285	8	4656	k3BRb1/PRK3Bq/BB4P1/n1P2NQ1/2PR2rP/2r1pnN1/r1p5/br6 b - - 0 1	illegal	No proof kernel	20.9625	3	N3_CHAIN_DP	114.60	0	0	1	1	0	1
+1286	8	4698	N2B2nn/rb4PP/B1r3R1/n2p1Pbp/N2q4/rQ1Q1n2/1Q2Rpr1/5k1K w - - 0 1	illegal	No proof kernel	13.3642	3	N3_CHAIN_DP	523.40	0	0	1	1	0	1
+1287	8	4878	1qrN3N/qRB4R/qb1Kb2b/n4Pbk/n3Qq2/6B1/rP4q1/3b2rB w - - 0 1	unknown	unknown	5.8759	0	PASS	26.60	0	0	0	0	0	0
+1288	8	4903	K3n2Q/2N1b1n1/B3P1p1/1BB1N1q1/1b1r3n/bBb2bP1/nkr1Bb2/3R1r2 w - - 0 1	illegal	Other	0.5022	2	N2_PAWN_PROM	3.60	0	1	1	1	1	1
+1289	8	4942	1BR1n1qq/7q/1Pb1Q2r/1RQ2BRr/2N2P2/Q1PPKq2/7k/R1r3r1 w - - 0 1	unknown	unknown	30.4708	0	PASS	345.00	0	0	0	0	0	0
+1290	8	4961	r4q2/1p1B2Pq/nn1PK2B/1N1Rb3/b1k4p/1Rp1r2p/rPN2R2/q3r1Q1 w - - 0 1	unknown	unknown	15.9116	0	PASS	20.80	0	0	0	0	0	0
+1291	8	4986	2bQ1q1n/1r6/KNR2BnR/2p2N2/1qk1pRp1/BR1nbR2/6Nr/1b3N2 b - - 0 1	unknown	unknown	14.2304	0	PASS	32.50	0	0	0	0	0	0
+1292	8	5003	5b2/6QR/R3n3/2k2BQr/2P1r1rn/2Nr1R2/b1rnBbNq/BrBK2R1 w - - 0 1	unknown	unknown	9.4793	0	PASS	1299.50	0	0	0	0	0	0
+1293	8	5037	Q3Bqr1/1r1rb1r1/r4RK1/nbR1N3/p1B1kp1Q/2BN3n/3p4/2B2R1N w - - 0 1	unknown	unknown	27.9992	0	PASS	59.40	0	0	0	0	0	0
+1294	8	5091	1q2N2Q/2N4q/4b3/2r1bnk1/K1qn1p1q/3P1Rb1/R1BB2P1/2nb1BRn w - - 0 1	unknown	unknown	9.8638	0	PASS	552.40	0	0	0	0	0	0
+1295	8	5134	5N2/4B3/2r1b2n/pp2BpPp/RRR2qBK/qr3QQ1/r1Rkr3/5r2 b - - 0 1	unknown	unknown	12.7875	0	PASS	498.40	0	0	0	0	0	0
+1296	8	5144	1q4QN/1PQb2pp/2n1p3/RK1R4/N1n1n1Nn/BQr2k2/6r1/Br2r1B1 w - - 0 1	illegal	No proof kernel	781.0774	0	PASS	441.70	0	0	0	0	0	0
+1297	8	5249	6Q1/3r1Rnq/nq1Q1B2/nB1R4/N1P3RP/2b1qn1p/1r2R3/1Q1K1NBk b - - 0 1	unknown	unknown	11.4687	0	PASS	513.80	0	0	0	0	0	0
+1298	8	5385	3Rqn1k/2r5/QRb1q3/Kr3B2/N4Q1n/prP1Q3/QqPb2pn/1N3BB1 w - - 0 1	unknown	unknown	9.1030	0	PASS	27.10	0	0	0	0	0	0
+1299	8	5470	8/1QbqRn1Q/3p1Kq1/3QNP2/1r1rq1bQ/b1PP1Nrn/n4k2/3q2N1 w - - 0 1	unknown	unknown	11.6531	0	PASS	279.10	0	0	0	0	0	0
+1300	8	5474	r2Q4/3K1B2/n3Nr2/1R2p3/3N1NRb/bPNqppnN/Nk3PB1/1r1n2B1 b - - 0 1	unknown	unknown	7.9869	0	PASS	260.80	0	0	0	0	0	0
+1301	8	5478	4kb2/3r2r1/3pn1qr/RP4n1/1Bn5/Q1n1bN2/2prR2n/RRKb2RR b - - 0 1	unknown	unknown	17.1801	0	PASS	168.10	0	0	0	0	0	0
+1302	8	5487	rq1Qq1k1/1P1p1N2/3Pb1rb/p7/n1n1K3/2P2P2/B2B1qnN/R1NR2Qn b - - 0 1	unknown	unknown	11.3431	0	PASS	24.20	0	0	0	0	0	0
+1303	8	5521	1b1Q1K2/P1N5/Q2Q1nQ1/B4BpP/prp2pPr/1Rpnk3/R3r3/q2R3b b - - 0 1	illegal	No proof kernel	22.0121	3	N3_CHAIN_DP	230.60	0	0	1	1	0	1
+1304	8	5561	1R3rQ1/Kbb1b1n1/4q1k1/1BN5/1P4p1/NbPr3r/1n2r1Np/BbQ2Q2 b - - 0 1	unknown	unknown	13.1493	0	PASS	469.80	0	0	0	0	0	0
+1305	8	5572	1R1KrrN1/1pn3k1/2Q4N/1q2PQ2/5bpn/3b1RB1/1P2B3/Qb1Bn1Q1 w - - 0 1	unknown	unknown	21.2776	0	PASS	36.50	0	0	0	0	0	0
+1306	8	5588	k7/1rrPq3/Np1RrP1R/2Bp2Nb/1Knbb2B/NP5r/2BBB1B1/n7 b - - 0 1	illegal	No proof kernel	16.1397	3	N3_CHAIN_DP	288.10	0	0	1	1	0	1
+1307	8	5604	1KQ1Nn2/3b4/Qb1r1n2/Q4nq1/qQNRnR2/5B2/1b2RPpP/1k2r2n w - - 0 1	unknown	unknown	9.3613	0	PASS	44.00	0	0	0	0	0	0
+1308	8	5655	2b2QN1/Rb2Q3/p1npkB1K/2B5/1R3n2/1qbN3b/P2PNrN1/BBq1B2r b - - 0 1	illegal	No proof kernel	7.0744	3	N3_CHAIN_DP	120.00	0	0	1	1	0	1
+1309	8	5677	NrQq2bn/KbbBP3/4q2p/Bq1q4/6r1/QRqQ4/2n2k1Q/1b1r2R1 b - - 0 1	unknown	unknown	8.4847	0	PASS	28.10	0	0	0	0	0	0
+1310	8	5682	BRr1N3/Pbb5/p1N1pB2/1qb2R2/r2qRpRB/1n2BK2/5Q1n/1Q1n3k w - - 0 1	illegal	No proof kernel	10.8507	3	N3_CHAIN_DP	276.00	0	0	1	1	0	1
+1311	8	5890	4bn2/NrR1Pqn1/Pn2P3/N1Q1r2B/3nn2k/2bpBQR1/5qp1/1K3R2 w - - 0 1	unknown	unknown	15.4551	0	PASS	50.60	0	0	0	0	0	0
+1312	8	5927	1qQ2Nqn/2p2r1q/3bN1N1/p3p1b1/2B1bpRN/2Kp1N2/1rNN3R/3k4 b - - 0 1	illegal	No proof kernel	97.4298	0	PASS	209.00	0	0	0	0	0	0
+1313	8	5947	3nr3/1pK2qrB/pPp1R2q/3Q1pB1/1Q1q1P2/2b3R1/3N1kNR/1Rb2b1B w - - 0 1	illegal	No possible last move, all moves rejected	3.7363	4	N4_RETRO_ENH	47.10	0	0	0	0	1	1
+1314	8	5969	1b1B4/1Qn2rRR/1K1Pk2B/4nn2/2N1N1p1/1Qqn3P/3p1r1B/q1NQ1r2 b - - 0 1	unknown	unknown	42.6177	0	PASS	1894.70	0	0	0	0	0	0
+1315	8	6021	2b3rb/k3qQ2/2NnR2P/Pn1pN1B1/p3R1rp/2bK3p/B2Np1N1/N3B3 b - - 0 1	illegal	No proof kernel	15.5068	3	N3_CHAIN_DP	223.10	0	0	1	1	0	1
+1316	8	6079	1rn3B1/p1NQ2bq/N4R2/K1p4r/1Q2NQ2/2P2B1n/PppB1b2/r3qBk1 b - - 0 1	unknown	unknown	19.2600	0	PASS	655.10	0	0	0	0	0	0
+1317	8	6166	B2krq1B/2R2bB1/1R1p1r2/1qNnb1nN/3N2p1/3Q4/3KQQrb/3q1q1n w - - 0 1	unknown	unknown	16.5175	0	PASS	34.70	0	0	0	0	0	0
+1318	8	6190	2bb4/N3p2B/Bk2n2R/1B2p1Q1/1K1p2Pq/1nBpP1r1/1n3R2/2Rrb1qB b - - 0 1	illegal	No proof kernel	27.9683	3	N3_CHAIN_DP	324.00	0	0	1	1	0	1
+1319	8	6273	1R1r3n/4r2Q/1B1kr1QB/2q3Np/Bpb2K1R/n1p1n1rB/3pP3/1bb1N3 w - - 0 1	illegal	No proof kernel	19.6259	3	N3_CHAIN_DP	101.20	0	0	1	1	0	1
+1320	8	6353	NN2n1B1/P6P/2p4n/nq1R1P1P/b2Kb2r/Q2RQR2/1N3b2/k2rBrn1 b - - 0 1	unknown	unknown	16.2405	0	PASS	53.50	0	0	0	0	0	0
+1321	8	6626	1K2QN1n/2r2Rqr/1bP4N/Q3pB2/N4PRn/4q3/N1Pp1Bb1/1k2Br1R w - - 0 1	unknown	unknown	17.7560	0	PASS	22.40	0	0	0	0	0	0
+1322	8	6711	Rr1bb1k1/3N2B1/r1PR2rQ/Q1rb1n2/p3RK1q/1BBrr3/2Pn3N/4R3 w - - 0 1	unknown	unknown	20.1229	0	PASS	30.00	0	0	0	0	0	0
+1323	8	6714	1K3Q1N/B1BQn1R1/RR2B2q/p1k2r1N/p1r1Rq2/6q1/b2b2B1/r3qn1b w - - 0 1	unknown	unknown	10.0497	0	PASS	22.30	0	0	0	0	0	0
+1324	8	6721	3q4/R1Bn1N2/1Q1N1q1q/1K1B2rr/RbR1b2r/b1pn1P1R/1p2b2N/1q1k4 b - - 0 1	unknown	unknown	26.0557	0	PASS	29.60	0	0	0	0	0	0
+1325	8	6745	1Q3nk1/B2np3/5nB1/NR2BnR1/1r2BqP1/1b5P/qrPb2Kn/2bN1r2 b - - 0 1	illegal	No proof kernel	16.0670	3	N3_CHAIN_DP	651.90	0	0	1	1	0	1
+1326	8	6759	b6n/3PKQ1n/nNN1p3/q1B3r1/2r2R1P/2Q1Q1qk/6p1/rQ1RRqB1 b - - 0 1	unknown	unknown	28.7362	0	PASS	876.50	0	0	0	0	0	0
+1327	8	6896	4b1nb/1k1pN3/3Q1P2/1B2NqR1/P4PQ1/Q1pr3P/1KP2Rn1/1n2BrbQ w - - 0 1	unknown	unknown	46.8682	0	PASS	39.60	0	0	0	0	0	0
+1328	8	6943	3r2QN/NB1q1pn1/qP5p/B1qR1n2/5P1K/3R3B/Qbkp2Pq/3b2QQ w - - 0 1	unknown	unknown	8.5590	0	PASS	483.90	0	0	0	0	0	0
+1329	8	6992	b2RR1B1/1N2b1K1/B2N2n1/1P1B1p2/N2n2rB/1pqQ1p1N/1bN1q2P/1k2r3 w - - 0 1	illegal	No proof kernel	9.2595	3	N3_CHAIN_DP	459.00	0	0	1	1	0	1
+1330	8	7008	4n1BN/1B2P2k/R4Rqr/1P2NNqq/R5rn/1b1Bqb2/4BQ2/4Kn1q b - - 0 1	unknown	unknown	28.1448	0	PASS	1253.60	0	0	0	0	0	0
+1331	8	7015	Rbq2qr1/B2Bk1BB/1B2P1R1/4n3/1r2PPN1/5B1B/3r1nQ1/2rNKb1b w - - 0 1	illegal	No proof kernel	16.6361	3	N3_CHAIN_DP	138.60	0	0	1	1	0	1
+1332	8	7028	4nQK1/1qr1RrBN/4Br1P/2Nn4/r5bQ/1q1b2rq/B6p/1Nrk2B1 w - - 0 1	illegal	No proof kernel	962.6737	0	PASS	622.50	0	0	0	0	0	0
+1333	8	7115	q2nQ3/1kr2B1q/Rb4Nb/4P3/2p1bbBB/KnPnrrB1/1B5q/7R w - - 0 1	unknown	unknown	20.3048	0	PASS	30.90	0	0	0	0	0	0
+1334	8	7183	qN3Rb1/1kbPpbBR/q4B2/2P3K1/1n2q1Rr/n5b1/qn6/1r2r1QR w - - 0 1	unknown	unknown	27.5762	0	PASS	186.40	0	0	0	0	0	0
+1335	8	7396	r2b1Bk1/1P1nnq1N/1pQPR3/1P4N1/1B2R1nQ/p3R2R/b1b3n1/KB1r4 b - - 0 1	unknown	unknown	49.2570	0	PASS	54.80	0	0	0	0	0	0
+1336	8	7414	kr1R2r1/NRp5/6QP/r4b1Q/1P1r1b1q/1R4pP/n2n2K1/nB1nBr1N b - - 0 1	unknown	unknown	59.2399	0	PASS	31.20	0	0	0	0	0	0
+1337	8	7438	2R5/1q2ppQ1/QQ3Q1r/3Pbp1b/4bN2/1R2Q1B1/N1Kb2br/k3N2N w - - 0 1	unknown	unknown	292.2149	0	PASS	536.10	0	0	0	0	0	0
+1338	8	7496	rbrB2QQ/3k2rP/1RRp4/2Rq1R2/1K4P1/Np1n2Nn/b1qP1p1Q/6B1 w - - 0 1	illegal	No proof kernel	15.9829	3	N3_CHAIN_DP	327.10	0	0	1	1	0	1
+1339	8	7602	1qr1QQ1R/1BR3R1/4qr1p/R3P3/n2q1q2/2Q1rP1k/r1KNB3/1n1N4 w - - 0 1	unknown	unknown	16.2453	0	PASS	337.20	0	0	0	0	0	0
+1340	8	7640	1qBbR1QB/p2p2Q1/PR3q2/3Q1q2/4b2B/2P1rNq1/K2Pr3/Q1Nq1kr1 b - - 0 1	unknown	unknown	8.6930	0	PASS	457.20	0	0	0	0	0	0
+1341	8	7707	3qBbR1/b2qP3/3r3N/n1N3B1/nRnkp3/2pP4/1bbN1Rrp/K5NQ w - - 0 1	illegal	No proof kernel	29.1720	3	N3_CHAIN_DP	239.50	0	0	1	1	0	1
+1342	8	7855	3b3r/1RBn2b1/2Pb1RQ1/1RN5/2pn1r2/1q1qpkN1/R3nBrR/K4B1b b - - 0 1	illegal	No proof kernel	20.1216	3	N3_CHAIN_DP	254.10	0	0	1	1	0	1
+1343	8	7907	rR1b1bB1/2br1R2/1BR3N1/1pp1rPKn/P2krN2/1Q1n4/1Pn1b1P1/7n w - - 0 1	illegal	No proof kernel	12.4514	3	N3_CHAIN_DP	218.20	0	0	1	1	0	1
+1344	8	7909	5Q1q/PkNr1N1K/4N3/nB1b3Q/3Q1rpb/Bn3p1n/2p1pq2/2RNR1R1 w - - 0 1	illegal	No proof kernel	14.8352	3	N3_CHAIN_DP	865.70	0	0	1	1	0	1
+1345	8	7941	1b2r1R1/1q1N4/2rnb3/R1pq1NQP/3pB3/2kbpBNR/2N1b2B/1n4Kn b - - 0 1	illegal	No proof kernel	16.9839	3	N3_CHAIN_DP	328.90	0	0	1	1	0	1
+1346	8	8086	2n1K3/qN6/3N2kB/qn1q4/2b1PPq1/2br4/Q2P1BbP/Q3nnNb b - - 0 1	unknown	unknown	94.4527	0	PASS	278.60	0	0	0	0	0	0
+1347	8	8111	6K1/R1R2p1b/Bb1Qnq1r/N1b1bBr1/1n1P1P2/N1kNR3/q3r1NQ/3Q4 w - - 0 1	unknown	unknown	8.3459	0	PASS	61.10	0	0	0	0	0	0
+1348	8	8117	2b3r1/K1Rp3N/QnR2Q1Q/p2rBq2/3Bn1rb/2P1r1BN/P4r2/2k1q1n1 b - - 0 1	unknown	unknown	9.1602	0	PASS	319.10	0	0	0	0	0	0
+1349	8	8248	4n2r/B1kB2bR/p1bn1Qq1/1rb3N1/rpP3K1/3Np2P/r1N5/2R1n1Bq b - - 0 1	illegal	No proof kernel	22.8035	3	N3_CHAIN_DP	129.60	0	0	1	1	0	1
+1350	8	8293	5r2/rbR2P2/q6B/RRQ1bKr1/1n5Q/b4nQ1/krRbQ3/1N1QQ1NB w - - 0 1	unknown	unknown	29.4581	0	PASS	29.10	0	0	0	0	0	0
+1351	9	26	4b1N1/R6P/q1NpRPpp/P2B1b1r/5K2/1rbNB3/NQN2n1k/4N1nb b - - 0 1	illegal	No proof kernel	18.2939	3	N3_CHAIN_DP	425.00	0	0	1	1	0	1
+1352	9	110	1N1kr3/5R1B/3PprQq/1P2r1RP/1r2Pb2/q3R1B1/nP1r1pK1/3n3R w - - 0 1	unknown	unknown	25.7625	0	PASS	32.10	0	0	0	0	0	0
+1353	9	172	1q1B4/P4P1Q/P1n3q1/1RK4P/3rR1B1/r1PR3b/Nn1P1rQb/rk3N1b w - - 0 1	illegal	No proof kernel	23.0235	3	N3_CHAIN_DP	66.60	0	0	1	1	0	1
+1354	9	208	RR2br1r/1KNpRQpr/3rNQbk/3n1Bb1/3q2Pp/1q3R1N/6n1/3b4 w - - 0 1	illegal	No proof kernel	7.7737	3	N3_CHAIN_DP	121.90	0	0	1	1	0	1
+1355	9	376	5qk1/3N1q2/2bBrr1q/Nb4QP/1p5K/4N1R1/1bnpprQn/R1N2B1R b - - 0 1	illegal	No possible last move, all moves rejected	5.7645	4	N4_RETRO_ENH	53.70	0	0	0	0	1	1
+1356	9	400	nbbnRqn1/B2brp2/3rrkPP/4N3/1NQ2rQ1/2n2R1B/p6K/4r3 w - - 0 1	unknown	unknown	30.2571	0	PASS	99.70	0	0	0	0	0	0
+1357	9	435	1R3B2/1pb1r2p/R3rn2/b3Nq2/nBN3pK/3r4/nRbN2r1/2kBr2Q b - - 0 1	unknown	unknown	11.6348	0	PASS	12.70	0	0	0	0	0	0
+1358	9	443	qNqQnq1r/3q1Nkb/3P3q/4P3/4n3/1b1qQ1N1/p1qP3Q/5RKB b - - 0 1	unknown	unknown	46.4452	0	PASS	272.10	0	0	0	0	0	0
+1359	9	445	R2Q1Nbb/Bnb1Prn1/p3pB2/3rNB2/1KPp4/3q2b1/2N2kP1/2q1R1q1 w - - 0 1	illegal	No proof kernel	32.1745	3	N3_CHAIN_DP	223.30	0	0	1	1	0	1
+1360	9	522	n1bB1R2/1B1Q2QN/NR3Qnk/N2p4/3K3b/2rn2br/R5R1/bq2Rq1Q b - - 0 1	unknown	unknown	8.7819	0	PASS	32.90	0	0	0	0	0	0
+1361	9	565	n2rn1B1/P1b2q1q/2PN2p1/3P3b/1nB1B1qk/3qBrP1/B7/KRB3NR b - - 0 1	illegal	No possible last move, all moves rejected	6.2529	3	N3_CHAIN_DP	287.70	0	0	1	1	1	1
+1362	9	631	2q1NB1b/B1Q1K1Rp/1n1r2b1/2pr2bp/1r5B/Bb2N2k/1R3P2/2q1RR2 w - - 0 1	unknown	unknown	62.7396	0	PASS	459.90	0	0	0	0	0	0
+1363	9	836	1B5R/K3kn1B/1B2b1P1/B1Pp2NR/4q3/1qnpr3/1qNPnnr1/B5bq b - - 0 1	unknown	unknown	12.3964	0	PASS	45.90	0	0	0	0	0	0
+1364	9	881	8/6b1/BN1r3k/1r1QK3/1pQ2n2/NR1PBRB1/b2qBn1b/1bRBq1nb w - - 0 1	unknown	unknown	20.9154	0	PASS	40.40	0	0	0	0	0	0
+1365	9	890	kq3B1N/1q2P2B/p3RK2/2b2Q2/b7/bNB1N1pn/2bbn1Q1/n3NN1R b - - 0 1	unknown	unknown	11.3316	0	PASS	2082.70	0	0	0	0	0	0
+1366	9	1003	1B4B1/1p1K3B/bb1pr3/1kP1Q2q/3Q1P2/NN1R2nn/qP1np1b1/5b1b b - - 0 1	unknown	unknown	14.5031	0	PASS	282.40	0	0	0	0	0	0
+1367	9	1111	rRB2q2/bP3qRq/B4N1K/QP1bnP2/1Q5B/4r2n/pq4R1/kNqq4 w - - 0 1	unknown	unknown	10.8489	0	PASS	34.50	0	0	0	0	0	0
+1368	9	1125	Q1rN2n1/2pR1N2/Pb1q3q/p3B3/Rb3Pr1/Q1Rn1R1q/2k1K1BR/2q5 b - - 0 1	unknown	unknown	118.5608	0	PASS	419.60	0	0	0	0	0	0
+1369	9	1149	B6B/1R1n1NR1/Kr1Nbn1b/nr4qr/6Q1/QBr1k3/2q1pbn1/2q3R1 w - - 0 1	unknown	unknown	70.5179	0	PASS	53.10	0	0	0	0	0	0
+1370	9	1154	3R2Bq/1n4q1/nBq1Np2/2NRN3/2n2N2/Prb4N/pb1PB2r/kB1K4 b - - 0 1	illegal	No proof kernel	618.3592	0	PASS	424.80	0	0	0	0	0	0
+1371	9	1159	nB2r1Bk/K1bNb1q1/1Q1bBq2/np3RpN/3RNn2/8/N2p2br/6QB w - - 0 1	unknown	unknown	15.3099	0	PASS	41.50	0	0	0	0	0	0
+1372	9	1349	N4B1k/1P1qr1q1/rR3pPn/3P1B1r/N3b2n/2R1Kn2/1bP1p3/1N1n2qQ w - - 0 1	illegal	No proof kernel	16.3569	3	N3_CHAIN_DP	349.20	0	0	1	1	0	1
+1373	9	1355	5NBK/1Q2B1BB/rp3rR1/kq1n1RR1/r2Q4/Q2P3b/QN1P1bpb/4n3 w - - 0 1	unknown	unknown	9.4593	0	PASS	19.60	0	0	0	0	0	0
+1374	9	1381	NBb1nr1b/5b2/B3pk2/6qB/1p1qN2B/1Bn5/RQ2R1q1/q1Q1KbNr b - - 0 1	unknown	unknown	9.6880	0	PASS	40.10	0	0	0	0	0	0
+1375	9	1454	2b2q2/3pn2r/B1NqP2k/p2Nnn2/1P1P1n1Q/Pb1pB3/3QBR2/4r1BK b - - 0 1	unknown	unknown	28.7671	0	PASS	452.70	0	0	0	0	0	0
+1376	9	1514	rb2N1B1/1r4N1/1n2KQR1/Q2P2B1/B1b3kn/p1nBq3/1q3n1q/R2n1Q1N w - - 0 1	unknown	unknown	12.5895	0	PASS	67.90	0	0	0	0	0	0
+1377	9	1561	Q4B2/np3Bnb/q1r1Q3/1kbR1B2/Rp3q1K/2P1r2p/1N5R/B1Q1B1bN w - - 0 1	unknown	unknown	21.4711	0	PASS	29.60	0	0	0	0	0	0
+1378	9	1677	3kr3/1B2nQ2/P4pNb/r2Q3q/1n1NRr2/1nRNB1P1/nP3P2/bK2B1R1 b - - 0 1	illegal	No proof kernel	19.1872	3	N3_CHAIN_DP	98.30	0	0	0	1	0	1
+1379	9	1702	R4Q2/p1Qr4/7P/Q1p2N2/P1Qp2b1/r1RK1kb1/1NBP2pn/qqrq2R1 w - - 0 1	unknown	unknown	12.2149	0	PASS	39.30	0	0	0	0	0	0
+1380	9	1714	Nq4Bb/B2PnPb1/QR2b3/4N3/nnB3k1/5rp1/bpNP3B/r1R2R1K b - - 0 1	unknown	unknown	24.0463	0	PASS	18.30	0	0	0	0	0	0
+1381	9	1817	nQR1bR1n/2Bp1N2/8/1rqrp1B1/1nk5/bN1bP1Pq/N2Q4/1Nq3KN w - - 0 1	unknown	unknown	8.8202	0	PASS	352.40	0	0	0	0	0	0
+1382	9	1836	1q4Nk/1RP5/q5B1/2PR4/5qqN/brp1Prbb/Pb1n1Q1B/1r2Q1Kn w - - 0 1	illegal	No proof kernel	11.7873	3	N3_CHAIN_DP	213.10	0	0	1	1	0	1
+1383	9	1882	1b5N/N1qP2RK/2Bn1b2/P2N2RB/2rr1B1q/1kP2r2/q2Prq2/5n1r b - - 0 1	unknown	unknown	36.5889	0	PASS	572.40	0	0	0	0	0	0
+1384	9	2103	3qR3/2RrqB2/rPB1P1B1/QN1Q1n1q/P1nb3N/Q1b1N3/q1q5/3k2K1 b - - 0 1	unknown	unknown	299.4095	0	PASS	473.50	0	0	0	0	0	0
+1385	9	2127	4bNr1/1k1bN3/2nq3b/r1pQ1p1B/Q4B1B/2R1PR2/1B4Qp/BR3NKn w - - 0 1	illegal	No possible last move, all moves rejected	6.9844	3	N3_CHAIN_DP	174.00	0	0	1	1	0	1
+1386	9	2198	N3n3/2pB4/krBBQ1N1/b4r2/1r3BKb/N1Pq4/1PrR4/2nNQ1Rr w - - 0 1	unknown	unknown	8.1753	0	PASS	31.20	0	0	0	0	0	0
+1387	9	2201	K2Rq3/R1n1n2R/B4Nk1/4P1nR/1B2P2Q/rbN2qB1/1NpQ1prp/2b5 w - - 0 1	unknown	unknown	12.6621	0	PASS	30.40	0	0	0	0	0	0
+1388	9	2235	Bb6/2NQnrn1/4B2K/Nq3N2/2PrBRpB/1R2B1Qb/q3r1n1/N2B2k1 b - - 0 1	unknown	unknown	8.9835	0	PASS	22.40	0	0	0	0	0	0
+1389	9	2283	2R2kB1/P5n1/3N2nb/bP2BN2/2rp3N/1Kbr3n/nRQ2q1q/2BbR2n b - - 0 1	illegal	No proof kernel	13.5172	3	N3_CHAIN_DP	382.10	0	0	1	1	0	1
+1390	9	2284	q6R/1Pn1P1rP/BRq4p/n3N2n/5n2/2bNN1N1/bkBbN1Q1/3r2BK b - - 0 1	illegal	No proof kernel	17.7563	3	N3_CHAIN_DP	470.60	0	0	1	1	0	1
+1391	9	2349	b3B1q1/b6P/2r1R3/1N1nP2N/K1n1N2R/R1RpPq1Q/nB2Nb1Q/2r1k3 w - - 0 1	unknown	unknown	14.0715	0	PASS	37.40	0	0	0	0	0	0
+1392	9	2383	1N1nqK2/BB1B3q/q4PRR/1rr2Q1n/k2N2Qb/6P1/N5b1/2Nnrq1q w - - 0 1	unknown	unknown	8.3178	0	PASS	34.40	0	0	0	0	0	0
+1393	9	2550	1Kn2kB1/1bNp2q1/5BQ1/BQR3R1/4p3/1qnBr2b/B4rnn/b2N3b b - - 0 1	unknown	unknown	9.5598	0	PASS	23.00	0	0	0	0	0	0
+1394	9	2563	NR1N1b2/2N1QrBR/2Pr4/4b1pn/2n1B1k1/N2P3R/p1N5/rBqNK3 w - - 0 1	unknown	unknown	22.6291	0	PASS	98.20	0	0	0	0	0	0
+1395	9	2596	k1N2Q2/2B2R1b/nR1NN2r/4b3/KPNp3p/4b1q1/nB1P1P1P/b2nb2N b - - 0 1	illegal	No proof kernel	53.3384	3	N3_CHAIN_DP	220.00	0	0	0	1	0	1
+1396	9	2602	4R2b/1P1r2NK/N3qR1N/N1RnQp2/PBq1qq2/3r3k/P4Pb1/q3r3 w - - 0 1	unknown	unknown	15.0025	0	PASS	196.10	0	0	0	0	0	0
+1397	9	2641	1r2R3/1r1rQNQ1/3pP2K/R1r1N3/B1b1Q2p/1B2qP2/1r1B1n1P/k1nq2N1 w - - 0 1	unknown	unknown	12.2850	0	PASS	349.60	0	0	0	0	0	0
+1398	9	2646	q4nK1/rN1qrQB1/n3R2Q/3q1BQ1/2qkbNq1/N6R/5qrb/2Q1q2N b - - 0 1	unknown	unknown	8.0239	0	PASS	28.50	0	0	0	0	0	0
+1399	9	2647	q3nR1K/N1r1P2N/p4np1/1n2NR1r/3b1QR1/R3B3/bkBb2B1/2N3rB b - - 0 1	unknown	unknown	11.0064	0	PASS	19.00	0	0	0	0	0	0
+1400	9	2654	4q1BK/Nr3qR1/7n/2B2RPQ/q1qbk3/bbq2rpB/RNrQ2P1/2Q5 w - - 0 1	unknown	unknown	16.4862	0	PASS	31.20	0	0	0	0	0	0
+1401	9	2731	B3R1n1/2N2b2/1k1Br3/nR1nB1qr/1Nb1q1P1/2N1q3/B2np2b/B1Q1KQ2 b - - 0 1	unknown	unknown	10.8783	0	PASS	31.20	0	0	0	0	0	0
+1402	9	2746	n1k3QN/Q1B5/qPQb1Q2/q2P2rQ/Bp2r3/5n1p/1Kb1p2R/NR3Qb1 b - - 0 1	illegal	No proof kernel	13.0629	3	N3_CHAIN_DP	355.40	0	0	1	1	0	1
+1403	9	2748	6N1/n3B3/1nqR1nR1/p2nb2r/1Q1QR2p/QNNB1PN1/Q2NbK2/3r3k b - - 0 1	unknown	unknown	8.0332	0	PASS	23.50	0	0	0	0	0	0
+1404	9	2811	1B6/b2K1b2/2rB2rr/1n2b1qP/1bk2QB1/2bb2q1/2Np1RN1/n3RBQ1 b - - 0 1	unknown	unknown	14.7188	0	PASS	22.60	0	0	0	0	0	0
+1405	9	2835	2R1Q3/1p5K/kPN2bnB/2qNpB1p/bq1BP1NP/pP4Rr/1n5q/5R1r b - - 0 1	unknown	unknown	10.8389	0	PASS	17.50	0	0	0	0	0	0
+1406	9	2939	3nQ2B/2R3rq/bq1RqNq1/q5np/1R1R3N/BQ1B3k/3PKb2/2qr3n w - - 0 1	unknown	unknown	8.4232	0	PASS	27.70	0	0	0	0	0	0
+1407	9	3031	Rq5Q/r1BN2PN/r1PKn1bp/2n1n1bk/5r2/2q2r2/3n1BB1/3bR1rN w - - 0 1	unknown	unknown	7.5685	0	PASS	13.50	0	0	0	0	0	0
+1408	9	3036	3rk1qQ/3rN1b1/N1pbnrn1/nb1R4/1R1qRB2/1Q2b1b1/8/1QBB1RK1 w - - 0 1	illegal	No possible last move, all moves rejected	4.6616	4	N4_RETRO_ENH	36.70	0	0	0	0	1	1
+1409	9	3040	rBRq4/P2pk1b1/3R3n/1p3B1R/3n1Qpr/3R1b1R/KB2q1bn/3b1NN1 b - - 0 1	unknown	unknown	10.0940	0	PASS	29.70	0	0	0	0	0	0
+1410	9	3155	1bBq4/2NKNb1k/1Q2r2N/N1PBq2n/r1q4b/1RnRP1p1/n7/3nn3 w - - 0 1	unknown	unknown	11.2373	0	PASS	20.30	0	0	0	0	0	0
+1411	9	3222	Rn2r2R/1K4k1/1pn3r1/2r1Q1Qn/6Nn/bPq2Q2/R2NP1nb/B1Rq3b b - - 0 1	illegal	No extended proof kernel	30.7066	0	PASS	21.10	0	0	0	0	0	0
+1412	9	3249	q1NNQB2/3R2p1/2B2rPB/4p1b1/b1b1r1R1/b1r1BN2/k2qPrnK/N6n b - - 0 1	illegal	No proof kernel	4.3744	3	N3_CHAIN_DP	9.80	0	0	1	1	0	1
+1413	9	3281	N2n2RN/2p1nbB1/4nK2/B3R2Q/2qnb1R1/2r4r/2Pbk1BR/1N2Rb2 b - - 0 1	unknown	unknown	5.7242	0	PASS	66.10	0	0	0	0	0	0
+1414	9	3374	4qQR1/B4RQb/B1N1p1p1/K3Nb1p/nr2PRbq/r7/Pk4Pb/1b2n2q w - - 0 1	illegal	No proof kernel	5.2123	3	N3_CHAIN_DP	10.30	0	0	1	1	0	1
+1415	9	3542	K6b/n4qn1/k1r1np1N/N2PQr1B/2N1r2Q/nR3Pq1/3B1r2/b3r1QR b - - 0 1	unknown	unknown	8.6498	0	PASS	23.60	0	0	0	0	0	0
+1416	9	3568	1nR3N1/1kN4Q/r1nbbN1B/3r1RRB/Q2Q2Qr/BKb1n3/3q1r1b/4r3 w - - 0 1	unknown	unknown	6.4475	0	PASS	27.40	0	0	0	0	0	0
+1417	9	3594	R6n/Q4r2/1p1qpBpr/p1b3b1/n1Bn1B1B/k1P3P1/N3N1B1/1KB2Rq1 b - - 0 1	illegal	No proof kernel	13.0449	3	N3_CHAIN_DP	411.60	0	0	1	1	0	1
+1418	9	3602	b3nbn1/1N2r1Pp/K3NNPr/1r1nB2n/1N1qkN2/Q7/2n2Rq1/1B2r1R1 b - - 0 1	unknown	unknown	7.2995	0	PASS	30.70	0	0	0	0	0	0
+1419	9	3656	2br1Qnq/RB2P3/2rnNN2/1N2p1n1/1k6/1rn2Pb1/n2RP2Q/1n2QBK1 w - - 0 1	illegal	No proof kernel	26.2370	3	N3_CHAIN_DP	1079.70	0	0	1	1	0	1
+1420	9	3672	q1N1r3/q5QQ/P3k2N/1B4R1/1B2PKPn/P3B1b1/4qbb1/Bb1n1rQ1 w - - 0 1	unknown	unknown	26.1710	0	PASS	54.70	0	0	0	0	0	0
+1421	9	3763	2n1kn2/8/n2R1p2/3R3b/p1B2Rp1/qB2rbNP/1Q1r1QbN/4KQRN w - - 0 1	unknown	unknown	16.8900	0	PASS	611.80	0	0	0	0	0	0
+1422	9	3797	2N1nR2/4q2b/Q3Q1N1/1b1Pr1rQ/pN1Qrn1Q/1R1RnB2/B2p1K2/3k4 b - - 0 1	illegal	No possible last move, all moves rejected	64.0755	4	N4_RETRO_ENH	572.30	0	0	0	0	1	1
+1423	9	3932	K2BRr2/1b1nNPpq/1B1P2n1/1Q2b3/Q3pRP1/3q2r1/2N1Pp1p/1BN2Bk1 w - - 0 1	illegal	No proof kernel	7.2450	3	N3_CHAIN_DP	10.30	0	0	1	1	0	1
+1424	9	3966	R2N4/4PNnn/Pp1Q3n/q3R2p/P1Q1nrb1/3n1Pr1/bB2n3/1n2K1k1 w - - 0 1	illegal	No proof kernel	163.7596	3	N3_CHAIN_DP	2871.40	0	0	0	1	0	1
+1425	9	3973	1Q1rq2b/2B1np2/1bbP2R1/4B2q/1QN1k1b1/n1r5/r2RP3/1KRbB1r1 w - - 0 1	unknown	unknown	10.8646	0	PASS	297.00	0	0	0	0	0	0
+1426	9	4143	2B5/1P4b1/3qQ1KR/2NBR3/BPb1r1Rb/nPkn2P1/p1pp2N1/r1B3N1 w - - 0 1	illegal	No proof kernel	16.3003	3	N3_CHAIN_DP	68.00	0	0	1	1	0	1
+1427	9	4192	1R2N2N/Q1Kn4/N2pr2r/3b2Bn/rB4pn/RBbq2Rn/2q2pQ1/2k4r b - - 0 1	unknown	unknown	14.1606	0	PASS	49.20	0	0	0	0	0	0
+1428	9	4241	bBqrn1QK/p5B1/1r2Qp2/1Rb1RP1N/1q4N1/3n2RQ/k1q2pNQ/1q6 b - - 0 1	unknown	unknown	10.9907	0	PASS	34.40	0	0	0	0	0	0
+1429	9	4259	1q1BN2b/R4pPn/1R3N2/1Q1Q3b/3K1BqP/1q1BR2B/1rN2qr1/2nk4 b - - 0 1	unknown	unknown	12.5015	0	PASS	43.60	0	0	0	0	0	0
+1430	9	4354	k2KR3/Q6q/3Bb3/pBn5/Qq2brBB/1Pb2B2/1b2pn2/r1nNBR1N b - - 0 1	unknown	unknown	10.2805	0	PASS	28.50	0	0	0	0	0	0
+1431	9	4462	2B1N3/2Q2r2/KpN1N2r/2Rk3p/4pQn1/1Pq1r2N/RPq4Q/Q1B3B1 b - - 0 1	unknown	unknown	56.1128	0	PASS	21.70	0	0	0	0	0	0
+1432	9	4515	3Q1B2/P2bN3/2bnkB1p/R2b2nr/pp2rN1N/B2N1B1P/1bB3BK/4q3 b - - 0 1	illegal	No proof kernel	28.0455	3	N3_CHAIN_DP	237.00	0	0	0	1	0	1
+1433	9	4532	B1Q3rr/1n1pBN1R/4b1k1/pB1N4/BQp2r2/P2rK3/nq2B2R/3Rr2b w - - 0 1	unknown	unknown	12.4293	0	PASS	1231.50	0	0	0	0	0	0
+1434	9	4536	N3R3/qB1b1r2/1P2r1n1/3r1nbq/N3N1NQ/1krB1R2/RN5q/K2NB1R1 b - - 0 1	unknown	unknown	11.2407	0	PASS	25.80	0	0	0	0	0	0
+1435	9	4547	R3b1n1/1Qp1nRpK/1b1k1B2/B2Qbr2/3BPpN1/2q1QQ2/5qn1/1N2b3 b - - 0 1	unknown	unknown	12.9435	0	PASS	592.30	0	0	0	0	0	0
+1436	9	4610	5Bk1/qN1KB2p/rp1n2b1/1R6/Qn1qn3/Qn1n1p1R/2R1N2P/b3RBq1 b - - 0 1	unknown	unknown	10.8001	0	PASS	1663.00	0	0	0	0	0	0
+1437	9	4773	1b1Kb2b/P5q1/bRBB3Q/3np3/6nR/q1N3qn/3rP1pR/kNq1N2r b - - 0 1	unknown	unknown	10.5487	0	PASS	23.20	0	0	0	0	0	0
+1438	9	4894	BrR1RB2/n2b1pNk/1rp4P/Nbr5/PQ3RrK/1QRn4/2QP4/4N3 w - - 0 1	unknown	unknown	10.0405	0	PASS	117.20	0	0	0	0	0	0
+1439	9	4984	n2q1NN1/1N2Qp2/2PnrN1P/2PRr1p1/1pk1r1PQ/1rR2K2/6n1/3Rb3 b - - 0 1	unknown	unknown	23.3072	0	PASS	388.70	0	0	0	0	0	0
+1440	9	4997	r4rkQ/P1Q1B1P1/qpNbR1p1/3r2R1/4Bn2/1PQ1B1b1/1K1R1NPn/4nb2 b - - 0 1	illegal	No proof kernel	20.0208	3	N3_CHAIN_DP	12.60	0	0	1	1	0	1
+1441	9	5013	Q2Q1r2/P1b5/q1pr1r2/qN5n/P1bp2B1/KbR3rP/2N1B3/B1Rnqk2 b - - 0 1	illegal	No proof kernel	19.2643	3	N3_CHAIN_DP	252.40	0	0	1	1	0	1
+1442	9	5015	2Qb1r2/r1p1R2K/4p1Q1/P1b4p/1BN1B1n1/1b1p1R2/1bRPn3/kBBQ1N2 b - - 0 1	illegal	No proof kernel	11.6250	3	N3_CHAIN_DP	318.20	0	0	0	1	0	1
+1443	9	5025	r2r1q1B/5QQB/k1KQ2nb/3R1N2/q2P1b2/5B2/nBR2Rbn/1qR2r1N w - - 0 1	unknown	unknown	7.9138	0	PASS	38.90	0	0	0	0	0	0
+1444	9	5068	2B1n1N1/1q1r2Np/1K1pqqQ1/4PBpN/2p5/P2qR1B1/1k1rP2P/1r2b3 w - - 0 1	illegal	No proof kernel	303.2012	0	PASS	308.40	0	0	0	0	0	0
+1445	9	5078	1Nr1Q3/RP4qb/K1b5/2N2bn1/7R/2kQ3B/1Rp1pqpB/nQ4B1 b - - 0 1	unknown	unknown	33.2733	0	PASS	273.00	0	0	0	0	0	0
+1446	9	5137	4qbb1/1pqr1p2/4q3/1k2PRQ1/2NPQPP1/r1BB1KqP/2n2N2/N1B4n w - - 0 1	illegal	No proof kernel	18.2767	3	N3_CHAIN_DP	299.90	0	0	1	1	0	1
+1447	9	5168	3N1B2/3bPP2/1n1B1B1b/2p1rQRQ/2Pkr3/Nn1nq1K1/4r1br/1r4Q1 w - - 0 1	unknown	unknown	32.1092	0	PASS	495.80	0	0	0	0	0	0
+1448	9	5195	k1q2QNR/1nRn2b1/1n3n2/1p1rP1R1/nP1R1b2/1b3K2/5PBq/1q2rNb1 w - - 0 1	illegal	No proof kernel	17.4593	3	N3_CHAIN_DP	152.10	0	0	1	1	0	1
+1449	9	5296	B2b2n1/B2q1B2/3b4/1NQNB2K/n1kN3N/2b1r3/2n1n1Bb/r2rQN2 b - - 0 1	unknown	unknown	17.1463	0	PASS	458.40	0	0	0	0	0	0
+1450	9	5328	RnRN2R1/2Brqr1Q/n2r3b/3rN2b/2K1B3/NBr4k/3R3n/Rn2R2N w - - 0 1	unknown	unknown	11.8212	0	PASS	35.70	0	0	0	0	0	0
+1451	9	5342	R1bB1rbN/n2p2b1/2pP3P/p3b3/bqBr4/1QN3r1/1nPR1k2/1K1Qr1N1 b - - 0 1	unknown	unknown	10.0743	0	PASS	26.30	0	0	0	0	0	0
+1452	9	5367	1Qrk1nN1/3np2b/3R3P/1PrpbPQn/3BP3/R1nP4/r1K1NnB1/r6q w - - 0 1	illegal	No possible last move, all moves rejected	4.6002	3	N3_CHAIN_DP	10.90	0	0	1	1	1	1
+1453	9	5436	5qRR/k2n3K/P2r2r1/3pq2p/p2bR3/1N1q1N1Q/N3bP1b/N1nqR3 w - - 0 1	unknown	unknown	33.5349	0	PASS	204.10	0	0	0	0	0	0
+1454	9	5506	3B3r/B1BR2p1/QB1bbnP1/3b2b1/n7/NN1KQNP1/2pPB1r1/n6k b - - 0 1	unknown	unknown	69.0201	0	PASS	55.40	0	0	0	0	0	0
+1455	9	5573	B1NK3R/1Np3q1/N4Q1r/p2Q4/4N1q1/B1n1b2b/2B1NBqb/2Rb1B1k w - - 0 1	unknown	unknown	44.5498	0	PASS	671.50	0	0	0	0	0	0
+1456	9	5679	4rNq1/KR2n1RR/nr1p1Brr/1B1PN1n1/2R1QbRp/1kNn4/3b4/2B5 b - - 0 1	unknown	unknown	20.9078	0	PASS	36.60	0	0	0	0	0	0
+1457	9	5687	bR1b1N2/nB3QQ1/2QK1Rq1/Q1pp1R1N/2n5/3B3k/4r1Nn/R1r1Q1Bb w - - 0 1	illegal	No proof kernel	17.7942	3	N3_CHAIN_DP	108.00	0	0	1	1	0	1
+1458	9	5717	n1b1QR2/1p4nR/1B1k1bQN/N3N2n/3Bq3/3rRB2/2KQR1np/1rn4Q b - - 0 1	unknown	unknown	13.6056	0	PASS	25.90	0	0	0	0	0	0
+1459	9	5720	8/3p1B2/1N3PQ1/br1p1P1r/1b2bN1P/PR1B1q2/1n1k2pK/Q2rRRBn b - - 0 1	unknown	unknown	48.6485	0	PASS	29.70	0	0	0	0	0	0
+1460	9	5726	2n4N/q1BR1qnB/qN1QnbnK/3R1b2/4B1r1/kBP5/P7/r2n1RQn b - - 0 1	unknown	unknown	14.1686	0	PASS	37.20	0	0	0	0	0	0
+1461	9	5731	1R1qk1Bn/n1QN4/qp1qbB1p/1r1QQ1Q1/1P3B1R/2K1N2P/1Q3P1r/3b2b1 w - - 0 1	illegal	No proof kernel	6.0242	3	N3_CHAIN_DP	8.70	0	0	1	1	0	1
+1462	9	5776	RBnR3b/3N4/1P1b1r2/1B1b1p2/1Q2kNqq/KQP2r1n/Q4p2/3N1rBR b - - 0 1	unknown	unknown	19.0406	0	PASS	31.90	0	0	0	0	0	0
+1463	9	5868	N6b/n3NBN1/1q2Rbb1/1rN5/3QPRK1/1Br3QP/3pkR1B/nN2q1q1 b - - 0 1	unknown	unknown	27.4192	0	PASS	23.50	0	0	0	0	0	0
+1464	9	5875	3N3N/B2P1b2/1npN2NK/2bN1NpP/2k1Bb1B/nrr1Q3/2P2bRq/4R3 b - - 0 1	unknown	unknown	33.2358	0	PASS	17.90	0	0	0	0	0	0
+1465	9	6066	r2RnqB1/3N1k1P/1Q3N2/bK2Pq1n/1NN5/1q3N1q/r4N1B/B2qN1n1 b - - 0 1	illegal	No possible last move, all moves rejected	15.6472	4	N4_RETRO_ENH	587.30	0	0	0	0	1	1
+1466	9	6181	1q3N2/n1PBB3/1rn1q1n1/r1p2b1p/r2p3P/BN1P1K2/Q1n1Q3/4Nk1N b - - 0 1	unknown	unknown	44.8817	0	PASS	716.40	0	0	0	0	0	0
+1467	9	6209	Rq6/1RNQb3/K2Bnr1B/1Np1r1RQ/n4brB/1b6/6P1/rB1Nnb1k w - - 0 1	unknown	unknown	17.8701	0	PASS	40.40	0	0	0	0	0	0
+1468	9	6244	1r3Bb1/p1P2rKQ/2k5/bR2n2N/P3q3/4BrPp/pN1Q1b1P/n4QbR w - - 0 1	unknown	unknown	76.0975	0	PASS	23.80	0	0	0	0	0	0
+1469	9	6431	q4B1K/2Q1b1r1/b2Q1n1Q/rRn3N1/2B1P2n/1nRqR2P/qNR1nk1Q/8 b - - 0 1	unknown	unknown	17.8015	0	PASS	37.80	0	0	0	0	0	0
+1470	9	6448	1BrbbnK1/5N2/2nR1N2/r3p1NP/1p2N1Np/1n2n3/2BQ1r2/QqRrk3 b - - 0 1	illegal	No proof kernel	28.3898	3	N3_CHAIN_DP	559.10	0	0	1	1	0	1
+1471	9	6452	r1b2Qn1/1Rr1pP1n/1B1kPR2/4B2r/1Nb2b1R/7N/1Kpq1P2/2Rr1rr1 b - - 0 1	unknown	unknown	46.4915	0	PASS	605.30	0	0	0	0	0	0
+1472	9	6471	4KqN1/R7/1P2n3/q1QN1bR1/1bb1Q2r/1kPq2pr/1Bp1PnB1/2nR3r w - - 0 1	illegal	No proof kernel	28.9897	3	N3_CHAIN_DP	285.50	0	0	1	1	0	1
+1473	9	6485	K1B1B2Q/1R3n2/1NQnq3/4RRN1/1b4b1/Nq1B2qb/B3BbkB/Q4b2 b - - 0 1	unknown	unknown	18.7876	0	PASS	199.10	0	0	0	0	0	0
+1474	9	6491	2krNr1B/b2n1bq1/R1q4N/KR4N1/2pbB1Nn/3B4/1r6/Bnn1QB1B w - - 0 1	unknown	unknown	11.9657	0	PASS	41.60	0	0	0	0	0	0
+1475	9	6601	1nbKRB1b/2r1Nr1p/1r1BBkn1/6P1/Rb1Pp3/1p2P2b/Q6r/qr5B b - - 0 1	unknown	unknown	29.3467	0	PASS	37.30	0	0	0	0	0	0
+1476	9	6619	R1Br3N/1NK2nB1/3r1PR1/1r4n1/n1PQkp1N/1n2r3/r1r3b1/2NR1n2 b - - 0 1	unknown	unknown	12.0528	0	PASS	639.00	0	0	0	0	0	0
+1477	9	6635	1b1b2k1/pB2p3/r1QRn1b1/1pQR3B/P3N1QQ/3NqB1n/2K1p2n/rR6 w - - 0 1	unknown	unknown	20.2802	0	PASS	656.20	0	0	0	0	0	0
+1478	9	6881	2kBK1bq/Qpq1Rp2/1P3P2/1p1nb2b/Qrr3B1/1bQR4/R7/n1n1q2Q b - - 0 1	unknown	unknown	11.6636	0	PASS	18.50	0	0	0	0	0	0
+1479	9	6939	6BQ/b1NQ1q2/P2B1k1b/6b1/N3rrR1/Nn3bnN/nnK4B/2Nnr3 b - - 0 1	unknown	unknown	45.2233	0	PASS	31.90	0	0	0	0	0	0
+1480	9	7046	NRb1n2q/1qrn1q2/R2N2B1/6Qq/1kb2N1r/1b1p1Q2/bP1b2Kn/2Q1B3 w - - 0 1	unknown	unknown	12.4484	0	PASS	19.10	0	0	0	0	0	0
+1481	9	7191	2nq2k1/1P5R/1NbB2n1/5QNK/q1qn3b/1Q1n1p1R/3nq2B/qQN2r2 w - - 0 1	unknown	unknown	16.3630	0	PASS	778.90	0	0	0	0	0	0
+1482	9	7214	2Q1K3/NP1Rpr2/1r4pn/qBN4p/2bq1bNP/2q3nq/Nk3B2/NB4b1 b - - 0 1	unknown	unknown	21.6726	0	PASS	309.10	0	0	0	0	0	0
+1483	9	7238	3B2N1/5b1n/2p1nP2/3NQ1Q1/k1Np1bqN/rRqqBp2/Rq1PR3/1B3K2 w - - 0 1	illegal	No proof kernel	36.1155	3	N3_CHAIN_DP	304.70	0	0	1	1	0	1
+1484	9	7243	2N1Qnb1/1b4Qb/NBB1b1B1/1p3r1K/2k4B/b1N5/rP1q1bn1/4BNqR w - - 0 1	illegal	No proof kernel	30.0804	3	N3_CHAIN_DP	538.70	0	0	1	1	0	1
+1485	9	7339	2N3B1/R3qp1q/2K5/2NRkN2/Q7/1b1q1Qrp/qbQq4/Q1NrnnN1 b - - 0 1	unknown	unknown	17.0316	0	PASS	37.60	0	0	0	0	0	0
+1486	9	7473	krN1K3/q1bqPB1r/r1N4n/qR1p2Qb/1r5B/4nR2/R1qNp3/3RQ3 w - - 0 1	illegal	No proof kernel	23.3670	3	N3_CHAIN_DP	370.50	0	0	1	1	0	1
+1487	9	7568	3rn3/2ppb1Pr/p5bR/Pkb1Q3/1BRrB1q1/6pP/qb6/1n2NRQK w - - 0 1	illegal	No proof kernel	22.4297	3	N3_CHAIN_DP	110.40	0	0	0	1	0	1
+1488	9	7594	1BNb3n/B1P2nkP/qp6/1N2rb1P/2nPrP2/2nK3N/1r4R1/1QR1q3 b - - 0 1	unknown	unknown	38.7116	0	PASS	332.00	0	0	0	0	0	0
+1489	9	7729	2r1Q2k/b2PNqnN/6qb/r1BQ2p1/1b1R4/1P1P1p1K/p1R1QN2/2r5 b - - 0 1	unknown	unknown	37.2017	0	PASS	276.30	0	0	0	0	0	0
+1490	9	7799	3bK1nq/r2BbR2/3pBp2/3Q1QN1/k1r5/PRp2P2/1BPPn1BQ/q6r b - - 0 1	unknown	unknown	24.8072	0	PASS	34.50	0	0	0	0	0	0
+1491	9	7859	1Q3Q2/p3B1nn/Pb2N1B1/1KPp2r1/2r1p1n1/bNqp4/P1b1k1pN/R4R2 w - - 0 1	unknown	unknown	86.3996	0	PASS	19.60	0	0	0	0	0	0
+1492	9	7869	1n6/3b1pB1/4N1B1/1R3r1P/2Rb1q2/PrQ1pPP1/kPBRrrPn/2K5 b - - 0 1	illegal	No proof kernel	117.9126	3	N3_CHAIN_DP	228.20	0	0	1	1	0	1
+1493	9	7872	8/pPQ1qb2/2r2n2/P3q2P/2BPNknB/RR1rN1pK/2B1Rbp1/3rQ3 b - - 0 1	unknown	unknown	28.6106	0	PASS	19.10	0	0	0	0	0	0
+1494	9	7881	kq1R2Bn/nn1Rp2K/Nn1PN1B1/QQ4r1/2b5/r2R4/B4Q2/2q2rRQ b - - 0 1	unknown	unknown	25.9258	0	PASS	372.30	0	0	0	0	0	0
+1495	9	7975	5r1q/Kp1bp1Qn/BrN1BN2/N1Q3B1/P1pp2Q1/k2PPPR1/5R2/q3q3 b - - 0 1	unknown	unknown	17.2025	0	PASS	123.50	0	0	0	0	0	0
+1496	9	8002	1b3B2/1P1bb1pr/2N1rnq1/1n1k3p/QR2PQ1P/q2N3K/1np1B1P1/2bN4 b - - 0 1	unknown	unknown	53.8222	0	PASS	34.60	0	0	0	0	0	0
+1497	9	8006	Bk3N1B/4b1RR/4b3/n4np1/1R4B1/BbqpR1nn/r3Q1K1/B2RNrb1 b - - 0 1	unknown	unknown	16.1925	0	PASS	96.60	0	0	0	0	0	0
+1498	9	8204	3Brn1N/2K3NP/1rbQp3/N1n4b/1q2Q1rb/1RPn1b2/3qR3/B4nkB w - - 0 1	unknown	unknown	24.7691	0	PASS	19.60	0	0	0	0	0	0
+1499	9	8351	rbR1r3/3BN3/r1p1n1bN/kn1r3p/B7/1rNn1QB1/3P1K2/Q1bq3q w - - 0 1	unknown	unknown	23.9347	0	PASS	17.50	0	0	0	0	0	0

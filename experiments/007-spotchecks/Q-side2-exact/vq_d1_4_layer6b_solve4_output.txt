@@ -1,0 +1,4 @@
+﻿=== V-Q Layer 6b: solve4 Retro-Completeness Audit on 100,000 Random Legal 4/5-Man Transitions ===
+Transitions checked (non-C1, non-STM-violating y): 99,998 (skipped C1/STM y: 2)
+False U_1 rejections in solve4: 0 | Elapsed: 61.64 s
+LAYER 6b (solve4) VERDICT: PASS

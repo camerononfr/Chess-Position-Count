@@ -1,0 +1,15 @@
+# filter: awk $7=="legal:"||$7=="illegal:" (drops 1 free-text continuation line at Texel.out.95544:34063)
+$ perl estimate.pl 1000000 < Texel.out.95544.filtered
+Exp[Y] ~ 0.0556113 * N
+Var[Y] ~ 0.0520001 * N^2
+Sigma[Y] ~ 0.228035 * N
+Sigma[Y[S]] ~ 0.000228035 * N
+n = 1000000 samples 56743/95544 legal  54617 1744 336 31 2 13 avg 1/mult 0.980055983410582
+estimate 4.85304e+44 +- 3.9004e+42 at 95% confidence
+$ cat Texel.out.94903 Texel.out.95544.filtered | perl estimate.pl 2000000
+Exp[Y] ~ 0.0552548 * N
+Var[Y] ~ 0.051689 * N^2
+Sigma[Y] ~ 0.227352 * N
+Sigma[Y[S]] ~ 0.000160762 * N
+n = 2000000 samples 112754/190447 legal  108547 3418 705 56 3 23    2 avg 1/mult 0.980095015106633
+estimate 4.82193e+44 +- 2.74973e+42 at 95% confidence

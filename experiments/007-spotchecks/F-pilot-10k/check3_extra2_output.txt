@@ -1,0 +1,36 @@
+119 Illegal Capture-Promotion Budget | not settled
+245 Illegal Opposing Pawn Budget | b: pawn captures>=1 > enemy missing 0
+684 Illegal Opposing Pawn Budget | not settled
+799 No Possible Last Move (1-ply retro) | not settled
+1488 Illegal Capture-Promotion Budget | not settled
+1769 No Possible Last Move (1-ply retro) | not settled
+1966 No Possible Last Move (1-ply retro) | not settled
+2022 No Possible Last Move (1-ply retro) | not settled
+2277 Illegal Capture-Promotion Budget | not settled
+2315 No Possible Last Move (1-ply retro) | not settled
+2408 Illegal Capture-Promotion Budget | not settled
+2440 No Possible Last Move (1-ply retro) | not settled
+2703 No Possible Last Move (1-ply retro) | not settled
+3002 Illegal Capture-Promotion Budget | not settled
+3016 Illegal Opposing Pawn Budget | not settled
+3092 No Possible Last Move (1-ply retro) | not settled
+4434 Illegal Opposing Pawn Budget | not settled
+4773 Illegal Opposing Pawn Budget | not settled
+5029 Illegal Opposing Pawn Budget | not settled
+5204 Illegal Capture-Promotion Budget | not settled
+6383 Illegal Opposing Pawn Budget | not settled
+6448 No Possible Last Move (1-ply retro) | not settled
+6489 No Possible Last Move (1-ply retro) | not settled
+6598 No Possible Last Move (1-ply retro) | not settled
+6825 Illegal Opposing Pawn Budget | not settled
+6985 Illegal Opposing Pawn Budget | not settled
+6991 No Possible Last Move (1-ply retro) | not settled
+7070 Illegal Opposing Pawn Budget | not settled
+7292 Illegal Opposing Pawn Budget | not settled
+7499 No Possible Last Move (1-ply retro) | not settled
+8887 Illegal Opposing Pawn Budget | not settled
+9135 No Possible Last Move (1-ply retro) | not settled
+9139 Illegal Opposing Pawn Budget | not settled
+9234 Illegal Opposing Pawn Budget | not settled
+9860 Illegal Opposing Pawn Budget | not settled
+rows=35 confirmed by capture-count bound: 1; still texel-only: 34

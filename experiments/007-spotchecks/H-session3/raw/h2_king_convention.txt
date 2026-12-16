@@ -1,0 +1,1 @@
+n=100000: ntmChk excluding kings 0.7387; including an adjacent king 0.7672

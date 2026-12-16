@@ -1,0 +1,7 @@
+ranks 2212; tromp lines 2212 (CRLF True); cprgen lines 2212 (CRLF False)
+lines differing (all 6 fields): 0
+by source: {'stream': 2000, 'pilot-survivor': 123, 'pilot-survivor ep': 89}; e.p. lines 107; castling lines 9; side to move {'w': 1080, 'b': 1132}; num1 histogram {'1': 2143, '2': 51, '3': 15, '4': 1, '6': 2}
+IDENTICAL: True
+byte-identical after CR strip
+cpr.exe unrank wall time 56m35s under full CPU load (pilot running); stderr empty
+b24d7146b919967dd9fd43df2931c9cebcaa875e9edf602c3dc66242a1ee69e6 */d/tools/tmp/vj/a2_sortedRanks.txt

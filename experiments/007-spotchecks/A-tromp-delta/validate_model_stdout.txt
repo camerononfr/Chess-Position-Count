@@ -1,0 +1,3 @@
+Texel.out.94903: lines=94903 ep_lines=845 m_full mismatches vs field6=0
+Texel.out.95544: lines=95544 ep_lines=833 m_full mismatches vs field6=0
+sortedRnd100kFENs: lines=100000 ep_lines=739 m_full mismatches vs field6=0

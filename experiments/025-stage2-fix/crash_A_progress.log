@@ -1,0 +1,16 @@
+2026-12-05 00:49:00 start/resume: s6-crashtest-A seed 4243, 4 chunks x 15000 draws (pid 5692)
+2026-12-05 00:49:00 phase 1: 4 of 4 chunks to do
+2026-12-05 00:49:02 gen c000000 done in 2.0 s
+2026-12-05 00:49:05 gen c000001 done in 2.1 s
+2026-12-05 00:49:13 s1 c000000: 1250 survivors, 420 illegal, 830 candidates, 19 thread-s
+2026-12-05 00:49:15 gen c000002 done in 2.1 s
+2026-12-05 00:49:21 s1 c000001: 1261 survivors, 412 illegal, 849 candidates, 17 thread-s
+2026-12-05 00:49:23 gen c000003 done in 2.2 s
+2026-12-05 00:49:30 s1 c000002: 1165 survivors, 379 illegal, 786 candidates, 17 thread-s
+2026-12-05 00:49:40 s1 c000003: 1280 survivors, 401 illegal, 879 candidates, 21 thread-s
+2026-12-05 00:49:40 phase 1 complete
+2026-12-05 00:49:40 phase 2: selected 41 candidates (pi = 0.01)
+2026-12-05 00:49:41 phase 3 (stage 2): 21 of 21 batches to do
+2026-12-05 01:05:13 phase 3 complete
+2026-12-05 01:05:13 phase 5: replayed 41 proof games, 0 failed
+2026-12-05 01:05:13 all phases complete (973 s this invocation); see results/estimate.txt

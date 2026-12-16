@@ -1,0 +1,87 @@
+﻿Stage-2 incident at 00:43 on 10 Dec: evidence (read-only queries, run 2026-12-10 07:55:37)
+
+== Windows Resource-Exhaustion-Detector events (System log, id 2004) since 9 Dec
+2026-12-09 12:36:21 Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: clean_m2_counter.exe (19256) consumed 16527409152 bytes, clean_m2_counter.exe (21396) consumed 3296251904 bytes, and language_server.exe (1576) consumed 1983414272 bytes.
+2026-12-09 13:00:10 Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: clean_m2_counter.exe (21396) consumed 12864823296 bytes, clean_m2_counter_v2.exe (3168) consumed 5734281216 bytes, and language_server.exe (1576) consumed 1736450048 bytes.
+2026-12-09 13:02:50 Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: clean_m2_counter.exe (21396) consumed 13481361408 bytes, clean_m2_counter_v2.exe (3168) consumed 5595471872 bytes, and language_server.exe (1576) consumed 1824002048 bytes.
+2026-12-09 21:48:31 Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: twoking_counter.exe (22136) consumed 12489887744 bytes, language_server.exe (1576) consumed 2114076672 bytes, and texelutil.exe (5696) consumed 1690800128 bytes.
+2026-12-10 00:42:20 Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: clean_twoking_fast.exe (18056) consumed 29667647488 bytes, language_server.exe (1576) consumed 1542250496 bytes, and claude.exe (22092) consumed 787693568 bytes.
+
+== Application Error events 00:30-01:00 on 10 Dec
+00:43:08 id 1000 Application Error: Faulting application name: texelutil.exe, version: 0.0.0.0, time stamp: 0x6b1156c3 Faulting module name: texelutil.exe, version: 0.0.0.0, time stamp: 0x6b1156c3 Exception code: 0xc00000fd Fault offset: 0x00000000001176a6 Faulting process id: 0x5BEC Faulting application start time: 0x1DD87E3399BE79C Faulting application path: D:\tools\builds\texel-patched\texelutil.exe Faulting module path: D:\tools\builds\texel-patch
+00:43:10 id 1000 Application Error: Faulting application name: clean_twoking_fast.exe, version: 0.0.0.0, time stamp: 0x6b193911 Faulting module name: ucrtbase.dll, version: 10.0.26100.9711, time stamp: 0x3f426c5b Exception code: 0xc0000409 Fault offset: 0x00000000000a527e Faulting process id: 0x4688 Faulting application start time: 0x1DD87D7D2B3CED0 Faulting application path: D:\tools\tmp\045\v_exact\clean_twoking_fast.exe Faulting module path: C:\WIND
+
+== stage-2 batch folders without meta.json and with no texel output (only in.txt + empty progress.txt)
+  b07475: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07476: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07477: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07478: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07479: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07480: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07481: progress.txt 0 bytes at 2026-12-10 00:43:07
+  b07482: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07483: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07484: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07486: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07487: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07488: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07489: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07490: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07493: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07494: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07500: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07501: progress.txt 0 bytes at 2026-12-10 00:43:08
+  b07502: progress.txt 0 bytes at 2026-12-10 00:43:08
+
+== batches whose meta.json has rc != 0
+  b07496: rc 3221225725 (0xC00000FD), 2.02 s, final.txt:
+     1nK1B2R/Qq3N1Q/2QpNp2/1p1P4/n1R2b2/BqR1Q3/1qqn1P2/1r3kq1 w - - 0 1 unknown: fail: run-error-3221225725
+     1nNn3K/rR5Q/PnqB1n1Q/1qRb3b/k1N5/1Rr1b3/2QrPp1R/1B6 b - - 0 1 unknown: fail: run-error-3221225725
+     B1K4R/4qRQ1/p1rR1N1P/3NQ1r1/1bBnbB2/6nn/3rrNN1/1kq1q3 w - - 0 1 unknown: fail: run-error-3221225725
+     1N1nb3/q4PN1/4Bb1B/QP1br2Q/1P4r1/1R2qbp1/n1q5/K1krRn1N w - - 0 1 unknown: fail: run-error-3221225725
+  b07497: rc 3221225794 (0xC0000142), 0.03 s, final.txt:
+     1q6/B1n1B2p/p5b1/P4qbP/rP2nR2/pNp1bK2/RBB5/nbN1N2k b - - 0 1 unknown: fail: run-error-3221225794
+     1Bn3qQ/2r4P/bNP1bNP1/3N1q2/b1Q3Rp/1B1KQbR1/3R2N1/bk6 w - - 0 1 unknown: fail: run-error-3221225794
+     1Q1RB3/2r1pN2/p1Pp2q1/1RPP2B1/P2RBrQ1/1n1q2q1/qk2KNQ1/n7 w - - 0 1 unknown: fail: run-error-3221225794
+     R1rN1n2/1n4b1/2R3P1/r3B1p1/1BQ1K1QN/P4N1b/b1Q1q2r/3n1k1B w - - 0 1 unknown: fail: run-error-3221225794
+
+== progress.log: last 'stage 2' line and line count
+2026-12-10 00:43:09 stage 2: 7450 of 12706 batches done
+lines: 1990
+batches with final.txt now: 9609
+
+== runner and texel processes
+  pid 29404 python.exe started 12/6/2026 4:05:41 PM
+  pid 36688 python.exe started 12/6/2026 4:05:41 PM
+  texelutil processes: 12
+
+== Analysis (written 10 Dec 08:00 by the lead agent; inferences are marked)
+What happened (COMPUTED from the records above): at 00:42:20 Windows reported low virtual memory, with
+clean_twoking_fast.exe (an Antigravity verifier for the untracked experiments/045-two-king, pid 18056, started 23:21 on
+9 Dec) holding 29.7 GB of virtual memory. At 00:43:07-08 twenty-two stage-2 batches (b07475-b07502 except a few that
+had already started) failed at once: 20 left only an empty progress.txt and no meta.json/final.txt; b07496 ended with
+rc 0xC00000FD after 2 s (texelutil stack overflow, Application Error 00:43:08) and b07497 with rc 0xC0000142 after
+0.03 s. At 00:43:10 clean_twoking_fast.exe itself crashed (0xC0000409), memory came back, and stage 2 went on normally
+(9,609 batches with final.txt at 07:55; 12 texel workers busy). Four earlier low-memory events on 9 Dec (12:36, 13:00,
+13:02 from clean_m2_counter*.exe, 21:48 from twoking_counter.exe) caused no failed batch.
+
+Why (inferred, not observed directly): the 20 batches without meta.json are the signature of s2_task raising an
+exception before texel ran: pipeline.py opens progress.txt, then subprocess.run fails to create the process under the
+commit limit (most likely OSError, WinError 1455). ctx.run catches only TimeoutExpired, so the exception is stored in
+the future. The two crashed texel runs fit the same moment (a stack or DLL-initialisation failure when memory cannot be
+committed); texel had no other crash in 9,592 batches.
+
+Consequences (from reading pipeline.py lines 401-421 and Python 3.12 ThreadPoolExecutor; EXPECTED, not yet observed):
+- phase3_stage2 calls f.result() on the futures in order, so on reaching b07475's future it re-raises that exception.
+  Leaving the `with ThreadPoolExecutor` block calls shutdown(wait=True), which still runs every queued batch. That is
+  why progress.log has no "stage 2: N of" line after 00:43:09 (7,450) while batches keep finishing.
+- When the last queued batch finishes (about Thu 10 Dec 18:00 at ~300 batches/h), the exception propagates out of
+  main(): the runner exits with a traceback in console.txt and phases 4-6 do not start.
+- Recovery: resume with experiments/018-big-run/start_big_background.cmd (or the sign-in task at the next sign-in).
+  phase 3 then redoes exactly the batches without final.txt (the 20 above, 80 positions), then runs phases 4-6. No
+  code or config change is needed; nothing finished is lost.
+- b07496 and b07497 (8 positions) have final.txt with "unknown: fail: run-error-...": by the pipeline's own rule they
+  are stage-2 unknowns and go through the six retry seeds in phase 4 like any other unknown. Left as they are (the
+  pre-registered code's behaviour).
+Prevention: until the run has finished, no other job may push the PC near its commit limit (31.8 GB RAM + ~4-5 GB
+page file); the 9 Dec Antigravity jobs reached 12-30 GB each.

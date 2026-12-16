@@ -1,0 +1,6 @@
+  200 games, 21781 transitions, 0 failures [435 s]
+  400 games, 42585 transitions, 0 failures [866 s]
+  600 games, 62542 transitions, 0 failures [1271 s]
+{'transitions': 62542, 'quiet': 45885, 'preds_checked': 7621276, 'rights_lost': 2026, 'capture': 15740, 'promo': 260, 'ep': 481, 'Y_with_ep': 708, 'castle': 151, 'promo-cap': 25}
+failures: 0 []
+RESULT: PASS [1271 s]

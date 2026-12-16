@@ -1,0 +1,6 @@
+caveat3 61 plies
+  final: r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - 0 31 check: True mate: False
+  prefinal: r3k2r/ppp1p1pp/4NPP1/2KpP3/8/8/PPPP3P/R1BQ1BNR w kq d6 0 31 legal ep: ['exd6']
+caveat1 79 plies
+  final: r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 40 check: True mate: True
+  prefinal: r1NqkbNr/R1pppnpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 11 40 legal ep: []

@@ -1,0 +1,14 @@
+Hand check (cross-model review, 2026-12-07) of C34's unique depth-3 class, KBPvK:
+  x = 8/8/1Pk5/8/B7/1K6/8/8 b - -   (White K b3, B a4, P b6; Black K c6; Black to move)
+- Black's king c6 is in check from Ba4 (b5 empty). White's last move must have created that check.
+- Ba4 cannot have just moved: its only arrival squares on the a4 diagonals are b5 (would already
+  give check, so the predecessor would have Black in check with White to move) and b3 (own king).
+- So the check was uncovered by a white man leaving b5: only the b-pawn can have been there.
+  (a) b5-b6 push: the predecessor has White to move and Black's king on c6 attacked by the pawn
+      on b5, i.e. the side not to move is in check -> the predecessor is illegal.
+  (b) e.p. capture a5xb6 or c5xb6 removing a black pawn on b5: then ep = b6 in the predecessor,
+      forcing Black's previous move b7-b5, which interposed a check from Ba4 that White had to give
+      on the move before; in z = 8/1p6/2k5/P7/B7/1K6/8/8 b - - (or c5 version) Ba4 again could not
+      have moved there (b5 would check, b3 own king), and no white man could have uncovered it
+      (the pawn on a5/c5 is off the diagonal) -> z has no predecessor.
+- Hence x is unreachable, but only at retro depth 3. Agrees with C34 / 035 README §3.2.

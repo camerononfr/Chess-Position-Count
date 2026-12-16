@@ -1,0 +1,20 @@
+[normal config, polluted OS env] ACCEPTED (code_changed=False)
+ctx.env    TEXEL*: {'TEXEL_PATCH_EP': '1', 'TEXEL_PATCH_NFI': '1'}
+ctx.env_s2 TEXEL*: {'TEXEL_PATCH_EP': '1'}
+child process (stage1) rc=0: TEXEL* = ['TEXEL_PATCH_EP=1', 'TEXEL_PATCH_NFI=1']; PATH=D:/tools/winlibs/mingw64/bin;C:\Users\eljay\bin;C:\Program Files\Git\ucrt64
+child process (stage2) rc=0: TEXEL* = ['TEXEL_PATCH_EP=1']; PATH=D:/tools/winlibs/mingw64/bin;C:\Users\eljay\bin;C:\Program Files\Git\ucrt64
+child process (default_None) rc=0: TEXEL* = ['TEXEL_PATCH_EP=1', 'TEXEL_PATCH_NFI=1']; PATH=D:/tools/winlibs/mingw64/bin;C:\Users\eljay\bin;C:\Program Files\Git\ucrt64
+ctx.run calls: 4 ; with env=ctx.env_s2: 1
+[no texel_env_s2] REFUSED: config has no "texel_env_s2": this pipeline (session 6) needs the stage-2 environment spelled out; it must not set TEXEL_PATCH_NFI (CLAIMS C23)
+[no texel_env_s2, read-only status] ACCEPTED (code_changed=False)
+[texel_env_s2 with NFI] REFUSED: texel_env_s2 sets TEXEL_PATCH_NFI; stage 2 must run with it unset (CLAIMS C23)
+[resume of a pre-session-6 outdir] REFUSED: D:/tools/tmp/vm/guard/g3\config.json was written by the pre-session-6 pipeline (stage 2 with NFI and stage-1 kernels); refusing to resume it with the 
+[fresh g4] ACCEPTED (code_changed=False)
+[resume g4 with fb_timeout changed] REFUSED: config mismatch for fb_timeout: 300 in D:/tools/tmp/vm/guard/g4\config.json vs 301; refusing to mix runs
+[resume g4 with fb_max_preds changed] REFUSED: config mismatch for fb_max_preds: 48 in D:/tools/tmp/vm/guard/g4\config.json vs 47; refusing to mix runs
+[resume g4 with texel_env_s2 changed] REFUSED: config mismatch for texel_env_s2: {'TEXEL_PATCH_EP': '1'} in D:/tools/tmp/vm/guard/g4\config.json vs {'TEXEL_PATCH_EP': '1', 'X': '1'}; refusing to mi
+[resume g4 with s2_pi changed] REFUSED: config mismatch for s2_pi: 0.001 in D:/tools/tmp/vm/guard/g4\config.json vs 0.002; refusing to mix runs
+[resume g4 with retry_seeds changed] REFUSED: config mismatch for retry_seeds: [1, 2, 3, 4, 5, 6] in D:/tools/tmp/vm/guard/g4\config.json vs [1, 2]; refusing to mix runs
+[resume g4 unchanged] ACCEPTED (code_changed=False)
+[resume g4 after a code change] ACCEPTED (code_changed=True)
+RESULT: PASS

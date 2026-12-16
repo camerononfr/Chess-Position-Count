@@ -1,0 +1,14 @@
+pipeline.py 10aba6507104c25c estimate.py ac5bbcfe53bc086b
+2026-12-05 03:19:59 phase 4b: one-ply predecessor fallback on 3 unresolved positions
+2026-12-05 03:19:59 phase 4b: fallback error on r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq -: RuntimeError: injected failure; position left unresolved
+2026-12-05 03:20:14 phase 4b: fallback found 1 proofs (each is replayed again in phase 5)
+A: status unknown; meta {'error': 'RuntimeError: injected failure', 'seconds': 0.0, 'solved': False}
+B: status legal; meta {'n_preds': 71, 'tried': 41, 'seconds': 61.5, 'solved': True}
+C: status unknown; meta {'n_preds': 140, 'tried': 48, 'seconds': 72.0, 'solved': False}
+B own replay: True 3 plies
+log lines: ['phase 4b: one-ply predecessor fallback on 3 unresolved positions', 'phase 4b: fallback error on r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq -: RuntimeError: injected failure; position', 'phase 4b: fallback found 1 proofs (each is replayed again in phase 5)']
+2026-12-05 03:20:14 phase 4b: one-ply predecessor fallback on 3 unresolved positions
+2026-12-05 03:20:14 phase 4b: fallback found 1 proofs (each is replayed again in phase 5)
+resume identical: True
+estimate outcomes: {'legal': 1, 'illegal': 0, 'unknown': 2} | fallback_thread_seconds: 133.5 | timing line: ['thread-seconds: gen 1, stage 1 1, stage 2 0, retries 0, fallback 134']
+RESULT: PASS

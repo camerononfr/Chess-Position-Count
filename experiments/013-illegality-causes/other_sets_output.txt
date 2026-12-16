@@ -1,0 +1,57 @@
+
+(i) 10k pilot (seed chess-positions-session2-pilot-10k-v1): n = 10000
+  adjK          1007  0.1007 +- 0.0059
+  ntmChk        7410  0.7410 +- 0.0086
+  tm3           1208  0.1208 +- 0.0064
+  trompDbl       293  0.0293 +- 0.0033
+  epBad           65  0.0065 +- 0.0016
+  cornerB         93  0.0093 +- 0.0019
+  budColour     3901  0.3901 +- 0.0096
+  budTrapped    3934  0.3934 +- 0.0096
+  pawnCap        300  0.0300 +- 0.0033
+  retro1         575  0.0575 +- 0.0046
+  survive all rules: 839 (0.0839)
+  survivors by final status: {'legal': 573, 'illegal': 265, 'unknown': 1}
+  rules firing on a legal position: none
+
+(ii) Tromp texel-illegal (both 1M samples): n = 77693
+  No proof kernel              caught    569 /  41050
+  No possible last             caught  14410 /  25753
+  Other                        caught   8533 /   9117
+  Lossy FEN conversion         caught    988 /    988
+  No extended proof            caught      0 /    762
+  manual                       caught      0 /     12
+  manual, getting Ba6          caught      0 /      1
+  manual, w needs              caught      0 /      1
+  manual, White h              caught      0 /      1
+  manual,                      caught      0 /      1
+  manual, white bishop         caught      0 /      1
+  manual, Black can            caught      0 /      1
+  manual, white can            caught      0 /      1
+  manual, before black's       caught      0 /      1
+  manual, there are            caught      0 /      1
+  manual, white must           caught      0 /      1
+  manual, prior to             caught      0 /      1
+  adjK       fires on      0
+  ntmChk     fires on      0
+  tm3        fires on      0
+  trompDbl   fires on      0
+  epBad      fires on    988
+  cornerB    fires on   1833
+  budColour  fires on      0
+  budTrapped fires on   1277
+  pawnCap    fires on   6738
+  retro1     fires on  15773
+
+(iii) DeltaU slice, 10k draws (seed tromp-ep-delta-slice-10k-v1): n = 10000
+  adjK          1038  0.1038 +- 0.0060
+  ntmChk        6941  0.6941 +- 0.0090
+  tm3            855  0.0855 +- 0.0055
+  trompDbl       254  0.0254 +- 0.0031
+  epBad         7119  0.7119 +- 0.0089
+  cornerB        162  0.0162 +- 0.0025
+  budColour     4714  0.4714 +- 0.0098
+  budTrapped    4807  0.4807 +- 0.0098
+  pawnCap       2743  0.2743 +- 0.0087
+  retro1        1579  0.1579 +- 0.0071
+  survive all rules: 323 (0.0323)

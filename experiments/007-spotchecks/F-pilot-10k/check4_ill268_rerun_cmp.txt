@@ -1,0 +1,1 @@
+268 texel-illegal lines of 009 texel_final_out.txt == original-texel re-run (-j 4) out01, line for line, after stripping CR (both files are CRLF; Git Bash grep dropped the CR)

@@ -1,0 +1,68 @@
+=== TASK 5b 1M SURVEY ON sortedRnd1mFENs (n = 1000000, head_mism=0, c6_diffs=16) ===
+Candidate Bound                                  Est (cpr)         SE    Delta%      vs 033
+00_BASE_033_bonf2_000_comb                    1.249018e+45  3.070e+42    +0.00%  +0.0000e45
+A1_bonf2_noep_comb                            1.246141e+45  3.067e+42    -0.23%  -0.0029e45
+A2_bonf2_all_cpr                              1.240444e+45  3.061e+42    -0.69%  -0.0086e45
+A3_bonf4_000_comb                             1.232454e+45  3.043e+42    -1.33%  -0.0166e45
+A4_exact_ntm_all (ceiling NTM)                1.223696e+45  3.034e+42    -2.03%  -0.0253e45
+B1_033 + no_bP_rank7 (exact)                  1.235667e+45  3.056e+42    -1.07%  -0.0134e45
+B2_033 + k_loc(sK)<=1 (exact)                 9.956221e+44  2.786e+42   -20.29%  -0.2534e45
+B2_033 + k_loc(sK)<=1 (g_plus 1-ray)          1.030639e+45  2.862e+42   -17.48%  -0.2184e45
+B2_033 + k_loc(sK)<=1 (POLY G(a,k)!)          1.206230e+45  4.506e+42    -3.43%  -0.0428e45
+B12_033 + p7&k_loc<=1 (exact)                 9.901010e+44  2.779e+42   -20.73%  -0.2589e45
+B12_033 + p7&k_loc<=1 (POLY G(a,keff))        1.236914e+45  4.993e+42    -0.97%  -0.0121e45
+B2a_033 + no_2pawn_chk(sK) (exact)            1.247982e+45  3.069e+42    -0.08%  -0.0010e45
+B2b_033 + no_2knight_chk(sK) (exact)          1.224022e+45  3.044e+42    -2.00%  -0.0250e45
+B2c_033 + no_2piece_loc_chk(sK) (exact)       1.020896e+45  2.817e+42   -18.26%  -0.2281e45
+B3_033 + no_opp_rays(sK) (exact)              1.178833e+45  2.997e+42    -5.62%  -0.0702e45
+B4_033 + no_obtuse(sK) (exact)                1.008420e+45  2.802e+42   -19.26%  -0.2406e45
+B4a_033 + no_obtuse_far_far (exact)           1.221814e+45  3.042e+42    -2.18%  -0.0272e45
+B5_033 + no_tm3(sK) (exact)                   1.090475e+45  2.899e+42   -12.69%  -0.1585e45
+B5p_033 + H2(k_all_stm) (POLY)                1.152749e+45  4.298e+42    -7.71%  -0.0963e45
+B6_033 + B1|B2|B4|B5 (exact)                  8.985222e+44  2.663e+42   -28.06%  -0.3505e45
+B7_033 + tm3|trompDbl (exact)                 8.410335e+44  2.586e+42   -32.66%  -0.4080e45
+C1_033 + no_corner4 (exact)                   1.237474e+45  3.058e+42    -0.92%  -0.0115e45
+C2_033 + no_sealed12 (exact)                  1.236233e+45  3.057e+42    -1.02%  -0.0128e45
+C3_033 + no_budTrapped (exact)                1.241162e+45  3.062e+42    -0.63%  -0.0079e45
+C4_033 + no_N1_full (exact)                   1.223245e+45  3.044e+42    -2.06%  -0.0258e45
+C5_033 + no_doubled_pawns (exact)             1.215537e+45  3.035e+42    -2.68%  -0.0335e45
+C6_033 + no_file_flow (exact)                 1.206232e+45  3.026e+42    -3.43%  -0.0428e45
+C7_033 + no_pawnCap (exact)                   1.205922e+45  3.025e+42    -3.45%  -0.0431e45
+C8_033 + no_epBad (exact)                     1.237799e+45  3.058e+42    -0.90%  -0.0112e45
+C9_033 + no_nonwb_cover (exact)               1.208055e+45  3.028e+42    -3.28%  -0.0410e45
+C10_033 + no_nonwb_cover_N1 (exact)           1.200820e+45  3.020e+42    -3.86%  -0.0482e45
+D1_033 + B12 + C4_N1 + C7_pawnCap (exact)     9.358415e+44  2.712e+42   -25.07%  -0.3132e45
+D2_033 + B6 + C4_N1 + C7_pawnCap (exact)      8.485555e+44  2.597e+42   -32.06%  -0.4005e45
+D3_exact_ntm + B12 + C4_N1 (exact)            9.495961e+44  2.721e+42   -23.97%  -0.2994e45
+D4_exact_ntm + B6 + C4_N1 + C7_pawnCap        8.308621e+44  2.565e+42   -33.48%  -0.4182e45
+D5_cprgen_all_static (exact_ntm)              7.174004e+44  2.400e+42   -42.56%  -0.5316e45
+D6_033 + retro1_only_k0 (exact)               1.248935e+45  3.070e+42    -0.01%  -0.0001e45
+D7_033 + retro1_only_k1 (exact)               1.209631e+45  3.029e+42    -3.15%  -0.0394e45
+D8_033 + retro1_only_k2 (exact)               9.773702e+44  2.766e+42   -21.75%  -0.2716e45
+B2_gplus_poly_G_000_only (no castling STM)    1.210208e+45  4.507e+42    -3.11%  -0.0388e45
+B2_033 + H0(a)*H1_5(k_loc) (deg-5 POLY)       9.959276e+44  2.788e+42   -20.26%  -0.2531e45
+C5b_033 + no_min_file_cap (per-file!)         1.214661e+45  3.034e+42    -2.75%  -0.0344e45
+C5c_033 + no_min_file_cap_inv (per-file!)     1.214618e+45  3.034e+42    -2.75%  -0.0344e45
+D9_033 + C4_N1 + C5c_mfc_inv (1-king!)        1.189964e+45  3.009e+42    -4.73%  -0.0591e45
+D10_033 + A2_all + C4_N1 + C5c (1-king!)      1.181771e+45  3.000e+42    -5.38%  -0.0672e45
+
+=== STM CHECK DISTRIBUTION ON EXACT-NTM SURVIVORS (est = 1.223696e+45) ===
+  k_all_stm=0: share=0.25205 (0.3084e45)   k_loc=0: share=0.42067 (0.5148e45)
+  k_all_stm=1: share=0.37655 (0.4608e45)   k_loc=1: share=0.37629 (0.4605e45)
+  k_all_stm=2: share=0.24407 (0.2987e45)   k_loc=2: share=0.15557 (0.1904e45)
+  k_all_stm=3: share=0.09643 (0.1180e45)   k_loc=3: share=0.03980 (0.0487e45)
+  k_all_stm=4: share=0.02544 (0.0311e45)   k_loc=4: share=0.00689 (0.0084e45)
+  k_all_stm=5: share=0.00474 (0.0058e45)   k_loc=5: share=0.00072 (0.0009e45)
+  k_all_stm=6: share=0.00066 (0.0008e45)   k_loc=6: share=0.00005 (0.0001e45)
+  retro1 fails on exact-NTM (k_all<=2): k=0: 0.0001e45, k=1: 0.0394e45, k=2: 0.2716e45
+
+=== ZERO-FALSE-EXCLUSION AUDIT ON ALL PROVEN-LEGAL CORPORA ===
+  Tromp 1M #1 (Texel.out.94903)        n= 56011  fails(p7=0 loc2=0 obt=0 tm3=0 cadj=0 N1=0 pCap=0 mfc=0 cov=0 ret=0)
+  Tromp 1M #2 (Texel.out.95544)        n= 56743  fails(p7=0 loc2=0 obt=0 tm3=0 cadj=0 N1=0 pCap=0 mfc=0 cov=0 ret=0)
+  Pilot 1e7 S2 (s2_results.txt)        n=  2827  fails(p7=0 loc2=0 obt=0 tm3=0 cadj=0 N1=0 pCap=0 mfc=0 cov=0 ret=0)
+  Pilot 1e7 23 (pass1_summary.txt)     n=    24  fails(p7=0 loc2=0 obt=0 tm3=0 cadj=0 N1=0 pCap=0 mfc=0 cov=0 ret=0)
+  Pilot 10k (texel_final_out.txt)      n=   569  fails(p7=0 loc2=0 obt=0 tm3=0 cadj=0 N1=0 pCap=0 mfc=0 cov=0 ret=0)
+  Tromp 100k Games                     n=100000  fails(p7=0 loc2=0 obt=0 tm3=0 cadj=0 N1=0 pCap=0 mfc=0 cov=0 ret=0)
+SUBTOTAL D1 Proven-Legal: n=116174, total failures=0
+GRAND TOTAL (incl. 100k): n=216174, total failures=0
+ELAPSED_SEC 10.288

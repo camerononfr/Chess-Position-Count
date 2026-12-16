@@ -1,0 +1,3 @@
+illegal1k.exact_stats.err:PROM_STATS tiedLeaves=208 maxAccept=20 exactAccept=0
+legal1k.exact_stats.err:PROM_STATS tiedLeaves=4570 maxAccept=295 exactAccept=0
+prom222.exact_stats.err:PROM_STATS tiedLeaves=458192 maxAccept=45089 exactAccept=0

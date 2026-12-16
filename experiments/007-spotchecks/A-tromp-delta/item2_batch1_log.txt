@@ -1,0 +1,4 @@
+cmd: python -I item2_batch.py rank item2_items.json item2_isolated_crashpred.jsonl - item2_batch1 ; start Thu Dec  3 21:09:46 AUSEDT 2026
+rank: inputs=95 outputs=95 exit=0 secs=1485.1
+stderr: 
+end Thu Dec  3 21:34:32 AUSEDT 2026

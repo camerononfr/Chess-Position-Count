@@ -1,0 +1,22 @@
+2026-12-05 02:32:25 start/resume: big-9e8 v2 DRY RUN (session 6): big_run.json with another seed, 1 chunk, pi 0.005 seed 20261206, 1 chunks x 1000000 draws (pid 20660)
+2026-12-05 02:32:25 phase 1: 1 of 1 chunks to do
+2026-12-05 02:32:36 gen c000000 done in 11.2 s
+2026-12-05 02:36:34 s1 c000000: 83435 survivors, 26757 illegal, 56678 candidates, 2667 thread-s
+2026-12-05 02:36:34 phase 1 complete
+2026-12-05 02:36:35 phase 2: selected 276 candidates (pi = 0.005)
+2026-12-05 02:36:37 phase 3 (stage 2): 69 of 69 batches to do
+2026-12-05 02:44:38 stage 2: 50 of 69 batches done
+2026-12-05 02:45:03 phase 3 complete
+2026-12-05 02:45:04 phase 5: replayed 276 proof games, 0 failed
+draws n = 1000000; survivors 83435 (0.08343); stage-1 illegal 26757; candidates 56678 (0.05668)
+stage 2: pi = 0.005; selected 276; legal 276, illegal 0, unknown 0 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.845306e+44  SE 1.9883e+42 (phase1 1.988e+42, phase2 0.000e+00)  CI95 [4.806337e+44, 4.884276e+44]
+  unknowns legal:   L = 4.845306e+44  SE 1.9883e+42  CI95 [4.806337e+44, 4.884276e+44]
+  95% interval covering both: [4.806337e+44, 4.884276e+44]
+  relative variance per draw (phase 1): 16.8393
+Tromp convention (m_full, + B 8.18e+39): low 4.845322e+44, high 4.845322e+44, interval [4.806352e+44, 4.884291e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+thread-seconds: gen 9, stage 1 2667, stage 2 5070, retries 0
+
+2026-12-05 02:45:04 all phases complete (758 s this invocation); see results/estimate.txt

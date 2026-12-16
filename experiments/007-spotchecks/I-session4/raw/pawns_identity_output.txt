@@ -1,0 +1,5 @@
+noEP            : 729 (wp,bp,opp) triples compared, 0 mismatches
+EP head tables  : 576 (wp,bp,opp) triples compared, 0 mismatches
+EP cpr tables   : 576 (wp,bp,opp) triples compared, 182 mismatches; first (1, 1, 1, 301, 308)
+sanity: pawns 0 8 8 0 == multinomial(48; 8, 8, 32): True
+RESULT: identity holds for head tables (and fails for cpr tables, as C6 predicts)

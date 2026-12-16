@@ -1,0 +1,240 @@
+﻿stage-2 check at 2026-12-10 07:49:46 (local time); outdir D:\tools\runs\big9e8
+progress.log: 2026-12-08 19:49:11 phase 2: selected 50823 candidates (pi = 0.001)
+progress.log: 2026-12-08 20:01:36 phase 3 (stage 2): 12706 of 12706 batches to do
+later phase/stage-2 lines in progress.log:
+  2026-12-08 20:44:24 stage 2: 50 of 12706 batches done
+  2026-12-08 21:09:06 stage 2: 100 of 12706 batches done
+  2026-12-08 21:09:06 stage 2: 150 of 12706 batches done
+  2026-12-08 21:09:07 stage 2: 200 of 12706 batches done
+  2026-12-08 21:09:19 stage 2: 250 of 12706 batches done
+  2026-12-08 21:23:48 stage 2: 300 of 12706 batches done
+  2026-12-08 21:23:48 stage 2: 350 of 12706 batches done
+  2026-12-08 21:59:07 stage 2: 400 of 12706 batches done
+  2026-12-08 22:06:18 stage 2: 450 of 12706 batches done
+  2026-12-08 22:18:57 stage 2: 500 of 12706 batches done
+  2026-12-08 22:47:32 stage 2: 550 of 12706 batches done
+  2026-12-08 22:58:06 stage 2: 600 of 12706 batches done
+  2026-12-08 23:11:05 stage 2: 650 of 12706 batches done
+  2026-12-08 23:11:05 stage 2: 700 of 12706 batches done
+  2026-12-08 23:39:52 stage 2: 750 of 12706 batches done
+  2026-12-09 00:24:57 stage 2: 800 of 12706 batches done
+  2026-12-09 00:24:57 stage 2: 850 of 12706 batches done
+  2026-12-09 00:24:58 stage 2: 900 of 12706 batches done
+  2026-12-09 00:42:32 stage 2: 950 of 12706 batches done
+  2026-12-09 00:42:32 stage 2: 1000 of 12706 batches done
+  2026-12-09 01:27:56 stage 2: 1050 of 12706 batches done
+  2026-12-09 01:48:06 stage 2: 1100 of 12706 batches done
+  2026-12-09 01:48:07 stage 2: 1150 of 12706 batches done
+  2026-12-09 02:01:14 stage 2: 1200 of 12706 batches done
+  2026-12-09 02:01:14 stage 2: 1250 of 12706 batches done
+  2026-12-09 02:25:05 stage 2: 1300 of 12706 batches done
+  2026-12-09 02:25:10 stage 2: 1350 of 12706 batches done
+  2026-12-09 03:02:08 stage 2: 1400 of 12706 batches done
+  2026-12-09 03:05:29 stage 2: 1450 of 12706 batches done
+  2026-12-09 03:05:30 stage 2: 1500 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1550 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1600 of 12706 batches done
+  2026-12-09 03:52:59 stage 2: 1650 of 12706 batches done
+  2026-12-09 04:11:12 stage 2: 1700 of 12706 batches done
+  2026-12-09 04:11:12 stage 2: 1750 of 12706 batches done
+  2026-12-09 04:32:22 stage 2: 1800 of 12706 batches done
+  2026-12-09 04:51:45 stage 2: 1850 of 12706 batches done
+  2026-12-09 04:54:12 stage 2: 1900 of 12706 batches done
+  2026-12-09 04:54:13 stage 2: 1950 of 12706 batches done
+  2026-12-09 05:04:03 stage 2: 2000 of 12706 batches done
+  2026-12-09 05:43:30 stage 2: 2050 of 12706 batches done
+  2026-12-09 05:43:30 stage 2: 2100 of 12706 batches done
+  2026-12-09 05:43:31 stage 2: 2150 of 12706 batches done
+  2026-12-09 06:07:27 stage 2: 2200 of 12706 batches done
+  2026-12-09 06:07:27 stage 2: 2250 of 12706 batches done
+  2026-12-09 06:07:28 stage 2: 2300 of 12706 batches done
+  2026-12-09 06:07:28 stage 2: 2350 of 12706 batches done
+  2026-12-09 06:33:03 stage 2: 2400 of 12706 batches done
+  2026-12-09 06:41:40 stage 2: 2450 of 12706 batches done
+  2026-12-09 07:04:42 stage 2: 2500 of 12706 batches done
+  2026-12-09 07:06:59 stage 2: 2550 of 12706 batches done
+  2026-12-09 07:25:43 stage 2: 2600 of 12706 batches done
+  2026-12-09 07:25:44 stage 2: 2650 of 12706 batches done
+  2026-12-09 07:25:44 stage 2: 2700 of 12706 batches done
+  2026-12-09 07:39:34 stage 2: 2750 of 12706 batches done
+  2026-12-09 08:12:28 stage 2: 2800 of 12706 batches done
+  2026-12-09 08:16:45 stage 2: 2850 of 12706 batches done
+  2026-12-09 08:38:19 stage 2: 2900 of 12706 batches done
+  2026-12-09 08:38:19 stage 2: 2950 of 12706 batches done
+  2026-12-09 08:54:24 stage 2: 3000 of 12706 batches done
+  2026-12-09 09:08:14 stage 2: 3050 of 12706 batches done
+  2026-12-09 09:08:14 stage 2: 3100 of 12706 batches done
+  2026-12-09 09:34:05 stage 2: 3150 of 12706 batches done
+  2026-12-09 09:46:53 stage 2: 3200 of 12706 batches done
+  2026-12-09 09:59:58 stage 2: 3250 of 12706 batches done
+  2026-12-09 10:11:05 stage 2: 3300 of 12706 batches done
+  2026-12-09 10:11:06 stage 2: 3350 of 12706 batches done
+  2026-12-09 10:11:06 stage 2: 3400 of 12706 batches done
+  2026-12-09 10:20:36 stage 2: 3450 of 12706 batches done
+  2026-12-09 10:27:59 stage 2: 3500 of 12706 batches done
+  2026-12-09 11:03:54 stage 2: 3550 of 12706 batches done
+  2026-12-09 11:03:55 stage 2: 3600 of 12706 batches done
+  2026-12-09 11:03:55 stage 2: 3650 of 12706 batches done
+  2026-12-09 11:22:03 stage 2: 3700 of 12706 batches done
+  2026-12-09 11:26:29 stage 2: 3750 of 12706 batches done
+  2026-12-09 11:55:55 stage 2: 3800 of 12706 batches done
+  2026-12-09 12:07:19 stage 2: 3850 of 12706 batches done
+  2026-12-09 12:07:19 stage 2: 3900 of 12706 batches done
+  2026-12-09 12:25:14 stage 2: 3950 of 12706 batches done
+  2026-12-09 12:25:14 stage 2: 4000 of 12706 batches done
+  2026-12-09 12:40:08 stage 2: 4050 of 12706 batches done
+  2026-12-09 12:51:22 stage 2: 4100 of 12706 batches done
+  2026-12-09 12:51:22 stage 2: 4150 of 12706 batches done
+  2026-12-09 13:26:48 stage 2: 4200 of 12706 batches done
+  2026-12-09 13:32:00 stage 2: 4250 of 12706 batches done
+  2026-12-09 13:32:01 stage 2: 4300 of 12706 batches done
+  2026-12-09 13:51:56 stage 2: 4350 of 12706 batches done
+  2026-12-09 13:51:56 stage 2: 4400 of 12706 batches done
+  2026-12-09 14:27:30 stage 2: 4450 of 12706 batches done
+  2026-12-09 14:28:04 stage 2: 4500 of 12706 batches done
+  2026-12-09 14:38:57 stage 2: 4550 of 12706 batches done
+  2026-12-09 15:01:25 stage 2: 4600 of 12706 batches done
+  2026-12-09 15:01:26 stage 2: 4650 of 12706 batches done
+  2026-12-09 15:08:20 stage 2: 4700 of 12706 batches done
+  2026-12-09 15:08:21 stage 2: 4750 of 12706 batches done
+  2026-12-09 15:15:50 stage 2: 4800 of 12706 batches done
+  2026-12-09 15:46:31 stage 2: 4850 of 12706 batches done
+  2026-12-09 15:46:31 stage 2: 4900 of 12706 batches done
+  2026-12-09 16:05:25 stage 2: 4950 of 12706 batches done
+  2026-12-09 16:09:29 stage 2: 5000 of 12706 batches done
+  2026-12-09 16:47:35 stage 2: 5050 of 12706 batches done
+  2026-12-09 16:47:35 stage 2: 5100 of 12706 batches done
+  2026-12-09 16:57:50 stage 2: 5150 of 12706 batches done
+  2026-12-09 17:16:04 stage 2: 5200 of 12706 batches done
+  2026-12-09 17:16:05 stage 2: 5250 of 12706 batches done
+  2026-12-09 17:20:02 stage 2: 5300 of 12706 batches done
+  2026-12-09 17:45:23 stage 2: 5350 of 12706 batches done
+  2026-12-09 17:45:23 stage 2: 5400 of 12706 batches done
+  2026-12-09 18:31:15 stage 2: 5450 of 12706 batches done
+  2026-12-09 18:31:23 stage 2: 5500 of 12706 batches done
+  2026-12-09 18:31:23 stage 2: 5550 of 12706 batches done
+  2026-12-09 18:31:24 stage 2: 5600 of 12706 batches done
+  2026-12-09 18:31:24 stage 2: 5650 of 12706 batches done
+  2026-12-09 18:43:23 stage 2: 5700 of 12706 batches done
+  2026-12-09 19:04:04 stage 2: 5750 of 12706 batches done
+  2026-12-09 19:04:05 stage 2: 5800 of 12706 batches done
+  2026-12-09 19:05:05 stage 2: 5850 of 12706 batches done
+  2026-12-09 19:15:51 stage 2: 5900 of 12706 batches done
+  2026-12-09 19:16:55 stage 2: 5950 of 12706 batches done
+  2026-12-09 19:30:41 stage 2: 6000 of 12706 batches done
+  2026-12-09 19:38:32 stage 2: 6050 of 12706 batches done
+  2026-12-09 20:14:58 stage 2: 6100 of 12706 batches done
+  2026-12-09 20:14:58 stage 2: 6150 of 12706 batches done
+  2026-12-09 20:26:23 stage 2: 6200 of 12706 batches done
+  2026-12-09 20:46:14 stage 2: 6250 of 12706 batches done
+  2026-12-09 20:46:14 stage 2: 6300 of 12706 batches done
+  2026-12-09 20:56:55 stage 2: 6350 of 12706 batches done
+  2026-12-09 21:07:18 stage 2: 6400 of 12706 batches done
+  2026-12-09 22:37:44 stage 2: 6450 of 12706 batches done
+  2026-12-09 22:38:56 stage 2: 6500 of 12706 batches done
+  2026-12-09 22:38:57 stage 2: 6550 of 12706 batches done
+  2026-12-09 22:38:57 stage 2: 6600 of 12706 batches done
+  2026-12-09 22:38:58 stage 2: 6650 of 12706 batches done
+  2026-12-09 22:38:58 stage 2: 6700 of 12706 batches done
+  2026-12-09 22:38:59 stage 2: 6750 of 12706 batches done
+  2026-12-09 23:07:59 stage 2: 6800 of 12706 batches done
+  2026-12-09 23:08:06 stage 2: 6850 of 12706 batches done
+  2026-12-09 23:10:40 stage 2: 6900 of 12706 batches done
+  2026-12-09 23:10:40 stage 2: 6950 of 12706 batches done
+  2026-12-09 23:19:58 stage 2: 7000 of 12706 batches done
+  2026-12-10 00:00:03 stage 2: 7050 of 12706 batches done
+  2026-12-10 00:00:03 stage 2: 7100 of 12706 batches done
+  2026-12-10 00:00:04 stage 2: 7150 of 12706 batches done
+  2026-12-10 00:12:41 stage 2: 7200 of 12706 batches done
+  2026-12-10 00:21:22 stage 2: 7250 of 12706 batches done
+  2026-12-10 00:40:55 stage 2: 7300 of 12706 batches done
+  2026-12-10 00:41:18 stage 2: 7350 of 12706 batches done
+  2026-12-10 00:42:20 stage 2: 7400 of 12706 batches done
+  2026-12-10 00:43:09 stage 2: 7450 of 12706 batches done
+
+batches finished: 9594 of 12706 (75.5%); positions in them: 38376
+rc values: 0 x9592, 3221225725 x1, 3221225794 x1
+batch seconds (finished batches only, so biased low while long batches run): mean 161.0, median 77.3, max 6,410.8; per position 40.2
+rates and the stage-2 end they imply (ESTIMATED: assumes the rate stays as it was in the window):
+  since stage 2 started (Tue 20:01): 9594 batches in 35.80 h = 268 batches/h -> stage 2 ends ~Thu 2026-12-10 19:26 (11.6 h)
+  last 6 h: 1790 batches in 6.00 h = 298 batches/h -> stage 2 ends ~Thu 2026-12-10 18:15 (10.4 h)
+  last 3 h: 906 batches in 3.00 h = 302 batches/h -> stage 2 ends ~Thu 2026-12-10 18:08 (10.3 h)
+  last 1 h: 313 batches in 1.00 h = 313 batches/h -> stage 2 ends ~Thu 2026-12-10 17:46 (9.9 h)
+finished batches per hour:
+  12-08 20:00  267
+  12-08 21:00  229
+  12-08 22:00  200
+  12-08 23:00  180
+  12-09 00:00  237
+  12-09 01:00  186
+  12-09 02:00  234
+  12-09 03:00  260
+  12-09 04:00  276
+  12-09 05:00  296
+  12-09 06:00  263
+  12-09 07:00  243
+  12-09 08:00  257
+  12-09 09:00  245
+  12-09 10:00  292
+  12-09 11:00  288
+  12-09 12:00  295
+  12-09 13:00  277
+  12-09 14:00  241
+  12-09 15:00  246
+  12-09 16:00  263
+  12-09 17:00  282
+  12-09 18:00  286
+  12-09 19:00  348
+  12-09 20:00  275
+  12-09 21:00  246
+  12-09 22:00  216
+  12-09 23:00  304
+  12-10 00:00  357
+  12-10 01:00  276
+  12-10 02:00  315
+  12-10 03:00  275
+  12-10 04:00  280
+  12-10 05:00  285
+  12-10 06:00  302
+  12-10 07:00  272
+
+batches running now (have outputs, no meta.json): 32
+  b07475: running about 427 min (first output 00:43:07), 1 files
+  b07476: running about 427 min (first output 00:43:07), 1 files
+  b07477: running about 427 min (first output 00:43:07), 1 files
+  b07478: running about 427 min (first output 00:43:07), 1 files
+  b07479: running about 427 min (first output 00:43:07), 1 files
+  b07480: running about 427 min (first output 00:43:07), 1 files
+  b07481: running about 427 min (first output 00:43:07), 1 files
+  b07482: running about 427 min (first output 00:43:08), 1 files
+  b07483: running about 427 min (first output 00:43:08), 1 files
+  b07484: running about 427 min (first output 00:43:08), 1 files
+  b07486: running about 427 min (first output 00:43:08), 1 files
+  b07487: running about 427 min (first output 00:43:08), 1 files
+  b07488: running about 427 min (first output 00:43:08), 1 files
+  b07489: running about 427 min (first output 00:43:08), 1 files
+  b07490: running about 427 min (first output 00:43:08), 1 files
+  b07493: running about 427 min (first output 00:43:08), 1 files
+  b07494: running about 427 min (first output 00:43:08), 1 files
+  b07500: running about 427 min (first output 00:43:08), 1 files
+  b07501: running about 427 min (first output 00:43:08), 1 files
+  b07502: running about 427 min (first output 00:43:08), 1 files
+  b09574: running about 10 min (first output 07:39:17), 13 files
+  b09589: running about 6 min (first output 07:43:22), 15 files
+  b09599: running about 4 min (first output 07:45:25), 12 files
+  b09602: running about 4 min (first output 07:45:46), 12 files
+  b09610: running about 2 min (first output 07:48:09), 8 files
+  b09613: running about 1 min (first output 07:49:06), 5 files
+  b09617: running about 0 min (first output 07:49:38), 5 files
+  b09619: running about -1 min (first output 07:50:31), 5 files
+  b09622: running about -1 min (first output 07:50:43), 5 files
+  b09623: running about -1 min (first output 07:51:02), 4 files
+  b09624: running about -2 min (first output 07:51:33), 4 files
+  b09625: running about -2 min (first output 07:51:38), 4 files
+longest finished batches:
+  b06428: 6,411 s, n = 4, rc 0, finished 22:37:44
+  b01073: 3,924 s, n = 4, rc 0, finished 01:48:06
+  b00050: 3,732 s, n = 4, rc 0, finished 21:09:06
+  b00793: 3,566 s, n = 4, rc 0, finished 00:24:57
+  b01523: 3,556 s, n = 4, rc 0, finished 03:52:59
+check end: 2026-12-10 07:51:54

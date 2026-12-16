@@ -1,0 +1,37 @@
+=== [Part 1] Full Known-Legal Corpora Zero-False-Exclusion Sweep (COMPUTED) ===
+  tromp_1m_1_94903          :   56011 checked, 0 false exclusions [PASS]
+  tromp_1m_2_95544          :   56743 checked, 0 false exclusions [PASS]
+  pilot1e7_s2_2827          :    2827 checked, 0 false exclusions [PASS]
+  pilot1e7_u23_022          :      23 checked, 0 false exclusions [PASS]
+  pilot10k_009_569          :     569 checked, 0 false exclusions [PASS]
+  pilot10k_010_u4           :       4 checked, 0 false exclusions [PASS]
+  deltaU_004_89             :      89 checked, 0 false exclusions [PASS]
+  pilot1k_002_50            :      50 checked, 0 false exclusions [PASS]
+  sortedRnd100kLegalFENs    :  100000 checked, 0 false exclusions [PASS]
+  edge_003_and_C6_plies     :     402 checked, 0 false exclusions [PASS]
+  TOTAL KNOWN-LEGAL CHECKED : 216718 (EP=474, sharp O==minopp>0: 42368, sharp minK==c>0: 87923)
+  FALSE EXCLUSIONS          : 0 / 216718 across R_BC, R_0, R_0A, R_1, R_2 (48.09s)
+  STATUS: PASS
+=== [Part 2] Hand-Crafted Adversarial Sharp-Boundary Legal Games (COMPUTED) ===
+  [PASS] two_capturer_ep_wtm_d6            : plies= 8 c=0 minK=0 O=8>=minopp=8 k_far=0 | rnbqkbnr/1pp1ppp1/7p/p1PpP3/8/8/PP1P1PPP/RNBQKBNR w KQkq d6
+  [PASS] two_capturer_ep_btm_d3            : plies= 9 c=0 minK=0 O=8>=minopp=8 k_far=0 | rnbqkbnr/pp1p1ppp/8/8/P1pPp2P/8/1PP1PPP1/RNBQKBNR b KQkq d3
+  [PASS] ep_capture_with_active_castling   : plies= 5 c=1 minK=1 O=6>=minopp=6 k_far=0 | rnbqkbnr/1pp1pppp/p2P4/8/8/8/PPPP1PPP/RNBQKBNR b KQkq -
+  [PASS] queenside_castling_check_btm      : plies=11 c=4 minK=1 O=7>=minopp=3 k_far=0 | rnbk1bnr/ppp2ppp/8/4P3/8/2N1p3/PPP1PPPP/2KR1BNR b - -
+  [PASS] kingside_castling_check_wtm       : plies=10 c=3 minK=2 O=5>=minopp=2 k_far=0 | rnbq1rk1/ppp2ppp/3b3n/8/8/3P4/PPP1PKPP/RNBQ1BNR w - -
+  [PASS] underpromotion_dark_bishop_and_knight: plies=19 c=7 minK=2 O=4>=minopp=0 k_far=0 | rqb1kbN1/3ppp2/2p2n2/8/8/8/1PPPPPP1/RNBQKBNR b KQq -
+  [PASS] razor_edge_3xBW_minK5_c6          : plies=40 c=6 minK=5 O=5>=minopp=2 k_far=0 | rnbqkbnr/1pp1pp1p/P2P2P1/8/8/p2p2p1/1PP1PP1P/4KB2 w kq -
+  [PASS] razor_edge_modeA_minK6_eq_c6      : plies=23 c=6 minK=6 O=2>=minopp=2 k_far=0 | r1b1kb1r/1pp1pp1p/1p2p2p/8/8/P2P2P1/P1PP1PP1/R1BQKB2 b Qkq -
+  [PASS] c6_pinned_plus_unpinned_ep_wtm    : plies=14 c=1 minK=1 O=7>=minopp=6 k_far=0 | rnb1kbnr/1pp1qpp1/8/p1PpP2p/8/3N4/PP1P1PPP/RNBQKB1R w KQkq d6
+  [PASS] five_file_chain_minK4_eq_c4       : plies=11 c=4 minK=3 O=4>=minopp=1 k_far=0 | r1bqkb1r/pp2Pppp/5n2/8/8/7P/1PPPPPP1/RNBQKBNR b KQkq -
+  [POS-CTRL PASS] illegal_modeA_minK6_c5              : rejected at R_0A (reason=cond_O)
+  [POS-CTRL PASS] illegal_3ray_distant_check_case000  : rejected at R_1 (reason=k_far)
+  [POS-CTRL PASS] illegal_bishop_colour_budget        : rejected at R_BC (reason=cond_F)
+  [POS-CTRL PASS] illegal_local_knight_check_btm_flip : rejected at R_0 (reason=cond_F)
+  [POS-CTRL PASS] illegal_ep_without_adj_capturer     : rejected at R_BC (reason=ep_no_adj_wP)
+=== [Part 3] Biased Adversarial Random-Play Fuzzer (600 games, seed=44022026) (COMPUTED) ===
+  Adversarial plies checked : 52807 (0 false exclusions!)
+  EP positions hit          : 1140 (2-capturer EP=55, all branch_count==1)
+  Promotions / Underproms   : 959 / 781; Castling moves=261
+  Sharp minK == c hits      : {0: 4280, 1: 2352, 2: 1900, 3: 1281, 4: 882, 5: 273, 6: 16}
+  STATUS: PASS (0 / 52807 false exclusions)
+=== ALL LEGAL & ADVERSARIAL AUDITS PASSED in 86.08s ===

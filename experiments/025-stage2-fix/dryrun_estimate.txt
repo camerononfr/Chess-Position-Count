@@ -1,0 +1,10 @@
+draws n = 1000000; survivors 83435 (0.08343); stage-1 illegal 26757; candidates 56678 (0.05668)
+stage 2: pi = 0.005; selected 276; legal 276, illegal 0, unknown 0 (replay failures 0)
+estimate (m_cpr, + B_omit 6.64e+39):
+  unknowns illegal: L = 4.845306e+44  SE 1.9883e+42 (phase1 1.988e+42, phase2 0.000e+00)  CI95 [4.806337e+44, 4.884276e+44]
+  unknowns legal:   L = 4.845306e+44  SE 1.9883e+42  CI95 [4.806337e+44, 4.884276e+44]
+  95% interval covering both: [4.806337e+44, 4.884276e+44]
+  relative variance per draw (phase 1): 16.8393
+Tromp convention (m_full, + B 8.18e+39): low 4.845322e+44, high 4.845322e+44, interval [4.806352e+44, 4.884291e+44]
+Osterlund: 4.823692e+44 +- 3.8690e+41 (95%)
+thread-seconds: gen 9, stage 1 2667, stage 2 5070, retries 0

@@ -1,0 +1,35 @@
+STDOUT:
+n2R3n/1N1Rp1QP/bRP2QB1/3q4/Q4P2/rr1n3K/1R1QkB2/n7 b - - 0 1 unknown: kernel: wPa0xPb1 wPd0xPc1 wPe0xPf1 wPg0xPh1 wPb0xPa0 wPa0xDBb0 bPd0xNc0 extKernel: wPa2-a4 bPb7-b5 wPa4xb5 wPd2-d4 bPc7-c5 wPd4xc5 wPe2-e4 bPf7-f5 wPe4xf5 wPg2-g4 bPh7-h5 wPg4xh5 wPb2-b4 bPa7-a5 wPb4xa5 wPb5-b7 bDBf8-b6 wPa5xb6 bPd7-d5 wPc5-c6 wPc2-c5 wNb1-c4 bPd5xc4
+
+STDERR:
+Finding proof kernel for n2R3n/1N1Rp1QP/bRP2QB1/3q4/Q4P2/rr1n3K/1R1QkB2/n7 b - - 0 1
+min cost: 105 queue: 0 nodes: 0 time: 1.90735e-06
+Q:3 R:2 Bd:0 Bl:0 N:-1 P:-5 sP:0
+q:0 r:0 bd:-1 bl:0 n:2 p:-7 sp:5
+nodes: 2 time: 0.00267649
+Checking move: c1d2 (Q, -, -, 0)
+kernel: [ wPa0xPb1, wPd0xPc1, wPe0xPf1, wPg0xPh1, bPa0xNb0, wPb1xDBa0 ]
+nVars:38 nConstr:48
+CSP nodes: 41
+found:2 nodes:58 csp:1 cspNodes:41
+min cost: 106 queue: 0 nodes: 0 time: 1.43051e-06
+Q:3 R:2 Bd:0 Bl:0 N:-1 P:-5 sP:0
+q:1 r:0 bd:-1 bl:0 n:2 p:-7 sp:4
+nodes: 2 time: 0.00254512
+Checking move: c1d2 (R, -, -, 0)
+kernel: [ wPa0xPb1, wPd0xPc1, wPe0xPf1, wPg0xPh1, bPa0xNb0, wPb1xDBa0 ]
+nVars:38 nConstr:48
+CSP nodes: 41
+found:2 nodes:58 csp:1 cspNodes:41
+min cost: 106 queue: 0 nodes: 0 time: 7.15256e-07
+Q:3 R:2 Bd:0 Bl:0 N:-1 P:-5 sP:0
+q:0 r:1 bd:-1 bl:0 n:2 p:-7 sp:4
+nodes: 2 time: 0.00284362
+min cost: 105 queue: 0 nodes: 0 time: 1.90735e-06
+Q:3 R:2 Bd:0 Bl:0 N:-1 P:-5 sP:0
+q:0 r:0 bd:-1 bl:0 n:2 p:-7 sp:5
+nodes: 2 time: 0.00266218
+kernel: [ wPa0xPb1, wPd0xPc1, wPe0xPf1, wPg0xPh1, wPb0xPa0, wPa0xDBb0, bPd0xNc0 ]
+nVars:42 nConstr:55
+CSP nodes: 42
+found:2 nodes:64 csp:1 cspNodes:42

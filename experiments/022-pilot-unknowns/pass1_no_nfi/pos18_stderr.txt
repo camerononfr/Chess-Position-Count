@@ -1,0 +1,508 @@
+Finding proof kernel for R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/1p3RrN/1p2r2n/2K5 w - - 0 1
+min cost: 86 queue: 0 nodes: 0 time: 1.19209e-06
+Q:-1 R:1 Bd:2 Bl:0 N:1 P:-7 sP:3
+q:0 r:3 bd:1 bl:-1 n:-1 p:-4 sp:0
+nodes: 2 time: 0.00343823
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [ bPd1xPc0, bPf1xPe0, bPh1xPg0, wPa0xLBb2, wPb0xNa1 ]
+nVars:35 nConstr:42
+CSP nodes: 35
+found:2 nodes:322 csp:1 cspNodes:35
+min cost: 85 queue: 0 nodes: 0 time: 1.43051e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-7 sP:3
+q:0 r:3 bd:1 bl:-1 n:-1 p:-4 sp:0
+nodes: 2 time: 0.00300217
+Checking move: a3b2 (R, -, -, 0)
+found:0 nodes:2107733 csp:0 cspNodes:0
+Checking move: a3b2 (B, -, -, 0)
+found:0 nodes:2090303 csp:0 cspNodes:0
+Checking move: a3b2 (N, -, -, 0)
+found:0 nodes:2107733 csp:0 cspNodes:0
+Checking move: a3b2 (P, -, -, 0)
+kernel: [ bPd1xPc0, bPf1xPe0, wPa0xLBb2, wPg0xNf0, bPh1xQg0 ]
+nVars:34 nConstr:38
+CSP nodes: 34
+found:2 nodes:3286 csp:1 cspNodes:34
+min cost: 85 queue: 0 nodes: 0 time: 2.38419e-06
+Q:-1 R:1 Bd:2 Bl:0 N:1 P:-6 sP:2
+q:0 r:3 bd:1 bl:-1 n:-1 p:-4 sp:0
+nodes: 2 time: 0.00212574
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 85 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-7 sP:3
+q:0 r:3 bd:1 bl:-1 n:-1 p:-4 sp:0
+nodes: 2 time: 0.00173473
+kernel: [ bPd1xPc0, bPf1xPe0, bPh1xPg0, wPa0xLBb2, wPb0xNa1 ]
+nVars:35 nConstr:42
+CSP nodes: 35
+found:2 nodes:322 csp:1 cspNodes:35
+Finding path for R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/1p3RrN/1p2r2n/2K5 w - - 0 1
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [ bPd1xPc0, bPf1xPe0, bPh1xPg0, wPa0xLBb2, wPb0xNa1 ]
+nVars:35 nConstr:42
+CSP nodes: 35
+found:2 nodes:322 csp:1 cspNodes:35
+min cost: 85 queue: 0 nodes: 0 time: 1.19209e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-7 sP:3
+q:0 r:3 bd:1 bl:-1 n:-1 p:-4 sp:0
+nodes: 2 time: 0.00256515
+Checking move: a3b2 (R, -, -, 0)
+found:0 nodes:2107733 csp:0 cspNodes:0
+Checking move: a3b2 (B, -, -, 0)
+found:0 nodes:2090303 csp:0 cspNodes:0
+Checking move: a3b2 (N, -, -, 0)
+found:0 nodes:2107733 csp:0 cspNodes:0
+Checking move: a3b2 (P, -, -, 0)
+kernel: [ bPd1xPc0, bPf1xPe0, wPa0xLBb2, wPg0xNf0, bPh1xQg0 ]
+nVars:34 nConstr:38
+CSP nodes: 34
+found:2 nodes:3286 csp:1 cspNodes:34
+min cost: 85 queue: 0 nodes: 0 time: 1.19209e-06
+Q:-1 R:1 Bd:2 Bl:0 N:1 P:-6 sP:2
+q:0 r:3 bd:1 bl:-1 n:-1 p:-4 sp:0
+nodes: 2 time: 0.00243998
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+extKernel: [ bPd7-d6, bPd6-d5, wPc2-c3, wPc3-c4, bPd5xc4, bPf7-f6, bPf6-f5, wPe2-e3, wPe3-e4, bPf5xe4, bPh7-h6, bPh6-h5, wPg2-g3, wPg3-g4, bPh5xg4, wPa2-a3, wPa3-a4, bPb7-b6, bPb6-b5, bPb5-b4, bLBc8-b5, wPa4xb5, wPb2-b3, bPa7-a6, bPa6-a5, bPa5-a4, bPa4-a3, bNb8-a4, wPb3xa4 ]
+nodes: 35 new extKernel: [ bPd7-d6, bPd6-d5, wPc2-c3, wPc3-c4, bPd5xc4, bPf7-f6, bPf6-f5, wPe2-e3, wPe3-e4, bPf5xe4, bPh7-h6, bPh6-h5, wPg2-g3, wPg3-g4, bPh5xg4, wPa2-a3, wPa3-a4, bPb7-b6, bPb6-b5, bPb5-b4, bLBc8-a6, bLBa6-b5, wPa4xb5, wPb2-b3, bPa7-a6, bPa6-a5, bPa5-a4, bPa4-a3, bNb8-a6, bNa6-c5, bNc5-a4, wPb3xa4 ]
+min cost: 22 queue: 0 nodes: 0 time: 1.90735e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-3 sP:3
+q:0 r:0 bd:0 bl:-1 n:-1 p:0 sp:0
+bound: 9 -w 1:5 queue: 220 nodes: 14 time: 0.00373697
+b4 a5 g4 h5 c4 hxg4 e4 b5 e5 f5 e6 a4 c5
+min cost: 24 queue: 486 nodes: 31 time: 0.00887966
+min cost: 26 queue: 12874 nodes: 866 time: 0.253568
+nodes: 5000 time: 1.58614
+min cost: 22 queue: 0 nodes: 0 time: 4.05312e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-2 sP:2
+q:0 r:0 bd:0 bl:-1 n:-1 p:0 sp:0
+bound: 9 -w 1:5 queue: 17 nodes: 1 time: 0.000505447
+b4 a5 g4 h5 c4 hxg4 e4 b5 e5 f5 e6 a4 c5
+min cost: 24 queue: 16 nodes: 1 time: 0.000578165
+min cost: 26 queue: 1239 nodes: 80 time: 0.0237081
+nodes: 1250 time: 0.430787
+min cost: 22 queue: 0 nodes: 0 time: 5.48363e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-3 sP:3
+q:0 r:0 bd:0 bl:-1 n:-1 p:0 sp:0
+bound: 9 -w 1:5 queue: 254 nodes: 14 time: 0.00693083
+g4 b5 c4 d5 e4 dxc4 a4 f5 b3 fxe4 g5 a5 g6
+min cost: 24 queue: 341 nodes: 19 time: 0.0084877
+bound: 8 -w 1:5 queue: 1046 nodes: 55 time: 0.0162327
+g4 b5 c4 d5 e4 dxc4 a4 f5 b3 fxe4 g5 a5 Qf3 h6 Qd1 hxg5
+min cost: 26 queue: 8952 nodes: 505 time: 0.118663
+nodes: 625 time: 0.142693
+min cost: 14 queue: 0 nodes: 0 time: 3.33786e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-3 sP:3
+q:0 r:0 bd:0 bl:0 n:0 p:0 sp:0
+bound: 3 -w 1:5 queue: 195 nodes: 12 time: 0.00220942
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6
+min cost: 16 queue: 527 nodes: 28 time: 0.00515532
+bound: 1 -w 1:5 queue: 601 nodes: 32 time: 0.00568104
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1
+16 -w 1:5 queue: 600 nodes: 33 time: 0.00575876
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4
+nodes: 33 time: 0.00584197
+min cost: 8 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:0 bl:-1 n:-1 p:0 sp:0
+bound: 5 -w 1:5 queue: 122 nodes: 6 time: 0.00102854
+Nf3 a5 Ng1
+min cost: 10 queue: 121 nodes: 6 time: 0.00105309
+min cost: 12 queue: 401 nodes: 22 time: 0.00306773
+bound: 4 -w 1:5 queue: 3330 nodes: 257 time: 0.0247338
+Bg2 a5 Bh3 Bd7 Bf1 b4 b3 Bb5
+min cost: 14 queue: 4250 nodes: 311 time: 0.0317476
+min cost: 16 queue: 12623 nodes: 938 time: 0.0811627
+min cost: 18 queue: 41340 nodes: 3632 time: 0.299084
+min cost: 20 queue: 41947 nodes: 3671 time: 0.30358
+bound: 1 -w 1:5 queue: 42042 nodes: 3676 time: 0.304315
+Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4
+min cost: 22 queue: 42041 nodes: 3676 time: 0.304388
+min cost: 24 queue: 42331 nodes: 3697 time: 0.305889
+24 -w 1:5 queue: 42445 nodes: 3704 time: 0.306499
+Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8
+nodes: 3704 time: 0.306623
+Path solution: -w 1:5 nodes: 5000 len: 40
+Finding proof game for R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/1p3RrN/1p2r2n/2K5 w - - 0 1
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 1.19209e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.000978947
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 1.19209e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.00101852
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 115 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+bound: 31 -w 1:5 queue: 1142 nodes: 70 time: 0.0190768
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bg2 e3+
+min cost: 117 queue: 1223 nodes: 76 time: 0.0204458
+bound: 25 -w 1:5 queue: 1449 nodes: 87 time: 0.0251498
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+
+min cost: 119 queue: 1551 nodes: 93 time: 0.0265024
+bound: 21 -w 1:5 queue: 1721 nodes: 102 time: 0.0294688
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Bed6 Rd1+
+min cost: 121 queue: 1792 nodes: 111 time: 0.0308096
+bound: 16 -w 1:5 queue: 2136 nodes: 122 time: 0.0358162
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Nh4
+min cost: 123 queue: 2192 nodes: 127 time: 0.0368817
+bound: 14 -w 1:5 queue: 2423 nodes: 142 time: 0.0391672
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1
+min cost: 125 queue: 2422 nodes: 142 time: 0.0396817
+bound: 12 -w 1:5 queue: 2543 nodes: 147 time: 0.0420885
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1 Qe6 Rf1 Qg8 f3+
+min cost: 127 queue: 3199 nodes: 169 time: 0.0469978
+bound: 8 -w 1:5 queue: 3719 nodes: 191 time: 0.0516136
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1 Qe6 Nh4 Qg8 Be1 Rd2 Rf1 Rd4 Bd2 e2 Bg5
+min cost: 129 queue: 3717 nodes: 192 time: 0.0522504
+min cost: 131 queue: 3879 nodes: 203 time: 0.0537457
+bound: 7 -w 1:5 queue: 6839 nodes: 362 time: 0.0780716
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1 Qe6 Nh4 Qg8 Be1 Rd2 Rf1 Rd4 Bd2 e2 Bg5 Kh5 Rd1 Kg4 Rd3 e1R+
+min cost: 133 queue: 8046 nodes: 435 time: 0.0857513
+min cost: 135 queue: 8263 nodes: 441 time: 0.0867341
+min cost: 137 queue: 8917 nodes: 460 time: 0.0895643
+bound: 5 -w 1:5 queue: 29181 nodes: 1277 time: 0.232906
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1 Qe6 Nh4 Qg8 Be1 Rd2 Rf1 Rd4 Bd2 e2 Bg5 Kh5 Rd1 e1R Rb1 Ree3 Rd3 Re2 Rf3 Kg4
+min cost: 139 queue: 29520 nodes: 1286 time: 0.234932
+min cost: 141 queue: 33823 nodes: 1483 time: 0.267325
+min cost: 143 queue: 112035 nodes: 5382 time: 0.853364
+min cost: 145 queue: 242257 nodes: 13545 time: 2.02341
+nodes: 50000 time: 6.88477
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:6 nConstr:0
+CSP nodes: 6
+found:2 nodes:1 csp:1 cspNodes:6
+min cost: 5 queue: 0 nodes: 0 time: 1.66893e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:1 bl:0 n:0 p:-1 sp:0
+min cost: 7 queue: 40 nodes: 1 time: 0.000683308
+nodes: 2 time: 0.00122714
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+Checking move: c3b2 (R, -, -, 0)
+Checking move: c3b2 (B, -, -, 0)
+Checking move: c3b2 (N, -, -, 0)
+Checking move: c3b2 (P, -, -, 0)
+Forced last move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 145 queue: 0 nodes: 0 time: 4.05312e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:1 bl:0 n:0 p:-1 sp:0
+bound: 9 -w 1:5 queue: 113 nodes: 3 time: 0.00191474
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1 Qe6 Nh4 Qg8 Be1 Rd2 Rf1 Rd4 Bd2 e2 Bg5 Kh5 Rd1 e1R Rb1 Ree3 Rd3 Re2 Rf3 Kg4 Rf6 Qd5
+bound: 7 -w 1:5 queue: 24404 nodes: 1224 time: 0.269418
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 h5 e5 h6 g3 d5 g2 a5 b3 a6 Qc8 a7 Qb8 d6 Qd8 b6 Qd7 b7 Nf6 h7 Qe8 d7 Rd8 b8B Ng4 a8R Nh2 Nc3 Bb4 Qc2 Rf8 h8N Kg4 Nh3 g1R Ba7 Rg3 Bc5 e3+ Kd1 e4 Qb2 Rb8 d8B Rb6 Bde7 e2+ Kd2 e1R Bg2 Qc8 Ng6 Re2+ Kd1 e3 Bb7 Qb8 Ne4 c3 Bed6 Qc8 Bd2 c2+ Kc1 Qe6 Nh4 Qg8 Be1 Rd2 Rf1 Rd4 Bd2 e2 Bg5 Kh5 Rd1 e1R Rb1 Ree3 Rd3 Re2 Rf3 Kg4 Rf6 Rg2 Ra1 Red2 Ra2 R2d3 Qb1 Rdg3
+min cost: 147 queue: 24959 nodes: 1247 time: 0.275582
+min cost: 149 queue: 33175 nodes: 1708 time: 0.361592
+min cost: 151 queue: 118511 nodes: 7704 time: 1.16622
+nodes: 12500 time: 2.23232
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.000497341
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 1.19209e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.000674009
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 115 queue: 0 nodes: 0 time: 3.57628e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+bound: 33 -w 1:5 queue: 1125 nodes: 72 time: 0.0248406
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+
+min cost: 117 queue: 1175 nodes: 77 time: 0.0254595
+bound: 23 -w 1:5 queue: 1589 nodes: 92 time: 0.0334971
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bed6 e2+
+min cost: 119 queue: 1649 nodes: 96 time: 0.034677
+bound: 19 -w 1:5 queue: 1811 nodes: 105 time: 0.0378745
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Rd3+
+min cost: 121 queue: 1838 nodes: 107 time: 0.0388405
+bound: 15 -w 1:5 queue: 2043 nodes: 115 time: 0.0423102
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Nh4 e2+
+min cost: 123 queue: 2077 nodes: 119 time: 0.0432296
+bound: 13 -w 1:5 queue: 2210 nodes: 123 time: 0.0451927
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Bb7 e2+ Kd2 e1R Nh4 Ree4
+min cost: 125 queue: 2416 nodes: 131 time: 0.0479679
+bound: 11 -w 1:5 queue: 3253 nodes: 169 time: 0.0571611
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Bb7 e2+ Kd2 e1R Nh4 Re5 Kd1 Rfe4 Bg5 Rd4+
+min cost: 127 queue: 3252 nodes: 169 time: 0.0579045
+min cost: 129 queue: 3654 nodes: 188 time: 0.0607684
+min cost: 131 queue: 3897 nodes: 199 time: 0.0621808
+bound: 9 -w 1:5 queue: 4971 nodes: 241 time: 0.0691762
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Bb7 e2+ Kd2 e1R Nh4 Re5 Kd1 Rfe4 Bg5 Re2 Ne4 Rd5+ Kc1 Rdd3 Kb1 Rd4
+min cost: 133 queue: 6675 nodes: 315 time: 0.0801563
+bound: 8 -w 1:5 queue: 11008 nodes: 455 time: 0.106513
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Bb7 e2+ Kd2 e1R Nh4 Re5 Kd1 Rfe4 Bg5 Re2 Ne4 Rd5+ Qd2 Rd4 Rc1 Re8 Rc3 Rf8 Kc1
+min cost: 135 queue: 12947 nodes: 529 time: 0.120749
+min cost: 137 queue: 19762 nodes: 816 time: 0.180072
+min cost: 139 queue: 25539 nodes: 1053 time: 0.232048
+bound: 5 -w 1:5 queue: 26020 nodes: 1075 time: 0.235981
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Bb7 e2+ Kd2 e1R Nh4 Re5 Kd1 Rfe4 Bg5 Re2 Ne4 Rd5+ Qd2 Rd4 Rc1 Re8 Rc3 Rf8 Rd3 Rc6 Qb2 Rb6 Bf6 c3 Bd8 c2+ Kc1 Rb5 Bg5 Rb6
+min cost: 141 queue: 26019 nodes: 1075 time: 0.236446
+min cost: 143 queue: 27857 nodes: 1139 time: 0.250451
+min cost: 145 queue: 32345 nodes: 1379 time: 0.287394
+min cost: 147 queue: 115411 nodes: 6181 time: 1.12753
+bound: 4 -w 1:5 queue: 115532 nodes: 6186 time: 1.12904
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kf7 Kd2 Ke6 h4 Kf5 b6 e5 a5 b3 a6 g3 d5 g2 b7 Rh6 b8B Qc8 d6 Qb7 d7 Qc6 d8B Nf6 h5 Kf4 Ba7 Qe8 Qe2 Bb4+ Nc3 Ng4 Bc5 Rb6 h6 Qg8 a7 Nh2 Bde7 Rf8 a8R e3+ Kd1 e4 h7 Kf5 Nh3 g1R h8N Rg3 Qb2 Kg4 Bg2 e2+ Kd2 e1R Rf1 Ree3 Ng6 Ref3 Kd1 e3 Bed6 R3f4 Bb7 e2+ Kd2 e1R Nh4 Re5 Kd1 Rfe4 Bg5 Re2 Ne4 Rd5+ Qd2 Rd4 Rc1 Re8 Rc3 Rf8 Rd3 Rc6 Qb2 Rb6 Bf6 c3 Bd8 c2+ Kc1 Rb5 Bg5 Rb6 Bde7 Rc4 Rd6 Rd4 Rf6 Rfd8 Bed6 Rf8 f3+
+min cost: 149 queue: 115569 nodes: 6187 time: 1.13055
+nodes: 6250 time: 1.14799
+Finding proof game for R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/1p3RrN/1p2r2n/2K5 w - - 0 1
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.00121856
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.000614405
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 115 queue: 0 nodes: 0 time: 1.90735e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+bound: 33 -w 1:5 queue: 1101 nodes: 61 time: 0.015758
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Rf3 e3+
+min cost: 117 queue: 1147 nodes: 65 time: 0.0162859
+bound: 31 -w 1:5 queue: 1226 nodes: 69 time: 0.0170157
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Bd6 e2+
+min cost: 119 queue: 1248 nodes: 71 time: 0.017416
+bound: 21 -w 1:5 queue: 1541 nodes: 89 time: 0.0220344
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Rd1+
+min cost: 121 queue: 1539 nodes: 90 time: 0.0226068
+bound: 19 -w 1:5 queue: 1692 nodes: 102 time: 0.0248981
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 e3+
+min cost: 123 queue: 1693 nodes: 104 time: 0.0255215
+min cost: 125 queue: 1830 nodes: 121 time: 0.027014
+bound: 17 -w 1:5 queue: 1923 nodes: 125 time: 0.0283296
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Bb7 Rd2+
+min cost: 127 queue: 1983 nodes: 128 time: 0.0290048
+bound: 12 -w 1:5 queue: 2246 nodes: 141 time: 0.0326896
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rc6 Bac5 Rb6 a7
+min cost: 129 queue: 2245 nodes: 141 time: 0.033443
+min cost: 131 queue: 3529 nodes: 192 time: 0.046268
+bound: 8 -w 1:5 queue: 3846 nodes: 202 time: 0.0510802
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rbb8 Bac5 Rb5 a7 Rb6 Be1 Rd2 a8R Rd4 Bd2 e2 Bg5
+min cost: 133 queue: 3844 nodes: 203 time: 0.0519152
+min cost: 135 queue: 4058 nodes: 219 time: 0.054168
+min cost: 137 queue: 6849 nodes: 388 time: 0.0698307
+bound: 7 -w 1:5 queue: 9607 nodes: 561 time: 0.0869737
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rbb8 Bac5 Rb5 a7 Rb6 Be1 Rd2 a8R Rd4 Bd2 e2 Bg5 Qh8 Nc3 Qg8 Bb7 e1R+
+min cost: 139 queue: 13856 nodes: 885 time: 0.123672
+bound: 5 -w 1:5 queue: 14471 nodes: 900 time: 0.12717
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rbb8 Bac5 Rb5 a7 Rb6 Be1 Rd2 a8R Rd4 Bd2 e2 Bg5 Qh8 Nc3 Qg8 Bb7 e1R+ Nd1 Re6 Nc3 Ree3 Ne4 Re2
+min cost: 141 queue: 14470 nodes: 900 time: 0.127617
+min cost: 143 queue: 15101 nodes: 919 time: 0.130707
+min cost: 145 queue: 24876 nodes: 1399 time: 0.207865
+min cost: 147 queue: 33356 nodes: 1659 time: 0.264555
+min cost: 149 queue: 102794 nodes: 5122 time: 0.787661
+min cost: 151 queue: 309388 nodes: 17082 time: 2.54037
+nodes: 59375 time: 8.6282
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:6 nConstr:0
+CSP nodes: 6
+found:2 nodes:1 csp:1 cspNodes:6
+min cost: 5 queue: 0 nodes: 0 time: 1.66893e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:1 bl:0 n:0 p:-1 sp:0
+min cost: 7 queue: 40 nodes: 1 time: 0.000791788
+nodes: 2 time: 0.000830173
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+Checking move: c3b2 (R, -, -, 0)
+Checking move: c3b2 (B, -, -, 0)
+Checking move: c3b2 (N, -, -, 0)
+Checking move: c3b2 (P, -, -, 0)
+Forced last move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 143 queue: 0 nodes: 0 time: 5.24521e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:1 bl:0 n:0 p:-1 sp:0
+bound: 9 -w 1:5 queue: 41 nodes: 1 time: 0.000566006
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rbb8 Bac5 Rb5 a7 Rb6 Be1 Rd2 a8R Rd4 Bd2 e2 Bg5 Qh8 Nc3 Qg8 Bb7 e1R+ Nd1 Re6 Nc3 Ree3 Ne4 Re2
+min cost: 145 queue: 40 nodes: 1 time: 0.00149202
+bound: 8 -w 1:5 queue: 1450 nodes: 44 time: 0.0127034
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rbb8 Bac5 Rb5 a7 Rb6 Be1 Rd2 a8R Rd4 Bd2 e2 Bg5 Qh8 Nc3 Qg8 Bb7 e1R+ Nd1 Re6 Nc3 Ree3 Ne4 Re2 Ra2 Red2 Qc3
+min cost: 147 queue: 1631 nodes: 53 time: 0.0160446
+bound: 7 -w 1:5 queue: 1739 nodes: 57 time: 0.0172827
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 b6 e5 h5 b3 b7 g3 b8B g2 a5 Be7 h6 Bf8 a6 Ra7 d5 Ra8 h7 Bd6 Rh3 Nh6 Qc2 Ng4 Nc3 Bb4 d6 Nh2 d7 Kg4 Ba7 Qg8 d8B Rb8 Be7 Rb6 Qb2 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Bd6 Qe6 Nh3 g1R Bg2 Rf8 h8N Qg8 Ng6 Ref1 Bh1 Rg3 Nh4 Re1 Rf6 Re2+ Kd1 e3 Ne4 c3 Bd2 c2+ Kc1 Rbb8 Bac5 Rb5 a7 Rb6 Be1 Rd2 a8R Rd4 Bd2 e2 Bg5 Qh8 Nc3 Qg8 Bb7 e1R+ Nd1 Re6 Nc3 Ree3 Ne4 Re2 Ra2 Ree3 Qc3 Rd8 Rb2 Rf8
+min cost: 149 queue: 1873 nodes: 61 time: 0.0198917
+min cost: 151 queue: 15952 nodes: 860 time: 0.176089
+min cost: 153 queue: 65419 nodes: 3624 time: 0.659673
+nodes: 14843 time: 2.63452
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 1.90735e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.00116301
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 1.43051e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.00133991
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 115 queue: 0 nodes: 0 time: 3.09944e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+bound: 27 -w 1:5 queue: 1520 nodes: 92 time: 0.0313084
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 d5 e5 h5 g3 h6 b3 d6 g2 h7 Nf6 a5 Be7 b6 Qe8 a6 Qg8 d7 Ng4 d8B Rc8 b7 Bb4+ Nc3 Qe6 b8B Nh2 a7 Rf8 a8R Qg8 Nh3 g1R h8N Rg3 Ba7 Rb8 Qc2 Kg4 Bc5 Rb6 Qb2 e3+
+min cost: 117 queue: 1650 nodes: 100 time: 0.0323386
+bound: 25 -w 1:5 queue: 1753 nodes: 104 time: 0.0332634
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 d5 e5 h5 g3 h6 b3 d6 g2 h7 Nf6 a5 Be7 b6 Qe8 a6 Qg8 d7 Ng4 d8B Rc8 b7 Bb4+ Nc3 Qe6 b8B Nh2 a7 Rf8 a8R Qg8 Nh3 g1R h8N Rg3 Ba7 Rb8 Qc2 Kg4 Bc5 Rb6 Ng6 e3+ Kd1 e4 Bg5 e2+
+min cost: 119 queue: 1865 nodes: 112 time: 0.0348928
+bound: 19 -w 1:5 queue: 2088 nodes: 123 time: 0.0397408
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 d5 e5 h5 g3 h6 b3 d6 g2 h7 Nf6 a5 Be7 b6 Qe8 a6 Qg8 d7 Ng4 d8B Rc8 b7 Bb4+ Nc3 Qe6 b8B Nh2 a7 Rf8 a8R Qg8 Nh3 g1R h8N Rg3 Ba7 Rb8 Qc2 Kg4 Bc5 Rb6 Ng6 e3+ Kd1 e4 Bg2 e2+ Kd2 e1R Nh4 Re8 Bde7 Rf8 Bed6 Rd1+
+min cost: 121 queue: 2154 nodes: 130 time: 0.0409555
+min cost: 123 queue: 2351 nodes: 151 time: 0.0430367
+bound: 13 -w 1:5 queue: 2634 nodes: 159 time: 0.0493536
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 d5 e5 h5 g3 h6 b3 d6 g2 h7 Nf6 a5 Be7 b6 Qe8 a6 Qg8 d7 Ng4 d8B Rc8 b7 Bb4+ Nc3 Qe6 b8B Nh2 a7 Rf8 a8R Qg8 Nh3 g1R h8N Rg3 Ba7 Rb8 Qc2 Kg4 Bc5 Rb6 Ng6 e3+ Kd1 e4 Bg2 e2+ Kd2 e1R Nh4 Re8 Bde7 Rf8 Bed6 Rf1 Qb2 e3+ Ke2 Rd1 Bb7 Rd3 Rf1 Rd4 Ne4 c3
+min cost: 125 queue: 2633 nodes: 159 time: 0.0499027
+min cost: 127 queue: 2839 nodes: 167 time: 0.0517623
+bound: 11 -w 1:5 queue: 4234 nodes: 208 time: 0.0667398
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 d5 e5 h5 g3 h6 b3 d6 g2 h7 Nf6 a5 Be7 b6 Qe8 a6 Qg8 d7 Ng4 d8B Rc8 b7 Bb4+ Nc3 Qe6 b8B Nh2 a7 Rf8 a8R Qg8 Nh3 g1R h8N Rg3 Ba7 Rb8 Qc2 Kg4 Bc5 Rb6 Ng6 e3+ Kd1 e4 Bg2 e2+ Kd2 e1R Nh4 Re8 Bde7 Rf8 Bed6 Rf1 Qb2 e3+ Ke2 Rd1 Bb7 Rd3 Rf1 Rd4 Ne4 c3 Ke1 c2+ Bd2 c1B Kd1 e2+
+min cost: 129 queue: 5268 nodes: 236 time: 0.0775354
+min cost: 131 queue: 6569 nodes: 342 time: 0.0895669
+min cost: 133 queue: 8060 nodes: 442 time: 0.0996859
+min cost: 135 queue: 8313 nodes: 453 time: 0.10116
+bound: 9 -w 1:5 queue: 59334 nodes: 4221 time: 0.615801
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 d4 Kd7 Kd2 Ke6 h4 Kf5 d5 e5 h5 g3 h6 b3 d6 g2 h7 Nf6 a5 Be7 b6 Qe8 a6 Qg8 d7 Ng4 d8B Rc8 b7 Bb4+ Nc3 Qe6 b8B Nh2 a7 Rf8 a8R Qg8 Nh3 g1R h8N Rg3 Ba7 Rb8 Qc2 Kg4 Bc5 Rb6 Ng6 e3+ Kd1 e4 Bg2 e2+ Kd2 e1R Nh4 Re8 Bde7 Rf8 Bed6 Rf1 Qb2 e3+ Ke2 Rd1 Bb7 Rd3 Rf1 Rd4 Ne4 c3 Bd2 c2 Rae1 c1B Kd1 Rd5 Re2 Rd4 f3+ Kh5 Ref2 e2+
+nodes: 7421 time: 1.02908
+Finding proof game for R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/1p3RrN/1p2r2n/2K5 w - - 0 1
+Checking move: a3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 9.53674e-07
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.000492573
+Checking move: a3b2 (R, -, -, 0)
+Checking move: a3b2 (B, -, -, 0)
+Checking move: a3b2 (N, -, -, 0)
+Checking move: a3b2 (P, -, -, 0)
+Checking move: c3b2 (Q, -, -, 0)
+kernel: [  ]
+nVars:13 nConstr:0
+CSP nodes: 13
+found:2 nodes:1 csp:1 cspNodes:13
+min cost: 75 queue: 0 nodes: 0 time: 7.15256e-07
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+nodes: 2 time: 0.000605106
+Only irreversible moves possible, assuming move: a3b2 (Q, -, -, 0)
+New goalPos: R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/pp3RrN/1Q2r2n/2K5 b - - 0 1
+min cost: 115 queue: 0 nodes: 0 time: 4.05312e-06
+Q:0 R:1 Bd:2 Bl:0 N:1 P:-4 sP:0
+q:0 r:3 bd:1 bl:0 n:0 p:-4 sp:0
+bound: 31 -w 1:5 queue: 1241 nodes: 72 time: 0.0243781
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Ng6 e3+
+min cost: 117 queue: 1325 nodes: 78 time: 0.0251284
+bound: 29 -w 1:5 queue: 1412 nodes: 82 time: 0.0264082
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Ng6 e2+
+min cost: 119 queue: 1458 nodes: 86 time: 0.027442
+bound: 24 -w 1:5 queue: 1637 nodes: 94 time: 0.0311713
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6
+min cost: 121 queue: 1661 nodes: 97 time: 0.0319622
+bound: 20 -w 1:5 queue: 1807 nodes: 103 time: 0.0349801
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Nh4
+min cost: 123 queue: 1831 nodes: 105 time: 0.0360568
+min cost: 125 queue: 2071 nodes: 126 time: 0.0385907
+bound: 17 -w 1:5 queue: 2256 nodes: 133 time: 0.0415983
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 c2+
+min cost: 127 queue: 2293 nodes: 134 time: 0.042558
+min cost: 129 queue: 2482 nodes: 146 time: 0.0443475
+bound: 14 -w 1:5 queue: 2828 nodes: 159 time: 0.0495045
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rc6 Bac5 Rb6 a7
+min cost: 131 queue: 2826 nodes: 160 time: 0.0501447
+min cost: 133 queue: 3858 nodes: 206 time: 0.0586271
+min cost: 135 queue: 4596 nodes: 266 time: 0.0625236
+bound: 13 -w 1:5 queue: 4725 nodes: 270 time: 0.0632248
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rb5 Bac5 Rb7 a7 Rb6 Nc3 c1R+ Rd1 Re8 a8R Rf8
+min cost: 137 queue: 4724 nodes: 270 time: 0.0636981
+bound: 12 -w 1:5 queue: 4963 nodes: 277 time: 0.065012
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rb5 Bac5 Rb7 a7 Rb6 Nc3 c1R+ Rd1 Re8 a8R Rf8 Rf6 Rb1 Bb7
+min cost: 139 queue: 5120 nodes: 282 time: 0.0673373
+bound: 10 -w 1:5 queue: 5189 nodes: 286 time: 0.0684574
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rb5 Bac5 Rb7 a7 Rb6 Nc3 c1R+ Rd1 Re8 a8R Rf8 Rf6 Rc2 Rd3 Rc1+ Kd2 e1R f3+
+min cost: 141 queue: 5349 nodes: 297 time: 0.070385
+bound: 4 -w 1:5 queue: 5902 nodes: 324 time: 0.0786293
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rb5 Bac5 Rb7 a7 Rb6 Nc3 c1R+ Rd1 Re8 a8R Rf8 Rf6 Rc2 Rd3 Rc1+ Kd2 e1R Bd5 Re3 Bb7 Rc2+ Kd1 Rce2 Kc1 Rg3 Rdf3
+min cost: 143 queue: 5999 nodes: 327 time: 0.0801857
+min cost: 145 queue: 6268 nodes: 339 time: 0.082226
+min cost: 147 queue: 7774 nodes: 392 time: 0.0914271
+min cost: 149 queue: 8259 nodes: 406 time: 0.095118
+min cost: 151 queue: 64342 nodes: 3448 time: 0.510496
+bound: 1 -w 1:5 queue: 66633 nodes: 3554 time: 0.530478
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rb5 Bac5 Rb7 a7 Rb6 Nc3 c1R+ Rd1 Re8 a8R Rf8 Rf6 Rc2 Rd3 Rc1+ Kd2 e1R Bd5 Re3 Bb7 Rc2+ Kd1 Rg3 Ne4 Rd2+ Kc1 Re2 f3+ Kh5 Bd2 Be3 Rc3 Bh6 Bg5 Rgg2 f4 Kg4 Rd3 Rg3
+151 -w 1:5 queue: 66632 nodes: 3555 time: 0.531003
+e4 b5 c4 d5 g4 dxc4 a4 h5 e5 hxg4 e6 fxe6 Nf3 e5 Ng1 e4 Bg2 a5 Bh3 Nd7 Bf1 Nb6 Nf3 Ba6 Ng1 b4 b3 Bb5 axb5 a4 Qe2 a3 Qd1 Na4 bxa4 Rh7 Nc3 Rh6 Nb1 Rh8 h4 Kf7 d4 Ke6 Kd2 Kf5 d5 e5 h5 g3 d6 b3 d7 g2 b6 Ra5 b7 Ra6 b8B Rhh6 a5 Ra7 a6 Rb6 h6 Qe8 d8B Nf6 h7 Ra8 h8N Bb4+ Nc3 Qg8 Ba7 Ng4 Rh3 Nh2 Qc2 Kg4 Be7 Rf8 Bd6 e3+ Kd1 e4 Rf3 e2+ Kd2 e1R Nh3 g1B Bg2 Re3 Ng6 Re2+ Kd1 e3 Ne4 c3 Qb2 Rd2+ Ke1 e2 Nh4 Rd3 Bg5 Rd4 Rd1 c2+ Rd2 Rb5 Bac5 Rb7 a7 Rb6 Nc3 c1R+ Rd1 Re8 a8R Rf8 Rf6 Rc2 Rd3 Rc1+ Kd2 e1R Bd5 Re3 Bb7 Rc2+ Kd1 Rg3 Ne4 Rd2+ Kc1 Re2 f3+ Kh5 Bd2 Be3 Rc3 Bh6 Bg5 Rgg2 f4 Kg4 Rd3 Rg3 Rf3 axb2+
+nodes: 3555 time: 0.531505
+Solution: -w 1:5 len: 152 nodes: 3555 time: 0.531505

@@ -1,0 +1,34 @@
+=== TEST 1: Brute-force fixed-checker placement verification (all slider pairs) ===
+  PASS 1-ray Q (orth d=2, q=1)               : 1620
+  PASS 1-ray Q (orth d=3, q=2)               : 3744
+  PASS 1-ray R (orth d=2, r=2)               : 720
+  PASS 1-ray Bc (diag d=2, bc=2)             : 912
+  PASS 2-ray Q+Q (identical, q=2)            : 1620
+  PASS 2-ray Q+Q (identical, q=3, kW=1)      : 1824
+  PASS 2-ray Q+Q (identical, q=3, kW=0)      : 612
+  PASS 2-ray Q+Q (insufficient q=1 -> 0)     : 0
+  PASS 2-ray R+R (identical, r=2)            : 432
+  PASS 2-ray R+R (identical, r=3)            : 2808
+  PASS 2-ray Bc+Bc (identical, bc=2)         : 456
+  PASS 2-ray Bc+Bc (identical, bc=3)         : 96
+  PASS 2-ray Q+R (distinct)                  : 768
+  PASS 2-ray Q+Bc (distinct)                 : 2664
+  PASS 2-ray R+Bc (distinct)                 : 960
+  PASS 2-ray fixed-castling-R (0 decr) + Q   : 2808
+
+=== TEST 2: C++ TableV5 factored pipeline vs unfactored Python formula_place ===
+  PASS config=(0, 0, 0, 0, 0, 0, 1): 3/3 exact matches (sample: 13397039087398366095119961267860)
+  PASS config=(1, 0, 0, 0, 0, 0, 3): 3/3 exact matches (sample: 13568384121861284134520097816)
+  PASS config=(0, 1, 1, 0, 0, 0, 6): 3/3 exact matches (sample: 214186022206891967642625056)
+  PASS config=(0, 0, 0, 1, 0, 0, 4): 3/3 exact matches (sample: 208594324241688957672683785810)
+  PASS config=(0, 0, 0, 0, 1, 0, 5): 3/3 exact matches (sample: 168159195982679689072930244940)
+  PASS config=(0, 0, 0, 0, 0, 1, 4): 3/3 exact matches (sample: 302619987678762153370317060918)
+  PASS config=(0, 0, 0, 2, 0, 0, 7): 3/3 exact matches (sample: 2469457476124480003275976272)
+  PASS config=(0, 0, 0, 0, 2, 0, 7): 3/3 exact matches (sample: 4034329589087225727130738092)
+  PASS config=(0, 0, 0, 0, 0, 2, 6): 3/3 exact matches (sample: 5649280153646693679313459110)
+  PASS config=(0, 0, 0, 1, 1, 0, 7): 3/3 exact matches (sample: 4152142307875467871175447472)
+  PASS config=(0, 0, 0, 1, 0, 1, 6): 3/3 exact matches (sample: 7176498931084708744129047585)
+  PASS config=(0, 0, 0, 0, 1, 1, 7): 3/3 exact matches (sample: 5883475429912125905152389924)
+Total V5 exact matches: 36/36
+
+ALL UNIT TESTS PASSED in 134.73s

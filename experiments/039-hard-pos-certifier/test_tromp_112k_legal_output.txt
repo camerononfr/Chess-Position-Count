@@ -1,0 +1,9 @@
+=== Tromp Proven-Legal Corpus 2-Thread Parallel Sweep (full: max_nodes=300000, max_rank_branches=0; stress+10k: max_nodes=20000000, max_rank_branches=64; max_retro=4) ===
+  Tromp 1M #1 (Texel.out.94903, full)        | n= 56011 | FALSE_ILLEGAL=0 | unknown= 56011 (budget=  394) |  308.20s ( 5.503 ms/pos)
+  Tromp 1M #2 (Texel.out.95544, full)        | n= 56743 | FALSE_ILLEGAL=0 | unknown= 56743 (budget=  370) |  294.09s ( 5.183 ms/pos)
+  Full Tromp corpus tight/trapped stress subset size: 2387 / 112754
+  --- Full-Default Follow-Up (max_nodes=20000000, max_rank_branches=64, max_retro=4, 2T parallel) ---
+  Tromp ALL Tight/Trapped (full default)     | n=  2387 | FALSE_ILLEGAL=0 | unknown=  2387 (budget=    1) |   22.80s (wall 2T)
+  Tromp Random 10k (seed=20261207, full)     | n= 10000 | FALSE_ILLEGAL=0 | unknown= 10000 (budget=    3) |  137.09s (wall 2T)
+--------------------------------------------------------------------------------------------------------------
+TOTAL_TESTED=112754  TOTAL_FALSE_ILLEGAL=0  WALL_SEC=472.74

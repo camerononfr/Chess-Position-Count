@@ -1,0 +1,20 @@
+{
+  "Texel.923_illegal": {
+    "n": 0,
+    "triggered_assumed": 0,
+    "assumed_and_illegal": 0,
+    "examples": []
+  },
+  "pilot_1k_illegal": {
+    "n": 29,
+    "triggered_assumed": 0,
+    "assumed_and_illegal": 0,
+    "examples": []
+  },
+  "Texel.out.94903_first2000_illegal": {
+    "n": 2000,
+    "triggered_assumed": 0,
+    "assumed_and_illegal": 0,
+    "examples": []
+  }
+}

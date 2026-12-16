@@ -1,0 +1,5 @@
+dN = N_corr - N_cpr = 1165366991986111843153458607660488537904296 | equals bias_bound.py constant: True
+Osterlund half-width from CI endpoints: 3.869500e+41 (numlegal.md: +-0.003870e44; bias_bound.py uses 3.869557e41)
+[per-part 95%] p1<=1.497865e-6 -> 1.30714e+40; p2<=2.995284e-4 -> 3.49060e+38; total 1.34205e+40 = 0.00278% of L = 3.468% of CI half-width
+[per-part 97.5% (Bonferroni: joint >= 95%)] p1<=1.844438e-6 -> 1.60959e+40; p2<=3.688199e-4 -> 4.29811e+38; total 1.65257e+40 = 0.00343% of L = 4.271% of CI half-width
+rule-of-three cross-check (3/n): 1.3090e+40 3.4961e+38

@@ -1,0 +1,1 @@
+PROM_STATS tiedLeaves=4570 maxAccept=295 exactAccept=0

@@ -1,0 +1,5 @@
+﻿Mode A raw layer sizes: [1, 7, 28, 42, 58, 84, 108, 117, 6]
+Mode A MIN layer sizes: [1, 7, 9, 17, 28, 33, 40, 38, 6]
+Mode B raw layer sizes: [1, 7, 39, 57, 125, 282, 615, 1015, 46]
+Mode B MIN layer sizes: [1, 7, 11, 33, 88, 179, 388, 588, 46]
+CLEAN-ROOM 7-ROLE DFA VERIFIED: exact layer sizes match survey_report.md AND 5000/5000 random strings match naive DP + ModeA==min(w+b)!

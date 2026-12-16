@@ -1,0 +1,269 @@
+{
+  "s4_total": 1035488528,
+  "nc_full": 1035174640,
+  "nc_nulp": 125110423,
+  "c_full": 226316,
+  "c_nulp": 113158,
+  "c_stm_unreach": 58140,
+  "ep": {
+    "nulp_wtm": 46034,
+    "nulp_full": 92068,
+    "nulp_classes": 23017,
+    "wk_on_ep_full": 1528,
+    "king_on_orig_full": 2968,
+    "d1_wtm": 43786,
+    "d1_full": 87572,
+    "d1_classes": 21893,
+    "prepush_illegal_full": 2840,
+    "prepush_legal_full": 84732
+  },
+  "nulp_total": 125246598,
+  "lippold_mismatches": 0,
+  "random_200k": {
+    "valid": 117927,
+    "invalid": 82073,
+    "mismatches": 0
+  },
+  "families": {
+    "KQQvK": {
+      "dir": 2,
+      "one_wtm": 2828560,
+      "one_btm": 6830292,
+      "full": 19317704,
+      "nulp": 1208031,
+      "syzygy": 2415063
+    },
+    "KQRvK": {
+      "dir": 2,
+      "one_wtm": 6911296,
+      "one_btm": 13660584,
+      "full": 41143760,
+      "nulp": 2571940,
+      "syzygy": 2571940
+    },
+    "KQBvK": {
+      "dir": 2,
+      "one_wtm": 7698432,
+      "one_btm": 13660584,
+      "full": 42718032,
+      "nulp": 2670227,
+      "syzygy": 2670227
+    },
+    "KQNvK": {
+      "dir": 2,
+      "one_wtm": 8245296,
+      "one_btm": 13660584,
+      "full": 43811760,
+      "nulp": 2738690,
+      "syzygy": 2738690
+    },
+    "KQPvK": {
+      "dir": 2,
+      "one_wtm": 6547394,
+      "one_btm": 10249464,
+      "full": 33593716,
+      "nulp": 8398429,
+      "syzygy": 8398429
+    },
+    "KRRvK": {
+      "dir": 2,
+      "one_wtm": 4162592,
+      "one_btm": 6830292,
+      "full": 21985768,
+      "nulp": 1374940,
+      "syzygy": 2748851
+    },
+    "KRBvK": {
+      "dir": 2,
+      "one_wtm": 9366840,
+      "one_btm": 13660584,
+      "full": 46054848,
+      "nulp": 2878883,
+      "syzygy": 2878883
+    },
+    "KRNvK": {
+      "dir": 2,
+      "one_wtm": 9905048,
+      "one_btm": 13660584,
+      "full": 47131264,
+      "nulp": 2946334,
+      "syzygy": 2946334
+    },
+    "KRPvK": {
+      "dir": 2,
+      "one_wtm": 7877172,
+      "one_btm": 10249464,
+      "full": 36253272,
+      "nulp": 9063318,
+      "syzygy": 9063318
+    },
+    "KBBvK": {
+      "dir": 2,
+      "one_wtm": 5082028,
+      "one_btm": 6830292,
+      "full": 23824640,
+      "nulp": 1489788,
+      "syzygy": 2978430
+    },
+    "KBNvK": {
+      "dir": 2,
+      "one_wtm": 10875504,
+      "one_btm": 13660584,
+      "full": 49072176,
+      "nulp": 3067466,
+      "syzygy": 3067466
+    },
+    "KBPvK": {
+      "dir": 2,
+      "one_wtm": 8633230,
+      "one_btm": 10249464,
+      "full": 37765388,
+      "nulp": 9441347,
+      "syzygy": 9441347
+    },
+    "KNNvK": {
+      "dir": 2,
+      "one_wtm": 5749652,
+      "one_btm": 6830292,
+      "full": 25159888,
+      "nulp": 1573368,
+      "syzygy": 3145616
+    },
+    "KNPvK": {
+      "dir": 2,
+      "one_wtm": 9149450,
+      "one_btm": 10249464,
+      "full": 38797828,
+      "nulp": 9699457,
+      "syzygy": 9699457
+    },
+    "KPPvK": {
+      "dir": 2,
+      "one_wtm": 3613342,
+      "one_btm": 3824744,
+      "full": 14876172,
+      "nulp": 3719043,
+      "syzygy": 7438086
+    },
+    "KQvKQ": {
+      "dir": 1,
+      "one_wtm": 8952608,
+      "one_btm": 8952608,
+      "full": 17905216,
+      "nulp": 1119216,
+      "syzygy": 1119216
+    },
+    "KQvKR": {
+      "dir": 2,
+      "one_wtm": 8952608,
+      "one_btm": 10780728,
+      "full": 39466672,
+      "nulp": 2467122,
+      "syzygy": 2467122
+    },
+    "KQvKB": {
+      "dir": 2,
+      "one_wtm": 8952608,
+      "one_btm": 11832464,
+      "full": 41570144,
+      "nulp": 2598414,
+      "syzygy": 2598414
+    },
+    "KQvKN": {
+      "dir": 2,
+      "one_wtm": 8952608,
+      "one_btm": 12535256,
+      "full": 42975728,
+      "nulp": 2686438,
+      "syzygy": 2686438
+    },
+    "KQvKP": {
+      "dir": 2,
+      "one_wtm": 6741936,
+      "one_btm": 9963008,
+      "full": 33409888,
+      "nulp": 8352472,
+      "syzygy": 8352472
+    },
+    "KRvKR": {
+      "dir": 1,
+      "one_wtm": 10780728,
+      "one_btm": 10780728,
+      "full": 21561456,
+      "nulp": 1347906,
+      "syzygy": 1347906
+    },
+    "KRvKB": {
+      "dir": 2,
+      "one_wtm": 10780728,
+      "one_btm": 11832464,
+      "full": 45226384,
+      "nulp": 2827104,
+      "syzygy": 2827104
+    },
+    "KRvKN": {
+      "dir": 2,
+      "one_wtm": 10780728,
+      "one_btm": 12535256,
+      "full": 46631968,
+      "nulp": 2915128,
+      "syzygy": 2915128
+    },
+    "KRvKP": {
+      "dir": 2,
+      "one_wtm": 8100040,
+      "one_btm": 9963008,
+      "full": 36126096,
+      "nulp": 9031524,
+      "syzygy": 9031524
+    },
+    "KBvKB": {
+      "dir": 1,
+      "one_wtm": 11832464,
+      "one_btm": 11832464,
+      "full": 23664928,
+      "nulp": 1479198,
+      "syzygy": 1479198
+    },
+    "KBvKN": {
+      "dir": 2,
+      "one_wtm": 11832464,
+      "one_btm": 12535256,
+      "full": 48735440,
+      "nulp": 3046420,
+      "syzygy": 3046420
+    },
+    "KBvKP": {
+      "dir": 2,
+      "one_wtm": 8891360,
+      "one_btm": 9963008,
+      "full": 37708736,
+      "nulp": 9427184,
+      "syzygy": 9427184
+    },
+    "KNvKN": {
+      "dir": 1,
+      "one_wtm": 12535256,
+      "one_btm": 12535256,
+      "full": 25070512,
+      "nulp": 1567222,
+      "syzygy": 1567222
+    },
+    "KNvKP": {
+      "dir": 2,
+      "one_wtm": 9408532,
+      "one_btm": 9963008,
+      "full": 38743080,
+      "nulp": 9685770,
+      "syzygy": 9685770
+    },
+    "KPvKP": {
+      "dir": 1,
+      "one_wtm": 7436088,
+      "one_btm": 7436088,
+      "full": 14872176,
+      "nulp": 3718044,
+      "syzygy": 3718044
+    }
+  }
+}

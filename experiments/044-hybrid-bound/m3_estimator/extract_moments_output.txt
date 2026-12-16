@@ -1,0 +1,48 @@
+=== MILESTONE 3 EMPIRICAL MOMENT EXTRACTION (COMPUTED, READ-ONLY) ===
+
+1. PILOT 1e7 (10,000,000 cprgen draws; settled C23: 2,850 legal, 1 illegal #13 m=3, 0 unknown)
+   draws=10,000,000  surv=831,706 (p_s=0.0831706)  cand=564,026 (p_c=0.0564026)  theta=0.678156
+   Survivors:  mu1_s=0.978191  mu2_s=0.968436  kappa_m_s=1.012099  mean_mult=1.022295  distinct_est=7.099770e+44
+   Candidates: mu1_c=0.979973  mu2_c=0.970843  kappa_m_c=1.010929  mean_mult=1.020436  distinct_est=4.823519e+44
+   Settled C23 check: L=4.823004e+44  SE=6.3016e+41 (P1=6.2748e+41, P2=5.8032e+40)  rel_var_draw=16.9270
+   Stage-2 illegal rate: q2_unw=0.000351 (1/2851), q2_w=0.000121, q2_w2=0.000041
+   Conditional Stage-1 pass rate theta(m) by multiplicity m_cpr:
+     m= 1: surv= 798231  cand= 542892  theta=0.68012
+     m= 2: surv=  25503  cand=  17012  theta=0.66706
+     m= 3: surv=   7337  cand=   3765  theta=0.51315
+     m= 4: surv=    399  cand=    215  theta=0.53885
+     m= 5: surv=     27  cand=      6  theta=0.22222
+     m= 6: surv=    199  cand=    132  theta=0.66332
+     m= 7: surv=      1  cand=      0  theta=0.00000
+     m= 8: surv=      1  cand=      1  theta=1.00000
+     m= 9: surv=      1  cand=      0  theta=0.00000
+     m=10: surv=      5  cand=      2  theta=0.40000
+     m=15: surv=      2  cand=      1  theta=0.50000
+
+2. TROMP 1M NESTED SUPERSET LADDER (feat1m.tsv.gz + sortedRnd1mFENs + Texel.out.94903)
+   Stage                 Raw1M   Sum(1/m)    UrposEst      D1_Est   m_bar  Infl%   kappa  p_L(D1)  q_R(D1)  v_R(D1)  v_R(Ur)
+   S0_cpr_all          1000000  985832.29  8.7267e+45  8.6031e+45  1.0144  1.44%  1.0078  0.05569  0.94431  16.9574  17.0473
+   S1_BC                606651  594870.51  5.2941e+45  5.1913e+45  1.0198  1.98%  1.0107  0.09229  0.90771   9.8359   9.9484
+   S2_BC_adjK           544283  533704.06  4.7498e+45  4.6575e+45  1.0198  1.98%  1.0107  0.10286  0.89714   8.7217   8.8228
+   S3_local_033         233274  228437.78  2.0357e+45  1.9935e+45  1.0212  2.12%  1.0115  0.24032  0.75968   3.1611   3.2100
+   S4_ntm_free          140962  137802.75  1.2301e+45  1.2026e+45  1.0229  2.29%  1.0125  0.39838  0.60162   1.5101   1.5440
+   S5_ntm_tm3_free      123032  120179.05  1.0737e+45  1.0488e+45  1.0237  2.37%  1.0129  0.45680  0.54320   1.1891   1.2204
+   S6_all_static         82606   80827.52  7.2088e+44  7.0536e+44  1.0220  2.20%  1.0119  0.67920  0.32080   0.4723   0.4908
+   S7_texel_S1_cand      56023   54909.82  4.8890e+44  4.7918e+44  1.0203  2.03%  1.0108  0.99979  0.00021   0.0002   0.0111
+   S8_legal              56011   54898.32  4.8879e+44  4.7908e+44  1.0203  2.03%  1.0108  1.00000  0.00000   0.0000   0.0108
+
+   Static-survivor (S6_all_static) Stage-1 outcome breakdown on Tromp 1M:
+   Reason                        RawCnt   Raw%S6     D1_Wt    D1%S6      D1_Est   m_bar
+   legal                          56011  67.805%  54898.32  67.920%  4.7908e+44  1.0203
+   texel:No proof kernel          20605  24.944%  20108.95  24.879%  1.7549e+44  1.0247
+   texel:No possible last          5302   6.418%   5187.75   6.418%  4.5272e+43  1.0220
+   texel:No extended proof          388   0.470%    360.92   0.447%  3.1496e+42  1.0750
+   texel:Other                      288   0.349%    260.08   0.322%  2.2697e+42  1.1073
+   texel:manual                      12   0.015%     11.50   0.014%  1.0036e+41  1.0435
+
+3. EXPERIMENT 029 N1-N4 PREFILTER & COMPLEXITY-LADDER ADJUSTMENTS (n=1,500 + chunks 0..9)
+   Pilot chunks 0..9 (n=83,053): pf_rej=24,916 (30.00% of surv, 93.21% of S1-ill)
+   theta_before_pf=0.67813 -> theta_after_pf=0.96876 (q1 drops from 32.19% to 3.12%, 10.30x smaller)
+   Bench n=1,500: mean_all=25.235 ms, mean_pass_full=26.887 ms (ratio=1.0655x), mean_rej_full=21.280 ms
+   Bench n=1,500: mean_pass_k1=27.772 ms (ratio=1.1006x), mean_unk=18.575 ms, mean_ill=39.740 ms
+   Prefilter runtime: full=251.73 us/surv (83k), 267.11 us/surv (1.5k)

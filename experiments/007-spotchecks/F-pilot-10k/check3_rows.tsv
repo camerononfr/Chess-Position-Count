@@ -1,0 +1,301 @@
+idx	rank	fen4	mult	static_reason	pychess_findings	route
+39	6513704460152170592308421611927085869016295734	bn6/bBb1b2r/N2Np3/n2K2pQ/r1Pk1BpP/1RQ5/R7/NB2q1qQ b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+56	3755259249057735114746255394191160169121279159	3b3R/r2r3N/Q1B1b1N1/p2B1B2/QN1n2Qq/1rKN4/1N3nBn/2qkRQ2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+60	2973860899948257633441614150097843281812889953	7q/Qq2p2P/Q1Kk3n/1n3BN1/R3RqB1/2R1q1q1/n2N1R2/1b1R1BbB w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+88	1477450356956515958548109368055109400785645979	3RRk1q/Qbp1r1N1/1qP1p3/rBKnP1r1/N3NPbr/8/2nbR3/2b1nB2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+119	6798380336294122891762201296285481255931398073	3n3q/b2qPnNP/p3R3/P7/3B3N/KnbNq1rB/5nQ1/B1nkbR1R b - -	1	Illegal Capture-Promotion Budget	-	texel
+155	4218472539477098376645940354390487545489389894	R1n1N3/n1QN2qB/PRQ3p1/6pb/kPQq3N/1r3PpR/7P/3BK1rb w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+156	783927447889117944347301846210625438000414484	1qK2B2/r2brRNN/1p1q2NR/Q1brbN2/5n1Q/1q6/1rBrRk2/3B1n2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+245	8318299214681638948125898322062948432500443333	5q2/2RN2pR/4p1NR/3nn1R1/QrBB4/1R1q1R1K/b1PnPNpB/2k2b2 b - -	1	Illegal Opposing Pawn Budget	-	texel
+363	219463010150610667974412393270508246631958904	R1qNR3/2k3K1/q3NbrN/2rr4/nr3R1R/1np3nq/p2r3N/1NBB4 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+472	2588073027026553138141594289277333580011222060	b1BqNbRQ/nNPq1B1n/bp4p1/5QK1/1P2q2q/7k/1rQr2P1/Rq3Q2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+492	2889900781657582050296287416655406683712496739	1qB3bq/pN3b1p/1qr2RQP/3n2r1/6Rn/KR2R1N1/B3BQQ1/R1n4k w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+572	5616949692809270768688118859157459629695796076	4B1N1/1Qq2BbN/2br3p/1PbpK3/5Qk1/1pr1Q1Nn/R1R1pP2/4bnr1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+577	1490147937532869591632910838171954946759182283	1r2N1Qk/2N3Qn/q3rr1B/1PbKbRbP/7b/2b1R2r/P1r1b3/B1R1n3 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+629	5858212525387165119310540855000698516070361534	r3kB2/Pnb3bN/1nqRN1P1/3P1N1p/nrRBbQ2/1QK2r2/3q3q/2r5 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+637	3114632403744843116423232805586806610387195609	1R1Q1rK1/1Q3nb1/k1Nb2rr/RP1Q2q1/2Q1r3/B2n1PN1/1r2Q3/1qB1r2R w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+639	5440581837507277779328445865416852116987121540	2rRRQBN/3N1pq1/1p1b1rP1/4q1K1/4n1B1/1Bp2kr1/2R1b1q1/2BQ2nq b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+647	4413831694422489867941623141017088515474868644	1r1r1r2/n1N2p2/b2Nq1rK/1R6/p1Rk1N2/q1r1n2R/1P1Q2b1/2N1nN2 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+684	6028244747802057571842362587260583748402126886	2Q1Q2R/Q2K2nR/1PPpnpqB/2k2p2/4P2N/b1B2P1b/1r2rqb1/b2q4 b - -	1	Illegal Opposing Pawn Budget	-	texel
+788	5529534285272456419749804215184759750833481266	R1B4q/3pn3/r1bqP1b1/2RQ4/B2N1R2/nKrr1N2/Pn4rn/bN2B1k1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+799	1138081058223060154207917424988057348585350121	N2RrR2/2B4r/2pb2nK/3b1N2/1B4nb/Rb3Pbk/R2Rr1q1/B3qN2 w - -	1	No Possible Last Move (1-ply retro)	-	texel
+1004	6521145977774095912313880470005381121071820634	1Q4b1/1pbB1B1R/NQpb2q1/N1knbr2/1PPb1b2/1Q3r2/2R4N/BK1n2b1 b - -	1	Triple+ Check	checkers=3	python-chess
+1014	5263335109857598445218087652501887853329058306	4qb2/R2p2Q1/7B/npn1q3/1q1N1nP1/b3B1b1/kR2B1KN/NqRrQ1r1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1020	3417484202988392094077438737726769522350877742	n5r1/1R3K1B/1bB1N3/1rNR1QNp/2PNP3/b3qnPk/5qRr/b5Br w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+1059	5093314805652328978083928149264275285206538779	Nq1rn1b1/2p1p3/p4P2/1b1b1NP1/2P1pR2/n1rbPpPK/2B2Bk1/2Nb4 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+1067	5573957890466154036443915069137645133243271029	k7/1pqn3N/qR1rN1Pq/BP5Q/Q3b1Nb/1rBb4/R1nn1b2/1q2Q1K1 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+1111	6636393587512097613384388793664114693255084693	1n1bNr2/2n4N/pP2R2B/RR4rP/NbQk3R/4B3/qq1K1b2/Qnb3q1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+1124	1536806860894745855536407419750464621961907306	2R2Nb1/pn1n1NQp/2Qbppp1/B3qP2/1r1PP1r1/1K1R4/3bbQk1/B6b w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1212	3394261258852748051480050809286827872450667194	7B/1NbpB3/1R1q2pB/K2PN1rp/nnk2QQ1/1n2N1Pn/Qr1nP3/2b1R3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1243	2157009367851608987352089497902318532535707757	B3R3/p1Q3np/p3q1K1/PN2rbp1/1B1Q2bb/nk6/1P1p2RN/q1N1Q1R1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+1299	6586278768074406106558682250393074165395567989	r2B3b/2R2NpN/2N4N/1pN1q1B1/1P1KRq2/r3n1Pb/2rbk2r/q1Q3Q1 b - -	2	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+1407	5336122874644959719490583819056160947196546945	1kNb2nb/b1r2q2/QQ1Q1QP1/2QRn1q1/1n3p2/7B/3pRq2/1N1nr1KB b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1412	1486563944214037006209216839531040941180422923	1k4Q1/Pn1n4/p2Kbn1b/P3n2P/Bp5R/1q2p1NQ/qN2q3/2BBr2R w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1456	7301063680364619640073161744076098248573852214	1R1Rq1nR/NNq1Bnb1/4p1n1/2Q3K1/3r3n/k2qPR1R/1r1b3B/1B1B2B1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1488	853705559159942575826502583613141513473309869	2r2rnR/Q1bBr1kN/2Rp2B1/Bpb3Q1/2r4R/NBrp4/nq3n1K/6R1 w - -	1	Illegal Capture-Promotion Budget	-	texel
+1489	6165313605151272990952888654913917990850875354	N2B1br1/1n2b3/kNB1Np1Q/Qn1BrN2/4R1q1/1b3K1Q/nQ4p1/bn2R3 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1539	513353086047877546193364270010852893623363371	4Q3/Kr1B2np/2B2P1p/N1q4b/2N2k1n/3R1bpR/1nqPq1nB/1n2Q1r1 w - -	1	Illegal Promotion Budget Exceeded	-	texel
+1590	1751075035228890772494040968975093537062135703	1b3N2/1r1Q4/Qq4Bb/BrKp1n1b/2r1RQ2/1Nn3b1/R1b2kQ1/1b2Q1QB w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+1671	4989536893478219419323759868537338337914154146	3b1B1N/1b4qk/3Q2Pb/R2bRNq1/Pn5b/2rn1n2/2qrR1P1/1qb1K1B1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1724	6135977468378723951527147124928459140294335057	RN1br2Q/4NQN1/8/5BqK/2BqNpBn/kb3n2/1Rr3Bp/rr1Bb3 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1769	656974205855026479560374933155734832121301224	k1B3r1/3q1b1n/B1K2rpb/p1R2b1p/P3R1P1/b1Q2Rnr/p2Pn3/1B5N w - -	2	No Possible Last Move (1-ply retro)	-	texel
+1808	7753954141734007295550168372390381641456566916	n2q4/1n1p3K/B1P1Qr1p/B1NPk1N1/1N2q1Q1/2Q1R1pp/rR1n2P1/b4B2 b - -	2	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1831	1998139920513930921668832493142605842867010688	nrqN1NRr/3Br1nb/r5B1/1q1Q1b2/2P1Nb2/2N2Nk1/1B1KpR2/4Nb2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1949	50328972070868095481413231076982690771114891	1Q4kr/2p2B1Q/bRNn3q/1npp3K/Q3r2P/1q4p1/1b2BB1b/1b1Br3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1960	7669330889961061311618451686782950250113729173	1rR1b2N/2B2kp1/qNP4r/2bn4/B1N5/2Qnbr1K/R1bQ2PQ/3Q1N1b b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+1966	7196405034855064988173659856727808875724156979	QNB1R2b/b2b1B2/1p4nr/8/1bN1n2r/1QkRBKN1/5BRq/rn1Q3R b - -	1	No Possible Last Move (1-ply retro)	-	texel
+1976	7999508905867019394060114754837404913631337635	QRQ5/P2N1q2/4q2K/1Nb1B2R/PR2P2n/2bbrP1r/nR1qB1r1/n3k3 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+1999	6891468247488377435590151273776540681547041026	r1R1Nqqb/Qn1P3b/2B2B1n/q3q3/r2R2B1/1r1k1Nr1/2r1P1P1/1KNN4 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+2022	442087209296020661643141092859808448825135400	b2Q1R2/1n1p2pP/2k2nRp/2q1r2K/rBQBp3/bQ5B/4Q3/1q1R2rr w - -	1	No Possible Last Move (1-ply retro)	-	texel
+2028	8161360463490842261399188471070121873155880898	4k3/1rRqQ3/2K2Nnr/1q1q3q/1N2Q3/BbNN2RQ/2QP1QB1/2Nn1rb1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2091	422597111424435854237238994509426279071346999	q4Qrq/nb2b1B1/1B3pn1/1R1Bb2q/3p1Qq1/2nPN3/N1k3K1/3nBQr1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2214	4975962277753538449809164683583772630858610234	r1r1bb2/8/3R1b1K/1pqn2qQ/2Q1QPn1/5kq1/BP1n2qN/2RR1Rr1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+2271	1472267226821529054314921283689411409026124220	8/RrPNnbN1/2r1pP2/Qq4Kr/2n4R/Pp2RrN1/1pnB4/2kb1q1B w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2277	2670613725309894954143939238020951171476395164	3qq3/2q1r3/P1B3rr/rQ1qPNN1/1PQ1Q3/qR2nbK1/3kP3/Rb1B1n2 w - -	1	Illegal Capture-Promotion Budget	-	texel
+2282	27354677145393438446324480790840436179994985	2QqrKr1/R4N1N/Bnn5/3q3b/q1b1rk1n/b7/Q2N2Pp/1RB2br1 w - -	1	Triple+ Check	checkers=3	python-chess
+2288	903601722740975701085665916224695625347942540	2r1QN2/QRnB1nB1/3N2p1/bk3q1r/nQ1b2nr/1R3B1P/3R2rp/1q3K2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2292	4732395143734507053787059947137838937774107169	2QK1b1n/4Q1RB/R1n1r2p/1r1N3N/1b1n1R2/n1R3kb/3Pq3/1rb1qB1r b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+2315	6181241899760608233792934076083839290922823564	1QkB2R1/prrB3n/5QR1/B3Q2b/2Nn1Q1K/1n4r1/1qp5/qBR2R2 b - -	1	No Possible Last Move (1-ply retro)	-	texel
+2337	8331766440596112684279895595760916055552081375	7n/1R2PqR1/2n1b1BB/1n1BbN2/1P1bNNr1/6R1/N1nq2Q1/1BrK1k1N b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2355	3065691419438736681753391017652802033741254824	b1K5/b3kN1n/b2R1B1b/1B2Nb2/3N1B2/2QBB2P/1Bn1r1rQ/n2q1B2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2356	4293773571500913618576239771549164560079668269	Q1B2k2/Q2n2pp/2N1r3/bqr1rB1R/2nb1PQb/3P2PP/2bRN1P1/3K1R2 w - -	1	Illegal Promotion Budget Exceeded	-	texel
+2361	4805948703566107563095916850472137044933984130	b1r5/RNK1n2Q/1Bb1Br1b/rb1P4/1BQb1k2/7q/1BpQ3b/Q1r5 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2380	6779774754026141272685652060355795508712429762	qB1R4/R1KPrp1b/RNkRq1NQ/3n1n2/8/1P2r1pQ/5QrQ/b4b2 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+2408	7166839560959780318886681836583891023368581796	R1nN1r2/BN2p3/7N/b2NK3/rN2pB1Q/2r2QRR/2pQ3b/nk2r2Q b - -	1	Illegal Capture-Promotion Budget	-	texel
+2418	7503501520258532761774038574771195903102760405	Q1q1b3/3NRkR1/p2N1Q2/1rPN1NQN/2r1q2q/bP6/n4Bp1/n1Kq3B b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=4	python-chess
+2422	4137820630642069934546927730029235830343186467	Q7/rR1RKk2/6RP/Bq3Br1/1bp1qbN1/nNQ2q2/2P2rqP/N1RQ4 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=3	python-chess
+2435	4178566092503902439184155035858402464917023614	5R1R/4bPN1/1Q6/np2N2B/1R1r1K2/1NPr1k1p/Np1PqN1n/r1bR1B2 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+2440	6477129710879042941749456674092177515981040750	2rB2bQ/2p1Pp1p/R1R4Q/q2pK3/r6P/Qp3pB1/B1NbNn2/1R2k3 b - -	1	No Possible Last Move (1-ply retro)	-	texel
+2442	1905648362398836368828604040297714747037588236	4n2B/1p1BNRr1/1RB1R3/b2B4/1b1r2Kq/p1N1Pk2/2bNQ1n1/Q3b1r1 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=4	python-chess
+2474	4859029774240826154906122933791964566176777351	r3rnqr/1n4Pp/1qPn1br1/2KnRQR1/1N2Q3/1nB5/3QNb1k/6Bn b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2505	533639778231668248336385958887543243311825827	1bN1Q3/N4n2/B1K5/2Np2nq/1nqbq2P/3n2Nr/1R1BP1rb/R1kbn3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2524	3538771328987469919733617472143113808850564498	2b2Q2/nN6/1P1B1b1K/2qNR3/1P1pP2r/5k1B/Qb2n1QQ/Nbqr1Q2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2565	2043668153152381648997925657565018783511873497	2N5/n2N2N1/1qrn1Rq1/1Q6/2N2bb1/K2kQB1r/1q1PBBn1/q1Rq2rB w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2568	1431697148228637697701170291128553646960227165	1n2n1KQ/b1pn1rp1/1p4B1/1QbPq1p1/1P1qRkN1/4B2N/B1rN2N1/2n5 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+2657	816117337214341189332921020528206811407209842	N2bN2N/4b2p/p1p2b2/1Qp3K1/1Q2rB1n/N3bRrR/qn1k1Q2/5BRq w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2686	497809056570717898831302515511913888403436305	5Q1r/6b1/2rN1RP1/p3nQbb/2Pqpq2/2R2k1R/1rBK1N2/n1nr1rB1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+2693	3194118567800130585147247701098148429615367326	1Bn1QB1R/r1b2R2/3q2N1/1k2Q1N1/1Bb2RqP/7q/4P2p/rKbNn1Bb w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2703	6530671580754214924586095591794289512077958230	bN1n2n1/K4nbQ/2k2nP1/1b1Bn1rq/4PN2/1RBrN1RB/2B1pr2/4B3 b - -	1	No Possible Last Move (1-ply retro)	-	texel
+2800	2154326468241403967433323479240127321265181161	4r3/N1q3p1/1RQ3B1/1PbQq1Bp/2N2bQ1/5nn1/pPK1Rkrp/1nB3N1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+2834	7727519301241996331156828796601447368944903367	nbQ5/RR3kN1/4bBBb/4Rp1p/1b2P3/qP6/BnQ1bPNn/1Q1K4 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2936	2641888264477988131934473916432630156639930222	1rkBB2B/N3pBrP/rQqnnb2/3N4/P6p/2RKN3/Nb2P1b1/1nn5 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2937	4520381921881268692524525981968758262950920649	2bnN3/8/brN1bqq1/B3Q1B1/3krRR1/1nr3Q1/b1B1r1N1/Knq1b1N1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+2947	2866450507768639634826006538630228736886846967	b1bnn1NB/1N4q1/2k2QrR/R1Q4r/K3B2B/2b1P1rN/b6B/B1R1b1n1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+2989	4989934550719268841346049540162622520111589987	3rq2N/qN1k1QrP/n4b2/R4q1B/PKb1qrb1/1P1B4/Nnb5/1b3r1R b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3002	1758020911420337227924597884560988213148115487	3Rq3/1NRpp1rb/Qpq1BR2/1BRrnN2/1nn5/3bK2N/3RB1q1/1k2N3 w - -	1	Illegal Capture-Promotion Budget	-	texel
+3013	6248590448840915260764693181388066390212916932	1bn4R/7N/BQrR4/Qn1pPk2/QQp1q1r1/1N1N2bn/3BKqpQ/6q1 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3016	7854304181235423096977770140296333184256587512	2N1qr2/1n2P3/K2b2Q1/bN4p1/3PpQ2/2QPR1BQ/1rrRq1r1/n2BR1k1 b - -	1	Illegal Opposing Pawn Budget	-	texel
+3092	7409448856316805628741688072754796347447359494	4KN2/b5N1/2RRppNn/PB1Rq1b1/1QB1n3/3qR3/2bB2Qr/3rkBb1 b - -	1	No Possible Last Move (1-ply retro)	-	texel
+3113	5467038264495606567718130699767521823094876012	R2N3N/2B1PB2/2KR1q1q/5Nb1/3k2q1/1nQ1Br2/p1q1rnB1/r1n2Nbq b - -	1	Triple+ Check	checkers=4	python-chess
+3114	7342831133863085803841989872696389536795118814	QQ1nR3/rnbQn1B1/PQNr1R2/q2R4/2B1b3/kK1qQ3/R6q/2N1nr2 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+3140	3617980143752189228598884631109294749512884445	1Kr4R/1p1nq3/2N5/1q2r1pr/QB1RPN2/BrP1B3/P1k2P2/N1N2nr1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3150	353095954757689544839696896688706921986636862	2bb3B/Pr3n2/r1Np4/4p1Rp/1Bp1K1N1/R2kp1p1/np3q1Q/RN1N1q2 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+3167	5283625235794203417802053083453398294485430739	1bb5/K1B2q2/5Q2/n4b1r/qB1bP3/1bB1pRBq/2pk4/NnRNB1R1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3325	6563894065728675997498210344917189278305957935	2N5/nq2bBN1/1R2Pq1q/kN2B3/r1p2PB1/3Rp1r1/nBb1p1r1/2RK3Q b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3357	4694182586900556492095448937681915972125386247	bQ1bN3/1qB2r2/1r2B1nk/rr1K4/2b2N1n/1n2B2B/3P2p1/N2rbnRR b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3415	4292219034917280165489371776467210919868059450	N3Q1n1/rn3pQQ/1P1P2B1/1ppq1PR1/1P4bB/1n1NP3/KRr1n3/Rk6 w - -	2	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+3542	2902035405148477286627945377164101010687114218	Q3rq1N/2bR1Bqk/4pN2/1n3b2/3pNp2/p3RK2/2BnPNQ1/BR2Nn2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3565	5310392870134707192623808612062849737542049922	nN6/kr1qr2Q/P1bB2Nr/r4Rr1/B2b1R2/n3R3/2Nq3p/KBB2r1r b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3579	3341907055287553864100309880819332843230585444	4R2R/1B3Q2/q1p2bP1/n5q1/brn1np2/1Qkp3K/NRP1Rr2/RN1NR3 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3584	2236681136152669994579358555162714398096751938	1bq5/rkQ1q1p1/R2r1NNQ/q5Q1/PN2K2n/1n5P/2nB1nB1/3q1R1N w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3635	1962654820485898722743782988103111670292610970	4qNRR/2kb4/1BqKr2p/1Bn2Q2/2PQr3/b6n/1q1q1pQR/RB2b1N1 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=3	python-chess
+3644	7745798257059120200469856896209868561508229419	4B1Q1/3Rn2n/pPbr1RQP/5b2/PN6/1RNQr3/3r1Bqp/k1K1q1Nr b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3707	4506693170345434583223802845459324446172500230	q2N1N2/rQ3Rr1/nr3k2/3pNr2/1b1r1bB1/2Rq1KbB/1bQ2n1N/5Nr1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3720	3626350213916487261342531595036184503130160265	1n3r1N/1rQrNP2/2Rq3n/4k1p1/1P2r1P1/R4P1R/1B1b1p2/KnNR2qB w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3783	4104637085645007571314483362706416481357924087	2Q1k2N/1p1q1RR1/R1KpN1qb/1r1PR1p1/nPB2R1q/5Q2/1N4PB/n6n w - -	3	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3803	4428572570750067392858914840486847606763639166	K2q3N/2Qp3r/q1q2Np1/qb1q1B2/3B1R2/2Bqn2P/r3QrkP/3bn3 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+3819	7984907951281463953354744109625320275009413704	1N2r1NB/1q1qbR2/1nN2BK1/3N1pr1/PBR1P3/br3n1P/nPr5/3Q2k1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3844	8087622014976417396077679085515695486363957181	2n3N1/1BB2Q1n/B2r2N1/1QR3br/b6Q/Q2K1Q1N/nnqk1Bqq/4B1R1 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+3851	5160916399186185385977428808850676685917664537	1q4BK/2n2R1B/1p1nRp2/4R3/5Nn1/Q1n1kr1n/2nnQRbB/r2NNb2 b - -	1	Triple+ Check	checkers=3	python-chess
+3910	5608018433325393715026441018164004068149604972	1r4Q1/3NpR1R/1pB2RbP/3qq3/2n2B1b/3b1pNP/1NKqr1b1/n3Q1k1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+3965	4011790394005970287583209412370035331279061714	5qR1/R5Kb/1B1q1kR1/2p1p2R/PB1pr3/N1QP4/n1R1b1BN/Bn3b1Q w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+4040	5207580472765306780776681407178438489620676280	k1NKrr2/n3n2B/R1RbN1q1/Q1q5/5q2/1rp2BQ1/2NBBrn1/3br2N b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+4073	4525738245892750326141708077633914774898193934	r2Q2b1/K1Nb1p2/2Qbn1n1/1nR1NBq1/2qN4/k1brQq1B/2R4Q/3bb3 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+4171	5275372849942696096697951578856416240744599137	3RbK2/Np1np1Qb/b1q5/pQ1R3b/1B1knqnB/3P4/5rNR/Q1r1B3 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+4188	7878410839913624685367505335657647673883717186	k1b2Qn1/2Bn1p1q/Q3pPN1/1NrR1K2/r1BBQrp1/8/2PRb1Pq/B1b5 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4194	4612210918964491845571287346455058825447521845	2N4R/3n2N1/rnkb1B1q/bbKPQ2n/rp4b1/BNr5/2b3R1/1Qnn1Q2 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+4232	7363366661854147075443129847218421006842646188	1B1nN3/N2Q1Bk1/2qp3B/1R2N2B/B3n1p1/3PQ3/1RNKpqrb/1r2bb2 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4243	427118144344596752300655139814378826987826113	b2n4/3B3r/R2Bp2p/2QqNK1b/3krp1P/bNNB4/2b1nbqp/1BQ5 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4252	3139265894667065907029406787632887996002978296	3Qn2R/Qbbq3r/1nR1b2B/qB2b1P1/1B1Pk3/KN3rpB/3BR2p/6N1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4267	189900424900478751727035408617961684685946411	2N1RN1B/3p1p2/2N1qbK1/N5bQ/1b3nrq/q4pkr/r1n2q1Q/Q1BR4 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4349	1887175758593899257855699832562564924256717514	2r3N1/1kqpp1N1/q1Q1K3/1rr1Q3/n1RB1B2/1n1Q2R1/NPN2p2/1Nb2n1b w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4360	6541405284845109668456434913381784614088157707	1R1q1R2/BB2P3/1bp2b1Q/4b1BB/1Nr5/brP1B1k1/3RK1qp/2b1nN1q b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4371	2862425369039851574905237681189557872879383897	3BR2R/Nk2R1pP/Kr4r1/2B3nQ/QN4Rb/1Qnrb1rr/8/R3N1b1 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+4434	6982878873130260563378432312042315733735749217	1r6/3b1N1P/1kP1p1QB/3Nr1p1/rpP4Q/1bn1Br1B/R5p1/KBn3N1 b - -	1	Illegal Opposing Pawn Budget	-	texel
+4452	2072243618254660618312616165212943790272385444	2B3n1/R1R1Q2k/bbBnr1q1/1Q4Q1/3bBQ2/p1pqKP2/2B2ppN/1r5N w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4483	731370391149621451064529890025418009061237713	3n1B1Q/1R4Qb/3rp3/nrR1n3/1b1rpqk1/2q2B2/Q1N2N2/b1R1B1NK w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+4499	8102295763433407236272906888453704746787455348	B3BN2/2Q1QB1R/BK3B2/nbbqp2q/Nn1B2rB/n1R5/4Q3/kQ2rq2 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4531	6407169199382111696769937656339417910030492926	q6n/2NnK3/Qqq1rqQ1/Q1N2brb/N1q1Bk1N/3PRrQ1/b5BR/8 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4552	1464865302828085550099432413647311212518274831	B6R/3r1B2/P3n3/qN3pK1/qr1Pr2k/R1p3bR/bQP1rn1b/1Nr4B w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+4608	6256186156840804204077411132695080914250360167	5kr1/1Q3n2/2B1P1pN/R1bB2p1/qQ2Q2R/1B2pbNB/1bpn1Bn1/1K3r2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+4628	5677727951882315895171776254304989925685490595	k2QK2N/NR6/R1bp4/1rn3nq/N5n1/pb3p1q/1NRrrPP1/q4B1B b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4732	6735885574467340919694567565714631544531409826	bB1NRb2/2RpBR2/1pB5/1n2P2p/rQn3p1/b2NPpq1/1K1rk3/4B2R b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+4754	3203197335977354081828702526899642575373359090	1b1rBB1B/1p6/1q1N1QNk/2Q2n2/1nn4R/1rKP1QRb/1qB2N1P/q2n4 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+4773	2322837688591583578684647659038000318310889677	2NQ1brR/1p1nP1p1/3P3r/B3pRR1/2NBRQrB/b6k/2n5/q2Kqb2 w - -	1	Illegal Opposing Pawn Budget	-	texel
+4828	2872600801512134922843179443744415637364020670	1r1RQnb1/Qr4PQ/Q5n1/bB6/qQ3K2/NBk1Rb2/1B3Rbn/2N1n1q1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4883	6124767252341019468702979393959609396285118859	3rN3/1B1bBq2/r1q1qRR1/3R1Bp1/3qq1r1/RNK3n1/k1Q2QB1/3r3R b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4909	4799858162461598818987956790139621863223833830	3r4/1N3n2/KNN1BRbn/2q1n1p1/bR2bq2/q3pqP1/r2B2k1/nNBB4 b - -	1	Illegal Promotion Budget Exceeded	-	texel
+4947	8158845463797793989626083101630872825806089028	1B2b3/K2qn1Br/2p2RP1/2rN2p1/1R1N2Q1/2N1k1B1/nB1p4/B1QqQBb1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+4990	8557065483327220033959588481999550153237465251	bR6/Rb3Knn/1r1BN2r/1B5b/Pp2P1PB/1Nq2Qk1/2B1r3/3R1QRn b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=4	python-chess
+5029	4611290792294200491159865336420472893406239284	2rNK1Q1/rn1Qb2p/P3bb2/2nq3R/b3NnQ1/r1B3b1/k2b4/N1B1b2R b - -	1	Illegal Opposing Pawn Budget	-	texel
+5068	2072665317904967725991876459544436665348044019	4RB2/2R1pQRN/1P1B2B1/2r1KNr1/1qQ2k2/pR3pB1/1nq2p2/bbrn4 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+5115	1793041697366748544224943593848579657955598302	1BK2n2/RQp2qq1/3rq1q1/n4RN1/1Qq1NN2/N3bBqk/4QQr1/4R2b w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5141	4540576793660773732364014111158781964432837832	nR1k1r1N/8/b2b1p2/Brq1bK2/bb1pRq2/n1NRQ3/B1b4r/1N1Q1N2 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5189	7348629736279902504697057526109388273791238268	2b2nNr/1N2Q3/1P1KR2B/2r2r2/1rNB3N/2qpRk2/3q2b1/RnQ2RrN b - -	1	Triple+ Check	checkers=3	python-chess
+5204	6275943593492934356458108704053529239972276038	3B1N2/2Rn2r1/1R1r1R1b/Nn5K/1Qnn2r1/P1Q1k1Bn/q4B2/RQb1bq2 b - -	1	Illegal Capture-Promotion Budget	-	texel
+5212	4968094225698107581587344445983653319806415134	3qKNR1/ppn1b1N1/2Nq2rp/N1r1k1bP/2n2p1B/N4B2/P4Rq1/4b3 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5262	6586186489214089959671564225738562297930323170	K6r/n1r2npn/2B3Rr/b2NQP2/2q2N1p/q3NR2/kn1Q2PB/N2n1N2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5267	5784192073919659710949282054916143081406631539	b1R5/4kPn1/p3Rq2/2R1QK2/P1B2nRr/1b3p2/1bQb1N1q/nrq3QN b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5271	5690279031119401395611103338568079161294795113	nBr1N2b/p2KN3/q2r3q/P1npN1Bq/Qb4rk/3PR3/5Rrq/4Bq1N b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5304	2448583210666514822238890345572827821091659657	N2B4/Pq2R2n/4PbPN/2q2b1q/2b3Bn/1K2BqQ1/Qrr1R2k/q1rQ4 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+5307	6174226446372258855329037101529480690189291305	2bR2Nk/3qq3/Np1QB2b/p2br1BR/5K2/2p4B/1b1nBNRq/3N1R2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5354	8666877880966438671982024772426493085877943110	5Rnk/2bn1p2/p1N2P2/PRpB1P1r/1B3K1R/1bP1PN1R/1q1Q2Bp/4r1b1 b - -	3	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5355	1354899672092088631975950390713402767235187932	3rQn2/2rNb3/2PN1nRB/1p1pRR2/bR1K4/r1q2Bkq/P1r1b1n1/4Q3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5403	599036631001214462601082271034520381781120467	6Q1/2N2Q1b/rr2N1RK/qqpk2p1/2p3Rq/1Bn3rn/1P2NqP1/2q1bN2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5458	3781691976775929949581578164824185507924643516	2n4r/RK2B3/NRQ2N1b/r1kp3B/2B1p3/N1B1b3/1qBP3b/R2nRqR1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5460	7803844338459102308153391430912984697087889391	4b1b1/1pRnr1B1/1Pb1B1p1/q5Pb/BRN1r1qn/B2QP3/b2Q3k/2BN3K b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+5605	299440123439396293783536084458914574497165284	5R2/1prB3k/1rpr4/1p3p2/QN3b2/nK1NQqP1/1b3R1r/BBNr2qn w - -	1	Illegal Promotion Budget Exceeded	-	texel
+5625	5737402932402699361407691534477198744390440714	1B3Qb1/3Q2p1/b1n3pK/1p1PRr2/k1NN1np1/1np4N/qp2N2P/B1R1r3 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5684	7884052166443009529544158711945531777362025450	1K4bn/1pr4P/1PN2r2/Q2BqN1p/rR1R1p2/2bq1k2/1Qp1B2P/3BQn1Q b - -	1	Triple+ Check	checkers=3	python-chess
+5692	2153197834655209646938569598000609538135367389	1RQR4/5rb1/2NB2n1/knK1n3/1pn1pp2/1Q4N1/PP1rb2Q/Rb1B1nN1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5694	3297313824893557803846435413262243261851727784	1Nr4K/BBQ3n1/p3Bq2/1b3R2/P1Pb4/2kR1r2/1BR2pRQ/q1rN1b2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5706	859044341461358044005835626397256640162900248	QNN1kQ1r/QK2QR1Q/2r1Q3/2r5/1nr1n2b/4R1b1/B2r3n/3Qbn2 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5722	2745153081514143543201425499224836989458749204	r2r1r2/1Qn2K2/1P1b1k1r/1BP5/n2PB2q/1N4bP/1NRr1PR1/1n2Nr1r w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+5731	8685838800659932908738154173156823049832446199	rB4qr/2Q1NK2/R2N1qp1/1r1q1q1Q/2k1BBpP/1b1QRbn1/6n1/2b3Q1 b - h3	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3,ep_no_strictly_legal_capture	python-chess
+5781	1835795630862050539709847184418564279046959489	5bb1/2Q1N3/B1r3R1/1BB1b1B1/3r1nNp/2pKqP1R/1R1N1b1q/1Bb1n2k w - -	1	Triple+ Check	checkers=4	python-chess
+5827	2455632777216599148748024852877601619784659716	5b2/Nn3nrk/3R1P2/2P2Q1n/BNq2pQR/qKQB2nP/2Nrn2b/4b3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+5837	2838090608535681885348531770792267783854864621	r2NQNkB/p4KQn/br2b2Q/2Q2n2/R1Rp3n/1R1Br1q1/1N3p2/3R2B1 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+5851	1508748446716492693995087388531897981428761410	2n3kK/p1NpBr1N/RrP3b1/qb1Q3R/2P2nq1/1Q1r2R1/2BPr2q/1n6 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+5852	6299191224654264433598547919786566874132271910	Q1RN2nk/r5RN/q1rn1npK/5b2/BP3R1R/b3Q3/2B1q1B1/2rb1rN1 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5931	4292226553455031736976961785705790966233161733	NQ3rq1/2NR1PPP/1pnRBp2/4pK2/1n1rr2b/1k1rP2Q/1R2P2B/6N1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5939	3746498200045800161765415523282679513379721411	3rB2R/3n3R/1n4K1/3NNQ2/2pqN1kQ/rQr2b1R/1R1R3b/b1RQB1n1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+5985	5036366125000164175140120818041607739449048496	7n/b2p1kb1/p1Q1nq1r/B1Q3qr/1prnN3/3K2nP/P1BP2NN/2R3n1 b - -	2	Illegal Promotion Budget Exceeded	-	texel
+6024	1825948025814409475705233705505320846697981317	3QBrn1/1BNR1qnq/1B1qN3/Pk2b1R1/p1Q2q2/b3p3/qR3r2/K2NQ3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6055	4790058277524433358764089144813275089364085686	r1Bb4/1R1Bn2B/2p4p/Q3qN2/1N4p1/2Nb1krq/n1K2bpP/nQ4qB b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+6058	6170357103514523680835573585906430293721040082	1Nr2r1Q/R7/2K3B1/2r1p2n/q2np1N1/1RN1bQbp/B2N1Qp1/k1rQB3 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+6116	6263876770828761827146318452336363546567270262	2bQ2q1/Nr2Qr1R/3r2r1/6N1/1Qk3K1/q1b1nPrq/2N1qBB1/3N1RB1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6119	3574873622836083596610816416005769234271826402	2B3b1/1NN1b2r/3P2Rp/pR2BK1r/p2PBnk1/3P1Q1P/2Nnp1q1/3r3R w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+6127	4612387791410164343051524686267164426785673486	2n1n1rB/p1Q1b3/n1rn1N1r/2B1RB2/1bn3R1/KPr1Rr2/5bQN/1k4q1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6157	3671678621497624394151631246548514203696814996	7R/nRpbN1Pp/3B2rn/1bPqQN2/Qn2p1NP/5r2/rk2P2K/2Qq3N w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+6183	8411564063740968380455737868790536693274455077	QnB2bN1/QR5B/Rn3b1N/1r1qp2P/8/2B3nr/pP1n1NNR/1k3K1B b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6228	8500277791228938566336832714084973445392442640	RQ3BQr/1Rk2P2/1n2q2Q/3p3n/1r1P1Pb1/2qKN1Nn/1R4Q1/1BnN2n1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6257	1540709314354650384298850861024639809054227289	Nq2R2b/3R4/kK1PP2P/B3r3/q7/Nq1r1Q1r/1nRbq1bn/2r2RrB w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=3	python-chess
+6262	7935447988744509570469765115913213685440836662	n1n1N1nb/1N2r3/B1BRBp2/R2PN3/k1R2PpB/3pK1P1/3p1b1R/1n2q3 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+6324	217693313447421062641430738664268154164172767	6QN/3nBrR1/nQbK1n2/3q4/kBRR1Q1r/Q2n2p1/4q3/2rbq1qR w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6326	6156420918549815249660174168072267851423497993	1b1Q1Qn1/1p3nB1/1bnb1rK1/1NR2B1R/N2NR2q/b1k2R2/2N1Qr2/n1n5 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=4	python-chess
+6360	3624908315299736907278799024353699302014057252	1B2N2q/P4BNr/1b1Pb1N1/2P1b2p/R1p1Pkn1/1Q1Kn2r/2b2B2/B5Rb w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6383	6705286577810498225226349570358913867992365544	B1R1q3/QnpRR1b1/3p2n1/bNp2p1P/2k2B1R/K2p1rQ1/NP2r3/2bB4 b - -	1	Illegal Opposing Pawn Budget	-	texel
+6397	1692550989587557839970188826561812099774965676	3BN2r/rpq2p1b/4n2p/1R1P4/3Pb1NP/1P1P1p2/1k3KQ1/bRQn2rb w - -	2	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6448	8164144146470829417887366582348856555581960140	1rN3B1/n1q3rP/B1N1b1b1/BR4kp/2rb4/3BB3/Rp1K1Q2/RR2R1nQ b - -	1	No Possible Last Move (1-ply retro)	-	texel
+6459	3939520781366895857646337762523615396351806212	1N1R1b2/N1RbrrnQ/2B1KP1k/2N2BPQ/5pqq/2Q1n1RB/6r1/1n5N w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+6470	174126755617431536494143451116171500395083793	q3Q1r1/qn1RB2N/b1brK3/3nQ3/1Q1QRrb1/p1r1k3/B6p/1n3NqN w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6481	750421106145711712077968236639298298846563400	1b2Br1R/2n1n3/1NB2Kb1/4N2R/1R2Q2n/Qrn1RN2/1k1Rrnqp/bn6 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6489	2800742905423705704128801692212729602633728511	N2R1bQ1/2rbk2q/3pNRq1/5BKB/2B2Rn1/1n1b1nB1/N6N/r4BQ1 w - -	1	No Possible Last Move (1-ply retro)	-	texel
+6515	6053563261962209065143993425306991600916961718	8/npr2P2/3p3P/bkrRNpR1/1Q2pP2/n2PP1r1/3Bnrq1/2b1qBRK b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6551	7739458411463913477868613231904531953000253619	rQb3b1/7b/2PKR1P1/1N6/nr1NBPBN/1bQ1k2R/n1R2Qpb/q4b2 b - -	1	Triple+ Check	checkers=3	python-chess
+6598	1965152955011344350818355228141469234352639134	3bBQ1n/N3qNB1/p5qQ/1RR1N2b/3rk1pR/B2n4/1KP5/r1b2nBb w - -	1	No Possible Last Move (1-ply retro)	-	texel
+6621	4053070177743445493375947714472981740408351579	1K1nn2b/RBr1Q1p1/2NrBQRP/p2N4/1R2Q2p/k2P2Rb/bq3B2/2B5 w - -	1	Illegal Corner Bishop (bBh8 with bPg7)	-	texel
+6665	5782719535161844335119718149356688831404184926	1n6/2b1pb2/r2qQ2b/R2q2Q1/1p1bNQKr/P1bR1n2/2kRP1r1/1BQB4 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=4	python-chess
+6668	7322031320882574039212656911248755756491250543	n1RB1B1B/2Q3kb/2rn2N1/B1q4Q/2n2rK1/3B3Q/ppPN3B/1Rrb3b b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+6672	7471836310641630474410848365805333637047130210	q2R2rq/qK1bBNQN/RBP3Q1/1kbQpBp1/4Qr2/P5p1/2q5/1Q6 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6681	7357477067000455457655833088813797243417552279	1qBkb3/P1Q3q1/KNN1BQ2/2r2bn1/1Rp1Np1R/1NQ5/1n2br2/2nQ3N b - -	1	Triple+ Check	checkers=4	python-chess
+6684	6644274359738054792038652881261382629310955376	8/P1N1qb2/3Bp3/2RQ2r1/rqq4n/q1P1RqB1/B1NKnNqN/2k3bQ b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+6733	6296301340592747185537307111539894506278449786	4kK2/1qBqr1NR/1n1QQ2R/N1n1br2/1qBp1Bn1/8/2b1PQR1/n1B3b1 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+6768	8615137021733078386408714292392532299051721985	1q2R3/3QB1B1/kPq1N1bb/K1P1NQ2/2b1P2Q/R2r1qn1/p3P3/nr2QN2 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+6825	896210024932164441117409273599744446796415321	kb2BNn1/p2QRP1b/7p/2n1Q1b1/n1B2q2/nr4Rr/Q1qR4/3NN1nK w - -	1	Illegal Opposing Pawn Budget	-	texel
+6886	2223601451207812103086248417980292293684481225	4rKQn/pR2R1QN/2Pq1rB1/r6n/b1B1p2R/1p1b1n1k/1P1b1N2/1R5R w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6890	2842385248835113378705764281924880121965444269	8/7q/1R1rrB2/1rRQQQ1N/q3KB1k/1B1b1qN1/qp1b1QpB/Q6Q w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+6892	5137429522363851415312151460267867204261214926	R1B1BbN1/p2R3b/pk1nNq2/R7/8/2K1r1QN/Qq2b1q1/1N1rqqB1 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+6937	4708695062729568976180219565138033200459429426	1q1b3N/b1r2rQn/1p2Prp1/R1n3n1/4NN1q/6B1/1nBRpq1N/2BkK3 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=3	python-chess
+6954	1765792677202632627634087708325926721441300227	2Q3N1/3qb1q1/r2qQq1k/2K2n2/RR4nR/5Qr1/RNpqnB1b/1Q1BR3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+6985	1421520437371382231194896042516372136526103484	1rR1n1kq/1N2Qb1r/1np1Q1P1/b3n1K1/1B1Rp1R1/2Q2Q2/2P2q1b/q1B2q2 w - -	1	Illegal Opposing Pawn Budget	-	texel
+6991	3887384123926067192201656629241653184768553774	1Q2KN2/2QqN1k1/P5n1/1bNB1Bbb/R2R4/7n/RN1rrBb1/2RqBq2 w - -	1	No Possible Last Move (1-ply retro)	-	texel
+7005	143717388012187597404681861992172737848629942	1kr1B2r/2K3Q1/1NB2br1/R1n2bb1/2p3N1/Nn2n3/N1p2r2/N2qRQqr w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+7015	3514488436096516577535332347820374092938471204	4r2Q/1r2kQ1R/rb2N3/2p1b1Rb/p6B/r2bQR2/P1PK1RP1/B1nqNn2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7058	6547849946599335201801660169585994102231634882	1RBr1r1R/N1p4n/1pQ1n3/BqP3p1/1B2qB1r/k1bNB1Pb/6R1/2n1K1b1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7070	3198479663103197022641146220294556342415417213	r3N3/b2N1QBk/1KPnqb2/8/qPBR1Q1b/1n3q1N/1p1QqR2/3B2rB w - -	1	Illegal Opposing Pawn Budget	-	texel
+7107	5895249624358661501885878131814356885575683466	1b4b1/5r2/1RnpBKr1/qP2Nbn1/2Q1rp1N/b1p2P1b/3Pb1Q1/1R1RB1k1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7175	1782846399622953037297591644184713235437077462	R1rNrK2/4qn2/1B4R1/2n1Q1b1/NBk1Rqb1/Q1r1B2R/1r1rQB1q/1n6 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7176	1807532229985613742707526961021929924632660323	N1Q1r1q1/6N1/1Nb5/1pqkR1bR/BN3r1b/2R1BN2/RNq1n3/1K1r2n1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7206	7181439849058662197635204293900303325252503934	n2br1q1/Q4B2/2N1r1Bp/BN1bR3/p1K1BkR1/R3Nq2/1QRn4/2r1B1n1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7270	1270808912565494593629534104137167780796478084	r5N1/rq4qN/k1R2nnP/bB1Qb1q1/q3r1P1/BR6/3KBb1B/B4b1n w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7274	5272319995117994344168286733427447822996289484	3qN2r/prp3PQ/2Q3BB/6Rn/1KrrQr2/1R3R2/1N1kbn1p/2Nb2q1 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7292	7548250149069540887693450049158112979628190325	2q5/r4B1k/bNNn1RPq/Q1B4B/N1Q2pq1/1R1b1r2/r1NP4/2Kn2Rn b - -	1	Illegal Opposing Pawn Budget	-	texel
+7341	2026879774556241065157662411904142664891360671	3B3r/8/3Rb2q/1B2K2b/nN2NN2/qq2RRP1/q1QR1qqB/1n1Bk1r1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7361	3389987956211912124693759096711073316182189497	bn4Q1/P6R/B5p1/rPb1P2p/1B1p1RQ1/kK1B4/Nr1nnQ1p/N5Nq w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=3	python-chess
+7365	3608314799076958991898189666384443538291994652	4n3/3qqpb1/RR4PB/1rR1pQr1/N1b2KQp/P1b2P1B/2k1P2b/N3Qn2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7375	4278521984932632062781118491027500250178896244	R2NR1K1/N2r3p/pB1rb2N/P2n2N1/5bbQ/B3N1qP/2r1P2P/2r2nNk w - -	1	Illegal Promotion Budget Exceeded	-	texel
+7425	4134124060836704527357928285317284598765849005	1RQ1N2r/q1q1b1Q1/3n1q1N/3R1P1n/5Q1q/6pR/b1rPBR1P/1N2kKB1 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+7434	1205311509260825429798993048464283777205424305	8/2Pb1RN1/b1Q3q1/1n3r1q/Rb1Q1NP1/1r1qB1b1/Qp1R2qn/1k1Kq2B w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7447	2945768703064060810622273773806450967788766384	nBbbQ1n1/2R4R/1BQ1qr2/3B4/q1k1n1BN/4r1KQ/N1b1rB1P/2B2b2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7484	5122040650418633278806005629581810108113430811	n1Q1RnNq/r1N1QnR1/3b3p/B3b2N/p3Nr1q/kK6/r2N2qn/R4B2 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+7499	7048644892688496767508077960532795344427554417	1QRn2n1/p2qR1r1/1qQ3p1/b7/KP1r2B1/1pPqb2P/1PkB4/NQq4N b - -	1	No Possible Last Move (1-ply retro)	-	texel
+7551	7629322985151124035672293195051392691906107754	2n1q3/4rB1R/3BRNP1/NRkR2n1/1r1n2K1/PR2rbrb/3qNn2/N3Q3 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+7564	8500447835731023582964369283005850580119396287	1B2R1qq/1b1QpBQ1/4RN2/r1P3Nk/3bP1q1/q1nq4/2P1B1RB/KN5r b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7570	5326262686549633497270618232897320529951836525	NqrrR1q1/1rK5/2B1r2b/1q1rQ3/N4Brr/1B1Qn2P/1BnB2k1/1b3R2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7573	8080807202415894760235221193501173985286468376	5Nn1/P1nR4/1n2p2P/2nb1P1r/b1P4K/BN1kP2P/1r2pnP1/2QRr2B b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7583	4204495634884287497428011817136680641562279759	R2B1rBN/1b1Q2K1/1npR1k2/2q2N1R/1pQqrprN/3N1n1P/2P4P/5R2 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+7621	3749830553661168727553939969855902658907300982	QBNQN1n1/2RN4/N3q2k/6B1/NKbBp1N1/3q3r/BbrpQ1b1/R2n4 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7642	1450086234850042685651435510525024962759072018	R3Q2R/5r1p/pb1qkN1q/P7/2RQ1pQq/1bNnN2P/5nNK/2r2n1r w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7690	8675591393518448891330776391614693741707524964	4r3/bQPnqB2/3P4/n2P2bn/1KPNpB1q/RPk3Q1/2P5/NRQr2q1 b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+7747	3481103499274996710074235874205386713881820562	2Bb2qn/KR3nNN/2Q2rpQ/1k2P1Q1/1b6/PpP2r1Q/1qq1R3/1bR2B2 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7753	5054099204545814783390577877656176688711510092	2r1n1r1/5B2/r1Nq4/2kP2KR/P1bR1Npp/1nPpp2p/3N1N1p/2B2q2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7866	4765971911673630402905114392326879478364693823	q6k/3qNB1r/2N1b3/2K1qpnR/rn1q1P2/N1nQ2bn/2B2NQr/3N3n b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+7883	7963494723849413274487986667831099700618413114	Qqn1Q1k1/B4BNp/R3P3/R1P2n1P/3p2rN/q2b2QN/2p2rPn/1Kn5 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7902	3498909325638997804045426869109577169905374156	1brb1Rk1/2B1n2N/N2pB3/1Qn1R3/1K3rqQ/2b1p1P1/1PqQp2P/1Q4R1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7946	132527510872702155222748577708582376874259832	1kq4b/r2N1r2/3B2bn/q1r1bB2/K1N1q3/1Nr2Q1n/1q1R2qB/R1R3Bb w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7970	64106596580928145020032706362732126752386348	rQ1b1n2/bbb2q2/3Nbp2/8/2BP4/q1r1NnBP/q1R1q3/bQk1KN2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+7985	8227115741676666871277432688376424309636050530	1b1b1N2/B1N1B1k1/1n1nQ1B1/pK1R3p/BN1bR3/1n1Qr2P/qR2N3/3Qq3 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8077	5033104360800082016190836618617670516333838686	5brq/3Bq3/qp3qKN/1PPq2R1/1p1N4/4Q1bn/2PNr2b/n3BQbk b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8149	4055853905695227064025666856209674844454435594	2n1Nb1R/1pP3B1/1BQpQBQ1/2n1R2b/3q1kbB/4N3/3P1p2/R1rqK2Q w - -	1	Illegal Promotion Budget Exceeded	-	texel
+8155	4601446737766990729252593890636655243621240009	b7/2bQ1nP1/1K3RBQ/B3Rr2/1pkNNp2/n2Qr3/1b3nNp/3b1q1n b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8191	8206781375080156238480818198778742371285049998	R1B2K1N/qr2bR2/rrp2q2/1Q1NpB2/2P3k1/1BR1N2B/n1Qp1B2/2n4R b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+8215	4539556101626455819027923898752942513649454294	n1Q2RN1/1nN2r2/R2K1B2/b1Rb3k/2bb3b/4N3/p1BpnnN1/2qQ1r1r b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8241	7121459970958670752677405089378733100686780063	1Rrn1b1R/Rp3Pp1/3r2P1/N3P3/4Nr1b/1P1bnNB1/1Qkp1PK1/5b1n b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8254	6035738026945742112531755180111986191772212470	q4rb1/2N1B1Bn/2P2n2/2R1B1n1/1r1qrnbQ/Pb3p1P/2KN1PB1/6qk b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8267	3673699833496297235425268679615872566686323120	2b1kB2/2Rn1q1N/2PNP1rb/4B2n/2rR3R/2PBrq2/K1P5/b3nR1N w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8272	6206059506448932696485932196919732139233804858	1b2K1q1/N1rQ1N1B/P1qq4/3B2b1/pqn5/4bNk1/nR3B1Q/2NN1bR1 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+8275	7228557146828929399379832370090284164653817443	1KNB1N2/3rN1b1/1QpNn1p1/1R4b1/N3n2p/PR2k2B/2Qn4/3r1QBr b - -	1	Triple+ Check	checkers=3	python-chess
+8280	6775728943359320250287286089214419988518721424	2RRN1K1/nR1kP1Rr/3R1B2/p1NN1rp1/2p3b1/1bn5/3p1bPQ/r1q2N2 b - -	1	Triple+ Check	checkers=4	python-chess
+8310	275513471617633297648459167022806273432868265	4N1r1/1BBn1nqr/3P1Q2/1b1k4/2pr3b/Rp2Rr2/b1N2bbq/1R1KQQ2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8347	7580367199023478525693319873370267662503180174	b1b1K3/1NQ1Bp2/rb2kR1b/6P1/q3R1BN/Rb1QPr2/1BB1np2/3N3n b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+8351	432105626422609467640759349195478560594640387	rrRbN3/6b1/1B1b1p1n/4Nn1p/pB2R3/p2R2pP/Nq2R1p1/R3Kkn1 w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+8410	3626080427808744021428448208356364278666059323	R1RN4/pk3q1r/1Pp2Nb1/2P2R2/2nnr1BR/2K4r/2BQr1PP/2Bnr3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8443	1422834617191216299072500368317862009774881114	B3R1R1/1k1B2P1/r1BpRQ1n/q5Rp/3bq2P/2rbr3/1nb5/r2Kb1QN w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+8446	2356873745035207167001487788397762356572889753	4nQ2/rPN1n3/r1p2pPK/2rN2Rq/B2B1bRk/8/RR2p1bR/n2bR3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8449	7228731646445755377589510081834112636945105589	2nnQR2/k4Kn1/N1R4N/3BNN1Q/p2nqQ2/P2bB1p1/5p2/2N2rRn b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8485	6062626799665567423699395888622719301988989041	6rN/6B1/1rr5/R3qQN1/q2Bq1R1/b1r3b1/qQK2Nn1/NBq1NQ1k b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8570	6717027469378482464861715910840773097267783655	n1N5/qqNK1N2/2bP2q1/QrN1q2R/2b1R2r/2N3kN/r3q2P/B1r1Bn2 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8579	6330034204576943313123198650470803266283544253	BB2r3/2N2p2/n1Rn1R1N/1Prq3r/Q2K3n/1Q2k1R1/2pr1q2/RBb1Q2b b - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings,checkers=4	python-chess
+8650	8486664764730448567371394338710576770497093691	3b1r2/1Bk1K1PP/R5n1/1N5R/b1BP1b2/r2nQbqQ/2R3Nq/2Qq2BB b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8682	6436738031331047748779975299635705437238092846	1Q1Q1QNb/2k1nR1N/1pB5/1n5p/1nRB1p2/3q1Q1q/1P2prrK/1r3N1N b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8776	3032572850152029373749626571444898567202664267	3KQ3/n3nPp1/1r1RRkNB/4NRB1/q2rBQ2/N1b1b2q/4q2r/1NB3r1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8833	7466592439972211589146036907435565779066853803	2k5/1Q2r1qQ/Qq1b1R1K/1RQP1b1N/4B1br/R4Pr1/B2r1Q2/2qq3N b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8853	3066805922047147518554807035410780745777000796	2Rrr1r1/1b4b1/1BpnB1q1/1q3K2/2N1p1Q1/1NN1P1N1/Nk1B1N2/b2nQN2 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+8887	1466290912277812404115617450059805652549127196	2qnB1N1/2rbN2k/P1NnPP2/RrBR1prn/q1Q5/1bp5/5Bq1/6Kq w - -	1	Illegal Opposing Pawn Budget	-	texel
+8888	8537141889804366916298807192863561362857188772	k1br1q1K/Bp4Q1/1QN1P3/r2r3n/Q3RQnb/2PPR3/2r2BQQ/1r4N1 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+8914	1614053453617417257634811236424207307406788960	2r4b/1R1R3p/1K2kp1B/q2PpB1n/1QbR1q1P/1B3n1Q/QpnP4/7q w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8951	2365362292793639366727349453924261569737550263	1k1q2N1/r2nRb1P/N2B1b2/1P2R1qN/N1R3QK/q4q2/b1np4/RBr1b3 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+8998	3975944390420825223696880206569338041305309546	1QK5/1P5R/1bp1kq1R/1Q3rBn/1B2n2n/P1q1Q1Rn/1r3N2/Qb1N1QQ1 w - -	1	Illegal Promotion Budget Exceeded	-	texel
+9036	2433467818030924679046785958992541570327138839	3RQrbN/1P4Rn/qqN3P1/1B1BrnbK/5R2/1N2rP2/1n1k1bb1/2B1n3 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+9106	8722799952602954551737371300040104752257464909	2n1Rn2/1P1r1NBp/R2qB2r/2b3qR/B3rb2/k1Pq1Q2/2n3NQ/R2bK3 b Q -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+9135	2435728117875248906554520049972322411909310143	2B2b1n/R2q1p2/N1N2n2/1qNRn1P1/1pKnR3/B1bB1P2/5Pk1/n2Qr1r1 w - -	1	No Possible Last Move (1-ply retro)	-	texel
+9139	5919125511304446836532860419374114619949239580	N7/np3b2/2pB1R2/1NPrNnqN/1P1n2n1/KR3QpP/1Bb2nr1/k5br b - -	1	Illegal Opposing Pawn Budget	-	texel
+9150	5434282900315616494131507456774033329234851369	6BR/pn2r1Q1/2R2Nbn/bQB2Qp1/3r1P1r/1pb2r2/2B1Knq1/1N1Q3k b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+9160	2384862172502096046264691131584088212541500081	6rN/3Rr1qp/3q3r/1R1R1nQP/6b1/Q1NK2q1/pQ1Pn1R1/2RBqbk1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+9234	2139786124385948931664113645775296796751909425	rRB4R/2NNQb2/1P2Q2p/1QKr1R2/1B2bn2/4B3/p1Pq1rn1/1b1r2qk w - -	1	Illegal Opposing Pawn Budget	-	texel
+9249	161752804112468681195579449817064076639959140	R2N2b1/k2b1q2/2q1Qn1q/1q1rrB2/1q4p1/2RbBQKn/7q/1rRNN1N1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+9349	6157274708910791791419305904529893863393534164	n2K1Q1k/br1Q1Nq1/nRBb2NR/2rq4/2Q1qp2/B3R2B/3Rq3/2n2B1n b - -	1	Triple+ Check	checkers=4	python-chess
+9365	8481114190499908780194798540440985777029771763	1Nkb1RN1/2qn4/1b1B4/4Q3/Pr1QB1N1/rPqQ1NBP/1Rn4n/2K1qr2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+9481	539476331472871275118327473388316438215475201	1n2R3/1pNB2br/3q2Kq/2nNPpnN/3nnk1q/2Q1P2r/6N1/b1n3BR w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+9504	5946401435741692706659817184780850871278246536	5Rn1/2RPP1R1/1NR5/N3Kb2/1Rkrp2n/1Qq1P3/2bbB1rr/n3qnr1 b - -	1	Triple+ Check	checkers=6	python-chess
+9539	7903380404001720795565445191981450371625262183	1BR4n/3B4/2Q1p2q/1Q1bNn1P/bq1P2R1/1PB1K1p1/5Brn/Q3kb1B b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+9663	6172013833721947702221534335950922742677499480	1bR2rN1/1Nq2QB1/2b3nR/N3qr1N/5p1b/5q1B/rn2KN1k/bN1R1R2 b - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+9722	3697131833388562713881807496928505104229479555	6qb/nPR1NP2/P1kp2B1/2NBK1pr/P2qR1P1/3Br2n/r1B4p/1Q4n1 w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+9860	7655893425581165828560490288500488389406997100	2R2q2/P4BQR/1kbPK3/qp1n4/1NrN1p1p/1b2RN1R/n3N3/2BB1r1r b - -	1	Illegal Opposing Pawn Budget	-	texel
+9873	6832923890054588578028792015685700661262159247	Q1r3QR/bB1br2K/p3qP2/NpRnP2R/1nNqP2B/2q1Qrn1/8/2k5 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess
+9898	7145057411767408778967604352769228324667476895	6Nr/N1B1NrB1/2n5/b2NNpb1/3Q1k2/r1N1NRRK/p2Rn3/1nB1qn2 b - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check,checkers=3	python-chess
+9908	967384350124763174192851160591201929757365079	1rR1q1r1/1b2n1b1/N2Bnn1B/p2n1B2/8/1rP1Q3/rQNB1BR1/b3Knk1 w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+9945	2021089257042707122865337485167063895777906811	1Br4q/R2n1R1p/1bN2brR/2N3Pn/3KkR1B/2QBB2p/4r2r/4R1nn w - -	1	Adjacent Kings	side_not_to_move_in_check,both_kings_in_check,adjacent_kings	python-chess
+9993	3729726438844991247373517349161006135524653148	1R1r2QB/3RbQk1/n1nNN3/1B3Q1b/1nQ4r/qq1BKB2/7N/1R1Q1r1q w - -	1	Side Not To Move in Check	side_not_to_move_in_check	python-chess
+9997	3742260662809862901403112167499153643401077675	1Rk2N1b/B5r1/2bN1p1b/1r3N1R/2Q2p2/2n1RK1B/1qR1BB1N/N3nn1R w - -	1	Both Kings in Check	side_not_to_move_in_check,both_kings_in_check	python-chess

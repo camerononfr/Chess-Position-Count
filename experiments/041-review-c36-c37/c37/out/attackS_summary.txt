@@ -1,0 +1,3 @@
+2026-12-07 22:07:01 done. texel outcomes on 290 certifier-ILLEGAL perturbations: {'TEXEL_UNKNOWN': 168, 'TEXEL_ILLEGAL': 122}
+basic D1 re-check (rule, python-chess agrees): {('D1_NTM_IN_CHECK', True): 123, ('D1_ADJACENT_KINGS', True): 8, ('D1_TRIPLE_CHECK', True): 6}
+FALSE ILLEGAL (replayed proof game exists): 0

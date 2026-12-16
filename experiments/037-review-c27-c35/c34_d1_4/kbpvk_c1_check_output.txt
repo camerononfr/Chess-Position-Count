@@ -1,0 +1,11 @@
+(C1 rule applied: predecessors with a sealed back-rank bishop count as dead; positions that are themselves sealed are reported separately as C1)
+KBPvK: listed (canonical) = 105212, with flips = 210424; listed positions where my code DOES find a predecessor: 4
+    8/8/3KPk2/8/8/8/8/B7 b - -
+    b7/8/8/8/8/3kpK2/8/8 w - -
+    8/8/2kPK3/8/8/8/8/7B b - -
+    7b/8/8/8/8/2Kpk3/8/8 w - -
+KBPvK: random sample of 50000 statically legal positions (seed 20261212): 323 in the list; disagreements: 0 (plus 39 sampled positions that are themselves C1-sealed, skipped)
+8/8/3KPk2/8/8/8/8/B7 b - - | 1-ply predecessors: 2 (all with e.p. square set: True ) | dead at depth 2: True
+b7/8/8/8/8/3kpK2/8/8 w - - | 1-ply predecessors: 2 (all with e.p. square set: True ) | dead at depth 2: True
+8/8/2kPK3/8/8/8/8/7B b - - | 1-ply predecessors: 2 (all with e.p. square set: True ) | dead at depth 2: True
+7b/8/8/8/8/2Kpk3/8/8 w - - | 1-ply predecessors: 2 (all with e.p. square set: True ) | dead at depth 2: True

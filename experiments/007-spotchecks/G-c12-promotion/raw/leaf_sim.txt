@@ -1,0 +1,12 @@
+mode=leaf: {'trials': 200000, 'orig_accept': 0, 'exact_accept': 0, 'tied_leaves': 200000, 'exact_accept_tied': 0, 'orig_accept_tied': 0}
+mode=rcB=+1: {'trials': 200000, 'orig_accept': 0, 'exact_accept': 7377, 'tied_leaves': 200000, 'exact_accept_tied': 7377, 'orig_accept_tied': 0}
+  first exact-accepted leaf with a tied file:
+   file a      data=BWBWW  goal=WBWW   maxW=2 maxB=1 opts=[(1, 0, 1)] nProm=(0,1) bishReq=[False, False] bishLim=[7, 7]
+   file b      data=WWBWB  goal=WWBWB  maxW=0 maxB=0 opts=[(0, 0, 0)] nProm=(0,0) bishReq=[False, False] bishLim=[7, 1]
+   file c      data=BWB    goal=BWB    maxW=0 maxB=1 opts=[(0, 0, 0)] nProm=(0,0) bishReq=[False, False] bishLim=[7, 7]
+   file d      data=BBBB   goal=BBB    maxW=0 maxB=4 opts=[(0, 0, 0), (1, 0, 1)] nProm=(0,1) bishReq=[False, False] bishLim=[7, 0]
+   file e      data=BWWWW  goal=BWWWW  maxW=0 maxB=0 opts=[(0, 0, 0)] nProm=(0,0) bishReq=[False, False] bishLim=[7, 0]
+   file f TIED data=BWBWW  goal=BW     maxW=2 maxB=0 opts=[(0, 2, 0), (2, 1, 1)] nProm=(-1,-1) bishReq=[False, False] bishLim=[1, 7]
+   file g      data=B      goal=B      maxW=0 maxB=0 opts=[(0, 0, 0)] nProm=(0,0) bishReq=[False, False] bishLim=[1, 7]
+   file h      data=BB     goal=B      maxW=0 maxB=2 opts=[(0, 0, 0), (1, 0, 1)] nProm=(0,1) bishReq=[False, False] bishLim=[7, 7]
+   excess W(Q,R,DB,LB,N,P)=[0, 0, -1, 0, -1, 2]  B=[-1, -1, -1, 0, 0, 4]  rc=(0,1)

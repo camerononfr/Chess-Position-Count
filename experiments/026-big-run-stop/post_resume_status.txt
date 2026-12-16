@@ -1,0 +1,47 @@
+﻿snapshot: 2026-12-05T09:27:49.4570321+11:00
+=== process chain
+cmd.exe pid 712 ppid 27956 started 09:05:38
+conhost.exe pid 19872 ppid 712 started 09:05:38
+python.exe pid 24480 ppid 712 started 09:05:38
+python.exe pid 29436 ppid 24480 started 09:05:38
+conhost 19872 visible main window handle: 0 (0 = none)
+Windows Terminal events since the resume: 0
+=== texel workers (10 s sample)
+count: 12; priority classes: BelowNormal
+    1904    79% of a core
+    6548 new in the sample (started 09:27:57)
+    8836 new in the sample (started 09:27:59)
+   11036 new in the sample (started 09:27:58)
+   16772 new in the sample (started 09:27:55)
+   19280 new in the sample (started 09:27:51)
+   21812 new in the sample (started 09:27:51)
+   26484 new in the sample (started 09:27:58)
+   29160 new in the sample (started 09:27:57)
+   31164 new in the sample (started 09:27:53)
+   33084 new in the sample (started 09:27:58)
+   36428    71% of a core
+CPU load %: 100
+=== status (pipeline.py status, read-only)
+last log lines:
+  2026-12-05 09:26:22 gen c000082 done in 31.8 s
+  2026-12-05 09:26:39 s1 c000071: 83033 survivors, 26624 illegal, 56409 candidates, 3149 thread-s
+  2026-12-05 09:27:05 gen c000083 done in 25.6 s
+  2026-12-05 09:27:22 s1 c000072: 83666 survivors, 27006 illegal, 56660 candidates, 2731 thread-s
+  2026-12-05 09:27:48 gen c000084 done in 25.4 s
+{
+ "updated": "2026-12-05 09:28:02",
+ "chunks_done": 73,
+ "chunks_total": 900,
+ "draws_done": 73000000,
+ "survivors": 6071678,
+ "candidates": 4119086,
+ "s1_thread_seconds": 215563.057,
+ "first_chunk_finished": "2026-12-05 03:28:21",
+ "s2_batches_done": 0,
+ "s2_batches_total": 0,
+ "retry_tasks_done": 0,
+ "fallback_done": 0,
+ "fallback_total": 0
+}
+phase 1: 12.0 chunks/hour; about 68.7 h left
+=== console.txt lines not in progress.log

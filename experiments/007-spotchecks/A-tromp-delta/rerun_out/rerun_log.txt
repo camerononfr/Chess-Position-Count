@@ -1,0 +1,2 @@
+cmd: node experiments/007-spotchecks/A-tromp-delta/analyze_ep_bug_rerun.mjs (cwd=project root); start Thu Dec  3 21:13:19 AUSEDT 2026
+exit=0 secs=9 end Thu Dec  3 21:13:28 AUSEDT 2026

@@ -1,0 +1,186 @@
+Finding proof kernel for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 80 queue: 0 nodes: 0 time: 1.43051e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00313163
+min cost: 80 queue: 0 nodes: 0 time: 9.53674e-07
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-4 sP:1
+q:1 r:-1 bd:0 bl:1 n:-1 p:-3 sp:1
+nodes: 2 time: 0.00217938
+kernel: [ wPh0xLBg2, wPd0xRc2, wPe0xNf2, bPc1xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRc2, bPc1xPb0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xRc0, bPc2xPd0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xRc0, wPe0xNf2, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xNc2, wPe0xRf2, bPc1xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xNc2, bPc1xPd0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xNc1, wPe0xRf2, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xNc1, bPc2xPd0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRc1, wPe0xNf2, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRc1, bPc2xPb0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, bPc1xPb0, wPd0xRc0, wPe0xNf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPe0xNf2, wPd0xRe1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPe0xNf2, wPd0xRc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPe0xNf2, wPd0xRc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPd0xNc0, wPe0xRf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPd0xRc1, wPe0xNf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPd0xRe2, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, bPc1xPb0, wPd0xNe2, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, bPc1xPb0, wPd0xNc1, wPe0xRf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPe0xRf2, wPd0xNc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPe0xRf2, wPd0xNe1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPb0, wPe0xRf2, wPd0xNc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPb0xNc0, bPc2xPd0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xNc0, wPe0xRf2, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xNf2, wPd0xRe1, bPc1xPb0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xNf2, wPb0xRc0, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xNf2, wPd0xRc0, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xNf2, wPb0xRc1, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xNf2, bPc1xPb0, wPd0xRc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xNf2, bPc1xPb0, wPd0xRc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xNf2, bPc1xPb0, wPd0xRe1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xNf2, bPc1xPd0, wPb0xRc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xNf2, bPc1xPd0, wPb0xRc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xNf2, wPd0xRc1, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xNf2, wPd0xRc2, bPc1xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xNf2, wPb0xRc2, bPc1xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNc1, bPc2xPb0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNc1, wPe0xRf2, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRe2, bPc1xPb0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRe2, wPe0xNf2, bPc1xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRc0, bPc2xPb0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xRc0, wPe0xNf2, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, bPc1xPd0, wPb0xNc1, wPe0xRf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPb0xRc0, wPe0xNf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPb0xNc0, wPe0xRf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPe0xNf2, wPb0xRc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPe0xNf2, wPb0xRc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPb0xRc1, wPe0xNf2 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPe0xRf2, wPb0xNc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, bPc1xPd0, wPe0xRf2, wPb0xNc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPb0xRc1, bPc2xPd0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xRc1, wPe0xNf2, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNc0, bPc2xPb0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNc0, wPe0xRf2, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNe2, bPc1xPb0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNe2, wPe0xRf2, bPc1xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xRc2, bPc1xPd0, wPe0xNf2 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPb0xRc2, wPe0xNf2, bPc1xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xRf2, bPc1xPb0, wPd0xNc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xRf2, bPc1xPb0, wPd0xNc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xRf2, bPc1xPb0, wPd0xNe1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xRf2, wPd0xNe1, bPc1xPb0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xRf2, wPd0xNc2, bPc1xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xRf2, wPb0xNc2, bPc1xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xRf2, bPc1xPd0, wPb0xNc0 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xRf2, bPc1xPd0, wPb0xNc1 ]
+nVars:31 nConstr:31
+kernel: [ wPh0xLBg2, wPe0xRf2, wPd0xNc1, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xRf2, wPb0xNc0, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xRf2, wPd0xNc0, bPc2xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPe0xRf2, wPb0xNc1, bPc2xPd0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNc2, wPe0xRf2, bPc1xPb0 ]
+nVars:32 nConstr:34
+kernel: [ wPh0xLBg2, wPd0xNc2, bPc1xPb0, wPe0xRf2 ]
+nVars:32 nConstr:34
+kernel: [ bxPe0, wPd0xRc1, wPh0xNg2, wPb0xPc2 ]
+nVars:29 nConstr:27
+CSP nodes: 41
+found:2 nodes:115838 csp:73 cspNodes:41
+Finding path for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+extKernel: [ bxe2, wPd2-d3, wPd3-d4, bRa8-c5, wPd4xc5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, bPg5-g4, bNb8-g5, wPh4xg5, wPb2-b3, wPb3-b4, wPb4-b5, bPc7-c6, wPb5xc6 ]
+nodes: 47 new extKernel: [ bNb8-c6, bNc6-d4, bNd4xe2, wPd2-d3, wPd3-d4, bPc7-c6, wPb2-b3, wPb3-b4, wPb4-b5, wPb5xc6, bPb7-b5, bRa8-b8, bRb8-b6, bRb6-a6, bRa6-a3, bRa3-c3, bRc3-c5, wPd4xc5, wPh2-h3, wPh3-h4, bPg7-g6, bPg6-g5, wPc6-c7, bLBc8-b7, bLBb7-f3, bLBf3-g4, bLBg4-h3, bPg5-g4, bNe2-c3, bNc3-e4, bNe4-g5, wPh4xg5 ]
+min cost: 22 queue: 0 nodes: 0 time: 2.14577e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:-1 sP:1
+q:0 r:-1 bd:0 bl:0 n:-1 p:-1 sp:1
+bound: 6 -w 1:5 queue: 341 nodes: 18 time: 0.00234056
+e4 c5 h4 g5 d4 b5 dxc5 Bb7 b4 Bd5 e5 Be6 Rh2 Bf5 Rh1 Bh3
+min cost: 24 queue: 408 nodes: 21 time: 0.00269961
+bound: 3 -w 1:5 queue: 494 nodes: 26 time: 0.00325108
+e4 c5 h4 g5 d4 b5 dxc5 Bb7 b4 Bd5 e5 Be6 Rh2 Na6 Rh1 Bh3 c6 g4 c7 Nc5 bxc5
+min cost: 26 queue: 493 nodes: 26 time: 0.00329185
+min cost: 28 queue: 555 nodes: 30 time: 0.00361872
+min cost: 30 queue: 782 nodes: 41 time: 0.00449347
+min cost: 32 queue: 843 nodes: 45 time: 0.00471473
+bound: 1 -w 1:5 queue: 1172 nodes: 66 time: 0.00607347
+e4 c5 h4 g5 d4 b5 dxc5 Bb7 b4 Bd5 e5 Be6 Rh2 Na6 Rh1 Bh3 c6 g4 c7 Nc5 bxc5 Rb8 Be2 Rb6 Bf1 Rg6 e6 Rg5 hxg5
+min cost: 34 queue: 1366 nodes: 76 time: 0.00697637
+min cost: 36 queue: 1496 nodes: 84 time: 0.00748467
+min cost: 38 queue: 6162 nodes: 604 time: 0.0321558
+36 -w 1:5 queue: 15892 nodes: 1616 time: 0.0805123
+e4 c5 h4 g5 d4 b5 dxc5 Bb7 b4 Bd5 e5 Be6 Rh2 Na6 Rh1 Bh3 c6 g4 c7 Nc5 bxc5 Rb8 Qe2 Rb6 Qd2 Rg6 Qd1 Rg5 hxg5 Bg7 Qd6 Bxe5 Qd4 Bg7 Qd1 Bf8
+nodes: 1616 time: 0.0806794
+Path solution: -w 1:5 nodes: 5000 len: 36
+Finding proof game for 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - - 0 1
+min cost: 65571 queue: 0 nodes: 0 time: 3.57628e-06
+Q:2 R:0 Bd:0 Bl:0 N:1 P:-3 sP:0
+q:1 r:0 bd:0 bl:1 n:0 p:-2 sp:0
+nodes: 1 time: 0.000380993

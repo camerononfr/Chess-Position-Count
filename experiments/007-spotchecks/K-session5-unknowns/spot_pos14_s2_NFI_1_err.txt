@@ -1,0 +1,961 @@
+STDOUT:
+legal: 0 path: 0 kernel: 1 fail: 0 illegal: 0 time: 0.037
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.277
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.284
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.290
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.296
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.301
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.307
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.312
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.318
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.323
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.329
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.334
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.339
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.345
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.350
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.356
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.362
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.367
+legal: 0 path: 1 kernel: 0 fail: 0 illegal: 0 time: 1.372
+legal: 0 path: 0 kernel: 0 fail: 1 illegal: 0 time: 1.378
+
+STDERR:
+Finding proof kernel for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+min cost: 91 queue: 0 nodes: 0 time: 1.19209e-06
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:-1 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.00285792
+Checking move: c3f6 (Q, -, -, 0)
+found:0 nodes:196958 csp:0 cspNodes:0
+Checking move: c3f6 (R, -, -, 0)
+found:0 nodes:196958 csp:0 cspNodes:0
+Checking move: c3f6 (B, -, -, 0)
+kernel: [ wPb0xPa1, wPf0xNg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:13086 csp:1 cspNodes:31
+min cost: 92 queue: 0 nodes: 0 time: 1.43051e-06
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:0 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.00176477
+Checking move: c3f6 (N, -, -, 0)
+kernel: [ wPb0xPa1, wPf0xDBg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:12160 csp:1 cspNodes:31
+min cost: 92 queue: 0 nodes: 0 time: 7.15256e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:-1 bl:0 n:0 p:-4 sp:1
+nodes: 2 time: 0.00167513
+min cost: 91 queue: 0 nodes: 0 time: 7.15256e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:-1 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.00248075
+kernel: [ wPb0xPa1, bPf1xDBe0, bPb0xLBa0, wPc0xDBd2, wPd0xNc1 ]
+nVars:35 nConstr:39
+CSP nodes: 37
+found:2 nodes:31110 csp:1 cspNodes:37
+Finding path for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+found:0 nodes:196958 csp:0 cspNodes:0
+Checking move: c3f6 (R, -, -, 0)
+found:0 nodes:196958 csp:0 cspNodes:0
+Checking move: c3f6 (B, -, -, 0)
+kernel: [ wPb0xPa1, wPf0xNg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:13086 csp:1 cspNodes:31
+min cost: 92 queue: 0 nodes: 0 time: 7.15256e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:0 bl:0 n:-1 p:-4 sp:1
+nodes: 2 time: 0.00161433
+Checking move: c3f6 (N, -, -, 0)
+kernel: [ wPb0xPa1, wPf0xDBg2, bPc1xDBd0, bPd2xLBc0 ]
+nVars:31 nConstr:32
+CSP nodes: 31
+found:2 nodes:12160 csp:1 cspNodes:31
+min cost: 92 queue: 0 nodes: 0 time: 4.76837e-07
+Q:2 R:1 Bd:-1 Bl:-1 N:0 P:-3 sP:0
+q:1 r:2 bd:-1 bl:0 n:0 p:-4 sp:1
+nodes: 2 time: 0.00175357
+Only irreversible moves possible, assuming move: c3f6 (B, -, -, 0)
+New goalPos: 4q1N1/Qn1PpR2/PR2Pb1p/Q1q3p1/b1r3P1/rNQprk1P/1KR1r3/8 w - - 0 1
+extKernel: [ wPb2-b3, wPb3-b4, bPa7-a6, bPa6-a5, wPb4xa5, bPf7-f6, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wDBc1-e5, bPf6xe5, bPb7-b6, bPb6-b5, wPa5-a6, wPa2-a3, wPa3-a4, wPa4-a5, wLBf1-a4, bPb5xa4, wPc2-c3, bPd7-d6, bPd6-d5, bPd5-d4, bPd4-d3, bDBf8-d4, wPc3xd4, bPc7-c6, bPc6-c5, bPc5-c4, bPc4-c3, bPc3-c2, bNb8-c3, wPd2xc3 ]
+nodes: 49 new extKernel: [ wPb2-b3, wPb3-b4, bPa7-a6, bPa6-a5, wPb4xa5, bPf7-f6, wPe2-e3, wPe3-e4, wPe4-e5, wPe5-e6, wDBc1-e5, bPf6xe5, bPb7-b6, bPb6-b5, wPa5-a6, wPa2-a3, wPa3-a4, wPa4-a5, wLBf1-a4, bPb5xa4, wPc2-c3, bPd7-d6, bPd6-d5, bPd5-d4, bPd4-d3, bDBf8-d4, wPc3xd4, bPc7-c6, bPc6-c5, bPc5-c4, bPc4-c3, bPc3-c2, bNb8-c3, wPd2xc3 ]
+min cost: 24 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:-1 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:-1 sp:1
+bound: 15 -w 1:5 queue: 166 nodes: 10 time: 0.00174499
+b4 b5 e4 f5 a4 g5 a5 d6 c3
+min cost: 26 queue: 199 nodes: 12 time: 0.00204325
+bound: 11 -w 1:5 queue: 301 nodes: 18 time: 0.00304151
+b4 b5 e4 f5 a4 g5 a5 d6 c3 c5 e5 c4 e6 a6 Bd3
+min cost: 28 queue: 520 nodes: 34 time: 0.00498605
+min cost: 30 queue: 2124 nodes: 144 time: 0.018795
+min cost: 32 queue: 23631 nodes: 2025 time: 0.195889
+nodes: 5000 time: 0.482885
+min cost: 26 queue: 0 nodes: 0 time: 3.57628e-06
+Q:0 R:0 Bd:-1 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:-1 sp:1
+bound: 11 -w 1:5 queue: 13 nodes: 1 time: 0.000134945
+b4 b5 e4 f5 a4 g5 a5 d6 c3 c5 e5 c4 e6 a6 Bd3
+min cost: 28 queue: 12 nodes: 1 time: 0.000173807
+min cost: 30 queue: 154 nodes: 9 time: 0.00156593
+min cost: 32 queue: 2262 nodes: 159 time: 0.0194225
+min cost: 34 queue: 11360 nodes: 866 time: 0.102456
+nodes: 1250 time: 0.156741
+min cost: 24 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:-1 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:-1 sp:1
+bound: 11 -w 1:5 queue: 255 nodes: 14 time: 0.00309634
+e4 a5 b4 g5 a4 b5 e5 c5 c3 c4 e6 f6 Bb2
+min cost: 26 queue: 290 nodes: 16 time: 0.00337219
+bound: 10 -w 1:5 queue: 384 nodes: 21 time: 0.0040772
+e4 a5 b4 g5 a4 b5 e5 c5 c3 c4 e6 f6 Bb2 d5 Bd3 d4
+min cost: 28 queue: 415 nodes: 23 time: 0.00431466
+min cost: 30 queue: 1337 nodes: 75 time: 0.0107212
+bound: 9 -w 1:5 queue: 1383 nodes: 78 time: 0.0109663
+e4 a5 b4 g5 a4 b5 e5 c5 c3 c4 e6 f6 Bb2 d5 Bd3 d4 Bxc4 bxc4 b5 Na6 bxa6
+min cost: 32 queue: 1382 nodes: 78 time: 0.011019
+min cost: 34 queue: 1798 nodes: 114 time: 0.0127552
+min cost: 36 queue: 7019 nodes: 475 time: 0.0467236
+bound: 8 -w 1:5 queue: 7379 nodes: 511 time: 0.0485878
+e4 a5 b4 g5 a4 b5 e5 c5 c3 c4 e6 f6 Bb2 d5 Bd3 d4 Bxc4 bxc4 b5 Na6 bxa6 Bg7 Ba3 Bh6 Bd6 Bf8 Be5 fxe5
+nodes: 625 time: 0.0552931
+min cost: 20 queue: 0 nodes: 0 time: 3.8147e-06
+Q:0 R:0 Bd:-1 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:0 bl:0 n:0 p:-1 sp:1
+bound: 1 -w 1:5 queue: 225 nodes: 20 time: 0.00177789
+b4 b5 a4 a5 bxa5 f6 e4 Bb7 a6 Qc8 a5 Ra7 e5 Qd8 e6 Ra8 Bb2 Bc8 Be5
+20 -w 1:5 queue: 224 nodes: 21 time: 0.00181913
+b4 b5 a4 a5 bxa5 f6 e4 Bb7 a6 Qc8 a5 Ra7 e5 Qd8 e6 Ra8 Bb2 Bc8 Be5 fxe5
+nodes: 21 time: 0.00184655
+min cost: 18 queue: 0 nodes: 0 time: 2.38419e-06
+Q:0 R:0 Bd:0 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:0 sp:0
+bound: 8 -w 1:5 queue: 172 nodes: 11 time: 0.000863075
+d3 c5 Nd2 d5 Qe2 g5 Qd1 c4 Nb1 c3
+min cost: 20 queue: 188 nodes: 12 time: 0.000935793
+min cost: 22 queue: 339 nodes: 23 time: 0.00143218
+bound: 6 -w 1:5 queue: 461 nodes: 34 time: 0.00185108
+d3 c5 Nd2 d5 Qe2 g5 Qd1 c4 Nb1 c3 Be2 d4 Bf3 Nd7 Bc6 Bg7
+min cost: 24 queue: 480 nodes: 35 time: 0.00194573
+min cost: 26 queue: 1032 nodes: 85 time: 0.00399137
+min cost: 28 queue: 3585 nodes: 278 time: 0.012934
+bound: 4 -w 1:5 queue: 5591 nodes: 428 time: 0.0199094
+d3 c5 Nd2 d5 Qe2 g5 Qd1 c4 Nb1 c3 Be2 d4 Bf3 Bd7 Bd5 Bc8 Bb3 Bh6 Ba4 bxa4
+min cost: 30 queue: 6557 nodes: 495 time: 0.0225651
+min cost: 32 queue: 23531 nodes: 2248 time: 0.079215
+nodes: 5000 time: 0.159186
+min cost: 24 queue: 0 nodes: 0 time: 3.09944e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:0 sp:0
+bound: 4 -w 1:5 queue: 15 nodes: 1 time: 8.05855e-05
+d3 c5 Nd2 d5 Qe2 g5 Qd1 c4 Nb1 c3 Be2 d4 Bf3 Bd7 Bd5 Bc8 Bb3 Bh6 Ba4 bxa4
+min cost: 28 queue: 14 nodes: 1 time: 0.000127554
+min cost: 30 queue: 533 nodes: 43 time: 0.00176096
+min cost: 32 queue: 3274 nodes: 319 time: 0.0111549
+min cost: 34 queue: 11821 nodes: 1195 time: 0.0411427
+nodes: 1250 time: 0.0432305
+min cost: 18 queue: 0 nodes: 0 time: 3.33786e-06
+Q:0 R:0 Bd:0 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:0 sp:0
+bound: 8 -w 1:5 queue: 167 nodes: 11 time: 0.00151777
+d3 g5 Qe2 d5 Kd2 c5 Qd1 c4 Ke1 d4
+min cost: 20 queue: 181 nodes: 12 time: 0.00160432
+min cost: 22 queue: 332 nodes: 23 time: 0.00220227
+bound: 6 -w 1:5 queue: 426 nodes: 30 time: 0.0025754
+d3 g5 Qe2 d5 Kd2 c5 Qd1 c4 Ke1 c3 Be2 d4 Bf3 Bg7 Bc6+ Nd7
+min cost: 24 queue: 425 nodes: 30 time: 0.00260329
+min cost: 26 queue: 1026 nodes: 84 time: 0.0048492
+min cost: 28 queue: 3579 nodes: 278 time: 0.0150511
+bound: 4 -w 1:5 queue: 5329 nodes: 410 time: 0.0220928
+d3 g5 Qe2 d5 Kd2 c5 Qd1 c4 Ke1 c3 Be2 d4 Bf3 Bh6 Bd5 Qb6 Bb3 Qd8 Ba4 bxa4
+min cost: 30 queue: 5907 nodes: 456 time: 0.0239387
+nodes: 625 time: 0.0303328
+min cost: 14 queue: 0 nodes: 0 time: 3.09944e-06
+Q:0 R:0 Bd:0 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:0 bl:0 n:0 p:0 sp:0
+bound: 9 -w 1:5 queue: 81 nodes: 6 time: 0.000394106
+c3 g5 Na3 Bg7 Qe2
+min cost: 16 queue: 258 nodes: 27 time: 0.00106001
+min cost: 18 queue: 2175 nodes: 263 time: 0.00872016
+nodes: 5000 time: 0.141719
+min cost: 18 queue: 0 nodes: 0 time: 2.6226e-06
+Q:0 R:0 Bd:0 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:0 bl:0 n:0 p:0 sp:0
+bound: 13 -w 1:5 queue: 10 nodes: 1 time: 8.53539e-05
+c3 g5 Na3 Bg7 Qe2
+min cost: 20 queue: 9 nodes: 1 time: 0.000104189
+min cost: 22 queue: 297 nodes: 37 time: 0.00127459
+min cost: 24 queue: 3298 nodes: 429 time: 0.0145047
+nodes: 1250 time: 0.048116
+min cost: 18 queue: 0 nodes: 0 time: 3.09944e-06
+Q:0 R:0 Bd:0 Bl:-1 N:0 P:0 sP:0
+q:0 r:0 bd:0 bl:0 n:0 p:0 sp:0
+bound: 3 -w 1:5 queue: 219 nodes: 16 time: 0.000995874
+c3 d5 Qa4 d4 Ke2 d3+ Ke1 g6 Be2 Bh6 Qd1 Be3 Bf3 g5 Bc6+
+min cost: 20 queue: 322 nodes: 23 time: 0.00132179
+min cost: 22 queue: 425 nodes: 33 time: 0.00162005
+bound: 1 -w 1:5 queue: 818 nodes: 59 time: 0.00275207
+c3 d5 Qa4 d4 Ke2 d3+ Ke1 g6 Be2 Bh6 Qd1 Be3 Bf3 g5 Bd5 Ba7 Bb3 Bd4 Ba4
+20 -w 1:5 queue: 817 nodes: 60 time: 0.00278068
+c3 d5 Qa4 d4 Ke2 d3+ Ke1 g6 Be2 Bh6 Qd1 Be3 Bf3 g5 Bd5 Ba7 Bb3 Bd4 Ba4 bxa4
+nodes: 60 time: 0.00281262
+min cost: 8 queue: 0 nodes: 0 time: 2.86102e-06
+Q:0 R:0 Bd:0 Bl:0 N:0 P:0 sP:0
+q:0 r:0 bd:-1 bl:0 n:-1 p:0 sp:0
+bound: 4 -w 1:5 queue: 78 nodes: 5 time: 0.000303745
+Na3 c5 Nb1 c4
+min cost: 10 queue: 77 nodes: 5 time: 0.000314474
+min cost: 12 queue: 524 nodes: 42 time: 0.00164723
+min cost: 14 queue: 1644 nodes: 136 time: 0.00483513
+min cost: 16 queue: 5040 nodes: 520 time: 0.0152507
+min cost: 18 queue: 6612 nodes: 637 time: 0.0198028
+bound: 1 -w 1:5 queue: 6695 nodes: 643 time: 0.0200899
+Ra3 c5 Ra2 c4 Ra1 Nc6 Na3 Na7 Nb1 Nb5 cxd4 c3 Ne2 c2 Ng1 Nc3 dxc3
+min cost: 20 queue: 6694 nodes: 643 time: 0.0201213
+min cost: 22 queue: 6862 nodes: 655 time: 0.0204585
+22 -w 1:5 queue: 7019 nodes: 667 time: 0.0207777
+Ra3 c5 Ra2 c4 Ra1 Nc6 Na3 Na7 Nb1 Nb5 cxd4 c3 Ne2 c2 Ng1 Nc3 dxc3 Qb6 Qg4 Qd6 Qd1 Qd8
+nodes: 667 time: 0.0208201
+Path solution: -w 1:5 nodes: 5000 len: 62
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)
+Finding proof game for 4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - - 0 1
+Checking move: c3f6 (Q, -, -, 0)
+Checking move: c3f6 (R, -, -, 0)
+Checking move: c3f6 (B, -, -, 0)
+Checking move: c3f6 (N, -, -, 0)
+Checking move: c3f6 (P, -, -, 0)
+Checking move: d4f6 (Q, -, -, 0)
+Checking move: d4f6 (R, -, -, 0)
+Checking move: d4f6 (B, -, -, 0)
+Checking move: d4f6 (N, -, -, 0)
+Checking move: d4f6 (P, -, -, 0)
+Checking move: e5f6 (Q, -, -, 0)
+Checking move: e5f6 (R, -, -, 0)
+Checking move: e5f6 (B, -, -, 0)
+Checking move: e5f6 (N, -, -, 0)
+Checking move: e5f6 (P, -, -, 0)
+Checking move: g6f6 (Q, -, -, 0)
+Checking move: g6f6 (R, -, -, 0)
+Checking move: g6f6 (B, -, -, 0)
+Checking move: g6f6 (N, -, -, 0)
+Checking move: g6f6 (P, -, -, 0)
+Checking move: g7f6 (Q, -, -, 0)
+Checking move: g7f6 (R, -, -, 0)
+Checking move: g7f6 (B, -, -, 0)
+Checking move: g7f6 (N, -, -, 0)
+Checking move: g7f6 (P, -, -, 0)
+Checking move: h8f6 (Q, -, -, 0)
+Checking move: h8f6 (R, -, -, 0)
+Checking move: h8f6 (B, -, -, 0)
+Checking move: h8f6 (N, -, -, 0)
+Checking move: h8f6 (P, -, -, 0)
+Checking move: f5e6 (Q, -, g6, 0)
+Checking move: f5e6 (Q, -, -, 0)
+Checking move: f5e6 (R, -, g6, 0)
+Checking move: f5e6 (R, -, -, 0)
+Checking move: f5e6 (B, -, g6, 0)
+Checking move: f5e6 (B, -, -, 0)
+Checking move: f5e6 (N, -, g6, 0)
+Checking move: f5e6 (N, -, -, 0)
+Checking move: f5e6 (P, -, g6, 0)
+Checking move: f5e6 (P, -, -, 0)

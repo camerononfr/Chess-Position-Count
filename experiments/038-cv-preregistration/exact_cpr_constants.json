@@ -1,0 +1,173 @@
+{
+  "N_cpr_int_str": "8726713169886222032347729969256422370854716254",
+  "basis_features": [
+    {
+      "index": 0,
+      "name": "Z_BC",
+      "numerator_int_str": "5276902434815015936517158933313844442639267630",
+      "mu_exact_float": 0.6046838405350975,
+      "source": "033/out_bc_cpr.txt:GRAND_TOTAL"
+    },
+    {
+      "index": 1,
+      "name": "Z_adjK",
+      "numerator_int_str": "4734803279496699838487390515357006068209063700",
+      "mu_exact_float": 0.5425643294700416,
+      "source": "033/out_adjk_cpr.txt:GRAND_TOTAL"
+    },
+    {
+      "index": 2,
+      "name": "Z_loc_000",
+      "numerator_int_str": "2007585918234998994867487959484634144918836016",
+      "mu_exact_float": 0.2300506363796501,
+      "source": "033/out_bonf2_case000.txt:GRAND_U"
+    },
+    {
+      "index": 3,
+      "name": "Z_S1_000",
+      "numerator_int_str": "955770230568919759444158245443831221356517552",
+      "mu_exact_float": 0.10952236104963915,
+      "source": "033/out_bonf2_case000.txt:GRAND_S1"
+    },
+    {
+      "index": 4,
+      "name": "Z_S2_000",
+      "numerator_int_str": "178942963157262243532427763299123658327331744",
+      "mu_exact_float": 0.020505195905229378,
+      "source": "033/out_bonf2_case000.txt:GRAND_S2"
+    },
+    {
+      "index": 5,
+      "name": "Z_loc_o17",
+      "numerator_int_str": "22620175130165938473600846336267534689939218",
+      "mu_exact_float": 0.0025920612594696815,
+      "source": "036/out_a2_{castling15,ep16}.txt:2*sum(A2_SUB_CPR U)"
+    },
+    {
+      "index": 6,
+      "name": "Z_S1_o17",
+      "numerator_int_str": "10218809185520461412133129056762033250489534",
+      "mu_exact_float": 0.001170980297689066,
+      "source": "036/out_a2_{castling15,ep16}.txt:2*sum(A2_SUB_CPR S1)"
+    },
+    {
+      "index": 7,
+      "name": "Z_S2_o17",
+      "numerator_int_str": "1779183505174513075382209773758296701079130",
+      "mu_exact_float": 0.00020387784845662688,
+      "source": "036/out_a2_{castling15,ep16}.txt:2*sum(A2_SUB_CPR S2)"
+    },
+    {
+      "index": 8,
+      "name": "Z_MB_U",
+      "numerator_int_str": "380010235712555938141203240196297546243606840",
+      "mu_exact_float": 0.04354563147828434,
+      "source": "036/out_modeb_{le3,eq4}.txt:sum(GRAND_U_FAIL)"
+    },
+    {
+      "index": 9,
+      "name": "Z_MB_S1",
+      "numerator_int_str": "167366951205872134920172351539198551755458448",
+      "mu_exact_float": 0.01917869281912634,
+      "source": "036/out_modeb_{le3,eq4}.txt:sum(GRAND_S1_FAIL)"
+    },
+    {
+      "index": 10,
+      "name": "Z_MB_S2",
+      "numerator_int_str": "28604697309550346704282052056142082857071992",
+      "mu_exact_float": 0.003277831728016253,
+      "source": "036/out_modeb_{le3,eq4}.txt:sum(GRAND_S2_FAIL)"
+    },
+    {
+      "index": 11,
+      "name": "Z_MB_le3_B2",
+      "numerator_int_str": "42764959175609684033935269056673731459457776",
+      "mu_exact_float": 0.004900465770226209,
+      "source": "036/out_modeb_le3.txt:GRAND_B2_FAIL"
+    },
+    {
+      "index": 12,
+      "name": "Z_loc_ep",
+      "numerator_int_str": "15647417848227665964491345273594769425319340",
+      "mu_exact_float": 0.001793048258102847,
+      "source": "036/out_a2_ep16.txt:A2_GRAND_CPR U"
+    },
+    {
+      "index": 13,
+      "name": "Z_B2_ep",
+      "numerator_int_str": "10061687400404740349003664564252531304060936",
+      "mu_exact_float": 0.0011529756054232643,
+      "source": "036/out_a2_ep16.txt:A2_GRAND_CPR B2"
+    },
+    {
+      "index": 14,
+      "name": "Z_B2_pass_corner",
+      "numerator_int_str": "121100886791784348330954831935038832779520652",
+      "mu_exact_float": 0.013877033017387835,
+      "source": "033/out_bonf2_case000.txt - 036/out_modeb_{le3,eq4}.txt (a1,h1,a8,h8)"
+    },
+    {
+      "index": 15,
+      "name": "Z_B2_pass_edge",
+      "numerator_int_str": "482688437942877839210201072696865107162467568",
+      "mu_exact_float": 0.05531159653654241,
+      "source": "033/out_bonf2_case000.txt - 036/out_modeb_{le3,eq4}.txt (non-corner edge)"
+    },
+    {
+      "index": 16,
+      "name": "Z_B2_pass_rank18",
+      "numerator_int_str": "367216281390599471914184828874782300500093940",
+      "mu_exact_float": 0.042079563547221206,
+      "source": "033/out_bonf2_case000.txt - 036/out_modeb_{le3,eq4}.txt (ranks 1,8)"
+    },
+    {
+      "index": 17,
+      "name": "Z_B2_pass_inner",
+      "numerator_int_str": "140124297407264489771842936642950777962269592",
+      "mu_exact_float": 0.016056938583795737,
+      "source": "033/out_bonf2_case000.txt - 036/out_modeb_{le3,eq4}.txt (c3..f6)"
+    }
+  ],
+  "derived_totals": {
+    "N_local_cpr": {
+      "numerator_int_str": "2030206093365164933341088805820901679608775234",
+      "mu_exact_float": 0.2326426976391198
+    },
+    "S1_all18_cpr": {
+      "numerator_int_str": "965989039754440220856291374500593254607007086",
+      "mu_exact_float": 0.11069334134732822
+    },
+    "S2_all18_cpr": {
+      "numerator_int_str": "180722146662436756607809973072881955028410874",
+      "mu_exact_float": 0.020709073753686004
+    },
+    "B2_000": {
+      "numerator_int_str": "1230758650823341478955757477339926581889650208",
+      "mu_exact_float": 0.14103347123524032
+    },
+    "B2_o17_cpr": {
+      "numerator_int_str": "14180549449819990136849927053263798140528814",
+      "mu_exact_float": 0.0016249588102372424
+    },
+    "A2_all18_B2_cpr": {
+      "numerator_int_str": "1244939200273161469092607404393190380030179022",
+      "mu_exact_float": 0.14265843004547757
+    },
+    "MB_B2_fail": {
+      "numerator_int_str": "241247981816234149925312940713241077345220384",
+      "mu_exact_float": 0.02764477038717425
+    },
+    "MB_B2_pass_000": {
+      "numerator_int_str": "989510669007107329030444536626685504544429824",
+      "mu_exact_float": 0.11338870084806608
+    },
+    "N_036_comb_cpr": {
+      "numerator_int_str": "1003691218456927319167294463679949302684958638",
+      "mu_exact_float": 0.11501365965830333
+    },
+    "N_033_bonf2_comb_cpr": {
+      "numerator_int_str": "1253378825953507417429358323676194116579589426",
+      "mu_exact_float": 0.14362553249471002
+    }
+  }
+}

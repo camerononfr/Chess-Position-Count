@@ -1,0 +1,27 @@
+V-M follow-up 2026-12-05 03:20:32: code under re-check
+10aba6507104c25c63ee93cce46d3e69cdcd6ab89f223e103395ef19a378fc92 *pipeline.py
+ac5bbcfe53bc086b7d3d4180fc764bedb8e0ee375d0d8f64ced73eab427cd31f *estimate.py
+cd2e0096dfde08cfd5214d1f9963d98982c025ae4ff6b247bc41cac11952d90b *retro.py
+2ffe073dc11d2b388ad890f6590ee4b2df93efee0cfc8b01ef0dbddb746dccc6 *big_run.json
+c7b13db0c6e82b8b0ed7b604eb2ce415fe21e32b0fc2f2bf2cac614558aec38e *run_big.cmd
+8e0bb57c8026df6ee65c3e4b3377a05a5fdcedf035ce03300077349f79e54272 *stop_big.cmd
+--- code hashes recorded by the lead's re-runs (config.json):
+s6_smoke_final: "pipeline.py": "10aba6507104c25c "estimate.py": "ac5bbcfe53bc086b 
+s6_lock: "pipeline.py": "10aba6507104c25c "estimate.py": "ac5bbcfe53bc086b 
+s6_paths: "pipeline.py": "10aba6507104c25c "estimate.py": "ac5bbcfe53bc086b 
+--- RESULT lines:
+../../025-stage2-fix/test_stage2_paths_output.txt:RESULT: PASS
+../../025-stage2-fix/fallback_resume_test_output.txt:RESULT: PASS
+../../025-stage2-fix/lock_test_output.txt:03:16:20 RESULT: second runner refused True; stop_big.cmd stops everything True; resume identical True -> PASS
+--- smoke_final vs first smoke estimate (timing line excluded):
+IDENTICAL
+--- test_stage2_paths v1 vs final, differences other than timing:
+NONE
+--- own replay of the final-code outdirs:
+replay.tsv: 41 entries (41 OK); mine on s2_results.txt: 41 (41 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_smoke_final: PASS
+replay.tsv: 41 entries (41 OK); mine on s2_results.txt: 41 (41 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_lock: PASS
+replay.tsv: 8 entries (8 OK); mine on s2_results.txt: 8 (8 OK); identical verdicts: True
+RESULT D:/tools/runs/s6_paths: PASS
+OVERALL: PASS

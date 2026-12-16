@@ -1,0 +1,7 @@
+{"threads": 12, "parallel_efficiency": 1.0,
+ "gen_thread_us_per_draw": 20.9,
+ "s1_thread_ms_per_survivor": 40.0,
+ "s2_thread_s_per_position": 40.1,
+ "unresolved_after_stage2_rate": 0.0151,
+ "retry_thread_s_per_unresolved": 178.0,
+ "_sources": "gen: pilot 208.7 thread-s / 1e7 draws (single-threaded cprgen runs while 12 texel workers were busy); s1: 38.4 ms in the clean benchmark without its one slow position, 33.0 ms on the pilot's first 10 chunks, 48.7 ms over the whole pilot (verifiers loading the machine), so 40 ms is the central value; s2: pilot 114,403 thread-s / 2,851 positions; retries: pilot 7,656 thread-s / 43 positions unresolved after stage 2. Thread-seconds were measured with 12 texel processes on 6 cores / 12 threads, so wall = thread-s / 12."}

@@ -1,0 +1,29 @@
+﻿=== 1. Clean-Room Signature Inventory & Static No-Castling Recomputation ===
+[PASS] Non-adjacent king pairs = 3612
+[PASS] L-R canonical king pairs = 1806
+[PASS] 10/10 random king-pair bitboard-vs-python-chess spot checks match
+[PASS] NC full static = 1,035,174,640 (design4: 1,035,174,640)
+[PASS] Pawnless 713,028,288 + Pawn 322,146,352
+[PASS] NULP E-C- classes = 125,110,423 (ref: 125,110,423)
+[PASS] Syzygy KPvKP = 3,718,044
+[PASS] Syzygy KRvKR = 1,347,906
+[PASS] Syzygy ordered KPPvK = 7,438,086
+[PASS] All 28/28 Lippold Table 1-2 cells reconciled with 0 residual
+
+=== 2. Clean-Room Castling Enumeration (All 15 Non-Empty Masks) ===
+[PASS] Castling full=226,316 (ok=168,176, bad=58,140), all 10/10 NULP match = 113,158
+
+=== 3. Clean-Room EP Enumeration & Direct python-chess Strict EP Check ===
+[PASS] NULP raw EP=23,017 classes (ep_occ=764, orig_occ=1484)
+[PASS] D1 EP full=87,572 (pre-push bad=2,840, ok=84,732); 2,189 direct python-chess strict EP checks PASS
+[PASS] Grand total S_4 == 1,035,488,528
+[PASS] Grand total NULP A318266(4) == 125,246,598
+
+=== 4. Adversarial Edge-Case Witnesses (Design4 W1-W5 + 2 NEW Castling Edge Cases!) ===
+[PASS] C1 KBPvK count = 26,612 (13,084 otm + 13,528 opp)
+[PASS] Arch A-LR flat slots = 333,257,568 (83.31 MB @ 2b, 333.26 MB @ 1B)
+[PASS] Canonical NC+EP states = 258,815,553
+[PASS] [ADVERSARIAL-A] 8/8/8/8/8/8/6k1/4K1rR w K - has 0 non-prom preds, 4 cap-prom preds (h2xg1=R+ from KR+Q vs KP!)
+[PASS] [ADVERSARIAL-B] 8/8/8/8/8/6Pk/8/4K2R b K - has 0 4-man quiet preds, 5 5-man capture preds (h2xg3+!)
+
+Elapsed: 1.494s | Automated check failures: 0

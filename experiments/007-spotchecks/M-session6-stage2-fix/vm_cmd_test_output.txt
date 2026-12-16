@@ -1,0 +1,17 @@
+run_big.cmd has CRLF line ends: True
+python command occurrences: 2
+command line: cmd.exe /c ""D:\tools\tmp\vm\cmd test\run_copy.cmd" detached"
+detached: rc 0 | stdout '' | stderr ''
+detached: console.txt exists: True | content: ['-c', 'pipeline.py', 'run', 'big_run.json'] D:\tools\tmp\vm\cmd test
+no argument: rc 0 | stdout "['-c', 'pipeline.py', 'run', 'big_run.json'] D:\\tools\\tmp\\vm\\cmd test"
+dummy process tree before stop:
+20564 PING.EXE parent=34244 :: ping -n 120 127.0.0.1
+24240 python.exe parent=4448 :: D:\tools\venv\Scripts\python.exe -I -c "import subprocess,time; subprocess.Popen([\"ping\",\"-n\",\"120\",\"127.0.0.1\"],stdout=subprocess.DEVNULL); time.sleep(120)" pipeline.py run big_run.json vmtest
+34244 python.exe parent=24240 :: "D:\tools\python\cpython-3.12-windows-x86_64-none\python.exe"  -I -c "import subprocess,time; subprocess.Popen([\"ping\",\"-n\",\"120\",\"127.0.0.1\"],stdout=subprocess.DEVNULL); time.sleep(120)" pipeline.py run big_run.json vmtest
+stop_copy output: stopping runner pid 24240
+stopping runner pid 34244 | stderr: ERROR: The process "34244" not found.
+dummy launcher exited: True
+dummy process tree after stop: none
+leftover ping (grandchild) processes: 36644
+--- V-M follow-up (same session): the 'leftover ping' pid above was the querying powershell process matching its own
+    command line; tasklist right after: 'INFO: No tasks are running which match the specified criteria.' and pid 20564 (the dummy's ping): 'INFO: No tasks are running which match the specified criteria.'

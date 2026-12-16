@@ -1,0 +1,79 @@
+V-G enumeration of computeGoalData (original source logic)
+entries (mask x goalData x data) = 260100  (expected 4*255*255 = 260100)
+tied (uniqueBest == false): 192   per mask: [48, 48, 48, 48]
+tied AND complete: 0
+complete entries: 2227
+no matching offset (nProm = -1 without a tie): 243728
+complete[] vs independent leaf-semantics mismatches: 0
+tied states that are leaf-completable (semantic model): 0
+complete offsets not dominating another matching offset: 0
+options with capped promotions > per-colour surplus (or < 0): 0
+options with capW==surplusW and capB==surplusB but state not complete: 0
+options with capW==surplusW and capB==surplusB in a TIED state: 0
+unique states whose stored value != componentwise max over offsets: 0
+tied states where, AFTER capping, one offset dominates all (info): 144
+errors: 0
+
+All tied (goal, data) pairs for mask 0 (bottom->top, W/B); tie set is mask-independent:
+  goal=BW       data=BWBW    
+  goal=BW       data=BWBWW   
+  goal=BW       data=BWWBW   
+  goal=BW       data=BBWBW   
+  goal=BW       data=BWBBW   
+  goal=BW       data=BWBWWW  
+  goal=BW       data=BWWBWW  
+  goal=BW       data=BBWBWW  
+  goal=BW       data=BWBBWW  
+  goal=BW       data=BWWWBW  
+  goal=BW       data=BBWWBW  
+  goal=BW       data=BBBWBW  
+  goal=BW       data=BWWBBW  
+  goal=BW       data=BBWBBW  
+  goal=BW       data=BWBBBW  
+  goal=BW       data=BWBWWWW 
+  goal=BW       data=BWWBWWW 
+  goal=BW       data=BBWBWWW 
+  goal=BW       data=BWBBWWW 
+  goal=BW       data=BWWWBWW 
+  goal=BW       data=BBWWBWW 
+  goal=BW       data=BBBWBWW 
+  goal=BW       data=BWWBBWW 
+  goal=BW       data=BBWBBWW 
+  goal=BW       data=BWBBBWW 
+  goal=BW       data=BWWWWBW 
+  goal=BW       data=BBWWWBW 
+  goal=BW       data=BBBWWBW 
+  goal=BW       data=BBBBWBW 
+  goal=BW       data=BWWWBBW 
+  goal=BW       data=BBWWBBW 
+  goal=BW       data=BBBWBBW 
+  goal=BW       data=BWWBBBW 
+  goal=BW       data=BBWBBBW 
+  goal=BW       data=BWBBBBW 
+  goal=BWW      data=BWWBWW  
+  goal=BWW      data=BWWBWWW 
+  goal=BWW      data=BWWWBWW 
+  goal=BWW      data=BBWWBWW 
+  goal=BWW      data=BWWBBWW 
+  goal=BBW      data=BBWBBW  
+  goal=BBW      data=BBWBBWW 
+  goal=BBW      data=BBWWBBW 
+  goal=BBW      data=BBBWBBW 
+  goal=BBW      data=BBWBBBW 
+  goal=BWBW     data=BWBWBW  
+  goal=BWBW     data=BWBWBWW 
+  goal=BWBW     data=BBWBWBW 
+
+Examples (mask 3) with per-offset (offs, wp, bp):
+  goal=BW       data=BWBW     opts=[(0, 1, 0), (2, 0, 1)]
+  goal=BW       data=BWBWW    opts=[(0, 2, 0), (2, 1, 1)]
+  goal=BW       data=BWWBW    opts=[(0, 1, 0), (3, 0, 1)]
+  goal=BW       data=BBWBW    opts=[(1, 1, 1), (3, 0, 2)]
+  goal=BW       data=BWBBW    opts=[(0, 1, 0), (3, 0, 1)]
+  goal=BW       data=BWBWWW   opts=[(0, 3, 0), (2, 2, 1)]
+  goal=BW       data=BWWBWW   opts=[(0, 2, 0), (3, 1, 1)]
+  goal=BW       data=BBWBWW   opts=[(1, 2, 1), (3, 1, 2)]
+  goal=BW       data=BWBBWW   opts=[(0, 2, 0), (3, 1, 1)]
+  goal=BW       data=BWWWBW   opts=[(0, 1, 0), (4, 0, 1)]
+  goal=BW       data=BBWWBW   opts=[(1, 1, 1), (4, 0, 2)]
+  goal=BW       data=BBBWBW   opts=[(2, 1, 2), (4, 0, 3)]

@@ -1,0 +1,26 @@
+﻿=== V-Q Layer 5: Multi-Tier Zero-Filter Unreachability Audit ===
+[5a-1] C++ zero-filter 1-ply retro on 100% U_1 (2,068,534):
+=== V-Q Layer 5/6 C++ Retro Audit (unreach, threads=2) ===
+File: D:\tools\tmp\vq_exact\layer5_u1_canon_bare.txt
+Checked: 2068534 | Failures: 0 | Elapsed: 16.38 s
+[5a-2] C++ zero-filter positive control on 100% reachable GAP_src (388,013):
+=== V-Q Layer 5/6 C++ Retro Audit (positive, threads=2) ===
+File: D:\tools\tmp\vq_exact\layer2_gap_src_canon_fens.txt
+Checked: 388013 | Failures: 0 | Elapsed: 1.46 s
+[5d] Exact C1 pattern check on 100% of u_c1_canon.fens.gz: 6,653/6,653 (= 26,612 / 4) PASS!
+[5c] Zero-filter python-chess depth-d retro on 100% of U_2+ (2,383/2,383): d=2: 2,382, d=3: 1 (8/8/1Pk5/8/B7/1K6/8/8 b - -), failures=0 (61.93 s) -> PASS!
+[5b] Zero-filter python-chess 1-ply retro on 50,000 stratified random U_1 (all 30 families, seed=2026120651): 0 predecessors (160.18 s) -> PASS!
+[5e] Exact Arch A vs 035-expanded unreached NC set comparison (275.68 s):
+     |VQ Arch A unreached|      = 4,155,160 (full = 8,310,320)
+     |035 Psi-expanded unreach| = 4,155,140 (full = 8,310,280)
+     |VQ \ 035|                 = 20 (full = 40)
+     |035 \ VQ|                 = 0 (full = 0)
+     C++ zero-filter on ALL 40 VQ\035 full states: === V-Q Layer 5/6 C++ Retro Audit (unreach, threads=1) ===
+File: D:\tools\tmp\vq_exact\layer5e_only_vq_full.txt
+Checked: 40 | Failures: 0 | Elapsed: 0.01 s
+     C++ zero-filter positive control on ALL 40 Psi-mirror castling landings: === V-Q Layer 5/6 C++ Retro Audit (positive, threads=1) ===
+File: D:\tools\tmp\vq_exact\layer5e_only_vq_psi_mirrors_full.txt
+Checked: 40 | Failures: 0 | Elapsed: 0.02 s
+     python-chess zero-filter on ALL 40 VQ\035 full states: preds=0 (expected 0)
+     python-chess zero-filter on ALL 40 Psi-mirror landings: has_pred=40/40
+LAYER 5 FULL VERDICT: PASS (519.97 s)

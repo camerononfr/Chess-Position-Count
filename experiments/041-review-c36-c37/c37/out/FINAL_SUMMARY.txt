@@ -1,0 +1,7 @@
+walks.fen part 1 (seeds O1, O2, start of O5) [walksA_part1_cert.jsonl]: 2600 known-legal positions; verdicts {'UNKNOWN_SURVIVING_WITNESS': 2538, 'UNKNOWN_BUDGET_EXCEEDED': 62}; FALSE ILLEGAL = 0
+walk sample B (300 per seed; stopped at 2,650 of 4,500, #13 seeds not reached) [walksB_cert.jsonl]: 2650 known-legal positions; verdicts {'UNKNOWN_SURVIVING_WITNESS': 2350, 'UNKNOWN_BUDGET_EXCEEDED': 300}; FALSE ILLEGAL = 0
+50 new near-miss seeds (seed_hunt) + 40 walk positions each [walksC_cert.jsonl]: 2050 known-legal positions; verdicts {'UNKNOWN_SURVIVING_WITNESS': 1989, 'UNKNOWN_BUDGET_EXCEEDED': 61}; FALSE ILLEGAL = 0
+few-capture games steered into V-S bug classes: NOT RUN
+TOTAL known-legal positions certified here: 7300; false ILLEGAL: 0
+texel attack on 290 certifier-ILLEGAL perturbations: {'TIMEOUT_15s': 68, 'TEXEL_ILLEGAL': 122, 'TEXEL_UNKNOWN': 100}
+calibration (same texel search on certifier-UNKNOWN perturbations): {'LEGAL_REPLAYED': 50, 'TIMEOUT': 17, 'TEXEL_UNKNOWN': 5}

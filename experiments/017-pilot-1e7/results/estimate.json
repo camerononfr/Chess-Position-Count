@@ -1,0 +1,275 @@
+{
+ "draws": 10000000,
+ "rank_rejections": 3082682,
+ "rule_first_match": {
+  "survivor": 831706,
+  "adjK": 1026789,
+  "ntmChk": 6648071,
+  "tm3": 299733,
+  "budTrapped": 798766,
+  "cornerB": 11107,
+  "epBad": 6988,
+  "pawnCap": 39976,
+  "trompDbl": 266665,
+  "retro1": 70199
+ },
+ "survivors": 831706,
+ "stage1_illegal": 267680,
+ "candidates": 564026,
+ "pi": 0.005,
+ "stage2_selected": 2851,
+ "stage2_outcomes": {
+  "legal": 2827,
+  "illegal": 0,
+  "unknown": 24
+ },
+ "replay_failures": [],
+ "unknowns": [
+  {
+   "chunk": 0,
+   "draw": 55702,
+   "fen": "1R1N4/1R3q2/R2b2qQ/B3nB1q/2qnb2P/qr4rK/QBrqkq1N/8 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 2,
+   "draw": 27928,
+   "fen": "kB3Q2/1R2nbPR/3rn3/Pr2B3/Rq1r1b1N/2BQb2Q/nq2R3/1K3B2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 5,
+   "draw": 90950,
+   "fen": "Qr1nbb1B/4N2R/b2P1N1n/1N4rp/2r1rNBN/3Kqq1P/1P3Q2/2k5 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 6,
+   "draw": 61578,
+   "fen": "1kr5/N2BbR2/B7/1n3B2/1rPppK1N/nBb2qR1/2R1Q3/1Q2Nrr1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 7,
+   "draw": 10328,
+   "fen": "1qrN4/1bQ1r1Qq/4Bn2/3N1RRQ/2nk1B1r/2b5/B2n1PpB/2Kr1r2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 12,
+   "draw": 47538,
+   "fen": "b1q2BRb/nk3pPN/6b1/1nnQKR2/3BB3/Pr2R3/r1Nq2R1/4RB2 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 20,
+   "draw": 2332,
+   "fen": "n2R3n/1N1Rp1QP/bRP2QB1/3q4/Q4P2/rr1n3K/1R1QkB2/n7 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 24,
+   "draw": 8932,
+   "fen": "1r2RQb1/3Q1ppq/1PN3r1/2b2N1q/R4p1K/nQpP4/2P1nkp1/2B4B w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 28,
+   "draw": 23270,
+   "fen": "1rRb2r1/2B2R1P/1RRRn1Bk/6p1/3rn3/1bN2P2/1pQ5/N1KR1Rq1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 30,
+   "draw": 17288,
+   "fen": "K3Q3/pr1PPqPP/1PN1bR2/r1qk2N1/2NR4/2nR4/n1b2n2/2Q3n1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 36,
+   "draw": 46264,
+   "fen": "1RR1Nnn1/3pknrP/2qn1R1B/2BP1bQ1/3r4/6p1/3QB3/BQ1rK1Q1 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 38,
+   "draw": 69497,
+   "fen": "n1R1q2r/6bR/k2BQ1Nb/1Bn1b1pQ/2QR2NR/1b1Q1K2/2n4b/4N2r b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 42,
+   "draw": 5791,
+   "fen": "b3r3/B5N1/1BpN1Qpn/Q2B4/q1P1b1Q1/2QR1pbB/1k1Kn1Qn/5q2 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 46,
+   "draw": 59003,
+   "fen": "1R2nbR1/5r1b/2q4n/3P2rq/n1BrQQP1/B1kqqK2/RR2r1N1/5b2 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 48,
+   "draw": 4025,
+   "fen": "b1rk1R2/3bbRQ1/1Nnr1b1K/b5Bn/2b5/B1pn1p1B/5NQ1/Q1B3q1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 48,
+   "draw": 69139,
+   "fen": "4Q1R1/1bbp4/R1Q2r1Q/1q3NBQ/1B1Rq1R1/2Q2N2/2nQB3/q1k1bK1n b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 54,
+   "draw": 5321,
+   "fen": "3k1R2/2qpRrr1/1nQ3B1/2NBQ1P1/3b1q2/b1bNBPQ1/1p1nR1b1/4K3 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 62,
+   "draw": 82224,
+   "fen": "4q1N1/Qn1PpR2/PR2PQ1p/Q1q3p1/b1r3P1/rN1prk1P/1KR1r3/8 b - -",
+   "m_cpr": 3,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 66,
+   "draw": 83244,
+   "fen": "R2Nn1B1/R7/1Q3qp1/2Qp3p/3P2B1/1b1rQb1r/2r2bPP/k2n1QBK b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 71,
+   "draw": 62360,
+   "fen": "R4rq1/1Bp3p1/1r1B1R1b/2B3B1/1b1rNPkN/1p3RrN/1p2r2n/2K5 w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 72,
+   "draw": 81041,
+   "fen": "1r2N1Qk/rrp1QR2/p4r1Q/7R/n1N3r1/3K1bqR/1bP4N/B2n1RB1 b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 91,
+   "draw": 89014,
+   "fen": "4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -",
+   "m_cpr": 3,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 93,
+   "draw": 90194,
+   "fen": "1rRn1q2/5qq1/pb1R3K/PB1NQ2b/1B2P1r1/1Nr1RQ1r/k7/N1q4n w - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  },
+  {
+   "chunk": 97,
+   "draw": 56533,
+   "fen": "2n1n1Q1/P2N2Qq/BQ1BQn2/rR4b1/2BKBqR1/4n3/2N1b1PR/4b2k b - -",
+   "m_cpr": 1,
+   "texel_status": "unknown"
+  }
+ ],
+ "estimate_m_cpr_plus_B_omit": {
+  "low": {
+   "T": 548197.0083333333,
+   "L_without_correction": 4.783958052314726e+44,
+   "L": 4.784024452314726e+44,
+   "SE": 1.031647283214317e+42,
+   "SE_phase1": 6.250936349605613e+41,
+   "SE_phase2": 8.207029243857206e+41,
+   "SE_correction": 8.8e+38,
+   "CI95": [
+    4.763804536956747e+44,
+    4.804244367672705e+44
+   ],
+   "rel_var_per_draw": 17.07321964676559
+  },
+  "high": {
+   "T": 552730.3416666667,
+   "L_without_correction": 4.823519152018211e+44,
+   "L": 4.823585552018211e+44,
+   "SE": 6.274929758212955e+41,
+   "SE_phase1": 6.27492358762292e+41,
+   "SE_phase2": 0.0,
+   "SE_correction": 8.8e+38,
+   "CI95": [
+    4.811286915589585e+44,
+    4.835884188446837e+44
+   ],
+   "rel_var_per_draw": 16.923448677707693
+  },
+  "interval95": [
+   4.763804536956747e+44,
+   4.835884188446837e+44
+  ]
+ },
+ "estimate_tromp_convention_m_full_plus_B": {
+  "low": {
+   "T": 548193.8416666667,
+   "L_without_correction": 4.783930417723022e+44,
+   "L": 4.784012217723022e+44,
+   "SE": 1.0316457340568818e+42,
+   "SE_phase1": 6.250910206541836e+41,
+   "SE_phase2": 8.207029243857206e+41,
+   "SE_correction": 9.2e+38,
+   "CI95": [
+    4.763792332727971e+44,
+    4.804232102718073e+44
+   ],
+   "rel_var_per_draw": 17.07327408503281
+  },
+  "high": {
+   "T": 552727.175,
+   "L_without_correction": 4.823491517426507e+44,
+   "L": 4.823573317426507e+44,
+   "SE": 6.27490430624927e+41,
+   "SE_phase1": 6.274897561919687e+41,
+   "SE_phase2": 0.0,
+   "SE_correction": 9.2e+38,
+   "CI95": [
+    4.8112747308828135e+44,
+    4.8358719039702e+44
+   ],
+   "rel_var_per_draw": 16.923502209020768
+  },
+  "interval95": [
+   4.763792332727971e+44,
+   4.8358719039702e+44
+  ]
+ },
+ "timing": {
+  "gen_thread_seconds": 208.652,
+  "stage1_thread_seconds": 40522.272,
+  "stage2_thread_seconds": 114402.53560328484,
+  "retry_thread_seconds": 7655.5252413749695
+ },
+ "osterlund": {
+  "L": 4.823692e+44,
+  "SE": 1.974e+41
+ }
+}

@@ -1,0 +1,28 @@
+=== MILESTONE 3 MONTE CARLO VERIFICATION OF ESTIMATOR THEOREMS (COMPUTED) ===
+
+1. DISTINCT D1 (m_R=1) VS URPOSITION (m_R>=1) MULTIPLICITY FLOOR & PHASE-0 DIFFERENCE
+   [q0_zero_illegals] S_d1=1000, S_tilde=1053, L=1000, kappa_L=1.030010
+     D1 (m=1)     : mean=1000.00, v_theory=0.000000, v_emp=0.000000
+     Urpos HT 1/m : mean=999.92, v_theory=0.030010, v_emp=0.030182
+     Urpos Diff   : mean=1000.00, v_theory=0.000000, v_emp=0.000000
+   [q005_5pct_illegals] S_d1=1000, S_tilde=1053, L=950, kappa_L=1.031525
+     D1 (m=1)     : mean=950.01, v_theory=0.052632, v_emp=0.050989
+     Urpos HT 1/m : mean=950.21, v_theory=0.082947, v_emp=0.082161
+     Urpos Diff   : mean=950.06, v_theory=0.055568, v_emp=0.054813
+
+2. THREE-PHASE NESTED PRODUCT VS BERNOULLI-DIFFERENCE (R=20,000 reps, L=466480.0)
+   Nested Product : mean=466488.08 (bias +0.0017%)
+     Var_emp / Var_theory     = 0.9760  (target 1.0000)
+     E[Var_hat] / Var_theory  = 0.9995  (target 1.0000)
+     Empirical 95% CI cov     = 95.02%  (target 95.00%)
+   Bernoulli Diff : mean=466541.14 (bias +0.0131%)
+     Var_emp / Var_theory     = 1.0151  (target 1.0000)
+   Variance dominance Var(Diff)/Var(Nest): emp=1.3876 vs exact theory=1.3341
+   Exact collapse identity (pi1=pi2=1) max err = 4.563e-20
+
+3. DETERMINISTIC UNKNOWNS ENVELOPE CHECK (|U|=12 unknowns, all subsets)
+   Envelope = [4.841204e+44, 4.845020e+44]
+   All subsets strictly contained = True
+   Condition (ii) safety margin   = 6.35x
+
+ALL MONTE CARLO ESTIMATOR CHECKS PASSED.

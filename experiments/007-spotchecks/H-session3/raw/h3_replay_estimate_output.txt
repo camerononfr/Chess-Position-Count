@@ -1,0 +1,13 @@
+C:/Users/eljay/Music/Chess Positions/experiments/009-pilot-10k/texel_final_out.txt: replayed OK 569, failed 0
+  OK   150 plies  2N2n2/N4nr1/2Q3N1/4bbrp/b1p2n2/5P2/KbkpPQQP/Q3R1NB w - -   (round1_seed1_final.txt)
+  OK   167 plies  N4r2/rP1nknK1/Q1B1R1P1/P6p/Q2Q3p/Q3r2b/1bN1p3/1rn1Nq2 b - -   (round1_seed1_final.txt)
+  OK   161 plies  k1KQr2R/PBn2p1b/4p1B1/1r1bnBRN/4P3/nq1R1Qb1/5Pqq/B4N2 b - -   (round1_seed1_final.txt)
+C:/Users/eljay/Music/Chess Positions/experiments/010-loose-ends/unknowns/round1_seed1_final.txt: replayed OK 3, failed 0
+  OK   166 plies  NrN1rQr1/qk4p1/3r1N1b/1Kb3p1/3P1N1R/1Bn3N1/1nq3bQ/4n1n1 w - -   (round2_seed5_final.txt)
+C:/Users/eljay/Music/Chess Positions/experiments/010-loose-ends/unknowns/round2_seed5_final.txt: replayed OK 1, failed 0
+  OK   190 plies  NrN1rQr1/qk4p1/3r1N1b/1Kb3p1/3P1N1R/1Bn3N1/1nq3bQ/4n1n1 w - -   (round2_seed7_final.txt)
+C:/Users/eljay/Music/Chess Positions/experiments/010-loose-ends/unknowns/round2_seed7_final.txt: replayed OK 1, failed 0
+n=10000: legal 573, illegal 9426, unknown 1
+own multiplicity vs tsv mult: head-rule mismatches 0, cpr-rule mismatches 0
+tsv m      sum 1/m = 3361/6  L = 4.888414e+44  SE = 1.995689e+43  95% CI [4.497266e+44, 5.279562e+44]
+own cpr m  sum 1/m = 3361/6  L = 4.888414e+44  SE = 1.995689e+43  95% CI [4.497266e+44, 5.279562e+44]

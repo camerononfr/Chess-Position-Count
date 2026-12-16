@@ -1,0 +1,15 @@
+  static=Illegal Capture-Promotion Budget         elementary-confirmed=False: 6
+  static=Illegal Corner Bishop (bBh8 with bPg7)   elementary-confirmed=True: 1
+  static=Illegal Opposing Pawn Budget             elementary-confirmed=False: 15
+  static=Illegal Promotion Budget Exceeded        elementary-confirmed=True: 8
+  static=No Possible Last Move (1-ply retro)      elementary-confirmed=False: 14
+  CONFIRMED 1539 Illegal Promotion Budget Exceeded ['b:promoted>=6+pawns=3>8']
+  CONFIRMED 2356 Illegal Promotion Budget Exceeded ['w:promoted>=4+pawns=5>8']
+  CONFIRMED 4909 Illegal Promotion Budget Exceeded ['b:promoted>=7+pawns=2>8']
+  CONFIRMED 5605 Illegal Promotion Budget Exceeded ['b:promoted>=5+pawns=4>8']
+  CONFIRMED 5985 Illegal Promotion Budget Exceeded ['b:promoted>=6+pawns=3>8']
+  CONFIRMED 6621 Illegal Corner Bishop (bBh8 with bPg7) ['corner_bishop_h8']
+  CONFIRMED 7375 Illegal Promotion Budget Exceeded ['w:promoted>=5+pawns=4>8']
+  CONFIRMED 8149 Illegal Promotion Budget Exceeded ['w:promoted>=7+pawns=2>8']
+  CONFIRMED 8998 Illegal Promotion Budget Exceeded ['w:promoted>=7+pawns=2>8']
+rows=44 confirmed by elementary own-code rule: 9; still texel-only: 35

@@ -1,0 +1,16 @@
+=== M2 END-TO-END PROOF-GAME REPLAY VERIFICATION ===
+Timestamp UTC: 2026-12-07T21:23:05Z
+Python: 3.12.16 | python-chess: 1.11.2
+OS/CPU: Windows-11-10.0.26300-SP0 | Intel64 Family 6 Model 151 Stepping 5, GenuineIntel
+Priority: BELOW_NORMAL_PRIORITY_CLASS (0x00004000) | Threads: 1 | Seed: 42041
+
+[Phase 1 Unit Tests] 21/21 PASSED (see logs/m2_phase1_unit_test.txt)
+[Sampler F_0] {'raw_draws': 254, 'accepted': 250, 'acceptance_rate': 0.9843, 'tot_net_1x': '56604971550788468484'}
+[Sampler F_2] {'raw_draws': 400, 'accepted_total': 321, 'used': 250, 'acceptance_rate': 0.8025, 'rejections': {'Sigma_bad': 50, 'B_trap_k04': 21, 'B_frag': 3, 'B_move': 5}}
+[Sampler F_2+] {'raw_draws': 650, 'accepted_total': 504, 'used': 250, 'acceptance_rate': 0.7754, 'rejections': {'B_plus_no_valid_F2_pred': 72, 'Sigma_bad': 74}}
+[Adversarial Suite] F_0=25, F_2=40, F_2+=30
+[Replay F0] {'total': 275, 'uniform': 250, 'adversarial': 25, 'passed': 275, 'failed': 0, 'min_plies': 241, 'max_plies': 959, 'mean_plies': 531.44, 'mean_p1_plies': 437.7, 'mean_p2_plies': 93.74, 'elapsed_sec': 52.15}
+[Replay F2] {'total': 290, 'uniform': 250, 'adversarial': 40, 'passed': 290, 'failed': 0, 'min_plies': 242, 'max_plies': 1328, 'mean_plies': 1057.81, 'mean_p1_plies': 850.54, 'mean_p2_plies': 207.28, 'elapsed_sec': 130.89}
+[Replay F2+] {'total': 280, 'uniform': 250, 'adversarial': 30, 'passed': 280, 'failed': 0, 'min_plies': 865, 'max_plies': 1331, 'mean_plies': 1080.35, 'mean_p1_plies': 873.85, 'mean_p2_plies': 206.5, 'elapsed_sec': 128.77}
+
+TOTAL VERIFIED: 845/845, FAILURES: 0, TOTAL PLIES: 755411, ELAPSED: 328.13s

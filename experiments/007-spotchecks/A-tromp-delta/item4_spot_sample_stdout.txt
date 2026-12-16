@@ -1,0 +1,4 @@
+rejected population=9677 sampled=300 seed=20261203
+confirmed by python-chess tests=285 ; sent to texel=15
+classifier reasons in sample: {'Both Kings in Check': 144, 'No Strictly Legal EP Capture': 49, 'Side Not To Move in Check': 58, 'Illegal Opposing Pawn Budget': 7, 'Triple+ Check': 7, 'Adjacent Kings': 27, 'Illegal White Pawn Capture Budget': 3, 'Illegal Promotion Budget Exceeded': 4, 'Illegal Capture-Promotion Budget': 1}
+classifier reasons of texel-bound: {'Illegal Opposing Pawn Budget': 7, 'Illegal White Pawn Capture Budget': 3, 'Illegal Promotion Budget Exceeded': 4, 'Illegal Capture-Promotion Budget': 1}

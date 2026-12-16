@@ -1,0 +1,7 @@
+{"name": "s6-smoke", "outdir": "D:/tools/runs/s6_smoke",
+ "cprgen": "D:/tools/builds/cprgen/cprgen.exe", "texelutil": "D:/tools/builds/texel-patched/texelutil.exe",
+ "mingw_bin": "D:/tools/winlibs/mingw64/bin",
+ "texel_env": {"TEXEL_PATCH_EP": "1", "TEXEL_PATCH_NFI": "1"}, "texel_env_s2": {"TEXEL_PATCH_EP": "1"},
+ "seed": 6061, "n_chunks": 3, "draws_per_chunk": 3000, "workers": 6, "s1_batch": 100, "max_inflight_chunks": 3,
+ "s2_seed": 5, "s2_pi": 0.1, "s2_batch": 4, "s2_timeout": 900, "retry_seeds": [1, 2], "retry_timeout": 300,
+ "fb_max_preds": 48, "fb_timeout": 120, "priority": "below_normal"}

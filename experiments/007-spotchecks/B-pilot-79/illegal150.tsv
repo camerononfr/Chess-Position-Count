@@ -1,0 +1,151 @@
+idx	fen	old_reason
+9	bk2B3/1R1N3Q/Q1b1RP1N/1pp1QQ1N/2q1R1K1/n1n1B1r1/2p1p3/QN2r3 w - - 0 1	Both Kings in Check
+19	B1K1R3/2r3nb/B1r5/1r1b1N2/nB4Bb/r2pp1Nr/N1nPP1r1/3q2Rk b - - 1 2	Both Kings in Check
+21	1B6/rB3Bqr/QB2r2k/Nn5R/qqBKbp1Q/1P1n4/3r1P2/bNN3n1 w - - 0 1	Both Kings in Check
+24	1BR2R2/2r4B/2Pp1n2/1Q3N1N/qB3pr1/Qbq1Qp2/b1N2k1n/1nR1K1R1 w - - 0 1	Adjacent Kings
+38	1q1R3R/1Nr3Q1/2K1Prp1/3NN2B/1N2rn1b/3nQ3/1b1BP1P1/nqBbk3 b - - 0 1	Both Kings in Check
+40	2b1NNNQ/4R3/1N1RK1n1/p1Rr3p/q1P1R1rN/b7/4knBP/1rn1r2Q b - - 0 1	Both Kings in Check
+46	1q4r1/2N1bR2/b2nBqN1/2Pr2Pr/Qbqp3R/6Bp/N1nk2rK/3B2B1 b - - 0 1	Side Not To Move in Check
+51	2q3r1/p1rR1b1Q/1RbqQN1B/8/Qn1RBp2/3n1k1q/r6b/2N1NKq1 w - - 0 1	Both Kings in Check
+56	2RNkQQ1/2Bn3P/1p2QB2/1PKn1N1n/r2R2n1/q1n1RB2/3p1bB1/3r2n1 b - - 0 1	Both Kings in Check
+61	rR1n1R2/rB6/2qRKpk1/nqQr2N1/n2QB2Q/2N3P1/b1b3nr/1b1N4 w - - 0 1	Both Kings in Check
+66	r1Q3bq/QR3p1k/3N4/1Pp3rp/1NbKqP1n/2RP1n2/qBB2r1n/2n5 w - - 0 1	Triple+ Check
+75	Bn2Q3/3P2B1/2N2pRB/2KQq2n/2R1r3/PRr1b1Q1/2qQNn2/2kN2nb b - - 0 1	Both Kings in Check
+86	1qQ4b/1P1RP1pN/1Rrn4/1K3qbB/1rBk2p1/pqnn2N1/8/bRRQ4 w - - 0 1	Triple+ Check
+94	Q3QBK1/1p3Bb1/1b1p1P1B/7N/1rb1nR2/Nn2NR2/kQ2N2b/Q1q1r1R1 w - - 0 1	Side Not To Move in Check
+99	3B2NK/1bQ1QR1Q/3PRqq1/1ppP4/RP2p3/4P2n/4q2r/1qkB1bNn b - - 0 2	Side Not To Move in Check
+105	1b1Rq1Nn/BbPpB2N/4KB1B/1n3Q1k/3Q2nr/4p3/1p1rPN2/r1R4r b - - 0 1	Both Kings in Check
+122	1k1R2r1/p5b1/1BpbB2R/3BNB2/r1Rn1r2/2PpRq2/2Qb1P1N/5rK1 w - - 0 1	Both Kings in Check
+155	1Nb3r1/q3qN2/4bPNq/3q1P2/1pBq1R2/3Q2P1/RB1b1r2/kK2q2R b - - 0 1	Adjacent Kings
+168	2R2Q2/N2PB1rK/rP2R1pB/q5pN/2q5/1BNP4/pb1Rnn2/B2B2kb b - - 0 1	Side Not To Move in Check
+175	3Rr1bb/p1B2n2/PNrb1R2/k2nQ1Kq/1nPPB2N/4q1pp/B7/r1B5 w - - 0 1	Triple+ Check
+190	2BrBB2/3P3Q/1r2qQ2/nQ5r/4BqrR/1PB1Rk1N/rP1r2N1/4nK2 w - - 0 1	Side Not To Move in Check
+193	2N1NbNR/R1Bp2R1/1N2n3/1rkQbR1r/1b2nB2/rK2N1q1/1bqP4/5Q2 w - - 0 1	Both Kings in Check
+196	1R2r3/1B1qB1QN/1npr4/3NRpb1/2Qkn2q/1Kb2R2/qrP1p1P1/B4q2 w - - 0 1	Both Kings in Check
+208	2R1b2B/R3QN1P/n1np4/1nkPKnN1/nr2Q1Q1/5B2/2rB4/1n1b1rRB b - - 0 1	Side Not To Move in Check
+211	2BQ3q/3R1P1B/q2r1Nb1/1bP1R1n1/B1bn2k1/2B1nb1B/N1P4N/rK4b1 w - - 0 1	Both Kings in Check
+215	K5N1/P1Bq3P/3R1npk/2Q5/3b1rr1/2NqPrP1/1pPn2n1/1BBR2bN w - - 0 1	Side Not To Move in Check
+217	1q2R3/KP2rBNr/1q2P3/P2QN2n/3rpnB1/3b3b/2b1N1R1/k2Qrq1r w - - 0 1	Both Kings in Check
+226	3nqK1Q/RQN4b/1Nbqr3/2Q2B2/1n3q1r/1p3Qq1/b1B1q1RR/r2k1b2 w - - 0 1	Both Kings in Check
+234	1qB1r2k/p1BR2K1/RQ2b2R/1RqB1B2/2n4p/N5n1/r2P1N2/2Nq1NN1 w - - 0 1	Adjacent Kings
+246	B7/2n2Q1p/2p1PQKn/RpR4n/1Bq3R1/Nqn1R1k1/2N4P/1rQ1bR1r w - - 0 1	Both Kings in Check
+251	2Qr2n1/b3q3/nr1k1P2/nN2B2R/Rn2Bp1r/1B3N2/1KP3NR/1Bb2Q2 w - - 0 1	Both Kings in Check
+257	Rnn3n1/b1N5/2RqPP2/4nQk1/1n1Qr3/K2Br3/4Q1Pb/Bb1NRr2 w - - 0 1	Side Not To Move in Check
+263	r2B2N1/Q2q2Bk/1Rr5/b7/1RnR1npP/q1p3qp/3QPP2/n1NK1R1b w - - 0 1	Illegal Opposing Pawn Budget
+267	3q4/qnn1bbK1/BrB1Q3/4Q3/1R2Rbkr/qN4BB/pR1p3r/3N2nq b - - 0 1	No Possible Last Move (1-ply retro)
+270	4Kq1n/2b4b/RbRp2N1/1n1B1bB1/2r4R/q2N1Rb1/4QPk1/Nq1rR3 b - - 0 1	Side Not To Move in Check
+272	Q1nr4/2N2n2/BQ3N2/r3bbK1/1rqn1Qp1/2rN2Rk/1p2P1b1/1r4Rq w - - 0 1	Both Kings in Check
+276	1rnN1Q1B/2n5/PP2p3/PrK1R3/1nk1qqB1/bb1n1q2/P2Q1P2/1Q1r4 b - - 0 1	Adjacent Kings
+278	5R1n/B2q1NkP/b1qpbP1N/2rB1NKb/1N4P1/rR1P2Pr/3B2n1/2q5 b - - 0 1	Illegal Capture-Promotion Budget
+283	b1rbn2k/p4R2/2pKN2P/1b2N2R/N1P2BP1/nB1q1p1b/3BQNr1/3N4 w - - 0 1	No Possible Last Move (1-ply retro)
+291	1RBn1QR1/2K3k1/N2bq2q/N3p2p/B1bn1BNr/P1B1r3/1p1rPn2/1n6 w - - 0 1	Both Kings in Check
+305	1Nn2q1K/7P/nbRB1r2/1BQ5/Pn1bQ1n1/n1Rq1n1N/1N2Nb2/2r1kb2 b - - 0 1	Side Not To Move in Check
+306	R2N4/R3QQRn/R2rr1bP/2pp2n1/3p1q2/2NP1B2/K1B4N/1Nnr1Qk1 b - - 0 1	Both Kings in Check
+351	q1QbB1Nr/1q2P2q/1N2Rq1K/1RB3P1/Q3Rn2/2b1q1b1/r2kP3/3q2Nn b - - 0 1	Side Not To Move in Check
+381	Q3N3/r2kb1qp/2B1Nb2/2qQrn1B/5BQN/bn1R4/5NQn/K3NbR1 w - - 0 1	Both Kings in Check
+397	Qrq1B3/3B1b1n/PPq3b1/2R1N1bN/1pR1QR1P/3Nr3/3K1R1k/rB1n4 w - - 0 1	Side Not To Move in Check
+410	R5nr/1p1n1B1Q/4b2q/2BR3K/kN2r1Q1/N3n3/np1b2Bq/qQBb2r1 b - - 0 1	Both Kings in Check
+416	1NN4q/QNn2q2/1B3kQP/nBK2P1P/Qr4b1/3rb3/2p1R1N1/nR2nq2 w - - 0 1	Both Kings in Check
+421	B1q2r2/1bKrN3/QPnBQ3/RR1r4/1qq1R2q/qn5N/bRB5/1R1k1n2 w - - 0 1	Both Kings in Check
+429	2Q2Qbq/1b3rQ1/q1NQ2p1/R2Q1Q1N/2q2p1N/3R3k/1RBr4/1bKQ2n1 b - - 0 1	Illegal Capture-Promotion Budget
+439	Q2n1N1R/2nR1QR1/4qq2/4n1R1/1B2r2P/b4B2/kNrQn2b/bK1R1rQ1 w - - 0 1	Adjacent Kings
+444	Q1n1B2Q/p2K3p/4Q3/P3bN2/k2Np1qQ/q2P2qN/2R2bNn/rBr4q w - - 0 1	Illegal Capture-Promotion Budget
+456	1n1Kqr2/QRB1Rn2/N2P2P1/2Rppb2/1P1N4/n2BB1b1/k4BP1/2r1N1q1 b - - 0 1	Side Not To Move in Check
+466	N3n2q/q3b2B/1BP1nBNr/1Q5b/b1Q2q2/1K2Pr2/1p1Rrk1R/nr3n2 b - - 0 1	Both Kings in Check
+467	1R1R4/1p1Ppp2/1q5B/2qQ1qr1/2PBnPb1/N5p1/bqQN3N/1n1K2kQ b - - 0 1	Both Kings in Check
+469	2rnBkbN/1r2Kr1q/4rR2/4Q1qr/2b5/B1NnQbN1/1nBP3r/2R1q3 b - - 0 1	Adjacent Kings
+477	1RNqr3/2kQrP2/p3pBbQ/1r3N2/Pp6/2n1Bp2/b1QKr2P/rr3n2 w - - 0 1	Both Kings in Check
+481	1B4Nn/B1n2rPr/qp2pB2/1P2rNb1/1Qk4n/2QP4/n2b1K1p/2nRN3 w - - 0 1	Side Not To Move in Check
+484	3BRbQ1/b2r1B2/1r3P1P/1Qqq1N2/3KR1q1/Pqbr2kQ/1B1n2n1/6rN b - - 0 1	Both Kings in Check
+491	1KRNr3/1B2rbpp/bqk5/bRb1n1R1/1b6/2N2N2/1n2R1PP/1qNB1Qq1 w - - 0 1	Side Not To Move in Check
+494	rKq1rR2/2nQbQ2/5p1B/1kqN3R/p6Q/3QRq1R/4NnN1/b2RB1N1 w - - 0 1	Both Kings in Check
+495	3Rrk2/Bpq1R1K1/1N1p2Rn/1rQq1Np1/1PB5/p2rbP2/P1nP2Pp/7N b - - 2 4	Adjacent Kings
+516	R2rRq1q/q2B1p2/b1RP2rK/n2k4/3q1NNb/1rnBQ2b/3R4/Qn2b3 w - - 0 1	Both Kings in Check
+520	1R2q3/NQQn1N1B/Bb4p1/r1k5/3QK1qQ/nQRQB1b1/bR4n1/r1N5 b - - 0 1	Both Kings in Check
+539	q2N3B/1bq1Q2N/rrNPB1pk/4R3/2n1R3/1KpQ1Q2/2qR3b/b1n1q1b1 b - - 0 1	Side Not To Move in Check
+541	2NNbBk1/P3RrBp/1P2b1q1/2R4b/2NQ1P1K/1BPn1Q1q/6B1/2nr2r1 w - - 0 1	Illegal Opposing Pawn Budget
+542	1q3bQq/3Bqq1r/n1qNrP2/nQ1r4/4Q1PN/rn5K/1kQ4b/1QB5 w - - 0 1	Side Not To Move in Check
+546	qr1bn3/1K2kQPP/3rN2n/2q4p/B1q2N2/1Rr1N1B1/5R1Q/n3Nbrr b - - 0 1	Both Kings in Check
+548	1k1Nq1R1/n5B1/1q1p4/b2RK1p1/Q4Q1b/b1nN2rp/Qn2brR1/r3R1B1 b - - 0 1	Side Not To Move in Check
+553	2b5/8/R2n1rr1/1R1kBn1b/Q1r1n3/NnQ2nrq/2Q1r1NQ/K1RBBQ2 b - - 0 1	Both Kings in Check
+562	2r2B2/b2q4/7n/pQpqqR1R/2N2RBb/rN1RP2P/1NP1K1N1/1bB1k3 b - - 0 1	Adjacent Kings
+571	2k1b1RR/3B1p1R/3PK2Q/4r2n/nr1QqB2/rPn2PBP/3Q2n1/1N1b2r1 b - - 0 1	Both Kings in Check
+591	1b1q4/NBK1Rr2/3B3Q/nQ1Rn2N/1Pr2p1Q/2N1b1rB/Q1krqQ2/1r6 w - - 0 1	Both Kings in Check
+603	N1Qn3b/b4K1Q/2bqp3/N1QP3R/7r/P5R1/1NBpQ1kB/r2RnbQ1 w - - 0 1	Both Kings in Check
+617	3n3r/Rp2PnQB/1Bb2Nb1/5nBN/2Q2B2/Q3qp1k/4b1K1/R1Br1b1q b - - 0 1	Adjacent Kings
+619	8/1qq1Bn1Q/1NPB1NnR/1rR2pPQ/2Kn1q1Q/4PQ1n/1r6/1q1qk3 w - - 0 1	Side Not To Move in Check
+622	1QNNR1BQ/p3Ppp1/1nN2b2/1b3n1b/2Kr3q/3r2r1/Pp1k4/1b2NR2 b - - 0 1	Side Not To Move in Check
+627	2Rr1r2/5b2/R1N5/p3brnK/RrnRBq1r/k1qBP3/Q1Q1N3/1B4bq w - - 0 1	Both Kings in Check
+634	Q2rQ3/Q1r5/1Bp4r/4Pqp1/7n/1pKpn2B/kQ1P1N2/q1Q1qnN1 b - - 0 1	No Possible Last Move (1-ply retro)
+640	6n1/1R1b1BbN/2b1B2p/qB2B3/R1npQ2r/1kpP2BN/QQ2q1Q1/5nK1 w - - 0 1	Side Not To Move in Check
+649	2Nnr3/P1k1n1QN/2BR1N2/1qPq1K2/1BR2Q1P/5r1b/1P1nqpNb/1Q6 w - - 0 1	Triple+ Check
+653	1QbQr3/1r5K/2npRnB1/qQ4N1/1r1N2q1/N1RBn2b/p1knqQ2/5Q2 w - - 0 1	Both Kings in Check
+654	3BNq2/3P2K1/bN3B1P/5nb1/qbrnQ2R/bQ2r3/1N1rR1qb/bb3k2 b - - 0 1	Side Not To Move in Check
+656	3k1B2/rRrnPr1q/1pq2B1P/nR3pp1/3N2P1/3bKQ1N/5Pb1/N3N1QB w - - 0 1	Side Not To Move in Check
+658	4B2k/RqppB1Q1/1b3p2/n3P2R/NNPR4/p4P2/1p1p2K1/nrB2QrB w - - 1 2	Both Kings in Check
+669	QkBKbNb1/1nBr4/2N3RP/2q3Pn/R3rb2/6Q1/3nPbn1/1qN1r2n b - - 0 1	Both Kings in Check
+672	1k3R2/P1N2B1n/1r1PQ2p/2N1R3/BN2B3/1n1rb1rn/q1N2qpN/q3K1b1 w - - 0 1	Both Kings in Check
+673	1k1RBB2/B4pP1/3p1Pp1/bN1R3q/1b4N1/1K1pBq2/5p2/RnqQ1R1b b - - 0 1	No Possible Last Move (1-ply retro)
+680	1R3b1B/1q2p2b/QBr2NQ1/Np3K1Q/2r1B1b1/b1R3n1/2r2n1R/1N2Qn1k w - - 0 1	Both Kings in Check
+684	1R1N4/p1k1RQb1/P1KN1rRB/1N2q2R/R3bPR1/2n3nr/1p2Q3/nb1n4 b - - 0 1	Adjacent Kings
+692	nq1rb3/3kN1br/B1K1Q3/2R4p/n2R1n2/1bN1rRN1/3pr1NQ/3NB2b b - - 0 1	Adjacent Kings
+693	2qn1BK1/3Bpb1N/r1k1Pq2/4b1p1/Nn1Pr3/1QqN1nR1/4n2P/r5bN w - - 0 1	Both Kings in Check
+696	2K2R1k/3r3R/1n3P1n/p2PR1PB/1N1Bq2b/4p1NR/1nr2r1r/1n3r1B b - - 0 1	Both Kings in Check
+701	r1B2N2/2R1r1B1/rrn3Rn/b2pB3/2n3qQ/Q1B3r1/3k2N1/rNKq2qb w - - 0 1	Adjacent Kings
+702	bq4BQ/3N4/nNN2R2/n2R2p1/k1r2N1n/2q3PQ/BR2K1Q1/rNR4r b - - 0 1	Illegal Promotion Budget Exceeded
+710	4R1N1/P5k1/1B2qQ1n/r2NBQpn/bq2prqb/3N4/1q4B1/br1KR1b1 b - - 0 1	Both Kings in Check
+712	n6R/k1KBQN2/Nr3br1/nQp1N2N/1r6/2QQ2Q1/2qr1qr1/b3RQB1 b - - 0 1	Side Not To Move in Check
+714	N1N2Brb/qbRn3Q/1pn1nB2/1b4p1/P6K/P1r1BQN1/2RBq3/6bk b - - 0 1	Both Kings in Check
+719	kBR3n1/R2nRp1r/1b1n4/qBBp2B1/br3R2/1rN3b1/2b1NB2/r5QK b - - 0 1	Both Kings in Check
+726	nn5N/1QRbKNr1/1P6/3r1r1Q/1QbR4/R1kqP3/6q1/qbR1q1Qq w - - 0 1	Side Not To Move in Check
+732	n1n5/1kqN1pRR/2BKnp2/1QQb3R/2P1P1qB/Nn3N1r/4q3/2rRb3 b - - 0 1	Both Kings in Check
+735	4N2q/1b3rp1/1N1QnNP1/R1p2N2/rN1QQ3/RpN1RKrb/4n3/5rBk b - - 0 1	Side Not To Move in Check
+746	K1b3Q1/1P1bQ1B1/rn1Q3n/1R3NrP/4k2R/1n1q1q2/N1R3n1/1bnb1rB1 b - - 0 1	Both Kings in Check
+751	k1B1b3/4r1B1/n1br1N2/K2nP2p/1b4qR/q3Ppq1/PrP2Pr1/4Qr1R w - - 0 1	Illegal White Pawn Capture Budget
+754	br2r2b/1r1QQ1B1/1rq2R2/4n1pk/1q1Q4/pQpK1nqP/P4qR1/1Q6 b - - 0 1	Side Not To Move in Check
+762	2k1n1nN/2R2R2/1bQr1PBK/2B1p3/4r2n/B1p1n3/N3bPpP/qnNQ4 w - - 0 1	Both Kings in Check
+771	b1kN2q1/N2N1KP1/7r/2R1nB2/N4P2/1bBRp1br/1NP2rB1/1q2Qnn1 w - - 0 1	Both Kings in Check
+777	n3k1NK/1NQ2bR1/1brr1bp1/n2B2B1/2P2nN1/bN3b2/2NrB1Rq/5b2 b - - 0 1	Side Not To Move in Check
+781	2nN4/R6N/1p1K1B1P/3rB1nq/3b1N1R/3qk1nn/b1B1QBBR/N1B1r3 b - - 0 1	Both Kings in Check
+785	1QKq2b1/PB3nb1/1RNR4/bb3qk1/1r1r2p1/1R4N1/4qN1B/qr1RR1n1 b - - 0 1	Side Not To Move in Check
+799	nN4q1/nrP4n/Q1N4q/2B4p/2R1pN2/nPKB2bn/kP1R1B2/2brb3 b - - 0 1	Illegal Opposing Pawn Budget
+805	2Q3Q1/r7/1pB2qRn/qkRNn2R/2B2bb1/rPBB1QN1/1n1Q4/q2rK3 w - - 0 1	Both Kings in Check
+810	5kB1/2p3N1/nb6/1RPp1b1p/6r1/QbRq3B/NKn2bR1/1Q1RRQQn w - - 0 1	Illegal Capture-Promotion Budget
+819	1N6/R1rr1Bbk/4b2n/N1Q5/R1qP1p2/2RPqnQ1/B3BK2/q1n2nbb b - - 0 1	Side Not To Move in Check
+821	2NbK3/1pBQn1q1/4p3/2N1PN1n/r1rN1n2/R3B3/1q4Pq/nr1bk1Rq w - - 0 1	Side Not To Move in Check
+824	4KQqR/PP2n2b/2q2P2/7B/2BNbqPR/n4qB1/nr2bk1r/2nN4 b - - 0 1	Both Kings in Check
+830	n1nr3r/1QP1N3/6q1/pNP5/Pkb1b3/PB1b1qn1/1B1Rr1n1/Br2r2K b - - 0 1	Both Kings in Check
+838	3rb3/2Bpb2N/3Bb2N/1n3Q1r/5KB1/R2r2Qq/nBRP1p1q/1R1Q1k1N w - - 0 1	Side Not To Move in Check
+851	2b1rQqQ/Q1R2KNP/R1bb3N/nB3Q2/2q3B1/pBB5/1nk5/rRb2N2 b - - 0 1	Both Kings in Check
+852	2N1r3/Rb3n1Q/q1kb4/1NbPKnPQ/4B1QR/Bb1qbQ2/8/1n1R1Nr1 w - - 0 1	Both Kings in Check
+856	RQ2nn1N/Q1Q1P3/b2R1r2/1RN1bq2/1q6/q3nkrp/B3pB2/2B1NB1K w - - 0 1	Side Not To Move in Check
+857	2nrn3/RN2P2P/n2PR2Q/1q3N2/r4r2/K1b1BRnB/N5Bk/b1N1r2b b - - 0 1	Side Not To Move in Check
+874	1n6/k3QN1r/B7/Nq2Pq1p/Q1r2PnP/5pRb/3RqB1q/1q1BQ1nK w - - 0 1	Both Kings in Check
+891	3Kqn1q/1RRbnP1q/b2p1N2/1PR4r/2B5/R1nPrkB1/1q1B4/2bq3N b - - 0 1	Side Not To Move in Check
+897	1b5r/R4bBn/1R1NnP2/1R1P3r/K1Q1b1B1/N1B2RP1/Bkn2P1b/q1b5 w - - 0 1	Side Not To Move in Check
+899	nBQq1rk1/2n2RB1/1pb3qB/N3pR2/5b1N/2p1P1n1/N2r1b1N/b2K1N2 b - - 0 1	Side Not To Move in Check
+902	1q2Knq1/1PQ1b3/8/Q1Q1q1kr/1pB1rN2/RRNq3R/p2n3P/2nNbB2 w - - 0 1	Illegal Opposing Pawn Budget
+906	1q1r3n/7B/b1R2P1q/3Qp1Qr/N2p1QKB/r7/1NN1bknR/q1NrN3 w - - 0 1	Both Kings in Check
+914	R5rq/3r4/p2bP1pP/NR2Nbq1/BnNn3Q/4Nnrr/KB2NP2/6k1 b - - 0 1	Both Kings in Check
+916	4r1Nr/3b4/P2pR2P/b1npr3/1Q2Bnp1/k2NPR2/q2qbK1q/B4nQ1 b - - 0 1	Both Kings in Check
+917	3N1Bqr/3p4/rpB2KbQ/3B3q/bN1b1BQr/B2n3p/2k1n2R/R3n1B1 b - - 0 1	Both Kings in Check
+918	1K1bnrRR/B1q1Q3/Q3bbrn/p2Q4/2r1k3/B2Rr2R/1n5Q/1b2B2R b - - 0 1	Both Kings in Check
+921	2B2B2/1R4r1/q1B2B2/1kPnN1r1/Q2n3R/KR1n2b1/rPbnb1N1/2rnQ3 b - - 0 1	Both Kings in Check
+922	5R1B/r3NRN1/p3Q3/1b1n4/k1NqrKb1/bnb3bQ/1n2N2R/3q1RN1 w - - 0 1	Triple+ Check
+927	B1K1k1r1/4n2N/4n3/b1RR3n/3RR3/R1r1BPpq/qpB3pB/3n2QN b - - 0 1	Side Not To Move in Check
+940	5B2/5RNN/b1p1r1pb/qrP1pn1B/B1Pk2Pn/R1P2b1K/3B2n1/2qQ2B1 b - - 0 1	No Possible Last Move (1-ply retro)
+945	1b1q4/2Bn3P/N1rQ1b1p/rnQK1nR1/2n2Br1/kN3q2/B3Bp1R/1n3R2 b - - 0 1	Both Kings in Check
+949	QK3NNr/N2p2P1/Nnr4n/n4qR1/bqb2R2/1k2qb2/p2B1B2/2B2NR1 w - - 0 1	Illegal Capture-Promotion Budget
+951	b1b2qrQ/1R2nNrN/N5Q1/1R1BknQ1/8/3nn1pr/q2K1Bb1/nR4r1 w - - 0 1	Both Kings in Check
+952	2R3Qb/2qQ2n1/B1NkK1Qr/1P3n1n/1nRB4/Q2nq2r/Q3R1bR/2n1N3 w - - 0 1	Adjacent Kings
+958	1Qb1RK1r/B2n2q1/bRp3QB/2pQNr1N/q3n3/5Nkp/B7/1Qq1q1N1 b - - 0 1	Both Kings in Check
+965	kB3nn1/q2R1Rr1/P1Rn4/2rQqN2/P5KR/N5R1/2b1bQr1/bB1R1N2 w - - 0 1	No Possible Last Move (1-ply retro)
+966	4B2N/b1pq1p1Q/5kBp/p1N3R1/PRQr1rp1/3n2Pn/1pNN4/B1bKb3 b - - 0 1	Illegal Capture-Promotion Budget
+967	1B1B3N/n2BRbnP/5NR1/nnRN1Nr1/3Q2R1/p5kq/KbN4r/4B3 b - - 0 1	Triple+ Check
+968	1r3nBr/qQ1BR3/2p1q1k1/1K1pQ2b/1N6/rpNP1qR1/1Prn3p/B1bB4 w - - 0 1	Both Kings in Check
+976	1bQ2NBB/1rr2Nb1/1Nb1q3/k3q1Nn/4PN1r/RN4n1/1n3QqQ/4RK2 b - - 0 1	Both Kings in Check
+978	2B2r2/n2Q1q1b/R4R2/P1q3RK/Q4k2/B2NrpBP/2bb4/qRBb2b1 b - - 0 1	Both Kings in Check
+981	qQ1r4/qQ2PqNb/5p2/5K1N/1kPN1QB1/2N5/QB2Rp1r/2Nnq1b1 b - - 0 1	Both Kings in Check
+982	2n1R3/Q2rN2q/Qn1rB3/n3N2Q/2Bq3Q/1RP1b1Bk/r2qNpK1/5R1b b - - 0 1	Adjacent Kings
+991	6n1/Brr1pR1R/bNNrq3/K6N/n2Qk2q/r1P2BB1/3q1qnb/2B4b b - - 0 1	No Possible Last Move (1-ply retro)
+993	r1r1KQ2/rN1p3Q/3B1R2/3qbq2/b2QN2k/P1rR3N/PqR5/2nB2nr b - - 0 1	Both Kings in Check

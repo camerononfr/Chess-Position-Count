@@ -1,0 +1,2 @@
+ranks sent=150 FENs returned=150
+legal picks: 30/30 match; random picks: 120/120 match; rows with tsv mult>1 among checked: 4

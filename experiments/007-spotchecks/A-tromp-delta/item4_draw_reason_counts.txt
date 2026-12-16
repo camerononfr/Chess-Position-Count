@@ -1,0 +1,3 @@
+10000 Counter({'illegal': 9677, 'unknown': 323})
+[('Both Kings in Check', 4286), ('Side Not To Move in Check', 1954), ('No Strictly Legal EP Capture', 1580), ('Adjacent Kings', 1038), ('Illegal Opposing Pawn Budget', 253), ('Triple+ Check', 245), ('Illegal Promotion Budget Exceeded', 128), ('Illegal Black Pawn Capture Budget', 68), ('Illegal White Pawn Capture Budget', 62), ('Illegal Capture-Promotion Budget', 36), ('No Possible Last Move (1-ply retro)', 11), ('Illegal Corner Bishop (wBh1 with wPg2)', 6), ('Illegal Corner Bishop (bBa8 with bPb7)', 4), ('Illegal Corner Bishop (bBh8 with bPg7)', 3), ('Illegal Corner Bishop (wBa1 with wPb2)', 3)]
+min m_delta 1

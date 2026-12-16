@@ -1,0 +1,16 @@
+{
+ "survivors": 323,
+ "m_full native": 78,
+ "m_full native == model": 78,
+ "m_cpr==0": 245,
+ "items": 449,
+ "items ranked+roundtrip ok": 95,
+ "items crash": 354,
+ "items bad roundtrip": 0,
+ "items unresolved": 0,
+ "mismatches vs 004 json": 0
+}
+legal survivors: 89
+legal with m_cpr>0 (m_full natively reported): 32
+legal with m_cpr==0: 57
+all survivors with m_cpr>0: 78  m_cpr==0: 245

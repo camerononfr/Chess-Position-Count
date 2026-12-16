@@ -1,0 +1,32 @@
+=== PART 1: ZERO-FALSE-EXCLUSION AUDIT (A2 + MODE B) ON 216,173 LEGAL POSITIONS ===
+  Tromp 1M #1 (Texel.out.94903)      n= 56011  fails(A2_ntm=0, ModeB_le4=0, ModeB_all=0)
+  Tromp 1M #2 (Texel.out.95544)      n= 56743  fails(A2_ntm=0, ModeB_le4=0, ModeB_all=0)
+  Pilot 1e7 S2 (s2_results.txt)      n=  2827  fails(A2_ntm=0, ModeB_le4=0, ModeB_all=0)
+  Pilot 1e7 23 (pass1_summary.txt)   n=    23  fails(A2_ntm=0, ModeB_le4=0, ModeB_all=0)
+  Pilot 10k (texel_final_out.txt)    n=   569  fails(A2_ntm=0, ModeB_le4=0, ModeB_all=0)
+  Tromp 100k Games                   n=100000  fails(A2_ntm=0, ModeB_le4=0, ModeB_all=0)
+SUBTOTAL D1 Proven-Legal: n=116173, fails=0 | GRAND TOTAL: n=216173, fails=0
+
+=== PART 2: FULL 1,000,000-DRAW EXACT HT MONTE CARLO CHECK (n=1000000, legal_hits=56011) ===
+  Metric                MC_HT_Mean          MC_SE       Exact_CPR   z-score
+  a2_o17_U            2.309001e+43     4.4906e+41    2.262018e+43    +1.05
+  a2_o17_S1           1.028356e+43     3.4440e+41    1.021881e+43    +0.19
+  a2_o17_S2           1.708981e+42     1.5186e+41    1.779184e+42    -0.46
+  a2_o17_B2           1.451543e+43     3.5810e+41    1.418055e+43    +0.94
+  a2_all18_B2         1.240444e+45     3.0614e+42    1.244939e+45    -1.47
+  mb_fail_U           3.813175e+44     1.7835e+42    3.800102e+44    +0.73
+  mb_fail_S1          1.689797e+44     1.3928e+42    1.673670e+44    +1.16
+  mb_fail_S2          2.828910e+43     6.2251e+41    2.860470e+43    -0.51
+  mb_fail_B2          2.406269e+44     1.4322e+42    2.412480e+44    -0.43
+  mb_pass_000_B2      9.853015e+44     2.7753e+42    9.895107e+44    -1.52
+  comb_036_B2         9.998169e+44     2.7932e+42    1.003691e+45    -1.39
+  base_033_B2         1.249018e+45     3.0700e+42    1.253379e+45    -1.42
+
+=== PART 3: ZERO-RANKER CONTROL-VARIATE VARIANCE REDUCTION ON 1M LEGAL INDICATOR ===
+  HT raw |L| est = 4.790819e+44 +/- 1.9781e+42 (1-sigma)
+  1-feat (033 local only: Z0)                   R2= 0.1938  VR= 1.240x  SE_ratio=0.8979
+  3-feat (033 Bonf-2: Z0, S1_000, S2_000)       R2= 0.3530  VR= 1.546x  SE_ratio=0.8044
+  4-feat (036 +ModeB: Z0, S1, S2, B2_fail)      R2= 0.4503  VR= 1.819x  SE_ratio=0.7414
+  5-feat (036 +ModeB +A2_o17: Z0..Z4)           R2= 0.4546  VR= 1.834x  SE_ratio=0.7385
+
+ELAPSED_SEC 6.359

@@ -1,0 +1,35 @@
+=== Settlement Reconciliation Report: pilot-1e7 (session 4) ===
+Run outdir (read-only): D:\tools\runs\pilot1e7 | seed=20261204 | chunks=100 | draws n=10,000,000 | pi=0.005
+Phase 1: survivors=831,706 (0.08317), stage1_illegal=267,680, candidates=564,026 (0.05640)
+Stage 2 checks: selected=2,851, raw_s2_illegal_lines_ignored_per_C25=0, replay_failures=0, replayed_all_auto=False
+
+--- AUTOMATIC-ONLY BASELINE (unmodified outdir; C25 rule enforced) ---
+  Stage-2 outcomes: legal=2,827, illegal=0, unknown=24
+  Primary (m_cpr + B_omit 6.64e+39 +- 8.8e+38) [ESTIMATED]:
+    unknowns illegal (low) : L = 4.784024e+44  SE = 1.0316e+42 (p1=6.251e+41 [36.71%], p2=8.207e+41 [63.29%], corr=8.80e+38 [0.0001%])  CI95 = [4.763805e+44, 4.804244e+44]
+    unknowns legal   (high): L = 4.823586e+44  SE = 6.2749e+41 (p1=6.275e+41, p2=0.000e+00)  CI95 = [4.811287e+44, 4.835884e+44]
+    95% interval covering both: [4.763805e+44, 4.835884e+44] (full width 1.5067% of L, half-width +- 0.7533%, 0.11x narrower than Osterlund)
+    relative variance per draw (phase 1, high/low): 16.9234 / 17.0732
+  Tromp convention (m_full + B 8.18e+39) [ESTIMATED]: L_low=4.784012e+44, L_high=4.823573e+44, interval=[4.763792e+44, 4.835872e+44]
+  Benchmark comparisons:
+    vs Osterlund (texel/doc/numlegal.md) (4.823692e+44): low -0.8223%, high -0.0022% (inside 95% interval: True)
+    vs Tromp 2M (C7 corrected) (4.822011e+44): low -0.7878%, high +0.0327% (inside 95% interval: True)
+    vs Pilot 1e7 settled (C23) (4.823004e+44): low -0.8082%, high +0.0121% (inside 95% interval: True)
+
+Settlement manifest verified: C:\Users\eljay\Music\Chess Positions\experiments\040-post-run-checklist\pilot1e7_settled_unknowns.json (SHA-256 915f213540b20a57...; 23 legal proofs replayed in python-chess [0 null moves], 1 independently verified illegality certificates, 0 kept unknown)
+
+--- SETTLED PRIMARY ESTIMATE (automatic + verified settled_unknowns.json) ---
+  Stage-2 outcomes: legal=2,850, illegal=1, unknown=0
+  Primary (m_cpr + B_omit 6.64e+39 +- 8.8e+38) [ESTIMATED]:
+    unknowns illegal (low) : L = 4.823004e+44  SE = 6.3016e+41 (p1=6.275e+41 [99.15%], p2=5.803e+40 [0.85%], corr=8.80e+38 [0.0002%])  CI95 = [4.810653e+44, 4.835355e+44]
+    unknowns legal   (high): L = 4.823004e+44  SE = 6.3016e+41 (p1=6.275e+41, p2=5.803e+40)  CI95 = [4.810653e+44, 4.835355e+44]
+    95% interval covering both: [4.810653e+44, 4.835355e+44] (full width 0.5122% of L, half-width +- 0.2561%, 0.31x narrower than Osterlund)
+    relative variance per draw (phase 1, high/low): 16.9270 / 16.9270
+  Tromp convention (m_full + B 8.18e+39) [ESTIMATED]: L_low=4.822992e+44, L_high=4.822992e+44, interval=[4.810641e+44, 4.835342e+44]
+  Benchmark comparisons:
+    vs Osterlund (texel/doc/numlegal.md) (4.823692e+44): -0.0143% (-0.11 own SE, -0.10 combined SE; inside 95% CI: True)
+    [EXPLORATORY / SECONDARY] IVW pooled with Osterlund (consistent |z|<2): L = 4.823631e+44  SE = 1.8837e+41  CI95 = [4.819938e+44, 4.827323e+44] (+- 0.0765%; weights ours=0.089, ost=0.911; caveat: shared Texel Stage-1 lineage, C11/C12 bound <= 1.65e+40)
+    vs Tromp 2M (C7 corrected) (4.822011e+44): +0.0206% (+0.16 own SE, +0.06 combined SE; inside 95% CI: True)
+    vs Pilot 1e7 settled (C23) (4.823004e+44): -0.0000% (-0.00 own SE, -0.00 combined SE; inside 95% CI: True)
+
+Mandatory Stage-1 caveat (CLAIMS C11/C12): Stage-1 texelutil illegal verdicts are trusted; joint 95% upper bound on C9/C10/C12(b) false-rejection bias is <= 1.65e+40 (<= 0.0034% of L; point estimate 0).

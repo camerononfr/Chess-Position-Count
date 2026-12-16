@@ -1,0 +1,6 @@
+sample_10k_stage0.tsv identical
+edeb1061c9e298e6530deef3a7f5cf48695cce206539eca66c71e41233e79af4 *009-pilot-10k/sample_10k_stage0.tsv
+edeb1061c9e298e6530deef3a7f5cf48695cce206539eca66c71e41233e79af4 *007-spotchecks/F-pilot-10k/stage0_rerun/sample_10k_stage0.tsv
+survivors.fen identical
+ba5f5e10ab7a5e341cc912c6a208b64620d8f3b30fc10a939e72c7cdd0bff04d *009-pilot-10k/survivors.fen
+ba5f5e10ab7a5e341cc912c6a208b64620d8f3b30fc10a939e72c7cdd0bff04d *007-spotchecks/F-pilot-10k/stage0_rerun/survivors.fen

@@ -1,0 +1,19 @@
+=== STRIDED 50k DIAGNOSTIC (n=50000, 0.591s) ===
+BASE_033                                1.242099e+45  ( +0.00%)
+C5b_minFileCap                          1.211224e+45  ( -2.49%)
+C5d_minFileCap + promOpenFiles          1.211224e+45  ( -2.49%)
+C9_nonWB_cover                          1.198047e+45  ( -3.55%)
+C9_cover + C5d_mfcProm (1-king!)        1.170383e+45  ( -5.77%)
+PURE_PAWN_N3a (1-king!!)                9.520408e+44  (-23.35%)
+B2_k_loc<=1                             9.952380e+44  (-19.87%)
+B2 + C9_cover + C5d_mfcProm             9.386889e+44  (-24.43%)
+B2 + PURE_PAWN_N3a                      7.663072e+44  (-38.31%)
+
+caps distribution in 033 (share of base, and pure_N3a cut inside bucket):
+  caps= 2: share=  0.03%  n3a_cut=  0.03% of base (100.0% of bucket)
+  caps= 3: share=  4.80%  n3a_cut=  3.76% of base (78.3% of bucket)
+  caps= 4: share= 65.23%  n3a_cut= 19.05% of base (29.2% of bucket)
+  caps= 5: share= 26.91%  n3a_cut=  0.52% of base (1.9% of bucket)
+  caps= 6: share=  2.84%  n3a_cut=  0.00% of base (0.0% of bucket)
+  caps= 7: share=  0.18%  n3a_cut=  0.00% of base (0.0% of bucket)
+  caps= 8: share=  0.01%  n3a_cut=  0.00% of base (0.0% of bucket)

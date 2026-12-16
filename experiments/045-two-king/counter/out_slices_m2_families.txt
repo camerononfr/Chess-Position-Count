@@ -1,0 +1,11 @@
+=== BATCH m2_b2off_gates START (n=3, resume=False) ===
+[RUN] m2_sub_bck_b2off :: --subcase - k 0 --b2 off --ma on
+SUBCASE (- ,k ,noEP) b2=0 ma=1 pairs=57 mult=1 | no_ma=908857416655742060776026142800357972606424 | with_ma=745251311272342499838299849032628638046796 | s1=117.345s s2=16.866s
+[DONE] m2_sub_bck_b2off wall=134.53s
+[RUN] m2_sk_a1_nr_b2off :: --sk a1 --ray off --b2 off --ma on
+SK_FAMILY_NONRAY sk=a1 n_sK=60 b2=0 ma=1 | R0=28462665081954909320010761915509015092103962 | R0A=23198768959816193498174759273647459533495432 | s1=59.858s s2=17.957s
+[DONE] m2_sk_a1_nr_b2off wall=77.95s
+[RUN] m2_sk_d4_nr_b2off :: --sk d4 --ray off --b2 off --ma on
+SK_FAMILY_NONRAY sk=d4 n_sK=55 b2=0 ma=1 | R0=10474210169350545378678651924872947832223046 | R0A=8573464065309482524729848412407621606032804 | s1=428.444s s2=25.852s
+[DONE] m2_sk_d4_nr_b2off wall=454.43s
+=== BATCH m2_b2off_gates COMPLETE total_wall=666.91s ===

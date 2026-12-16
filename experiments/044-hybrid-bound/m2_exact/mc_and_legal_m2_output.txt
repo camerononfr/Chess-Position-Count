@@ -1,0 +1,28 @@
+=== PART 1: ZERO-FALSE-EXCLUSION AUDIT ACROSS ALL KNOWN-LEGAL CORPORA ===
+CORPUS Tromp_1M_1_Texel94903        N=  56011 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS Tromp_1M_2_Texel95544        N=  56743 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS pilot1e7_s2_results          N=   2827 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS pilot1e7_022_pass1           N=     23 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS pilot10k_009_final           N=    569 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS pilot10k_010_newly_solved    N=      4 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS deltaU_004_C6_EP_legals      N=     89 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS Tromp_100k_LegalFENs         N= 100000 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+CORPUS 003_edge_proof_games         N=      5 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+TOTAL  ALL_9_CORPORA                N= 216271 | fail: BC=0 R0=0 R0A=0 R1=0 R2=0 (all32: R1=0 R2=0) parse_err=0
+
+=== PART 2: 1M TROMP HORVITZ-THOMPSON AGREEMENT CHECK (sortedRnd1mFENs) ===
+N_1M=1000000  bad_m_cpr=0
+SET                        RAW_HITS      HT_ESTIMATE         HT_SE |        EXACT_REF REL_DIFF  Z_SCORE
+UR_BC_HEAD                   606651     5.269735e+45    4.2791e+42 |     5.277601e+45  -0.149%   -1.84
+UR_LOCAL_HEAD                233274     2.025940e+45    3.6898e+42 |     2.030499e+45  -0.225%   -1.24
+D1_R_BC                      606651     5.191307e+45    4.2369e+42 |     5.199515e+45  -0.158%   -1.94
+D1_R_0_LOCAL                 233274     1.993529e+45    3.6412e+42 |     1.998302e+45  -0.239%   -1.31
+D1_R_0A_LOCAL_MODEA          190650     1.628665e+45    3.3795e+42 |     1.634301e+45  -0.345%   -1.67
+D1_R_1_EXACT_NTM             141981     1.210992e+45    2.9988e+42 |     1.215563e+45  -0.376%   -1.52
+D1_R_2_EXACT_NTM_MODEA       115098     9.812718e+44    2.7402e+42 |     9.852772e+44  -0.407%   -1.46
+D1_R_1_ALL32                 140962     1.202579e+45    2.9902e+42 |                -        -        -
+D1_R_2_ALL32                 114299     9.747071e+44    2.7323e+42 |                -        -        -
+D1_CASE000_R0                230589     1.971328e+45    3.6273e+42 |     1.976445e+45  -0.259%   -1.41
+D1_CASE000_R1                139296     1.188791e+45    2.9761e+42 |     1.193707e+45  -0.412%   -1.65
+D1_CASE000_R2                113001     9.639674e+44    2.7194e+42 |     9.682405e+44  -0.441%   -1.57
+ELAPSED_SEC 14.997

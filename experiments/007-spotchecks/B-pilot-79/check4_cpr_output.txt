@@ -1,0 +1,2 @@
+ranks sent=97 FENs returned=97
+all: 97/97 match; random-50 subset: 50/50; legal subset: 50/50

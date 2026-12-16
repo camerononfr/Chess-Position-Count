@@ -1,0 +1,203 @@
+# Verified 2025-2026 Literature Survey Log (Experiment 028)
+Date: 2026-12-06 UTC
+Scope: Newer (2025-2026) work on counting/bounding/estimating legal chess positions, retrograde legality, proof games, exact endgame/chess position counts, and related board-game state-space estimation.
+Integrity rule: Every source cited below was directly fetched and read in this session via public read-only APIs/HTTP GET (`curl.exe` / Python `urllib` / `search_web` discovery followed by primary-source verification). Read-depth tags:
+- `FULL`: Full primary text (arXiv HTML, webpage, forum thread, or local repo file) read directly.
+- `ABSTRACT`: Primary abstract read directly from arXiv API / OpenAlex / Crossref.
+- `API`: Complete structured metadata/records retrieved directly from GitHub REST API, arXiv Atom API, OEIS JSON API, Crossref REST API, or OpenAlex REST API.
+- `LOCAL`: Local read-only clone under `external/` (`external/texel` @ `b1883f8`, `external/ChessPositionRanking` @ `e7882b7`).
+- `SUMMARY`: Search-engine summary only (never cited as verified fact without primary check).
+
+================================================================================
+1. SEARCH QUERIES EXECUTED (2026-12-06 UTC)
+================================================================================
+
+A. Web discovery (`search_web`):
+1. `"RetroChessBench" Pricope 2026 chess retrograde`
+2. `"Capture-Quiet Decomposition" chess positions 2026`
+3. `"2604.06189" OR "Ishii" "Tanaka" shogi state space 2026`
+4. `"number of legal chess positions" OR "legal chess positions" 2025 OR 2026 arXiv OR ICGA OR talkchess`
+5. `"Gourion" "2112.09386" OR "chess diagrams without promotion" 2025 OR 2026`
+6. `"retrograde" "proof game" chess solver SAT OR SMT OR CSP OR "legality" 2024 OR 2025 OR 2026`
+7. `"ICGA Journal" 2025 OR 2026 chess positions OR retrograde OR tablebase OR "state space"`
+8. `site:talkchess.com "number of legal chess positions" OR "numlegal" OR "A083276" OR "NULP" 2025 OR 2026`
+9. `site:arxiv.org "Capture-Quiet Decomposition"`
+10. `site:arxiv.org "RetroChessBench"`
+11. `site:arxiv.org "state-space complexity" OR "state space complexity" 2025 OR 2026`
+12. `"A083276" "a(12)" OR "12 plies" chess positions 2024 OR 2025 OR 2026`
+
+B. Direct Primary API Queries (all HTTP 200 unless noted):
+- arXiv Atom API (`https://export.arxiv.org/api/query`):
+  * `id_list=2604.06189,2409.00129,2112.09386` (HTTP 200, 3 entries)
+  * `search_query=all:RetroChessBench&max_results=5` (HTTP 200, 1 entry: 2610.39341v1)
+  * `search_query=all:"Capture-Quiet+Decomposition"&max_results=5` (HTTP 200, 1 entry: 2604.07907v1)
+  * `search_query=(ti:chess+OR+abs:chess)+AND+(all:"legal+positions"+OR+all:"state-space+complexity"+OR+all:"proof+game"+OR+all:retrograde)&sortBy=submittedDate&sortOrder=descending&max_results=15` (HTTP 200, 8 entries)
+  * `search_query=all:"state-space+complexity"+OR+all:"number+of+legal+positions"&sortBy=submittedDate&sortOrder=descending&max_results=15` (HTTP 200, 15 entries)
+  * `search_query=(ti:chess+OR+abs:chess)+AND+(all:tablebase+OR+all:endgame+OR+all:perft+OR+all:"upper+bound")&sortBy=submittedDate&sortOrder=descending&max_results=12` (HTTP 200, 12 entries)
+  * `search_query=(all:shogi+OR+all:xiangqi+OR+all:"game+of+go"+OR+all:chess)+AND+(all:"legal+positions"+OR+all:"reachable+positions"+OR+all:"monte+carlo"+AND+all:positions)&sortBy=submittedDate&sortOrder=descending&max_results=12` (HTTP 200, 12 entries)
+  * `search_query=all:retrograde+AND+all:chess&sortBy=submittedDate&sortOrder=descending&max_results=12` (HTTP 200, 3 entries)
+  * `id_list=2605.20243` (HTTP 200, 1 entry)
+- GitHub REST API (`https://api.github.com/...`):
+  * `peterosterlund2/texel`: issues/10, issues/10/comments, commits (15), issues (all, 9 total), commits 265c55f51e, 0c13851f54, 89dc7dae8f (saved raw in `upstream_github_20261206.txt` and `upstream_tromp_ep_20261206.txt`)
+  * `tromp/ChessPositionRanking`: commits (15), issues (all, 15), commit e7882b74f4, issues #927, #928, #929 + comments (saved raw in `upstream_github_20261206.txt` and `upstream_tromp_ep_20261206.txt`)
+  * `DanielGourion/ChessDiagrams`: commits (5) (HTTP 200)
+- OEIS JSON API (`https://oeis.org/search?q=id:<ID>&fmt=json`):
+  * `A083276`, `A318266`, `A048987`, `A089957` (all HTTP 200)
+- Crossref REST API (`https://api.crossref.org/...`):
+  * `journals/1389-6911/works?filter=from-pub-date:2025-01-01&rows=50&sort=published&order=desc` (ICGA Journal print ISSN, HTTP 200, 26 items)
+  * `journals/2468-2438/works?filter=from-pub-date:2025-01-01&rows=50&sort=published&order=desc` (ICGA Journal online ISSN, HTTP 200, same 26 items)
+  * `works/10.1177/13896911251392420` (Jon Edwards ICGA Nov 2025, HTTP 200)
+- OpenAlex REST API (`https://api.openalex.org/...`):
+  * Search 2025-2026 works matching `"legal chess positions" OR "chess diagrams" OR "retrograde chess" OR "proof game" chess` (HTTP 200)
+  * Search 2025-2026 works matching `"state-space complexity" chess OR shogi OR xiangqi OR go` (HTTP 200)
+  * Citation checks (`filter=cites:<WID>,publication_year:2024-2026`) for Gourion 2022 (`W4200635198`), Steinerberger 2014 (`W2032242296`), McDonagh 2022 (`W4221144743`), Brunner et al. 2020 (`W3093427046` & `W3114223494`), Ishii & Tanaka Minishogi 2024 (`W4402135941` / `W4403746864`)
+  * Work record `W7225594107` (AIIDE 2026 Shogi reverse generation, HTTP 200)
+- Direct HTML fetches (`curl.exe`, HTTP 200):
+  * `https://arxiv.org/html/2604.06189v2` (Ishii & Tanaka 2026 Shogi v2, 410,588 B)
+  * `https://arxiv.org/html/2604.07907v1` (Pavlov Apr 2026 CQD, 144,178 B)
+  * `https://arxiv.org/html/2610.39341v1` (Pricope Oct 2026 RetroChessBench, 307,125 B)
+  * `https://arxiv.org/html/2608.14762v1` (Yim Aug 2026 max chess game length, 158,870 B)
+  * `https://arxiv.org/html/2503.01850v1` (Hwang et al. Feb 2025 algebraic board games, 231,784 B)
+  * `https://talkchess.com/viewtopic.php?t=86785` (Österlund Sep 2026 thread, 34,052 B)
+  * `https://kirill-kryukov.com/chess/nulp/` (Kryukov NULP page, HTTP 200)
+- Note on DBLP: `https://dblp.org/db/journals/icga/index.html` returned HTTP 202 (empty challenge/rate-limit response); not bypassed; ICGA Journal 2025-2026 coverage was instead obtained completely via the official Crossref REST API (HTTP 200, 26 items).
+
+================================================================================
+2. VERIFIED PRIMARY SOURCES (2025-2026)
+================================================================================
+
+--------------------------------------------------------------------------------
+[S1] Peter Österlund (texel) — 2026 estimate, commits, TalkChess, GitHub Issue #10
+- URLs:
+  * https://github.com/peterosterlund2/texel (HEAD b1883f8ddf, 2026-09-19T22:26:54Z)
+  * https://github.com/peterosterlund2/texel/issues/10
+  * https://talkchess.com/viewtopic.php?t=86785 (posts p=997798, p=997826, p=997829)
+- Read status: `LOCAL` (`doc/numlegal.md`, `doc/17_illegal.txt`, `lib/texelutillib/pg/proofgamefilter.cpp`) + `API` (`upstream_github_20261206.txt`, `upstream_tromp_ep_20261206.txt`) + `FULL` (TalkChess t=86785, all 3 posts).
+- Verified facts:
+  * Estimate (Sep 2026): N_legal = 4.823692e44, SD = 1.974e41, 95% CI [4.819822e44, 4.827561e44] (±0.0802%), from N_space = 2 * 3969 * 2^62 * 2^30 * 5^30 * 6 ≈ 2.19645e53, N1 = 2,745,567,271,070,740 draws, 60,538,165 FENs -> 6,030,640 stage-1 candidates, N2 = 100,000 -> 99,983 legal + 17 manually proven illegal (`doc/17_illegal.txt`).
+  * TalkChess t=86785 has exactly 3 posts (2026-09-26 to 2026-09-27: Österlund announcement, Ajedrecista question on N factors, Österlund explanation of 3969 = non-adjacent king+castling placements and 6 = max 5 EP files + none). Zero replies after 2026-09-27 as of 2026-12-06.
+  * GitHub Issue #10 (`camerononggg`, opened 2026-12-04T13:27:35Z, state `open`): reports C9 (missing EP predecessor, `proofgame.cpp:149,180`) and C10 (unforced irreversible capture assumed, `proofgamefilter.cpp:279`). Comment ID 7438524486 by `peterosterlund2` at 2026-12-05T13:10:27Z confirms both are bugs, confirms 2M sample is unaffected, and states he will check his `rndfen` sample before pushing fixes. No new commits pushed after `b1883f8ddf` as of 2026-12-06 UTC.
+  * Notable Aug-Sep 2026 commits verified via API:
+    - `265c55f51e` (2026-08-25): fixed ~1% `rndfen` underestimate bug in `app/texelutil/posgen.cpp` (incorrect blocked mask with black e2 pawn).
+    - `0c13851f54` (2026-08-29): cached `ProofKernel::PawnColumn` init (+44% faster `rndfen`, already in `b1883f8`).
+    - `89dc7dae8f` (2026-09-01): added proof-kernel node limit in filter mode (`8 * (1ULL << 30)` = 8.59e9 nodes at `proofgamefilter.cpp:299`, which throws `NotImplementedError("aborted")` -> `unknown:`).
+  * `doc/17_illegal.txt` (LOCAL, read all 17 lines): **14/17** (`#1–#3, #6–#10, #12–#17`) explicitly combine finite proof-kernel enumeration ("All proof kernels contain..." / "no proof kernel contains...") with exact square-rank / trapped-piece / piece-routing contradictions (matching our Position #13 in C23), while **3/17** (`#4, #5, #11`) do not cite proof kernels and are direct local promotion + rook-routing obstructions (`#5` and `#11` C1-style corner-bishop promotion + rook routing; `#4` e8-promotion + rook routing). All 18 (`17` Österlund + `#13`) are amenable to a combined kernel + local-routing solver.
+
+--------------------------------------------------------------------------------
+[S2] John Tromp (`tromp/ChessPositionRanking`) — 2026 EP count fix & open issues
+- URLs:
+  * https://github.com/tromp/ChessPositionRanking (HEAD `e7882b74f4`, 2026-09-29T16:22:42Z)
+  * Issues #927, #928, PR #929
+- Read status: `LOCAL` + `API` (`upstream_github_20261206.txt`, `upstream_tromp_ep_20261206.txt`).
+- Verified facts:
+  * Commit `e7882b74f4` (2026-09-29, `+20/-6` in `src/CountChess.hs` only) updates CountChess total to 8727878536878208144190883427864082859392620550.
+  * Issues #927 (MichaelSpece, 2026-08-11), #928 (MichaelSpece, 2026-08-11), and PR #929 (iQodeIT, 2026-08-12) remain `open` with no new activity since 2026-09-29; `Ranking.hs` and `README.md` remain unchanged as of 2026-12-06 UTC.
+
+--------------------------------------------------------------------------------
+[S3] Sotaro Ishii & Tetsuro Tanaka (2026) — Shogi State-Space Complexity (v2!)
+- Citation: S. Ishii, T. Tanaka, "High-Precision Estimation of the State-Space Complexity of Shogi via the Monte Carlo Method", arXiv:2604.06189v2 [cs.AI], submitted 2026-02-24, revised v2 2026-10-03.
+- URL: https://arxiv.org/html/2604.06189v2 (also https://arxiv.org/abs/2604.06189v2)
+- Read status: `FULL` (all sections 1-6 + Appendix A read directly from HTML).
+- Verified facts (NOTE: updates Session 3's v1 SUMMARY figures!):
+  * Position definition: `(side to move, board, pieces in hand)`, canonicalized by 180-deg colour swap (Black to move only) AND horizontal reflection (`p <= Hflip(p)`). Theorem 1 proves both symmetries preserve reachability (via KK mutual reachability).
+  * Candidate space `P_K` (K-canonical positions, ranked/unranked via Kreher-Stinson):
+    - Shogi: `|P_K| = 80880932079767835177773204009328769812438521503800714936366945233084532` (≈ 8.09e70).
+    - Mini Shogi: `|P_K| = 16014219505238849250` (≈ 1.60e19).
+  * Sample & Results (v2 — note Session 3's v1 summary had `(6.5506 ± 0.0033)e68`; v2 has updated numbers):
+    - Shogi: n = 5,000,000,000 samples (56 processes, ~131 h on Threadripper 2990WX, Python + modified C++ YaneuraOu; dual-verified on 500M samples using pure Python with exact match). Filter funnel (Table 1): 5,000,000,000 -> 4,945,063,843 canonical -> 187,220,063 pawn placement -> 58,981,117 opponent king not in check -> 40,491,613 reachable (`p_hat = 8.0983e-3`, 3-sigma CI `(8.0983 ± 0.0038)e-3`).
+    - Shogi estimate (v2): **`(6.5500 ± 0.0031) × 10^68`** (3-sigma CI; 95% / 1.96-sigma relative half-width = `±0.0309%`, ~2.6x narrower than Österlund's `±0.0802%`). Without horizontal-reflection canonicalization: `≈ 1.31 × 10^69`.
+    - Mini Shogi: n = 100,000,000 -> 14,849,198 reachable -> **`(2.3780 ± 0.0017) × 10^18`** (3-sigma CI).
+  * Key methodological insights:
+    - Uses **Greedy Best-First Search** (Algorithm 1, `H(p) = 10 N(p) + 10 P(p) + D(p)`) rather than optimal A*, because reachability needs *any* path, not a shortest path. Median `E/L = 1.07` (95th pct `1.43`, max `< 3`) in Shogi.
+    - Searches backward to the **mutually-reachable goal set** of King-King-only (KK) positions (Theorems 2-4, proved in Appendix A); works for drop games (Shogi, Crazyhouse, Bughouse), NOT directly for orthodox chess (no drops).
+    - Every single one of the `18,489,504` unreachable Shogi positions entering reverse search terminated in <= 3 plies (`0: 18,488,938; 1: 480; 2: 83; 3: 3; >=4: 0`, Table 2), yielding 0 unknowns and 0 memory overflows.
+    - Uses plain uniform sampling (no stratification, importance sampling, or two-stage subsampling).
+
+--------------------------------------------------------------------------------
+[S4] Daniel Gourion (2022; arXiv v2 Jan 2025) — No-Promotion Chess Diagrams
+- Citation: D. Gourion, "An upper bound for the number of chess diagrams without promotion", ICGA J. 44(2) (2022), doi:10.3233/ICG-220210; arXiv:2112.09386v2 (16 Jan 2025).
+- URLs: https://arxiv.org/abs/2112.09386, https://github.com/DanielGourion/ChessDiagrams
+- Read status: `API` (arXiv API + GitHub commits API + OpenAlex citation query checked 2026-12-06; full text previously read in Session 3 `notes/literature-counting.md`).
+- Verified facts:
+  * No v3 after 2025-01-16; no GitHub commits after 2024-09-04 (`9734a7918a`).
+  * OpenAlex shows only 3 citing works in 2024-2026 (Tetris RL, nuclear control rods, 2026 SBGames puzzle composition) — ZERO published follow-up improving the 3.7422e37 bound, extending pawn classes to promotions, or sampling the no-promotion space.
+
+--------------------------------------------------------------------------------
+[S5] Alexander Pavlov (Apr 2026) — Capture-Quiet Decomposition (CQD)
+- Citation: A. Pavlov, "Capture-Quiet Decomposition: A Verification Theorem for Chess Endgame Tablebases" (arXiv Atom API / abstract title; HTML body heading prints "Capture-Quiet Decomposition for Chess Endgame Verification: A Correctness Theorem with Empirical Validation on 517 Endgames"), arXiv:2604.07907v1 [cs.AI], 9 Apr 2026.
+- URL: https://arxiv.org/html/2604.07907v1
+- Read status: `FULL` (all sections 1-8 + References read directly from HTML).
+- Verified facts:
+  * Proves Theorem 7 (CQD): a WDL tablebase labeling of an N-piece endgame E is correct iff (1) terminal positions match checkmate/stalemate, (2) capture/promotion positions are consistent with verified (N-1)-piece sub-models (Anchoring Lemma 6, breaking trivial all-draw fixpoints), and (3) quiet positions satisfy retrograde consistency within E.
+  * Exhaustively validated on 517 3-6 piece endgames (35 3-4 piece, 110 5-piece, 372 6-piece) via Rust + Python CEGAR decision trees + residual tables, matching full retrograde violation counts everywhere.
+  * Position counts in Table 1 (e.g. KQvK = 47,136; KRvK = 51,044; KPvK = 42,538; 3-4 piece subset = 42,036,972) are static tablebase positions (no reachability from start, no castling/EP) — confirming C20 still holds in Dec 2026 (no published exact D1-reachable count for k >= 3).
+  * Relevance to our project: (i) structural analogy to our `D1(3)` / `D1(4)` reachability certification (quiet-move internal BFS + capture/promotion boundary transitions), and (ii) cites Stone, Sturtevant, & Schaeffer (IJCAI 2025, arXiv:2411.09089) "Set-based retrograde analysis" ("setrograde"), a potential technique for future `D1(5)` scaling.
+
+--------------------------------------------------------------------------------
+[S6] Tidor-Vlad Pricope (Oct 2026) — RetroChessBench
+- Citation: T.-V. Pricope, "RetroChessBench: A Benchmark for Reconstructing and Proving Chess Histories", arXiv:2610.39341v1 [cs.LG], 29 Oct 2026.
+- URL: https://arxiv.org/html/2610.39341v1
+- Read status: `FULL` (Sections 1-11 + References + Appendix A read directly from HTML).
+- Verified facts:
+  * 12-task LLM retrograde benchmark drawn from StrateGems Nos. 52-58 (7 exact-length proof games of 35-60 plies, 4 unique suffixes of 5-40 plies, 1 two-alternative last-move task).
+  * Evaluates GPT 6 Astra High: 2/24 correct final answers without code (14.75% mean terminal reward) and 6/24 with code execution (27.19% mean reward; only 1/8 full-credit unique-suffix proofs with code; 5/10 analytical responses in each condition contain an identified false inference).
+  * No new position-counting, upper-bound, or algorithmic retrograde legality method (explicitly notes specialist solvers like Labelle's `Jacobi` already solve proof games).
+  * Relevance to our project: documents concrete LLM retrograde reasoning failure modes (Section 8: applying king safety to wrong time step, mistaking temporary locks for permanent obstructions, treating a non-minimal witness as an impossibility bound) — reinforcing why our post-big-run manual illegality proofs (~9-18 hard positions) must be backed by exhaustive programmatic verification and positive controls (as done for Position #13 in C23/V-K1). Also points to Motwani et al. (ICML 2026) LongCoT reverse-chess task and StrateGems Nos. 52-58 as potential soundness test diagrams.
+
+--------------------------------------------------------------------------------
+[S7] Junyeop Yim (Aug 2026) — Maximum Chess Game Length under 2023 FIDE Laws
+- Citation: J. Yim, "The maximum length of a chess game under the 2023 FIDE Laws", arXiv:2608.14762v1 [math.GM], 14 Aug 2026.
+- URL: https://arxiv.org/html/2608.14762v1
+- Read status: `FULL` (all sections 1-5 + References read directly from HTML).
+- Verified facts:
+  * Proves Theorem 1.1: maximum legal game length under 2023 FIDE Laws (75-move + 5-fold repetition + dead position) is exactly `17,697` plies (closing the 2-ply gap 17,698-17,699 left by Murphy 2020), using origin-pair pawn-capture invariants (`P - C_p <= 88`, `K <= 118`, switch count `S >= 3`).
+  * Relevance: adjacent 2026 combinatorial chess theorem (game length, not position count).
+
+--------------------------------------------------------------------------------
+[S8] Hironori Taniai & Hidetsugu Irie (AIIDE 2026) — Neural Legal-Projected Reverse Generation (Shogi)
+- Citation: H. Taniai, H. Irie, "Reconstructing Plausible Game Histories via Legal-Projected Reverse Generation: A Shogi Case Study", Proc. AIIDE 2026, vol. 22(1), doi:10.1609/aiide.v22i1.43597.
+- URL: https://api.openalex.org/works/W7225594107
+- Read status: `ABSTRACT` (full abstract retrieved from OpenAlex API).
+- Verified facts:
+  * Combines rule-based legal predecessor generation with a transformer ranker + iterative widening beam search (up to 20,000 expansions) to roll back recorded shogi positions to the start (96.8% / 75.5% / 76.9% from moves 40 / 80 / 100; >70% from moves 120-160).
+  * Relevance: adjacent neural-guided reverse search for proof games; targets *plausible human game* histories rather than uniform random high-promotion positions (and cannot certify illegality).
+
+--------------------------------------------------------------------------------
+[S9] ICGA Journal 2025-2026 Complete Publication Audit (Crossref API)
+- URLs:
+  * https://api.crossref.org/journals/1389-6911/works?filter=from-pub-date:2025-01-01&rows=50&sort=published&order=desc
+  * https://api.crossref.org/journals/2468-2438/works?filter=from-pub-date:2025-01-01&rows=50&sort=published&order=desc
+- Read status: `API` (all 26 items from Feb 2025 through Nov 2026 retrieved; plus abstract of Jon Edwards Nov 2025 via `works/10.1177/13896911251392420`).
+- Verified facts:
+  * **CONFIRMED ABSENT**: Zero articles on chess position counting, upper bounds, legal position estimation, or retrograde legality published in ICGA Journal in 2025-2026.
+  * Adjacent board-game solving items in 2025-2026: Misère Connect Four Solved (Jun 2025), Mijnlieff Solved (Jun 2025), Strongly Solving PYLOS (Nov 2025), Solving 6x6 Breakthrough (Feb 2026), Strongly Solving 2048 4x3 (Feb 2026), Push-1 Is PSPACE-Complete (MIT Hardness Group / Brunner & Chung, Aug 2026), Strongly Solving Royal Game of Ur (Oct 2026), CG 2026 Conference Report (Nov 2026). Jon Edwards (Nov 2025, "Chess: Toward a Methodological Solution of Chess") is about correspondence chess with engines/databases, not state-space counting (`ABSTRACT`).
+
+--------------------------------------------------------------------------------
+[S10] OEIS (`A083276`, `A318266`, `A048987`, `A089957`) & Kryukov NULP
+- URLs:
+  * https://oeis.org/search?q=id:A083276&fmt=json (and A318266, A048987, A089957)
+  * https://kirill-kryukov.com/chess/nulp/
+- Read status: `API` (OEIS JSON) + `FULL` (NULP main page, HTTP 200).
+- Verified facts (as of 2026-12-06 UTC):
+  * `A083276` (distinct chess positions after n plies, strict EP): last modified 2021-03-09, still stops at `a(11) = 726,155,461,002` (**no `a(12)` published**).
+  * `A318266` (static-legal symmetry-reduced positions by piece count) & Kryukov NULP (`Updated on 2025-03-05`): still stops at 8 men (`38,176,306,877,748,245`; total <= 8 men = `38,603,956,906,065,185`), static legality only (no reachability).
+  * `A048987` (perft / games after n plies): still stops at `a(15) = 2,015,099,950,053,364,471,960`; comment added 2026-06-02 (Greathouse) noting Labelle's `a(17697)` is the last term.
+  * `A089957` (uniquely realizable positions after n plies): unchanged since 2017-01-08, stops at `a(11) = 1,994,236,773`.
+
+--------------------------------------------------------------------------------
+[S11] Other Checked 2025-2026 Works Confirmed Non-Competing / Tangential
+- `arXiv:2503.01850v1` (Hwang et al., Feb 2025, "Computational and Algebraic Structure of Board Games", `FULL` §§1-5 read): matrix-operator view of Xi Gua Qi / Go / chess moves; no position counts or bounds.
+- `arXiv:2605.20243v1` (Adams et al., May 2026, "God numbers for Graphs, Games and Groups", `ABSTRACT`): game-graph diameter / minimax depth; cites Steinerberger but gives no chess position counts.
+- OpenAlex 2024-2026 citation audits on Gourion 2022 (3 cites), Steinerberger 2014 (8 cites), McDonagh 2022 (0 cites), Brunner et al. 2020 (4 cites: Solo Chess complexity 2024/2025, Xiangqi King chasing 2026, RetroChessBench 2026): **zero** new papers improving chess position counts, bounds, or automated legality checkers.
+
+================================================================================
+3. SUMMARY CONCLUSION OF 2025-2026 LITERATURE CHECK
+================================================================================
+1. No 2025-2026 publication supersedes Österlund (Sep 2026, 4.823692e44 ± 0.0802%) for legal chess position estimation.
+2. No 2025-2026 publication supersedes our proven bishop-colour upper bound (5.2776e45, C16+C19) or Gourion's no-promotion diagram bound (3.7422e37, v2 Jan 2025).
+3. No 2025-2026 publication provides an exact D1-reachable few-man count for k >= 3 (Pavlov Apr 2026 uses static tablebase counts; Kryukov NULP & A318266 remain static; A083276 still stops at ply 11).
+4. The most relevant methodological developments in 2025-2026 are:
+   - Ishii & Tanaka (arXiv:2604.06189v2, Oct 2026): updated Shogi estimate `(6.5500 ± 0.0031)e68` via 5e9 Kreher-Stinson samples + Greedy Best-First Search to a mutually-reachable KK goal set + dual-implementation verification.
+   - Pavlov (arXiv:2604.07907v1, Apr 2026) & Stone et al. (IJCAI 2025, arXiv:2411.09089): Capture-Quiet Decomposition and set-based retrograde analysis for endgame verification.
+   - Pricope (arXiv:2610.39341v1, Oct 2026): RetroChessBench documenting concrete LLM retrograde proof pitfalls (motivating machine-checked certificates for hard unknowns).
+   - Taniai & Irie (AIIDE 2026): neural-ranked legal-projected reverse generation for plausible Shogi histories.

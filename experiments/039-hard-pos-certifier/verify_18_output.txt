@@ -1,0 +1,20 @@
+verify_cert.py: total=18 verified_illegal=18 unknown=0 failed=0 elapsed=288.885s
+--------------------------------------------------------------------------------------------------------------
+[    #0] PASS |  33699.1 ms | KERNEL_EXHAUSTION verified (Independently exhausted 4152 kernels (671648 nodes), 0 survivors; C++==Python=4152 kernels exact match) | 4R1b1/p1Npb2k/3Bqp2/Q2R1PP1/Pr2B1pn/N2NpQQb/K5Pq/8 w - -
+[    #1] PASS |   6615.9 ms | KERNEL_EXHAUSTION verified (Independently exhausted 408 kernels (157586 nodes), 0 survivors; C++==Python=408 kernels exact match) | 2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/bPP1nQ2/4QrR1 w - -
+[    #2] PASS |   1839.5 ms | KERNEL_EXHAUSTION verified (Independently exhausted 72 kernels (30840 nodes), 0 survivors; C++==Python=72 kernels exact match) | 3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nR1/3Q2P1/NKb2PPk/R2Nr1n1 b - -
+[    #3] PASS |   3366.3 ms | KERNEL_EXHAUSTION verified (Independently exhausted 132 kernels (68672 nodes), 0 survivors; C++==Python=132 kernels exact match) | 8/2Q3P1/1BNNpb1n/np2bNRK/1r1b2bN/2q3P1/kPprPP2/4r2R w - -
+[    #4] PASS |      0.3 ms | Layer 1 verified: sealed WB@e8 traps BR@e7 | 2NRB3/1b1prp1q/1p2p1Qb/1r2P1N1/2b1N1PK/1k4nb/1Q1R2rN/B4B2 b - -
+[    #5] PASS |      0.3 ms | Layer 1 verified: sealed BB@a1 traps WR@a2 | B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/RP6/bN1kb1r1 b - -
+[    #6] PASS |   5246.9 ms | KERNEL_EXHAUSTION verified (Independently exhausted 216 kernels (95655 nodes), 0 survivors; C++==Python=216 kernels exact match) | n4R2/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -
+[    #7] PASS | 175883.9 ms | KERNEL_EXHAUSTION verified (Independently exhausted 5160 kernels (3882861 nodes), 0 survivors; C++==Python=5160 kernels exact match) | 3Qq1Qn/B4n2/1Q1rP1p1/1N1bq2n/KR1b1b2/5P2/3P1NPN/1bkb1r2 w - -
+[    #8] PASS |   1026.6 ms | KERNEL_EXHAUSTION verified (Independently exhausted 48 kernels (28691 nodes), 0 survivors; C++==Python=48 kernels exact match) | b5n1/NPnR1q1p/K1p5/Np2k3/Q2pB2b/1Np2r1P/5n2/rBR1rr1R w - -
+[    #9] PASS |  14391.0 ms | KERNEL_EXHAUSTION verified (Independently exhausted 1080 kernels (373412 nodes), 0 survivors; C++==Python=1080 kernels exact match) | QQ5Q/3ppbQr/B3Np2/1N1P2b1/1r2k3/Q3bNK1/qb1r1RP1/2B3B1 b - -
+[   #10] PASS |   1009.9 ms | KERNEL_EXHAUSTION verified (Independently exhausted 48 kernels (19113 nodes), 0 survivors; C++==Python=48 kernels exact match) | qbB2n2/qbp1r1q1/Rp4kb/2Q3N1/5R2/pP3r1r/1R1R1p2/2NRBK1Q b - -
+[   #11] PASS |      0.3 ms | Layer 1 verified: sealed WB@h8 traps WR@h7 | Q1KBkq1B/1N1nr1pR/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -
+[   #12] PASS |   1179.8 ms | KERNEL_EXHAUSTION verified (Independently exhausted 48 kernels (27253 nodes), 0 survivors; C++==Python=48 kernels exact match) | 4bB1b/b1pq3r/1pR2B2/1bN1bpqr/Rq3k2/1Q2RPRn/1P1Q3K/1N6 w - -
+[   #13] PASS |    847.6 ms | KERNEL_EXHAUSTION verified (Independently exhausted 48 kernels (22059 nodes), 0 survivors; C++==Python=48 kernels exact match) | 1qk1B3/b1p2ppB/1b2bBpR/1p4qN/1R1P2n1/1BK2r1N/N6r/2NQn3 w - -
+[   #14] PASS |  33299.1 ms | KERNEL_EXHAUSTION verified (Independently exhausted 960 kernels (949574 nodes), 0 survivors; C++==Python=960 kernels exact match) | 4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1R1/nqP5/1BkB2Bn w - -
+[   #15] PASS |   4864.2 ms | KERNEL_EXHAUSTION verified (Independently exhausted 408 kernels (103983 nodes), 0 survivors; C++==Python=408 kernels exact match) | q2b1n1q/1pN2b2/b1nr1q2/1P1qqRB1/kpQ1N3/rnR1RB2/4K1P1/N7 w - -
+[   #16] PASS |   1075.8 ms | KERNEL_EXHAUSTION verified (Independently exhausted 72 kernels (23333 nodes), 0 survivors; C++==Python=72 kernels exact match) | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1bB/Nb1R2P1/1K4Nk b - -
+[   #17] PASS |   4518.4 ms | RETRO_1PLY verified (1/complete C9-safe preds: bn1Rb1k1/r1n3pq/BB1pRqPb/2P2Bp1/QQ1P3N/3Q2b1/6Q1/2K4N b - - -> KERNEL_EXHAUSTION verified (Independently exhausted 312 kernels (109001 nodes), 0 survivors; C++==Python=312 kernels exact match)) | bn1Rb1k1/r1n3pq/BB1pRqPb/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -

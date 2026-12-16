@@ -1,0 +1,233 @@
+2026-12-04 17:18:36 start/resume: pilot-1e7 (session 4) seed 20261204, 100 chunks x 100000 draws
+2026-12-04 17:18:36 phase 1: 100 of 100 chunks to do
+2026-12-04 17:18:39 gen c000000 done in 2.9 s
+2026-12-04 17:18:44 gen c000001 done in 5.0 s
+2026-12-04 17:19:07 s1 c000000: 8307 survivors, 2694 illegal, 5613 candidates, 252 thread-s
+2026-12-04 17:19:11 gen c000002 done in 4.6 s
+2026-12-04 17:19:23 s1 c000001: 8236 survivors, 2657 illegal, 5579 candidates, 228 thread-s
+2026-12-04 17:19:28 gen c000003 done in 4.8 s
+2026-12-04 17:20:01 s1 c000002: 8410 survivors, 2713 illegal, 5697 candidates, 321 thread-s
+2026-12-04 17:20:06 gen c000004 done in 4.8 s
+2026-12-04 17:20:17 s1 c000003: 8410 survivors, 2751 illegal, 5659 candidates, 283 thread-s
+2026-12-04 17:20:22 gen c000005 done in 4.9 s
+2026-12-04 17:20:33 s1 c000004: 8106 survivors, 2569 illegal, 5537 candidates, 256 thread-s
+2026-12-04 17:20:39 gen c000006 done in 5.2 s
+2026-12-04 17:21:11 s1 c000005: 8335 survivors, 2635 illegal, 5700 candidates, 283 thread-s
+2026-12-04 17:21:15 gen c000007 done in 4.7 s
+2026-12-04 17:21:31 s1 c000006: 8307 survivors, 2688 illegal, 5619 candidates, 260 thread-s
+2026-12-04 17:21:36 gen c000008 done in 4.8 s
+2026-12-04 17:21:51 s1 c000007: 8254 survivors, 2653 illegal, 5601 candidates, 285 thread-s
+2026-12-04 17:21:56 gen c000009 done in 4.9 s
+2026-12-04 17:22:10 s1 c000008: 8296 survivors, 2715 illegal, 5581 candidates, 251 thread-s
+2026-12-04 17:22:15 gen c000010 done in 5.0 s
+2026-12-04 17:22:53 s1 c000009: 8392 survivors, 2657 illegal, 5735 candidates, 310 thread-s
+2026-12-04 17:22:56 gen c000011 done in 3.0 s
+2026-12-04 17:22:56 s1 c000010: 8308 survivors, 2683 illegal, 5625 candidates, 261 thread-s
+2026-12-04 17:23:01 gen c000012 done in 5.3 s
+2026-12-04 17:23:45 s1 c000011: 8266 survivors, 2685 illegal, 5581 candidates, 326 thread-s
+2026-12-04 17:23:49 gen c000013 done in 4.0 s
+2026-12-04 17:24:01 s1 c000012: 8222 survivors, 2620 illegal, 5602 candidates, 296 thread-s
+2026-12-04 17:24:06 gen c000014 done in 5.0 s
+2026-12-04 17:24:34 s1 c000013: 8479 survivors, 2740 illegal, 5739 candidates, 319 thread-s
+2026-12-04 17:24:39 gen c000015 done in 5.0 s
+2026-12-04 17:25:05 s1 c000014: 8185 survivors, 2582 illegal, 5603 candidates, 361 thread-s
+2026-12-04 17:25:10 gen c000016 done in 5.0 s
+2026-12-04 17:25:38 start/resume: pilot-1e7 (session 4) seed 20261204, 100 chunks x 100000 draws
+2026-12-04 17:25:38 phase 1: 85 of 100 chunks to do
+2026-12-04 17:26:12 s1 c000015: 8349 survivors, 2725 illegal, 5624 candidates, 58 thread-s
+2026-12-04 17:26:14 gen c000017 done in 2.8 s
+2026-12-04 17:26:15 s1 c000016: 8271 survivors, 2690 illegal, 5581 candidates, 222 thread-s
+2026-12-04 17:26:20 gen c000018 done in 5.1 s
+2026-12-04 17:27:11 s1 c000017: 8189 survivors, 2603 illegal, 5586 candidates, 386 thread-s
+2026-12-04 17:27:15 gen c000019 done in 4.0 s
+2026-12-04 17:27:57 s1 c000018: 8328 survivors, 2772 illegal, 5556 candidates, 331 thread-s
+2026-12-04 17:28:03 gen c000020 done in 6.8 s
+2026-12-04 17:28:04 s1 c000019: 8174 survivors, 2630 illegal, 5544 candidates, 380 thread-s
+2026-12-04 17:28:15 gen c000021 done in 11.0 s
+2026-12-04 17:29:27 s1 c000020: 8508 survivors, 2729 illegal, 5779 candidates, 529 thread-s
+2026-12-04 17:29:40 gen c000022 done in 12.7 s
+2026-12-04 17:29:50 s1 c000021: 8458 survivors, 2721 illegal, 5737 candidates, 516 thread-s
+2026-12-04 17:30:05 gen c000023 done in 14.8 s
+2026-12-04 17:31:53 s1 c000022: 8345 survivors, 2781 illegal, 5564 candidates, 851 thread-s
+2026-12-04 17:32:02 gen c000024 done in 9.3 s
+2026-12-04 17:32:19 s1 c000023: 8356 survivors, 2692 illegal, 5664 candidates, 762 thread-s
+2026-12-04 17:32:32 gen c000025 done in 13.5 s
+2026-12-04 17:33:58 s1 c000024: 8282 survivors, 2663 illegal, 5619 candidates, 816 thread-s
+2026-12-04 17:34:15 gen c000026 done in 17.1 s
+2026-12-04 17:35:12 s1 c000025: 8245 survivors, 2626 illegal, 5619 candidates, 998 thread-s
+2026-12-04 17:35:26 gen c000027 done in 14.6 s
+2026-12-04 17:36:20 s1 c000026: 8304 survivors, 2670 illegal, 5634 candidates, 769 thread-s
+2026-12-04 17:36:27 gen c000028 done in 7.0 s
+2026-12-04 17:36:28 s1 c000027: 8355 survivors, 2734 illegal, 5621 candidates, 476 thread-s
+2026-12-04 17:36:35 gen c000029 done in 7.6 s
+2026-12-04 17:37:17 s1 c000028: 8336 survivors, 2720 illegal, 5616 candidates, 482 thread-s
+2026-12-04 17:37:23 gen c000030 done in 6.0 s
+2026-12-04 17:37:46 s1 c000029: 8358 survivors, 2709 illegal, 5649 candidates, 402 thread-s
+2026-12-04 17:37:58 gen c000031 done in 12.1 s
+2026-12-04 17:38:40 s1 c000030: 8212 survivors, 2641 illegal, 5571 candidates, 510 thread-s
+2026-12-04 17:39:04 gen c000032 done in 23.2 s
+2026-12-04 17:39:21 s1 c000031: 8184 survivors, 2531 illegal, 5653 candidates, 464 thread-s
+2026-12-04 17:39:31 gen c000033 done in 9.3 s
+2026-12-04 17:41:15 s1 c000032: 8346 survivors, 2644 illegal, 5702 candidates, 612 thread-s
+2026-12-04 17:41:23 gen c000034 done in 7.7 s
+2026-12-04 17:41:23 s1 c000033: 8139 survivors, 2637 illegal, 5502 candidates, 392 thread-s
+2026-12-04 17:41:32 gen c000035 done in 8.2 s
+2026-12-04 17:42:11 s1 c000034: 8435 survivors, 2682 illegal, 5753 candidates, 487 thread-s
+2026-12-04 17:42:20 gen c000036 done in 8.8 s
+2026-12-04 17:43:08 s1 c000035: 8389 survivors, 2581 illegal, 5808 candidates, 580 thread-s
+2026-12-04 17:43:17 gen c000037 done in 8.8 s
+2026-12-04 17:44:16 s1 c000036: 8374 survivors, 2620 illegal, 5754 candidates, 653 thread-s
+2026-12-04 17:44:24 gen c000038 done in 8.1 s
+2026-12-04 17:44:24 s1 c000037: 8263 survivors, 2714 illegal, 5549 candidates, 342 thread-s
+2026-12-04 17:44:33 gen c000039 done in 8.3 s
+2026-12-04 17:45:59 s1 c000038: 8328 survivors, 2766 illegal, 5562 candidates, 637 thread-s
+2026-12-04 17:46:05 gen c000040 done in 6.4 s
+2026-12-04 17:46:06 s1 c000039: 8405 survivors, 2739 illegal, 5666 candidates, 346 thread-s
+2026-12-04 17:46:14 gen c000041 done in 7.5 s
+2026-12-04 17:47:06 s1 c000040: 8277 survivors, 2664 illegal, 5613 candidates, 571 thread-s
+2026-12-04 17:47:15 gen c000042 done in 8.8 s
+2026-12-04 17:48:05 s1 c000041: 8345 survivors, 2665 illegal, 5680 candidates, 440 thread-s
+2026-12-04 17:48:12 gen c000043 done in 6.7 s
+2026-12-04 17:48:13 s1 c000042: 8324 survivors, 2651 illegal, 5673 candidates, 403 thread-s
+2026-12-04 17:48:21 gen c000044 done in 7.8 s
+2026-12-04 17:51:52 s1 c000043: 8316 survivors, 2660 illegal, 5656 candidates, 753 thread-s
+2026-12-04 17:52:01 gen c000045 done in 8.7 s
+2026-12-04 17:52:01 s1 c000044: 8360 survivors, 2717 illegal, 5643 candidates, 368 thread-s
+2026-12-04 17:52:15 gen c000046 done in 13.5 s
+2026-12-04 17:55:55 s1 c000045: 8324 survivors, 2612 illegal, 5712 candidates, 615 thread-s
+2026-12-04 17:56:01 gen c000047 done in 6.5 s
+2026-12-04 17:56:02 s1 c000046: 8320 survivors, 2717 illegal, 5603 candidates, 455 thread-s
+2026-12-04 17:56:15 gen c000048 done in 13.0 s
+2026-12-04 17:56:49 s1 c000047: 8309 survivors, 2697 illegal, 5612 candidates, 422 thread-s
+2026-12-04 17:57:06 gen c000049 done in 16.0 s
+2026-12-04 17:57:15 s1 c000048: 8302 survivors, 2623 illegal, 5679 candidates, 409 thread-s
+2026-12-04 17:57:32 gen c000050 done in 16.8 s
+2026-12-04 17:58:12 s1 c000049: 8249 survivors, 2680 illegal, 5569 candidates, 582 thread-s
+2026-12-04 17:58:29 gen c000051 done in 17.1 s
+2026-12-04 18:01:13 s1 c000050: 8353 survivors, 2707 illegal, 5646 candidates, 670 thread-s
+2026-12-04 18:01:20 gen c000052 done in 7.4 s
+2026-12-04 18:09:59 stage 1: batch D:/tools/runs/pilot1e7\s1\tmp_c000051\b00006.in failed (rc=4294967295); running its 200 positions one by one
+2026-12-04 18:10:05 start/resume: pilot-1e7 (session 4) seed 20261204, 100 chunks x 100000 draws
+2026-12-04 18:10:05 phase 1: 49 of 100 chunks to do
+2026-12-04 18:10:12 gen c000053 done in 6.8 s
+2026-12-04 18:10:21 gen c000054 done in 8.9 s
+2026-12-04 18:10:32 gen c000055 done in 10.3 s
+2026-12-04 18:10:42 gen c000056 done in 10.2 s
+2026-12-04 18:28:27 s1 c000051: 8377 survivors, 2657 illegal, 5720 candidates, 1102 thread-s
+2026-12-04 18:28:30 gen c000057 done in 2.7 s
+2026-12-04 18:28:30 s1 c000052: 8346 survivors, 2665 illegal, 5681 candidates, 0 thread-s
+2026-12-04 18:28:36 gen c000058 done in 6.1 s
+2026-12-04 18:28:37 s1 c000053: 8371 survivors, 2742 illegal, 5629 candidates, 407 thread-s
+2026-12-04 18:28:42 gen c000059 done in 5.9 s
+2026-12-04 18:28:43 s1 c000054: 8260 survivors, 2745 illegal, 5515 candidates, 379 thread-s
+2026-12-04 18:28:48 gen c000060 done in 5.2 s
+2026-12-04 18:28:48 s1 c000055: 8416 survivors, 2736 illegal, 5680 candidates, 367 thread-s
+2026-12-04 18:28:53 gen c000061 done in 5.4 s
+2026-12-04 18:28:54 s1 c000056: 8263 survivors, 2674 illegal, 5589 candidates, 390 thread-s
+2026-12-04 18:28:59 gen c000062 done in 5.5 s
+2026-12-04 18:29:00 s1 c000057: 8345 survivors, 2599 illegal, 5746 candidates, 289 thread-s
+2026-12-04 18:29:05 gen c000063 done in 5.3 s
+2026-12-04 18:29:30 s1 c000058: 8378 survivors, 2637 illegal, 5741 candidates, 267 thread-s
+2026-12-04 18:29:35 gen c000064 done in 4.9 s
+2026-12-04 18:30:01 s1 c000059: 8226 survivors, 2627 illegal, 5599 candidates, 268 thread-s
+2026-12-04 18:30:06 gen c000065 done in 4.9 s
+2026-12-04 18:39:04 s1 c000060: 8221 survivors, 2602 illegal, 5619 candidates, 901 thread-s
+2026-12-04 18:39:07 gen c000066 done in 2.9 s
+2026-12-04 18:39:08 s1 c000061: 8307 survivors, 2716 illegal, 5591 candidates, 315 thread-s
+2026-12-04 18:39:16 gen c000067 done in 8.0 s
+2026-12-04 18:39:16 s1 c000062: 8266 survivors, 2644 illegal, 5622 candidates, 226 thread-s
+2026-12-04 18:39:23 gen c000068 done in 6.8 s
+2026-12-04 18:39:23 s1 c000063: 8225 survivors, 2691 illegal, 5534 candidates, 248 thread-s
+2026-12-04 18:39:29 gen c000069 done in 6.4 s
+2026-12-04 18:39:29 s1 c000064: 8297 survivors, 2641 illegal, 5656 candidates, 278 thread-s
+2026-12-04 18:39:36 gen c000070 done in 6.4 s
+2026-12-04 18:39:36 s1 c000065: 8385 survivors, 2592 illegal, 5793 candidates, 453 thread-s
+2026-12-04 18:39:45 gen c000071 done in 9.3 s
+2026-12-04 18:42:22 s1 c000066: 8166 survivors, 2603 illegal, 5563 candidates, 725 thread-s
+2026-12-04 18:42:25 gen c000072 done in 2.9 s
+2026-12-04 18:42:25 s1 c000067: 8348 survivors, 2669 illegal, 5679 candidates, 333 thread-s
+2026-12-04 18:42:31 gen c000073 done in 5.2 s
+2026-12-04 18:42:31 s1 c000068: 8474 survivors, 2727 illegal, 5747 candidates, 272 thread-s
+2026-12-04 18:42:37 gen c000074 done in 6.1 s
+2026-12-04 18:42:37 s1 c000069: 8112 survivors, 2644 illegal, 5468 candidates, 295 thread-s
+2026-12-04 18:42:43 gen c000075 done in 5.8 s
+2026-12-04 18:42:43 s1 c000070: 8333 survivors, 2716 illegal, 5617 candidates, 327 thread-s
+2026-12-04 18:42:49 gen c000076 done in 5.6 s
+2026-12-04 18:42:49 s1 c000071: 8300 survivors, 2691 illegal, 5609 candidates, 338 thread-s
+2026-12-04 18:42:54 gen c000077 done in 5.6 s
+2026-12-04 18:43:21 s1 c000072: 8385 survivors, 2691 illegal, 5694 candidates, 366 thread-s
+2026-12-04 18:43:26 gen c000078 done in 5.6 s
+2026-12-04 18:43:42 s1 c000073: 8379 survivors, 2758 illegal, 5621 candidates, 361 thread-s
+2026-12-04 18:43:48 gen c000079 done in 5.5 s
+2026-12-04 18:44:01 s1 c000074: 8474 survivors, 2680 illegal, 5794 candidates, 325 thread-s
+2026-12-04 18:44:06 gen c000080 done in 5.0 s
+2026-12-04 18:44:43 s1 c000075: 8304 survivors, 2665 illegal, 5639 candidates, 336 thread-s
+2026-12-04 18:44:49 gen c000081 done in 5.8 s
+2026-12-04 18:45:17 s1 c000076: 8514 survivors, 2770 illegal, 5744 candidates, 339 thread-s
+2026-12-04 18:45:22 gen c000082 done in 5.4 s
+2026-12-04 18:46:07 s1 c000077: 8300 survivors, 2662 illegal, 5638 candidates, 361 thread-s
+2026-12-04 18:46:13 gen c000083 done in 5.8 s
+2026-12-04 18:46:13 s1 c000078: 8337 survivors, 2668 illegal, 5669 candidates, 310 thread-s
+2026-12-04 18:46:18 gen c000084 done in 5.2 s
+2026-12-04 18:46:20 s1 c000079: 8191 survivors, 2677 illegal, 5514 candidates, 292 thread-s
+2026-12-04 18:46:26 gen c000085 done in 5.5 s
+2026-12-04 18:51:02 s1 c000080: 8250 survivors, 2630 illegal, 5620 candidates, 625 thread-s
+2026-12-04 18:51:06 gen c000086 done in 3.0 s
+2026-12-04 18:51:06 s1 c000081: 8236 survivors, 2642 illegal, 5594 candidates, 299 thread-s
+2026-12-04 18:51:11 gen c000087 done in 5.3 s
+2026-12-04 18:51:11 s1 c000082: 8323 survivors, 2587 illegal, 5736 candidates, 300 thread-s
+2026-12-04 18:51:17 gen c000088 done in 5.9 s
+2026-12-04 18:51:17 s1 c000083: 8320 survivors, 2704 illegal, 5616 candidates, 272 thread-s
+2026-12-04 18:51:23 gen c000089 done in 5.6 s
+2026-12-04 18:57:22 s1 c000084: 8199 survivors, 2719 illegal, 5480 candidates, 797 thread-s
+2026-12-04 18:57:25 gen c000090 done in 2.8 s
+2026-12-04 18:57:25 s1 c000085: 8339 survivors, 2633 illegal, 5706 candidates, 262 thread-s
+2026-12-04 18:57:31 gen c000091 done in 5.3 s
+2026-12-04 18:57:31 s1 c000086: 8492 survivors, 2755 illegal, 5737 candidates, 366 thread-s
+2026-12-04 18:57:36 gen c000092 done in 5.3 s
+2026-12-04 18:57:36 s1 c000087: 8193 survivors, 2629 illegal, 5564 candidates, 315 thread-s
+2026-12-04 18:57:42 gen c000093 done in 5.4 s
+2026-12-04 18:57:42 s1 c000088: 8277 survivors, 2698 illegal, 5579 candidates, 246 thread-s
+2026-12-04 18:57:48 gen c000094 done in 6.1 s
+2026-12-04 18:57:48 s1 c000089: 8413 survivors, 2712 illegal, 5701 candidates, 231 thread-s
+2026-12-04 18:57:54 gen c000095 done in 5.3 s
+2026-12-04 18:57:54 s1 c000090: 8269 survivors, 2635 illegal, 5634 candidates, 263 thread-s
+2026-12-04 18:57:59 gen c000096 done in 5.2 s
+2026-12-04 18:58:19 s1 c000091: 8400 survivors, 2706 illegal, 5694 candidates, 280 thread-s
+2026-12-04 18:58:24 gen c000097 done in 5.1 s
+2026-12-04 18:58:41 s1 c000092: 8467 survivors, 2770 illegal, 5697 candidates, 283 thread-s
+2026-12-04 18:58:46 gen c000098 done in 4.9 s
+2026-12-04 18:59:12 s1 c000093: 8411 survivors, 2760 illegal, 5651 candidates, 327 thread-s
+2026-12-04 18:59:17 gen c000099 done in 5.1 s
+2026-12-04 18:59:46 s1 c000094: 8289 survivors, 2724 illegal, 5565 candidates, 293 thread-s
+2026-12-04 18:59:51 s1 c000095: 8364 survivors, 2711 illegal, 5653 candidates, 257 thread-s
+2026-12-04 19:00:21 s1 c000096: 8349 survivors, 2656 illegal, 5693 candidates, 335 thread-s
+2026-12-04 19:01:01 s1 c000097: 8415 survivors, 2703 illegal, 5712 candidates, 263 thread-s
+2026-12-04 19:01:26 s1 c000098: 8180 survivors, 2614 illegal, 5566 candidates, 414 thread-s
+2026-12-04 19:01:40 s1 c000099: 8295 survivors, 2648 illegal, 5647 candidates, 239 thread-s
+2026-12-04 19:01:40 phase 1 complete
+2026-12-04 19:01:43 phase 2: selected 2851 candidates (pi = 0.005)
+2026-12-04 19:01:43 phase 3 (stage 2): 713 of 713 batches to do
+2026-12-04 19:31:30 stage 2: 50 of 713 batches done
+2026-12-04 19:49:05 stage 2: 100 of 713 batches done
+2026-12-04 19:49:05 stage 2: 150 of 713 batches done
+2026-12-04 20:25:39 stage 2: 200 of 713 batches done
+2026-12-04 20:25:39 stage 2: 250 of 713 batches done
+2026-12-04 20:25:39 stage 2: 300 of 713 batches done
+2026-12-04 20:47:08 stage 2: 350 of 713 batches done
+2026-12-04 20:53:05 stage 2: 400 of 713 batches done
+2026-12-04 21:08:52 stage 2: 450 of 713 batches done
+2026-12-04 21:08:52 stage 2: 500 of 713 batches done
+2026-12-04 21:20:00 stage 2: 550 of 713 batches done
+2026-12-04 21:47:36 stage 2: 600 of 713 batches done
+2026-12-04 21:47:36 stage 2: 650 of 713 batches done
+2026-12-04 21:47:36 stage 2: 700 of 713 batches done
+2026-12-04 21:47:36 phase 3 complete
+2026-12-04 21:47:36 phase 4: retry seed 1 on 43 unresolved positions
+2026-12-04 22:11:55 phase 4: retry seed 2 on 28 unresolved positions
+2026-12-04 22:15:20 phase 4: retry seed 3 on 26 unresolved positions
+2026-12-04 22:21:18 phase 4: retry seed 4 on 24 unresolved positions
+2026-12-04 22:30:33 phase 4: retry seed 5 on 24 unresolved positions
+2026-12-04 22:30:41 phase 4: retry seed 6 on 24 unresolved positions
+2026-12-04 22:30:50 phase 5: replayed 2827 proof games, 0 failed
+2026-12-04 22:30:51 all phases complete (15645 s this invocation); see results/estimate.txt

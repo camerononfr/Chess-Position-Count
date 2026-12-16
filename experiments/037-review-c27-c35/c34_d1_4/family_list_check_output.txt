@@ -1,0 +1,30 @@
+KPPvK: listed (canonical) = 36904, with flips = 73808; listed positions where my code DOES find a predecessor: 0
+KPPvK: random sample of 50000 statically legal positions (seed 20261209): 231 in the list; disagreements: 0
+KQPvK: listed (canonical) = 112078, with flips = 224156; listed positions where my code DOES find a predecessor: 0
+KQPvK: random sample of 50000 statically legal positions (seed 20261210): 347 in the list; disagreements: 0
+KRPvK: listed (canonical) = 90943, with flips = 181886; listed positions where my code DOES find a predecessor: 0
+KRPvK: random sample of 50000 statically legal positions (seed 20261211): 248 in the list; disagreements: 0
+KBPvK: listed (canonical) = 105212, with flips = 210424; listed positions where my code DOES find a predecessor: 1716
+    8/5K2/2k5/8/8/7P/8/7B b - -
+    7b/8/7p/8/8/2K5/5k2/8 w - -
+    3K4/8/8/3k4/8/6P1/8/7B b - -
+    7b/8/6p1/8/3K4/8/8/3k4 w - -
+    7k/8/8/8/8/P7/8/B6K b - -
+    b6k/8/p7/8/8/8/8/7K w - -
+    8/8/8/8/3k2K1/1P6/8/B7 b - -
+    b7/8/1p6/3K2k1/8/8/8/8 w - -
+    8/8/K7/8/4k1P1/8/8/7B b - -
+    7b/8/8/4K1p1/8/k7/8/8 w - -
+KBPvK: random sample of 50000 statically legal positions (seed 20261212): 323 in the list; disagreements: 3
+    ('listed but my code finds a predecessor', '8/8/8/3k4/1K6/7P/8/7B b - -')
+    ('listed but my code finds a predecessor', '7k/8/8/8/6K1/P7/8/B7 b - -')
+    ('listed but my code finds a predecessor', '8/6K1/8/4k3/8/1P6/8/B7 b - -')
+KNPvK: listed (canonical) = 70878, with flips = 141756; listed positions where my code DOES find a predecessor: 0
+KNPvK: random sample of 50000 statically legal positions (seed 20261213): 181 in the list; disagreements: 0
+KRvKP: listed (canonical) = 38788, with flips = 77576; listed positions where my code DOES find a predecessor: 0
+KRvKP: random sample of 50000 statically legal positions (seed 20261214): 107 in the list; disagreements: 0
+KBvKP: listed (canonical) = 77422, with flips = 154844; listed positions where my code DOES find a predecessor: 0
+KBvKP: random sample of 50000 statically legal positions (seed 20261215): 209 in the list; disagreements: 0
+KNvKP: listed (canonical) = 44134, with flips = 88268; listed positions where my code DOES find a predecessor: 0
+KNvKP: random sample of 50000 statically legal positions (seed 20261216): 110 in the list; disagreements: 0
+(loop stopped by the reviewer during KQQvK; the K+2-v-K families were re-run with --listmax 60000, see family_list_check_part3_output.txt)

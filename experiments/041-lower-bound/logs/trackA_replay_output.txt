@@ -1,0 +1,8 @@
+=== TRACK A (F_{trackA}) END-TO-END DETERMINISTIC PROOF-GAME REPLAY ===
+Timestamp UTC: 2026-12-08T05:36:11Z
+Python: 3.12.16 | python-chess: 1.11.2
+Priority: BELOW_NORMAL_PRIORITY_CLASS (0x00004000) | Threads: 1 | Seed: 42041
+Phase 2 Solver: deterministic_wiggle_bank (ZERO beam search, ZERO heuristic fallback)
+Sampler: {'raw_draws': 220, 'accepted_total': 220, 'used': 200, 'rejections': {}}
+Replay F_trackA: {'total': 230, 'uniform': 200, 'adversarial': 30, 'passed': 230, 'failed': 0, 'strict_used': 0, 'relax_unanchored': 0, 'stage1_fallback': 0, 'p1_fallback': 2, 'min_plies': 242, 'max_plies': 1406, 'mean_plies': 1041.26, 'mean_p1_plies': 825.99, 'mean_p2_plies': 215.27, 'total_plies_replayed': 239490}
+TOTAL VERIFIED: 230/230, FAILURES: 0, TOTAL PLIES: 239490, ELAPSED: 530.89s

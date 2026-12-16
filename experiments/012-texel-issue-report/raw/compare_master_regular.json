@@ -1,0 +1,957 @@
+{
+  "url": "https://api.github.com/repos/peterosterlund2/texel/compare/master...regular",
+  "html_url": "https://github.com/peterosterlund2/texel/compare/master...regular",
+  "permalink_url": "https://github.com/peterosterlund2/texel/compare/peterosterlund2:b1883f8...peterosterlund2:2c0d75b",
+  "diff_url": "https://github.com/peterosterlund2/texel/compare/master...regular.diff",
+  "patch_url": "https://github.com/peterosterlund2/texel/compare/master...regular.patch",
+  "base_commit": {
+    "sha": "b1883f8ddf28802871a5ae0b1e930982bac40d37",
+    "node_id": "C_kwDOChBSGNoAKGIxODgzZjhkZGYyODgwMjg3MWE1YWUwYjFlOTMwOTgyYmFjNDBkMzc",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2026-09-19T22:26:54Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2026-09-26T08:07:01Z"
+      },
+      "message": "Document estimation of number of legal chess positions",
+      "tree": {
+        "sha": "8a916b7677c57922f7ee1685688fd163cb139401",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/8a916b7677c57922f7ee1685688fd163cb139401"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/b1883f8ddf28802871a5ae0b1e930982bac40d37",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/b1883f8ddf28802871a5ae0b1e930982bac40d37/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "89dc7dae8ffee94ab101e6d644d7c710ba7734be",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/89dc7dae8ffee94ab101e6d644d7c710ba7734be",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/89dc7dae8ffee94ab101e6d644d7c710ba7734be"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "733ac75445a14dc5d444b00cb78f8eb0060c82dd",
+    "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOjczM2FjNzU0NDVhMTRkYzVkNDQ0YjAwY2I3OGY4ZWIwMDYwYzgyZGQ=",
+    "commit": {
+      "author": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2020-05-02T23:04:16Z"
+      },
+      "committer": {
+        "name": "Peter Osterlund",
+        "email": "peterosterlund2@gmail.com",
+        "date": "2020-05-02T23:06:15Z"
+      },
+      "message": "Fix cross compilation for Android\n\nUse compiler flags \"-fPIE -pie\" to create executables that run on\nmodern Android devices.",
+      "tree": {
+        "sha": "fb06a3c0a934c8d6720a5f149ff2d46166438af3",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/fb06a3c0a934c8d6720a5f149ff2d46166438af3"
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/733ac75445a14dc5d444b00cb78f8eb0060c82dd",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/peterosterlund2/texel/commits/733ac75445a14dc5d444b00cb78f8eb0060c82dd",
+    "html_url": "https://github.com/peterosterlund2/texel/commit/733ac75445a14dc5d444b00cb78f8eb0060c82dd",
+    "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/733ac75445a14dc5d444b00cb78f8eb0060c82dd/comments",
+    "author": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "peterosterlund2",
+      "id": 4955175,
+      "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/peterosterlund2",
+      "html_url": "https://github.com/peterosterlund2",
+      "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+      "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+      "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+      "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+      "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+      "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1df4a55de8414f853e6d777dc9274cffce453d05",
+        "url": "https://api.github.com/repos/peterosterlund2/texel/commits/1df4a55de8414f853e6d777dc9274cffce453d05",
+        "html_url": "https://github.com/peterosterlund2/texel/commit/1df4a55de8414f853e6d777dc9274cffce453d05"
+      }
+    ]
+  },
+  "status": "diverged",
+  "ahead_by": 7,
+  "behind_by": 564,
+  "total_commits": 7,
+  "commits": [
+    {
+      "sha": "54cc35b36a8c54d0b604c9e16b98caa95f427a71",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOjU0Y2MzNWIzNmE4YzU0ZDBiNjA0YzllMTZiOThjYWE5NWY0MjdhNzE=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-01T14:12:23Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T23:07:06Z"
+        },
+        "message": "Disable cluster support\n\nThe deterministic multithreaded search algorithm has no natural\nextension to clusters.",
+        "tree": {
+          "sha": "b79b0c17d8fb42e7a090077e17cdc5b90b861cc6",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/b79b0c17d8fb42e7a090077e17cdc5b90b861cc6"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/54cc35b36a8c54d0b604c9e16b98caa95f427a71",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/54cc35b36a8c54d0b604c9e16b98caa95f427a71",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/54cc35b36a8c54d0b604c9e16b98caa95f427a71",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/54cc35b36a8c54d0b604c9e16b98caa95f427a71/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "733ac75445a14dc5d444b00cb78f8eb0060c82dd",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/733ac75445a14dc5d444b00cb78f8eb0060c82dd",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/733ac75445a14dc5d444b00cb78f8eb0060c82dd"
+        }
+      ]
+    },
+    {
+      "sha": "793cf84b0bec749f9c9fbf9fda446d2dfd32fcff",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOjc5M2NmODRiMGJlYzc0OWY5YzlmYmY5ZmRhNDQ2ZDJkZmQzMmZjZmY=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T09:21:11Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T23:07:06Z"
+        },
+        "message": "Make multithreaded search deterministic\n\nThe idea is that all shared state may only be accessed (both for\nreading and writing) between a ThreadOrder::lock()/unLock() pair of\ncalls. The ThreadOrder class implements ThreadOrder::lock() such that\nthreads take turn running in a predetermined order.\n\nCurrently this causes all helper threads to do exactly the same thing,\nso using more than 2 search threads is useless.",
+        "tree": {
+          "sha": "921ee8647f174eb32a7279e64f3c3a167ab621af",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/921ee8647f174eb32a7279e64f3c3a167ab621af"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/793cf84b0bec749f9c9fbf9fda446d2dfd32fcff",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/793cf84b0bec749f9c9fbf9fda446d2dfd32fcff",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/793cf84b0bec749f9c9fbf9fda446d2dfd32fcff",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/793cf84b0bec749f9c9fbf9fda446d2dfd32fcff/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "54cc35b36a8c54d0b604c9e16b98caa95f427a71",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/54cc35b36a8c54d0b604c9e16b98caa95f427a71",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/54cc35b36a8c54d0b604c9e16b98caa95f427a71"
+        }
+      ]
+    },
+    {
+      "sha": "f09686007aed417c56b5ff22d6c9b6c32995d1d3",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOmYwOTY4NjAwN2FlZDQxN2M1NmI1ZmYyMmQ2YzliNmMzMjk5NWQxZDM=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T11:06:56Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T23:07:06Z"
+        },
+        "message": "Make spinlock implementation compatible with ARM CPUs",
+        "tree": {
+          "sha": "d29a81e971b665d729c0ac7e71e4d393e87d1dbf",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/d29a81e971b665d729c0ac7e71e4d393e87d1dbf"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/f09686007aed417c56b5ff22d6c9b6c32995d1d3",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/f09686007aed417c56b5ff22d6c9b6c32995d1d3",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/f09686007aed417c56b5ff22d6c9b6c32995d1d3",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/f09686007aed417c56b5ff22d6c9b6c32995d1d3/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "793cf84b0bec749f9c9fbf9fda446d2dfd32fcff",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/793cf84b0bec749f9c9fbf9fda446d2dfd32fcff",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/793cf84b0bec749f9c9fbf9fda446d2dfd32fcff"
+        }
+      ]
+    },
+    {
+      "sha": "d0183b10a2759a7c4a3022575c9bb3970ccfe7d2",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOmQwMTgzYjEwYTI3NTlhN2M0YTMwMjI1NzVjOWJiMzk3MGNjZmU3ZDI=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T11:45:52Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T23:07:06Z"
+        },
+        "message": "Make ABDADA work for deterministic search\n\nThe ABDADA-like algorithm performs read-modify-write operations on the\ntransposition table when checking and updating the \"busy\" bit. Make\nthese read-modify-write operations atomic with respect to other\nthreads to prevent all helper threads from first all reading the same\nbusy bit to conclude that it is not set, then all setting that same\nbusy bit to true and start searching the corresponding move.",
+        "tree": {
+          "sha": "84546a3924fe5e33bc40964e685773dace1a9f2c",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/84546a3924fe5e33bc40964e685773dace1a9f2c"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/d0183b10a2759a7c4a3022575c9bb3970ccfe7d2",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d0183b10a2759a7c4a3022575c9bb3970ccfe7d2",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/d0183b10a2759a7c4a3022575c9bb3970ccfe7d2",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/d0183b10a2759a7c4a3022575c9bb3970ccfe7d2/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "f09686007aed417c56b5ff22d6c9b6c32995d1d3",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/f09686007aed417c56b5ff22d6c9b6c32995d1d3",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/f09686007aed417c56b5ff22d6c9b6c32995d1d3"
+        }
+      ]
+    },
+    {
+      "sha": "d2b9fa9d4672d920773c9cdd743587ab324589f3",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOmQyYjlmYTlkNDY3MmQ5MjA3NzNjOWNkZDc0MzU4N2FiMzI0NTg5ZjM=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T11:54:56Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T23:12:54Z"
+        },
+        "message": "Encourage helper thread divergence also at low depth\n\nSince ABDADA only happens when depth >= 7, delay helper threads by a\nsmall amount, different for each thread, to encourage divergence also\nfor low depths.",
+        "tree": {
+          "sha": "4e48448439fe435019445fb0321a26ad8637d831",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/4e48448439fe435019445fb0321a26ad8637d831"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/d2b9fa9d4672d920773c9cdd743587ab324589f3",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d2b9fa9d4672d920773c9cdd743587ab324589f3",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/d2b9fa9d4672d920773c9cdd743587ab324589f3",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/d2b9fa9d4672d920773c9cdd743587ab324589f3/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d0183b10a2759a7c4a3022575c9bb3970ccfe7d2",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d0183b10a2759a7c4a3022575c9bb3970ccfe7d2",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/d0183b10a2759a7c4a3022575c9bb3970ccfe7d2"
+        }
+      ]
+    },
+    {
+      "sha": "c610b3c7429fc060345b40fef7ca77d1640eea58",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOmM2MTBiM2M3NDI5ZmMwNjAzNDViNDBmZWY3Y2E3N2QxNjQwZWVhNTg=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T20:07:56Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-02T23:13:04Z"
+        },
+        "message": "Fix non-determinism when searching for more than 1 second\n\nThe Search::notifyStats() function is called based on elapsed time\n(about once per second) instead of node counts. This means that it\nmust not interact with the ThreadOrder class, as that would introduce\nnon-determinism.\n\nThis change means that the reported \"hashFull\" value will be subject\nto timing, but that was already the case before since the times when\nSearch::notifyStats() was called was non-deterministic.",
+        "tree": {
+          "sha": "1f762a389da39c2df03e9525dd9dd3629a7dce49",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/1f762a389da39c2df03e9525dd9dd3629a7dce49"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/c610b3c7429fc060345b40fef7ca77d1640eea58",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/c610b3c7429fc060345b40fef7ca77d1640eea58",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/c610b3c7429fc060345b40fef7ca77d1640eea58",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/c610b3c7429fc060345b40fef7ca77d1640eea58/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d2b9fa9d4672d920773c9cdd743587ab324589f3",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/d2b9fa9d4672d920773c9cdd743587ab324589f3",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/d2b9fa9d4672d920773c9cdd743587ab324589f3"
+        }
+      ]
+    },
+    {
+      "sha": "2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "node_id": "MDY6Q29tbWl0MTY4ODQxNzUyOjJjMGQ3NWJiNWVmYzAyYTg3NzEzNzZmYTc2M2QwMDk0OTNmY2QwYWM=",
+      "commit": {
+        "author": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-03T01:04:52Z"
+        },
+        "committer": {
+          "name": "Peter Osterlund",
+          "email": "peterosterlund2@gmail.com",
+          "date": "2020-05-03T01:04:52Z"
+        },
+        "message": "Change version name",
+        "tree": {
+          "sha": "f4ebe62f0bdde3ea1ac4e18a7985e5748d3d3d1f",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/git/trees/f4ebe62f0bdde3ea1ac4e18a7985e5748d3d3d1f"
+        },
+        "url": "https://api.github.com/repos/peterosterlund2/texel/git/commits/2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/peterosterlund2/texel/commits/2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "html_url": "https://github.com/peterosterlund2/texel/commit/2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/commits/2c0d75bb5efc02a8771376fa763d009493fcd0ac/comments",
+      "author": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "peterosterlund2",
+        "id": 4955175,
+        "node_id": "MDQ6VXNlcjQ5NTUxNzU=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4955175?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/peterosterlund2",
+        "html_url": "https://github.com/peterosterlund2",
+        "followers_url": "https://api.github.com/users/peterosterlund2/followers",
+        "following_url": "https://api.github.com/users/peterosterlund2/following{/other_user}",
+        "gists_url": "https://api.github.com/users/peterosterlund2/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/peterosterlund2/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/peterosterlund2/subscriptions",
+        "organizations_url": "https://api.github.com/users/peterosterlund2/orgs",
+        "repos_url": "https://api.github.com/users/peterosterlund2/repos",
+        "events_url": "https://api.github.com/users/peterosterlund2/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/peterosterlund2/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "c610b3c7429fc060345b40fef7ca77d1640eea58",
+          "url": "https://api.github.com/repos/peterosterlund2/texel/commits/c610b3c7429fc060345b40fef7ca77d1640eea58",
+          "html_url": "https://github.com/peterosterlund2/texel/commit/c610b3c7429fc060345b40fef7ca77d1640eea58"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "0e821fc5408620106e35aafe7e9b18c0d5a4fd2a",
+      "filename": "CMakeLists.txt",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1,
+      "changes": 14,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/CMakeLists.txt",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/CMakeLists.txt",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/CMakeLists.txt?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -7,6 +7,19 @@ project(texel\n   LANGUAGES CXX C)\n \n \n+# Processor architecture\n+if(CMAKE_SYSTEM_PROCESSOR MATCHES \"(x86)|(X86)|(amd64)|(AMD64)\")\n+    set(HAS_X86 TRUE)\n+else()\n+    set(HAS_X86 FALSE)\n+endif()\n+if(CMAKE_SYSTEM_PROCESSOR MATCHES \"(aarch64)|(armv7-a)\")\n+    set(HAS_ARM TRUE)\n+else()\n+    set(HAS_ARM FALSE)\n+endif()\n+\n+\n # Options\n if(CMAKE_SYSTEM_PROCESSOR STREQUAL \"x86_64\")\n   set(CPU_TYPE \"generic\" CACHE STRING \"Type of CPU to generate code for\")\n@@ -28,7 +41,6 @@ option(USE_PREFETCH \"Use prefetch CPU instructions\" OFF)\n if(NOT ANDROID)\n   option(USE_LARGE_PAGES \"Use large pages when allocating memory\" OFF)\n   option(USE_NUMA \"Optimize thread affinity on NUMA hardware\" OFF)\n-  option(USE_CLUSTER \"Use MPI to distribute search to several computers\" OFF)\n endif()\n if(WIN32)\n   option(USE_WIN7 \"Compile for Windows 7 and later\" OFF)"
+    },
+    {
+      "sha": "bb58345c00754de68210211e858233b34e493f15",
+      "filename": "app/bookgui/bookbuildcontrol.cpp",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Fbookgui%2Fbookbuildcontrol.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Fbookgui%2Fbookbuildcontrol.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/app%2Fbookgui%2Fbookbuildcontrol.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -34,7 +34,7 @@\n \n BookBuildControl::BookBuildControl(ChangeListener& listener)\n     : listener(listener), nPendingBookTasks(0), tt(128*1024*1024),\n-      comm(nullptr, tt, notifier, false) {\n+      comm(nullptr, tt, notifier, false, 0) {\n     ComputerPlayer::initEngine();\n     TBPath::setDefaultTBPaths();\n     et = Evaluate::getEvalHashTables();"
+    },
+    {
+      "sha": "8e6a1988c346d445be6f562e8701d040695c77d0",
+      "filename": "app/texel/enginecontrol.cpp",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 5,
+      "changes": 23,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexel%2Fenginecontrol.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexel%2Fenginecontrol.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/app%2Ftexel%2Fenginecontrol.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -51,7 +51,7 @@\n EngineMainThread::EngineMainThread()\n     : tt(256) {\n     Communicator* clusterParent = Cluster::instance().createParentCommunicator(tt);\n-    comm = make_unique<ThreadCommunicator>(clusterParent, tt, notifier, true);\n+    comm = make_unique<ThreadCommunicator>(clusterParent, tt, notifier, true, 0);\n     Cluster::instance().createChildCommunicators(comm.get(), tt);\n     Cluster::instance().connectAllReceivers(comm.get());\n }\n@@ -154,6 +154,8 @@ EngineMainThread::startSearch(EngineControl* engineControl,\n     std::vector<int> nThreadsChildren;\n     Cluster::instance().assignThreads(nThreads, nThreadsThisNode, nThreadsChildren);\n     comm->sendAssignThreads(nThreadsThisNode, nThreadsChildren);\n+    WorkerThread::createWorkers(1, comm.get(), 0, tt, children);\n+    comm->setThreadOrder(std::make_shared<ThreadOrder>(nThreadsThisNode));\n     WorkerThread::createWorkers(1, comm.get(), nThreadsThisNode - 1, tt, children);\n \n     {\n@@ -228,7 +230,10 @@ EngineMainThread::doSearch() {\n     engineControl->finishSearch(pos, m);\n \n     if (waitForStop) {\n-        comm->sendStopSearch();\n+        {\n+            ThreadOrderLock L(*comm);\n+            comm->sendStopSearch();\n+        }\n         class Handler : public Communicator::CommandHandler {\n         public:\n             explicit Handler(Communicator* comm) : comm(comm) {}\n@@ -237,15 +242,20 @@ EngineMainThread::doSearch() {\n             Communicator* comm;\n         };\n         Handler handler(comm.get());\n-        comm->sendStopAck(false);\n+        {\n+            ThreadOrderLock L(*comm);\n+            comm->sendStopAck(false);\n+        }\n         while (true) {\n             comm->poll(handler);\n             if (comm->hasStopAck())\n                 break;\n-            notifierWait();\n+            // Busy wait\n         }\n         notifier.notify();\n     }\n+\n+    comm->threadOrderQuit();\n }\n \n void\n@@ -535,7 +545,10 @@ EngineControl::getPonderMove(Position pos, const Move& m) {\n     UndoInfo ui;\n     pos.makeMove(m, ui);\n     TranspositionTable::TTEntry ent;\n-    engineThread.getTT().probe(pos.historyHash(), ent);\n+    {\n+        ThreadOrderLock L(*engineThread.getCommunicator());\n+        engineThread.getTT().probe(pos.historyHash(), ent);\n+    }\n     if (ent.getType() != TType::T_EMPTY) {\n         ent.getMove(ret);\n         MoveList moves;"
+    },
+    {
+      "sha": "ebc068f2e961e067acf65dab7f823b00edcfe1af",
+      "filename": "app/texelutil/chesstool.cpp",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexelutil%2Fchesstool.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexelutil%2Fchesstool.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/app%2Ftexelutil%2Fchesstool.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -163,7 +163,7 @@ ChessTool::pgnToFen(std::istream& is, int everyNth) {\n     static std::vector<U64> nullHist(SearchConst::MAX_SEARCH_DEPTH * 2);\n     static TranspositionTable tt(512*1024);\n     Notifier notifier;\n-    ThreadCommunicator comm(nullptr, tt, notifier, false);\n+    ThreadCommunicator comm(nullptr, tt, notifier, false, 0);\n     static KillerTable kt;\n     static History ht;\n     static auto et = Evaluate::getEvalHashTables();\n@@ -1636,7 +1636,7 @@ void\n ChessTool::qEval(std::vector<PositionInfo>& positions, const int beg, const int end) {\n     TranspositionTable tt(512*1024);\n     Notifier notifier;\n-    ThreadCommunicator comm(nullptr, tt, notifier, false);\n+    ThreadCommunicator comm(nullptr, tt, notifier, false, 0);\n \n     std::vector<U64> nullHist(SearchConst::MAX_SEARCH_DEPTH * 2);\n     KillerTable kt;"
+    },
+    {
+      "sha": "720537adbd4926a9a75effb7ea69ad350f02954b",
+      "filename": "app/texelutil/matchbookcreator.cpp",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexelutil%2Fmatchbookcreator.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexelutil%2Fmatchbookcreator.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/app%2Ftexelutil%2Fmatchbookcreator.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -98,7 +98,7 @@ MatchBookCreator::evaluateBookLines(std::vector<BookLine>& lines, int searchTime\n     const int nLines = lines.size();\n     TranspositionTable tt(256*1024*1024);\n     Notifier notifier;\n-    ThreadCommunicator comm(nullptr, tt, notifier, false);\n+    ThreadCommunicator comm(nullptr, tt, notifier, false, 0);\n     std::shared_ptr<Evaluate::EvalHashTables> et;\n \n #pragma omp parallel for schedule(dynamic) default(none) shared(lines,tt,comm,searchTime,os) private(et)"
+    },
+    {
+      "sha": "e5d09e76736d1143595ffe775943c8580c3de1b7",
+      "filename": "app/texelutil/posgen.cpp",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexelutil%2Fposgen.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/app%2Ftexelutil%2Fposgen.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/app%2Ftexelutil%2Fposgen.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -519,7 +519,7 @@ PosGenerator::egStat(const std::string& tbType, const std::vector<std::string>&\n \n     TranspositionTable tt(512*1024);\n     Notifier notifier;\n-    ThreadCommunicator comm(nullptr, tt, notifier, false);\n+    ThreadCommunicator comm(nullptr, tt, notifier, false, 0);\n     std::vector<U64> nullHist(SearchConst::MAX_SEARCH_DEPTH * 2);\n     KillerTable kt;\n     History ht;"
+    },
+    {
+      "sha": "f7766001953ea52d3e12de6dd0c5511d3e8c9e12",
+      "filename": "lib/texellib/CMakeLists.txt",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 17,
+      "changes": 27,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2FCMakeLists.txt",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2FCMakeLists.txt",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2FCMakeLists.txt?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -61,6 +61,7 @@ set(src_texellib\n   tbgen.cpp               tbgen.hpp\n   tbprobe.cpp             tbprobe.hpp\n   textio.cpp              textio.hpp\n+  threadorder.cpp         threadorder.hpp\n   transpositionTable.cpp  transpositionTable.hpp\n   treeLogger.cpp          treeLogger.hpp\n   undoInfo.hpp\n@@ -77,6 +78,15 @@ target_include_directories(texellib\n   PRIVATE gtb/sysport gtb/compression gtb/compression/lzma\n   )\n \n+if(HAS_X86)\n+  target_compile_definitions(texellib\n+    PUBLIC \"HAS_X86\")\n+endif()\n+if(HAS_ARM)\n+  target_compile_definitions(texellib\n+    PUBLIC \"HAS_ARM\")\n+endif()\n+\n if(UNIX AND NOT ANDROID)\n   find_library(RT_LIB rt)\n   if(RT_LIB)\n@@ -168,20 +178,3 @@ if(USE_NUMA)\n       )\n   endif()\n endif()\n-\n-if(USE_CLUSTER)\n-  target_compile_definitions(texellib\n-    PUBLIC \"CLUSTER\")\n-  find_package(MPI)\n-  if(MPI_CXX_FOUND)\n-    target_link_libraries(texellib\n-      PUBLIC MPI::MPI_CXX)\n-  elseif(MINGW AND DEFINED ENV{MINGW_MPI})\n-    target_include_directories(texellib\n-      PUBLIC \"$ENV{MINGW_MPI}/include\")\n-    target_link_libraries(texellib\n-      PUBLIC \"$ENV{MINGW_MPI}/libmsmpi.a\")\n-  else()\n-    message(FATAL_ERROR \"MPI library not found\")\n-  endif()\n-endif()"
+    },
+    {
+      "sha": "7ca968ceab29b124047991da1965c98cf4a35518",
+      "filename": "lib/texellib/cluster.hpp",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fcluster.hpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fcluster.hpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2Fcluster.hpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -36,6 +36,8 @@\n \n #ifdef CLUSTER\n \n+#error \"Deterministic cluster search not supported\"\n+\n class TTReceiver;\n class ClusterTTReceiver;\n "
+    },
+    {
+      "sha": "e11dae93d73b4b9447345f50db4e95d5124e722b",
+      "filename": "lib/texellib/computerPlayer.cpp",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2FcomputerPlayer.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2FcomputerPlayer.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2FcomputerPlayer.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -41,7 +41,7 @@ static StaticInitializer<ComputerPlayer> cpInit;\n \n void\n ComputerPlayer::staticInitialize() {\n-    std::string name = \"Texel 1.08a17\";\n+    std::string name = \"Texel deterministic SMP\";\n     if (sizeof(char*) == 4)\n         name += \" 32-bit\";\n     engineName = name;\n@@ -96,7 +96,7 @@ ComputerPlayer::getCommand(const Position& posIn, bool drawOffer, const std::vec\n     History ht;\n     TreeLogger treeLog;\n     Notifier notifier;\n-    ThreadCommunicator comm(nullptr, tt, notifier, false);\n+    ThreadCommunicator comm(nullptr, tt, notifier, false, 0);\n     Search::SearchTables st(comm.getCTT(), kt, ht, *et);\n     Search sc(pos, posHashList, posHashListSize, st, comm, treeLog);\n \n@@ -184,7 +184,7 @@ ComputerPlayer::searchPosition(Position& pos, int maxTimeMillis) {\n     History ht;\n     TreeLogger treeLog;\n     Notifier notifier;\n-    ThreadCommunicator comm(nullptr, tt, notifier, false);\n+    ThreadCommunicator comm(nullptr, tt, notifier, false, 0);\n     Search::SearchTables st(comm.getCTT(), kt, ht, *et);\n     Search sc(pos, posHashList, 0, st, comm, treeLog);\n "
+    },
+    {
+      "sha": "d34b0d1b07645de636ea6457db2e8637827639d3",
+      "filename": "lib/texellib/parallel.cpp",
+      "status": "modified",
+      "additions": 88,
+      "deletions": 11,
+      "changes": 99,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fparallel.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fparallel.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2Fparallel.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -63,8 +63,9 @@ Notifier::wait(int timeOutMs) {\n \n // ----------------------------------------------------------------------------\n \n-Communicator::Communicator(Communicator* parent, TranspositionTable& tt)\n-    : parent(parent), ctt(make_unique<ClusterTT>(tt)) {\n+Communicator::Communicator(Communicator* parent, TranspositionTable& tt,\n+                           int threadNo)\n+    : parent(parent), ctt(make_unique<ClusterTT>(tt)), threadNo(threadNo) {\n     if (parent)\n         parent->addChild(this);\n }\n@@ -92,13 +93,50 @@ Communicator::removeChild(Communicator* child) {\n                    children.end());\n }\n \n+void\n+Communicator::setThreadOrder(const std::shared_ptr<ThreadOrder>& threadOrder) {\n+    this->threadOrder = threadOrder;\n+}\n+\n+std::shared_ptr<ThreadOrder>\n+Communicator::getThreadOrder() const {\n+    return threadOrder;\n+}\n+\n+void\n+Communicator::threadOrderLock() {\n+    if (threadOrder) {\n+        assert(!threadOrderIsLocked);\n+        threadOrder->lock(threadNo);\n+        threadOrderIsLocked = true;\n+    }\n+}\n+\n+void\n+Communicator::threadOrderUnLock() {\n+    if (threadOrder) {\n+        assert(threadOrderIsLocked);\n+        threadOrder->unLock(threadNo);\n+        threadOrderIsLocked = false;\n+    }\n+}\n+\n+void\n+Communicator::threadOrderQuit() {\n+    if (threadOrder) {\n+        threadOrder->quit(threadNo);\n+        threadOrder.reset();\n+    }\n+}\n+\n void\n Communicator::sendAssignThreads(int nThreadsThisNode,\n                                 const std::vector<int>& nThreadsChildren) {\n     int threadOffs = Cluster::instance().getGlobalThreadOffset() + nThreadsThisNode;\n     for (auto& c : children) {\n         int childNo = c->clusterChildNo();\n         if (childNo >= 0) {\n+            assert(!threadOrder || threadOrderIsLocked);\n             int nt = nThreadsChildren[childNo];\n             c->doSendAssignThreads(nt, threadOffs);\n             threadOffs += nt;\n@@ -116,6 +154,7 @@ void\n Communicator::sendInitSearch(const Position& pos,\n                              const std::vector<U64>& posHashList, int posHashListSize,\n                              bool clearHistory, int whiteContempt) {\n+    assert(!threadOrder || threadOrderIsLocked);\n     nodesSearched = 0;\n     tbHits = 0;\n     for (auto& c : children)\n@@ -125,12 +164,14 @@ Communicator::sendInitSearch(const Position& pos,\n void\n Communicator::sendStartSearch(int jobId, const SearchTreeInfo& sti,\n                               int alpha, int beta, int depth) {\n+    assert(!threadOrder || threadOrderIsLocked);\n     for (auto& c : children)\n         c->doSendStartSearch(jobId, sti, alpha, beta, depth);\n }\n \n void\n Communicator::sendStopSearch() {\n+    assert(!threadOrder || threadOrderIsLocked);\n     stopAckWaitSelf = true;\n     stopAckWaitChildren = children.size();\n     notifyThread();\n@@ -160,31 +201,38 @@ Communicator::sendQuit() {\n \n void\n Communicator::sendReportResult(int jobId, int score) {\n+    assert(!threadOrder || threadOrderIsLocked);\n     if (parent)\n         parent->doSendReportResult(jobId, score);\n }\n \n void\n Communicator::sendReportStats(S64 nodesSearched, S64 tbHits, bool propagate) {\n     if (parent && propagate) {\n+        assert(!threadOrder || threadOrderIsLocked);\n         retrieveStats(nodesSearched, tbHits);\n         parent->doSendReportStats(nodesSearched, tbHits);\n     } else {\n         doSendReportStats(nodesSearched, tbHits);\n     }\n }\n \n-void\n+bool\n Communicator::sendStopAck(bool child) {\n+    assert(!threadOrder || threadOrderIsLocked);\n+    bool ret = false;\n     if (child) {\n         stopAckWaitChildren--;\n+        ret = true;\n     } else {\n         if (!stopAckWaitSelf)\n-            return;\n+            return false;\n         stopAckWaitSelf = false;\n+        ret = true;\n     }\n     if (hasStopAck() && parent)\n         parent->doSendStopAck();\n+    return ret;\n }\n \n void\n@@ -215,6 +263,7 @@ Communicator::poll(CommandHandler& handler) {\n             c->doPoll(pass);\n     }\n \n+    ThreadOrderLock tol(*this);\n     while (true) {\n         std::unique_lock<std::mutex> L(mutex);\n         if (cmdQueue.empty())\n@@ -430,8 +479,9 @@ Communicator::Command::createFromByteBuf(const U8* buffer) {\n // ----------------------------------------------------------------------------\n \n ThreadCommunicator::ThreadCommunicator(Communicator* parent, TranspositionTable& tt,\n-                                       Notifier& notifier, bool createTTReceiver)\n-    : Communicator(parent, tt), notifier(&notifier) {\n+                                       Notifier& notifier, bool createTTReceiver,\n+                                       int threadNo)\n+    : Communicator(parent, tt, threadNo), notifier(&notifier) {\n     if (createTTReceiver)\n         ttReceiver = Cluster::instance().createLocalTTReceiver(tt);\n }\n@@ -616,7 +666,9 @@ void\n WorkerThread::mainLoop(Communicator* parentComm, bool cluster) {\n     Numa::instance().bindThread(threadNo);\n     if (!cluster) {\n-        comm = make_unique<ThreadCommunicator>(parentComm, tt, threadNotifier, threadNo == 0);\n+        comm = make_unique<ThreadCommunicator>(parentComm, tt, threadNotifier,\n+                                               threadNo == 0, threadNo);\n+        comm->setThreadOrder(parentComm->getThreadOrder());\n         Cluster::instance().connectClusterReceivers(comm.get());\n         createWorkers(threadNo + 1, comm.get(), numWorkers - 1, tt, children);\n     } else\n@@ -626,17 +678,30 @@ WorkerThread::mainLoop(Communicator* parentComm, bool cluster) {\n \n     CommHandler handler(*this);\n \n+    bool hasBeenStopped = false;\n+    bool stopAck = false;\n     while (true) {\n-        bool handleClusterComm = Cluster::instance().isEnabled() && threadNo == 0;\n-        threadNotifier.wait(handleClusterComm ? 1 : -1);\n+        if (hasBeenStopped) {\n+            bool handleClusterComm = Cluster::instance().isEnabled() && threadNo == 0;\n+            threadNotifier.wait(handleClusterComm ? 1 : -1);\n+        } else {\n+            // Busy wait\n+        }\n         if (terminate)\n             break;\n         comm->poll(handler);\n         if (comm->hasQuitAck())\n             break;\n         if (jobId != -1)\n             doSearch(handler);\n-        comm->sendStopAck(false);\n+        if (!stopAck) {\n+            ThreadOrderLock L(*comm);\n+            stopAck = comm->sendStopAck(false);\n+        }\n+        if (stopAck && comm->hasStopAck() && !hasBeenStopped) {\n+            comm->threadOrderQuit();\n+            hasBeenStopped = true;\n+        }\n     }\n }\n \n@@ -731,6 +796,7 @@ WorkerThread::sendReportResult(int jobId, int score) {\n \n void\n WorkerThread::sendReportStats(S64 nodesSearched, S64 tbHits) {\n+    ThreadOrderLock L(*comm);\n     comm->sendReportStats(nodesSearched, tbHits, true);\n }\n \n@@ -807,6 +873,14 @@ WorkerThread::doSearch(CommHandler& commHandler) {\n     if (!ht)\n         ht = make_unique<History>();\n \n+    // Delay different threads by a different amount, so that not all\n+    // helper threads compute exactly the same search tree for low\n+    // depths. For high depths the ABDADA logic will cause the threads\n+    // to diverge anyway.\n+    for (int i = 0; i < threadNo*2; i++) {\n+        ThreadOrderLock L(*comm);\n+    }\n+\n     using namespace SearchConst;\n     int initExtraDepth = 0;\n     for (int extraDepth = initExtraDepth; ; extraDepth++) {\n@@ -836,7 +910,10 @@ WorkerThread::doSearch(CommHandler& commHandler) {\n             int searchDepth = std::min(depth + extraDepth, MAX_SEARCH_DEPTH);\n             int captSquare = -1;\n             int score = sc.negaScout(true, alpha, beta, ply, searchDepth, captSquare, inCheck);\n-            sendReportResult(jobId, score);\n+            {\n+                ThreadOrderLock L(*comm);\n+                sendReportResult(jobId, score);\n+            }\n             if (searchDepth >= MAX_SEARCH_DEPTH) {\n                 jobId = -1;\n                 break;"
+    },
+    {
+      "sha": "8e5c0a0fb095ae1d0b6b42289923260846c8982d",
+      "filename": "lib/texellib/parallel.hpp",
+      "status": "modified",
+      "additions": 95,
+      "deletions": 3,
+      "changes": 98,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fparallel.hpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fparallel.hpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2Fparallel.hpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -29,6 +29,7 @@\n #include \"evaluate.hpp\"\n #include \"searchUtil.hpp\"\n #include \"constants.hpp\"\n+#include \"threadorder.hpp\"\n #include \"util/timeUtil.hpp\"\n \n #include <memory>\n@@ -68,7 +69,8 @@ class Notifier {\n /** Handles communication with parent and child threads. */\n class Communicator {\n public:\n-    explicit Communicator(Communicator* parent, TranspositionTable& tt);\n+    Communicator(Communicator* parent, TranspositionTable& tt,\n+                 int threadNo);\n     Communicator(const Communicator&) = delete;\n     Communicator& operator=(const Communicator&) = delete;\n     virtual ~Communicator();\n@@ -86,6 +88,17 @@ class Communicator {\n      *         Return -1 if this communicator does not represent a cluster child. */\n     virtual int clusterChildNo() const = 0;\n \n+    /** Set/get the ThreadOrder synchronizer object. */\n+    void setThreadOrder(const std::shared_ptr<ThreadOrder>& threadOrder);\n+    std::shared_ptr<ThreadOrder> getThreadOrder() const;\n+\n+    /** Lock/unlock access to shared state. */\n+    void threadOrderLock();\n+    void threadOrderUnLock();\n+\n+    /** Stop using ThreadOrder object. */\n+    void threadOrderQuit();\n+\n     // Parent to child commands\n \n     void sendAssignThreads(int nThreadsThisNode, const std::vector<int>& nThreadsChildren);\n@@ -112,7 +125,8 @@ class Communicator {\n \n     void sendReportStats(S64 nodesSearched, S64 tbHits, bool propagate);\n \n-    void sendStopAck(bool child);\n+    /** Return true if an ack was processed. */\n+    bool sendStopAck(bool child);\n     /** Forward stop ack from cluster child. */\n     void forwardStopAck();\n \n@@ -281,14 +295,21 @@ class Communicator {\n \n     std::atomic<S64> nodesSearched{0};\n     std::atomic<S64> tbHits{0};\n+\n+    bool threadOrderIsLocked = false;\n+\n+private:\n+    const int threadNo;\n+    std::shared_ptr<ThreadOrder> threadOrder;\n };\n \n \n /** Handles communication between search threads within the same process. */\n class ThreadCommunicator : public Communicator {\n public:\n     ThreadCommunicator(Communicator* parent, TranspositionTable& tt,\n-                       Notifier& notifier, bool createTTReceiver);\n+                       Notifier& notifier, bool createTTReceiver,\n+                       int threadNo);\n     ~ThreadCommunicator();\n \n     TTReceiver* getTTReceiver() override;\n@@ -427,6 +448,38 @@ class WorkerThread {\n };\n \n \n+/**\n+ * RAII class to simplify calling ThreadOrder::lock() and ThreadOrder::unLock().\n+ */\n+class ThreadOrderLock {\n+public:\n+    ThreadOrderLock(Communicator& comm);\n+    ThreadOrderLock(const ThreadOrderLock& o) = delete;\n+    ThreadOrderLock& operator=(const ThreadOrderLock& o) = delete;\n+    ~ThreadOrderLock();\n+\n+private:\n+    Communicator& comm;\n+};\n+\n+/** Similar to ThreadOrderLock but does not lock in constructor\n+ *  and only unlocks in destructor if currently locked. */\n+class ThreadOrderLock2 {\n+public:\n+    ThreadOrderLock2(Communicator& comm);\n+    ThreadOrderLock2(const ThreadOrderLock2& o) = delete;\n+    ThreadOrderLock2& operator=(const ThreadOrderLock2& o) = delete;\n+    ~ThreadOrderLock2();\n+\n+    void lock();\n+    void unLock();\n+\n+private:\n+    Communicator& comm;\n+    bool isLocked;\n+};\n+\n+\n inline bool\n Communicator::hasStopAck() const {\n     return stopAckWaitChildren == 0 && !stopAckWaitSelf;\n@@ -477,4 +530,43 @@ WorkerThread::CommHandler::CommHandler(WorkerThread& wt)\n     : wt(wt) {\n }\n \n+inline\n+ThreadOrderLock::ThreadOrderLock(Communicator& comm)\n+    : comm(comm) {\n+    comm.threadOrderLock();\n+}\n+\n+inline\n+ThreadOrderLock::~ThreadOrderLock() {\n+    comm.threadOrderUnLock();\n+}\n+\n+\n+inline\n+ThreadOrderLock2::ThreadOrderLock2(Communicator& comm)\n+    : comm(comm), isLocked(false) {\n+}\n+\n+inline\n+ThreadOrderLock2::~ThreadOrderLock2() {\n+    if (isLocked)\n+        comm.threadOrderUnLock();\n+}\n+\n+inline void\n+ThreadOrderLock2::lock() {\n+    if (!isLocked) {\n+        comm.threadOrderLock();\n+        isLocked = true;\n+    }\n+}\n+\n+inline void\n+ThreadOrderLock2::unLock() {\n+    if (isLocked) {\n+        comm.threadOrderUnLock();\n+        isLocked = false;\n+    }\n+}\n+\n #endif /* PARALLEL_HPP_ */"
+    },
+    {
+      "sha": "74c1afe6d3846a6ad2a471999f3a83a1aad509a4",
+      "filename": "lib/texellib/search.cpp",
+      "status": "modified",
+      "additions": 75,
+      "deletions": 18,
+      "changes": 93,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fsearch.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fsearch.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2Fsearch.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -34,6 +34,7 @@\n #include \"textio.hpp\"\n #include \"util/logger.hpp\"\n #include \"util/random.hpp\"\n+#include \"threadorder.hpp\"\n \n #include <iostream>\n #include <iomanip>\n@@ -133,8 +134,11 @@ Search::iterativeDeepening(const MoveList& scMovesIn,\n     const int evalScore = eval.evalPos(pos);\n     initSearchTreeInfo();\n     ht.reScale();\n-    comm.sendInitSearch(pos, posHashList, posHashListSize, clearHistory,\n-                        eval.getWhiteContempt());\n+    {\n+        ThreadOrderLock L(comm);\n+        comm.sendInitSearch(pos, posHashList, posHashListSize, clearHistory,\n+                            eval.getWhiteContempt());\n+    }\n \n     int posHashFirstNew0 = posHashFirstNew;\n     bool knownLoss = false; // True if at least one of the first maxPV moves is a known loss\n@@ -315,7 +319,10 @@ Search::negaScoutRoot(bool tb, int alpha, int beta, int ply, int depth,\n                       const bool inCheck) {\n     SearchTreeInfo sti = searchTreeInfo[ply-1];\n     jobId++;\n-    comm.sendStartSearch(jobId, sti, alpha, beta, depth);\n+    {\n+        ThreadOrderLock L(comm);\n+        comm.sendStartSearch(jobId, sti, alpha, beta, depth);\n+    }\n     U64 nodeIdx = logFile.peekNextNodeIdx();\n     Position pos0(pos);\n     int posHashListSize0 = posHashListSize;\n@@ -346,7 +353,10 @@ Search::storeSearchResult(std::vector<MoveInfo>& scMoves, int mi, int depth,\n     scMoves[mi].beta = beta;\n     scMoves[mi].move.setScore(score);\n     scMoves[mi].pv.clear();\n-    tt.extractPVMoves(pos, scMoves[mi].move, scMoves[mi].pv);\n+    {\n+        ThreadOrderLock L(comm);\n+        tt.extractPVMoves(pos, scMoves[mi].move, scMoves[mi].pv);\n+    }\n     if ((maxTimeMillis < 0) && isWinScore(std::abs(score)))\n         TBProbe::extendPV(pos, scMoves[mi].pv, tt.getTT());\n }\n@@ -512,7 +522,13 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n     TranspositionTable::TTEntry ent;\n     const bool singularSearch = !sti.singularMove.isEmpty();\n     const bool useTT = !singularSearch;\n-    if (useTT) tt.probe(hKey, ent);\n+    ThreadOrderLock2 tol(comm);\n+    if (useTT) {\n+        tol.lock();\n+        tt.probe(hKey, ent);\n+        if (depth < 7)\n+            tol.unLock();\n+    }\n     Move hashMove;\n     if (ent.getType() != TType::T_EMPTY) {\n         int score = ent.getScore(ply);\n@@ -537,8 +553,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n             return BUSY;\n         }\n         if (ent.getType() != TType::T_EMPTY) {\n+            tol.lock();\n             tt.setBusy(ent, ply);\n         }\n+        tol.unLock();\n     }\n     if (singularSearch)\n         hashMove = sti.singularMove;\n@@ -587,7 +605,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n             }\n             if (cutOff) {\n                 emptyMove.setScore(score);\n-                if (useTT) tt.insert(hKey, emptyMove, tbEnt.getType(), ply, depth, evalScore);\n+                if (useTT) {\n+                    ThreadOrderLock L(comm);\n+                    tt.insert(hKey, emptyMove, tbEnt.getType(), ply, depth, evalScore);\n+                }\n                 logFile.logNodeEnd(sti.nodeIdx, score, tbEnt.getType(), evalScore, hKey);\n                 return score;\n             }\n@@ -610,7 +631,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n             type = TType::T_GE;\n         }\n         sti.bestMove.setScore(score);\n-        if (useTT) tt.insert(hKey, sti.bestMove, type, ply, depth, q0Eval);\n+        if (useTT) {\n+            ThreadOrderLock L(comm);\n+            tt.insert(hKey, sti.bestMove, type, ply, depth, q0Eval);\n+        }\n         logFile.logNodeEnd(sti.nodeIdx, score, type, q0Eval, hKey);\n         return score;\n     }\n@@ -627,7 +651,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n             int score = quiesce(alpha-razorMargin, beta-razorMargin, ply, 0, inCheck);\n             if (score <= alpha-razorMargin) {\n                 emptyMove.setScore(score);\n-                if (useTT) tt.insert(hKey, emptyMove, TType::T_LE, ply, depth, q0Eval);\n+                if (useTT) {\n+                    ThreadOrderLock L(comm);\n+                    tt.insert(hKey, emptyMove, TType::T_LE, ply, depth, q0Eval);\n+                }\n                 logFile.logNodeEnd(sti.nodeIdx, score, TType::T_LE, q0Eval, hKey);\n                 return score;\n             }\n@@ -652,7 +679,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n                 evalScore = eval.evalPos(pos);\n             if (evalScore - margin >= beta) {\n                 emptyMove.setScore(evalScore - margin);\n-                if (useTT) tt.insert(hKey, emptyMove, TType::T_GE, ply, depth, evalScore);\n+                if (useTT) {\n+                    ThreadOrderLock L(comm);\n+                    tt.insert(hKey, emptyMove, TType::T_GE, ply, depth, evalScore);\n+                }\n                 logFile.logNodeEnd(sti.nodeIdx, evalScore - margin, TType::T_GE, evalScore, hKey);\n                 return evalScore - margin;\n             }\n@@ -720,7 +750,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n                 if (isWinScore(score))\n                     score = beta;\n                 emptyMove.setScore(score);\n-                if (useTT) tt.insert(hKey, emptyMove, TType::T_GE, ply, depth, evalScore);\n+                if (useTT) {\n+                    ThreadOrderLock L(comm);\n+                    tt.insert(hKey, emptyMove, TType::T_GE, ply, depth, evalScore);\n+                }\n                 logFile.logNodeEnd(sti.nodeIdx, score, TType::T_GE, evalScore, hKey);\n                 return score;\n             }\n@@ -760,7 +793,10 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n             sti2.currentMove = savedMove;\n             sti2.currentMoveNo = savedMoveNo;\n             sti2.nodeIdx = savedNodeIdx2;\n-            tt.probe(hKey, ent);\n+            {\n+                ThreadOrderLock L(comm);\n+                tt.probe(hKey, ent);\n+            }\n             if (ent.getType() != TType::T_EMPTY)\n                 ent.getMove(hashMove);\n         }\n@@ -997,10 +1033,16 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n                         (ent.getScore(ply) < beta) && isLoseScore(ent.getScore(ply))) {\n                     score = ent.getScore(ply);\n                     emptyMove.setScore(score);\n-                    if (useTT) tt.insert(hKey, emptyMove, TType::T_LE, ply, depth, evalScore);\n+                    if (useTT) {\n+                        ThreadOrderLock L(comm);\n+                        tt.insert(hKey, emptyMove, TType::T_LE, ply, depth, evalScore);\n+                    }\n                     logFile.logNodeEnd(sti.nodeIdx, score, TType::T_LE, evalScore, hKey);\n                 } else {\n-                    if (useTT) tt.insert(hKey, m, TType::T_GE, ply, depth, evalScore);\n+                    if (useTT) {\n+                        ThreadOrderLock L(comm);\n+                        tt.insert(hKey, m, TType::T_GE, ply, depth, evalScore);\n+                    }\n                     logFile.logNodeEnd(sti.nodeIdx, alpha, TType::T_GE, evalScore, hKey);\n                 }\n                 return alpha;\n@@ -1015,29 +1057,44 @@ Search::negaScout(int alpha, int beta, int ply, int depth, int recaptureSquare,\n             return alpha; // Only one legal move, fail low to trigger singular extension\n         }\n         emptyMove.setScore(0);\n-        if (useTT) tt.insert(hKey, emptyMove, TType::T_EXACT, ply, depth, evalScore);\n+        if (useTT) {\n+            ThreadOrderLock L(comm);\n+            tt.insert(hKey, emptyMove, TType::T_EXACT, ply, depth, evalScore);\n+        }\n         logFile.logNodeEnd(sti.nodeIdx, 0, TType::T_EXACT, evalScore, hKey);\n         return 0;       // Stale-mate\n     }\n     if (tb && bestMove == -2) { // TB win, unknown move\n         bestScore = tbScore;\n         emptyMove.setScore(bestScore);\n-        if (useTT) tt.insert(hKey, emptyMove, TType::T_EXACT, ply, depth, evalScore);\n+        if (useTT) {\n+            ThreadOrderLock L(comm);\n+            tt.insert(hKey, emptyMove, TType::T_EXACT, ply, depth, evalScore);\n+        }\n         logFile.logNodeEnd(sti.nodeIdx, bestScore, TType::T_EXACT, evalScore, hKey);\n     } else if (bestMove >= 0) {\n-        if (useTT) tt.insert(hKey, moves[bestMove], TType::T_EXACT, ply, depth, evalScore);\n+        if (useTT) {\n+            ThreadOrderLock L(comm);\n+            tt.insert(hKey, moves[bestMove], TType::T_EXACT, ply, depth, evalScore);\n+        }\n         logFile.logNodeEnd(sti.nodeIdx, bestScore, TType::T_EXACT, evalScore, hKey);\n     } else {\n         if (((ent.getType() == TType::T_EXACT || ent.getType() == TType::T_GE)) &&\n                 (ent.getScore(ply) > alpha) && isWinScore(ent.getScore(ply))) {\n             bestScore = ent.getScore(ply);\n             ent.getMove(hashMove);\n             hashMove.setScore(bestScore);\n-            if (useTT) tt.insert(hKey, hashMove, TType::T_GE, ply, depth, evalScore);\n+            if (useTT) {\n+                ThreadOrderLock L(comm);\n+                tt.insert(hKey, hashMove, TType::T_GE, ply, depth, evalScore);\n+            }\n             logFile.logNodeEnd(sti.nodeIdx, bestScore, TType::T_GE, evalScore, hKey);\n         } else {\n             emptyMove.setScore(bestScore);\n-            if (useTT) tt.insert(hKey, emptyMove, TType::T_LE, ply, depth, evalScore);\n+            if (useTT) {\n+                ThreadOrderLock L(comm);\n+                tt.insert(hKey, emptyMove, TType::T_LE, ply, depth, evalScore);\n+            }\n             logFile.logNodeEnd(sti.nodeIdx, bestScore, TType::T_LE, evalScore, hKey);\n         }\n     }"
+    },
+    {
+      "sha": "0b4cb6c2e403fc0fb15f7f1486631be52b3ca2d5",
+      "filename": "lib/texellib/threadorder.cpp",
+      "status": "added",
+      "additions": 34,
+      "deletions": 0,
+      "changes": 34,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fthreadorder.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fthreadorder.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2Fthreadorder.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -0,0 +1,34 @@\n+/*\n+    Texel - A UCI chess engine.\n+    Copyright (C) 2020  Peter Österlund, peterosterlund2@gmail.com\n+\n+    This program is free software: you can redistribute it and/or modify\n+    it under the terms of the GNU General Public License as published by\n+    the Free Software Foundation, either version 3 of the License, or\n+    (at your option) any later version.\n+\n+    This program is distributed in the hope that it will be useful,\n+    but WITHOUT ANY WARRANTY; without even the implied warranty of\n+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n+    GNU General Public License for more details.\n+\n+    You should have received a copy of the GNU General Public License\n+    along with this program.  If not, see <http://www.gnu.org/licenses/>.\n+*/\n+\n+/*\n+ * threadorder.hpp\n+ *\n+ *  Created on: May 1, 2020\n+ *      Author: petero\n+ */\n+\n+\n+#include \"threadorder.hpp\"\n+\n+\n+ThreadOrder::ThreadOrder(int numThreads)\n+    : numThreads(numThreads) {\n+    flags.resize(numThreads * stride);\n+    elem(0) = 1;\n+}"
+    },
+    {
+      "sha": "0812e4eb50ad0721084d48c0788a37575d874fad",
+      "filename": "lib/texellib/threadorder.hpp",
+      "status": "added",
+      "additions": 154,
+      "deletions": 0,
+      "changes": 154,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fthreadorder.hpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexellib%2Fthreadorder.hpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexellib%2Fthreadorder.hpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -0,0 +1,154 @@\n+/*\n+    Texel - A UCI chess engine.\n+    Copyright (C) 2020  Peter Österlund, peterosterlund2@gmail.com\n+\n+    This program is free software: you can redistribute it and/or modify\n+    it under the terms of the GNU General Public License as published by\n+    the Free Software Foundation, either version 3 of the License, or\n+    (at your option) any later version.\n+\n+    This program is distributed in the hope that it will be useful,\n+    but WITHOUT ANY WARRANTY; without even the implied warranty of\n+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n+    GNU General Public License for more details.\n+\n+    You should have received a copy of the GNU General Public License\n+    along with this program.  If not, see <http://www.gnu.org/licenses/>.\n+*/\n+\n+/*\n+ * threadorder.hpp\n+ *\n+ *  Created on: May 1, 2020\n+ *      Author: petero\n+ */\n+\n+#ifndef THREADORDER_HPP_\n+#define THREADORDER_HPP_\n+\n+#include \"util/alignedAlloc.hpp\"\n+#include \"util/util.hpp\"\n+\n+#include <atomic>\n+\n+#ifdef HAS_X86\n+#include <immintrin.h>\n+#define cpu_relax() _mm_pause()\n+#elif HAS_ARM\n+#define cpu_relax() asm volatile(\"yield\" ::: \"memory\")\n+#else\n+#define cpu_relax()\n+#endif\n+\n+/**\n+ * The ThreadOrder class makes sure that a sequence of lock/unlock operations\n+ * from a set of threads are performed in a deterministic order. The order is:\n+ *\n+ *   thread 0 lock\n+ *   thread 0 unlock\n+ *   thread 1 lock\n+ *   thread 1 unlock\n+ *   ...\n+ *   thread N-1 lock\n+ *   thread N-1 unlock\n+ *   thread 0 lock\n+ *   thread 0 unlock\n+ *   ...\n+ *\n+ * If a thread calls the lock() function before it is its turn to run according\n+ * to the deterministic order, it will simply wait until other threads that\n+ * should run first are finished, even if the other threads have not yet called\n+ * the lock() function.\n+ *\n+ * To avoid deadlocks, all threads would have to lock/unlock the same number of\n+ * times. Since this is not realistic, there is also a quit() function that when\n+ * called from a thread causes that thread to no longer participate in the\n+ * round-robin scheduling order.\n+ *\n+ * This class can be used to implement a deterministic multithreaded search, but\n+ * the result will likely be much less efficient than a non-deterministic\n+ * multithreaded search.\n+ *\n+ * NOTE! This class uses busy wait loops, so it will be extremely inefficient if\n+ * there are more software threads than there are free hardware threads in the\n+ * system.\n+ */\n+class ThreadOrder {\n+private:\n+    class AtomicInt {\n+    public:\n+        AtomicInt(int val = 0) : a(val) {}\n+        AtomicInt(const AtomicInt& o)              { a.store(o.a.load()); }\n+        AtomicInt& operator=(const AtomicInt& o)   { a.store(o.a.load()); return *this; }\n+        bool load(std::memory_order mo) const      { return a.load(mo); }\n+        void store(bool val, std::memory_order mo) { a.store(val, mo); }\n+    private:\n+        std::atomic<int> a;\n+    };\n+\n+public:\n+    ThreadOrder(int numThreads);\n+    ThreadOrder(const ThreadOrder& other) = delete;\n+\n+    void lock(int threadNo);\n+    void unLock(int threadNo);\n+    void quit(int threadNo);\n+\n+private:\n+    int nextThreadNo(int threadNo) const;\n+    AtomicInt& elem(int threadNo);\n+\n+    vector_aligned<AtomicInt> flags;\n+    int numThreads;\n+    static const int stride = 16;\n+};\n+\n+inline void\n+ThreadOrder::lock(int threadNo) {\n+    AtomicInt& flag = elem(threadNo);\n+    while (flag.load(std::memory_order_acquire) == 0) {\n+        cpu_relax();\n+    }\n+}\n+\n+inline void\n+ThreadOrder::unLock(int threadNo) {\n+    elem(threadNo).store(0, std::memory_order_relaxed);\n+    for (int i = 0; i < numThreads; i++) {\n+        threadNo = nextThreadNo(threadNo);\n+        if (elem(threadNo).load(std::memory_order_relaxed) == 0) {\n+            elem(threadNo).store(1, std::memory_order_release);\n+            return;\n+        }\n+    }\n+}\n+\n+inline void\n+ThreadOrder::quit(int threadNo) {\n+    lock(threadNo);\n+\n+    elem(threadNo).store(2, std::memory_order_relaxed);\n+\n+    for (int i = 0; i < numThreads; i++) {\n+        threadNo = nextThreadNo(threadNo);\n+        if (elem(threadNo).load(std::memory_order_relaxed) == 0) {\n+            elem(threadNo).store(1, std::memory_order_release);\n+            return;\n+        }\n+    }\n+}\n+\n+inline int\n+ThreadOrder::nextThreadNo(int threadNo) const {\n+    threadNo++;\n+    if (threadNo == numThreads)\n+        threadNo = 0;\n+    return threadNo;\n+}\n+\n+inline ThreadOrder::AtomicInt&\n+ThreadOrder::elem(int threadNo) {\n+    return flags[threadNo * stride];\n+}\n+\n+#endif /* THREADORDER_HPP_ */"
+    },
+    {
+      "sha": "033d387c680382ebb6608647b8293da7b5335b46",
+      "filename": "lib/texelutillib/bookbuild.cpp",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexelutillib%2Fbookbuild.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/lib%2Ftexelutillib%2Fbookbuild.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/lib%2Ftexelutillib%2Fbookbuild.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -1411,7 +1411,7 @@ Book::getQueueData(QueueData& queueData) const {\n \n SearchRunner::SearchRunner(int instanceNo0, TranspositionTable& tt0)\n     : instanceNo(instanceNo0), tt(tt0),\n-      comm(nullptr, tt, notifier, false), aborted(false) {\n+      comm(nullptr, tt, notifier, false, 0), aborted(false) {\n }\n \n Move"
+    },
+    {
+      "sha": "56724d3b9ce3a64a23a2c58e1cce10e042a22040",
+      "filename": "test/texellib/parallelTest.cpp",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4,
+      "changes": 8,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/test%2Ftexellib%2FparallelTest.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/test%2Ftexellib%2FparallelTest.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/test%2Ftexellib%2FparallelTest.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -101,22 +101,22 @@ ParallelTest::testCommunicator() {\n     Notifier notifier0;\n     NotifyCounter c0(notifier0);\n     TranspositionTable& tt = SearchTest::tt;\n-    ThreadCommunicator root(nullptr, tt, notifier0, false);\n+    ThreadCommunicator root(nullptr, tt, notifier0, false, 0);\n     c0.setCommunicator(root);\n \n     Notifier notifier1;\n     NotifyCounter c1(notifier1);\n-    ThreadCommunicator child1(&root, tt, notifier1, false);\n+    ThreadCommunicator child1(&root, tt, notifier1, false, 0);\n     c1.setCommunicator(child1);\n \n     Notifier notifier2;\n     NotifyCounter c2(notifier2);\n-    ThreadCommunicator child2(&root, tt, notifier2, false);\n+    ThreadCommunicator child2(&root, tt, notifier2, false, 0);\n     c2.setCommunicator(child2);\n \n     Notifier notifier3;\n     NotifyCounter c3(notifier3);\n-    ThreadCommunicator child3(&child2, tt, notifier3, false);\n+    ThreadCommunicator child3(&child2, tt, notifier3, false, 0);\n     c3.setCommunicator(child3);\n \n     ASSERT_EQUAL(0, c0.getCount());"
+    },
+    {
+      "sha": "5b52319660f78dc443aa19dc401d2ad556203fad",
+      "filename": "test/texellib/searchTest.cpp",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/peterosterlund2/texel/blob/2c0d75bb5efc02a8771376fa763d009493fcd0ac/test%2Ftexellib%2FsearchTest.cpp",
+      "raw_url": "https://github.com/peterosterlund2/texel/raw/2c0d75bb5efc02a8771376fa763d009493fcd0ac/test%2Ftexellib%2FsearchTest.cpp",
+      "contents_url": "https://api.github.com/repos/peterosterlund2/texel/contents/test%2Ftexellib%2FsearchTest.cpp?ref=2c0d75bb5efc02a8771376fa763d009493fcd0ac",
+      "patch": "@@ -44,7 +44,7 @@\n std::vector<U64> SearchTest::nullHist(SearchConst::MAX_SEARCH_DEPTH * 2);\n TranspositionTable SearchTest::tt(512*1024);\n static Notifier notifier;\n-ThreadCommunicator SearchTest::comm(nullptr, SearchTest::tt, notifier, false);\n+ThreadCommunicator SearchTest::comm(nullptr, SearchTest::tt, notifier, false, 0);\n static KillerTable kt;\n static History ht;\n static auto et = Evaluate::getEvalHashTables();"
+    }
+  ]
+}

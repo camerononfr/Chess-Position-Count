@@ -1,0 +1,7 @@
+{"name": "s6-crashtest-A", "outdir": "D:/tools/runs/s6_crash/A",
+ "cprgen": "D:/tools/builds/cprgen/cprgen.exe", "texelutil": "D:/tools/builds/texel-patched/texelutil.exe",
+ "mingw_bin": "D:/tools/winlibs/mingw64/bin",
+ "texel_env": {"TEXEL_PATCH_EP": "1", "TEXEL_PATCH_NFI": "1"}, "texel_env_s2": {"TEXEL_PATCH_EP": "1"},
+ "seed": 4243, "n_chunks": 4, "draws_per_chunk": 15000, "workers": 2, "s1_batch": 100, "max_inflight_chunks": 2,
+ "s2_seed": 7, "s2_pi": 0.01, "s2_batch": 2, "s2_timeout": 1800, "retry_seeds": [1, 2], "retry_timeout": 900,
+ "fb_max_preds": 48, "fb_timeout": 300, "priority": "below_normal"}

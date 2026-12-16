@@ -1,0 +1,11 @@
+# V-J C.7b: re-run of pilot stage-1 batch tmp_c000051/b00006 (lines 1201-1400 of gen/c000051.surv.fen), patched texel, TEXEL_PATCH_EP=1 TEXEL_PATCH_NFI=1
+started 22:47:31, finished ~23:02 (about 15 min wall, one process); rc 0
+output lines: 200; identical to pilot s1/c000051.s1.txt lines 1201-1400 after CR strip: yes
+status counts:
+     52 illegal:
+    148 unknown:
+slow line 69 (draw line 1269):
+qNK3N1/Pp4Pb/p4NPk/1NQb4/2Q5/n2b1N2/q1b3n1/3qB3 b - - 0 1 unknown: fail: info: aborted
+pilot-wide stage-1 fail lines:
+/d/tools/runs/pilot1e7/s1/c000051.s1.txt:qNK3N1/Pp4Pb/p4NPk/1NQb4/2Q5/n2b1N2/q1b3n1/3qB3 b - - 0 1 unknown: fail: info: aborted
+/d/tools/runs/pilot1e7/s1/c000060.s1.txt:R2n4/B3NP2/4R2B/1b1nNpkN/6Np/Kb1Nb1rP/4N2p/1r2Q2R b - - 0 1 unknown: fail: info: aborted

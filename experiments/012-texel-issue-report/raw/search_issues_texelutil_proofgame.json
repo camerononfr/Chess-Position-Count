@@ -1,0 +1,303 @@
+{
+  "total_count": 3,
+  "incomplete_results": false,
+  "items": [
+    {
+      "url": "https://api.github.com/repos/peterosterlund2/texel/issues/5",
+      "repository_url": "https://api.github.com/repos/peterosterlund2/texel",
+      "labels_url": "https://api.github.com/repos/peterosterlund2/texel/issues/5/labels{/name}",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/issues/5/comments",
+      "events_url": "https://api.github.com/repos/peterosterlund2/texel/issues/5/events",
+      "html_url": "https://github.com/peterosterlund2/texel/issues/5",
+      "id": 1935132412,
+      "node_id": "I_kwDOChBSGM5zV8b8",
+      "number": 5,
+      "title": "Exit proofgame after it finds a list of moves leading to a position",
+      "user": {
+        "login": "dpaleka",
+        "id": 22846867,
+        "node_id": "MDQ6VXNlcjIyODQ2ODY3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/22846867?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dpaleka",
+        "html_url": "https://github.com/dpaleka",
+        "followers_url": "https://api.github.com/users/dpaleka/followers",
+        "following_url": "https://api.github.com/users/dpaleka/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dpaleka/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dpaleka/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dpaleka/subscriptions",
+        "organizations_url": "https://api.github.com/users/dpaleka/orgs",
+        "repos_url": "https://api.github.com/users/dpaleka/repos",
+        "events_url": "https://api.github.com/users/dpaleka/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dpaleka/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "labels": [
+
+      ],
+      "state": "open",
+      "locked": false,
+      "assignees": [
+
+      ],
+      "milestone": null,
+      "comments": 3,
+      "created_at": "2023-10-10T11:30:29Z",
+      "updated_at": "2023-10-30T06:03:32Z",
+      "closed_at": null,
+      "assignee": null,
+      "author_association": "NONE",
+      "issue_field_values": [
+
+      ],
+      "type": null,
+      "status": null,
+      "active_lock_reason": null,
+      "sub_issues_summary": {
+        "total": 0,
+        "completed": 0,
+        "percent_completed": 0
+      },
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "total_blocked_by": 0,
+        "blocking": 0,
+        "total_blocking": 0
+      },
+      "body": "Is there an option for `telexutil proofgame` to say whether it found a list of moves leading to a given position? \r\n\r\nFor example, when I run\r\n```\r\ntexelutil proofgame -w 1:5 -v -nokernel \\ \r\n    \"r6r/pp3pk1/5Rp1/n2pP1Q1/2pPp3/2P1P2q/PP1B3P/R5K1 w - - 0 1\"\r\n```\r\nI get some log like this:\r\n```\r\nmin cost: 24 queue: 0 nodes: 0 time: 8.50001e-06\r\nQ:0 R:0 Bd:0 Bl:-1 N:-2 P:-1 sP:1\r\nq:0 r:0 bd:-1 bl:-1 n:-1 p:-1 sp:1\r\nbound: 12 -w 1:5 queue: 305 nodes: 13 time: 0.00338529\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4\r\nmin cost: 26 queue: 356 nodes: 15 time: 0.00377876\r\nbound: 10 -w 1:5 queue: 4475 nodes: 198 time: 0.0298678\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6\r\nmin cost: 28 queue: 4500 nodes: 199 time: 0.0300857\r\nbound: 8 -w 1:5 queue: 8052 nodes: 343 time: 0.0520785\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bb4\r\nmin cost: 30 queue: 8368 nodes: 357 time: 0.0540554\r\nbound: 7 -w 1:5 queue: 14481 nodes: 654 time: 0.0909689\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4\r\nmin cost: 32 queue: 14523 nodes: 656 time: 0.0913092\r\nmin cost: 34 queue: 15920 nodes: 728 time: 0.100409\r\nbound: 6 -w 1:5 queue: 15997 nodes: 731 time: 0.10089\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Bf3 Kg7\r\nmin cost: 36 queue: 16420 nodes: 750 time: 0.103554\r\nbound: 5 -w 1:5 queue: 16490 nodes: 753 time: 0.103966\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Bf3 Kg7 fxe5 Ne7 Bh5\r\nmin cost: 38 queue: 16623 nodes: 758 time: 0.104789\r\nbound: 4 -w 1:5 queue: 16686 nodes: 761 time: 0.105167\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Bf3 Kg7 fxe5 Ne7 Bg4 Bxg4 f4 Nc6\r\nmin cost: 40 queue: 16784 nodes: 765 time: 0.10579\r\nmin cost: 42 queue: 19295 nodes: 890 time: 0.117835\r\nmin cost: 44 queue: 145429 nodes: 7531 time: 0.725356\r\nbound: 2 -w 1:5 queue: 146555 nodes: 7585 time: 0.728636\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Bf3 Kg7 fxe5 Ne7 Bh5 Nc6 Bxg6 hxg6 f3 Bg4 Na3 Bxf3 Rf1 Bg2 Rf6 Na5\r\nmin cost: 46 queue: 146574 nodes: 7586 time: 0.728826\r\nmin cost: 48 queue: 147366 nodes: 7622 time: 0.731002\r\nmin cost: 50 queue: 179351 nodes: 9233 time: 0.821918\r\nmin cost: 52 queue: 298779 nodes: 16436 time: 1.1709\r\nbound: 1 -w 1:5 queue: 13625768 nodes: 943040 time: 55.6623\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Na3 Kg7 fxe5 Ne7 f4 Nc6 f5 Bxf5 Rf1 Bh3 Rf6 Bg2 Kxg2 h5 Ra1 Na5 Bg4 hxg4 Kg1 g3 Qxg3 Qd7 Qg5\r\nmin cost: 54 queue: 13628150 nodes: 943174 time: 55.6693\r\nmin cost: 56 queue: 13692285 nodes: 947036 time: 55.8784\r\n56 -w 1:5 queue: 13693362 nodes: 947088 time: 55.8815\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Na3 Kg7 fxe5 Ne7 f4 Nc6 f5 Bxf5 Rf1 Bh3 Rf6 Bg2 Kxg2 h5 Ra1 Na5 Bg4 hxg4 Kg1 g3 Qxg3 Qh3 Qg5 Rae8 Nb5 Ra8 Nc7 Rae8 Na8 Rxa8\r\n52 -w 1:5 queue: 13821076 nodes: 971241 time: 57.1127\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Na3 Kg7 fxe5 Ne7 f4 Nc6 f5 Bxf5 Rf1 Bh3 Rf6 Bg2 Kxg2 h5 Ra1 Na5 Bxh5 Rxh5 Nb5 Qh3+ Kg1 Rhh8 Nc7 Rag8 Na8 Rxa8\r\n50 -w 1:5 queue: 13823018 nodes: 972864 time: 57.2037\r\nd4 c5 c3 d5 e3 e5 Qg4 g6 Bd2 c4 Qg5 e4 Be2 Bd7 Kf1 Nc6 Nf3 Qc8 Kg1 Bd6 g3 Bf4 gxf4 Kf8 Ne5 Nxe5 Na3 Kg7 fxe5 Ne7 f4 Nc6 f5 Bxf5 Rf1 Bh3 Rf6 Bg2 Kxg2 Na5 Ra1 Qe8 Nb5 Qxb5 Bh5 Qd7 Bxg6 hxg6 Kg1 Qh3\r\n... more lines\r\n```\r\n\r\nThe last line I included seems to be a solution; but the output does not indicate that in a way I understand.\r\nFor my use case, it seems I have to parse the output and check whether any list of moves in the output is a solution.\r\nNote that I am not interested in the number of moves reaching a given position; that's why I put `0 1`, as in the example in proofgame.md.",
+      "reactions": {
+        "url": "https://api.github.com/repos/peterosterlund2/texel/issues/5/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "timeline_url": "https://api.github.com/repos/peterosterlund2/texel/issues/5/timeline",
+      "performed_via_github_app": null,
+      "state_reason": null,
+      "pinned_comment": null,
+      "score": 1.0
+    },
+    {
+      "url": "https://api.github.com/repos/peterosterlund2/texel/issues/8",
+      "repository_url": "https://api.github.com/repos/peterosterlund2/texel",
+      "labels_url": "https://api.github.com/repos/peterosterlund2/texel/issues/8/labels{/name}",
+      "comments_url": "https://api.github.com/repos/peterosterlund2/texel/issues/8/comments",
+      "events_url": "https://api.github.com/repos/peterosterlund2/texel/issues/8/events",
+      "html_url": "https://github.com/peterosterlund2/texel/issues/8",
+      "id": 3006578748,
+      "node_id": "I_kwDOChBSGM6zNMA8",
+      "number": 8,
+      "title": "Build issue: undefined reference to `gNNDataSize'",
+      "user": {
+        "login": "Narrat",
+        "id": 2787518,
+        "node_id": "MDQ6VXNlcjI3ODc1MTg=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2787518?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Narrat",
+        "html_url": "https://github.com/Narrat",
+        "followers_url": "https://api.github.com/users/Narrat/followers",
+        "following_url": "https://api.github.com/users/Narrat/following{/other_user}",
+        "gists_url": "https://api.github.com/users/Narrat/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/Narrat/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/Narrat/subscriptions",
+        "organizations_url": "https://api.github.com/users/Narrat/orgs",
+        "repos_url": "https://api.github.com/users/Narrat/repos",
+        "events_url": "https://api.github.com/users/Narrat/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/Narrat/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "labels": [
+
+      ],
+      "state": "closed",
+      "locked": false,
+      "assignees": [
+
+      ],
+      "milestone": null,
+      "comments": 4,
+      "created_at": "2025-04-19T17:53:16Z",
+      "updated_at": "2025-05-04T16:37:53Z",
+      "closed_at": "2025-05-04T16:37:52Z",
+      "assignee": null,
+      "author_association": "NONE",
+      "issue_field_values": [
+
+      ],
+      "type": null,
+      "status": null,
+      "active_lock_reason": null,
+      "sub_issues_summary": {
+        "total": 0,
+        "completed": 0,
+        "percent_completed": 0
+      },
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "total_blocked_by": 0,
+        "blocking": 0,
+        "total_blocking": 0
+      },
+      "body": "Hello,\nI'm currently experiencing an issue while building `1.12`.\nIt boils down to linker errors:\n```\n[ 78%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/nnutilTest.cpp.o\n/usr/bin/ld: /tmp/ccNcctxq.ltrans11.ltrans.o: in function `Evaluate::EvalHashTables::initNetData()::{lambda()#1}::operator()() const [clone .isra.0]':\n<artificial>:(.text+0x688f): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0x6899): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [app/texel/CMakeFiles/texel.dir/build.make:151: texel] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1430: app/texel/CMakeFiles/texel.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\n```\n\n```\n[100%] Linking CXX executable ../../texellibtest\n/usr/bin/ld: /tmp/ccZLqtHN.ltrans20.ltrans.o: in function `Evaluate::EvalHashTables::initNetData()::{lambda()#1}::operator()() const [clone .isra.0]':\n<artificial>:(.text+0xbc7f): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0xbc89): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [app/texelutil/CMakeFiles/texelutil.dir/build.make:184: texelutil] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1463: app/texelutil/CMakeFiles/texelutil.dir/all] Error 2\n/usr/bin/ld: /tmp/ccQAMROf.ltrans31.ltrans.o: in function `BookBuild::Book::extendBook(BookBuild::Book::PositionSelector&, int, int, TranspositionTable&) [clone .constprop.0]':\n<artificial>:(.text+0x2004): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0x2011): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [test/texelutil/CMakeFiles/texelutiltest.dir/build.make:217: texelutiltest] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1659: test/texelutil/CMakeFiles/texelutiltest.dir/all] Error 2\n/usr/bin/ld: /tmp/ccEoh0uV.ltrans41.ltrans.o: in function `Evaluate::EvalHashTables::initNetData()::{lambda()#1}::operator()() const [clone .isra.0]':\n<artificial>:(.text+0x64e0): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0x64ea): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [test/texellib/CMakeFiles/texellibtest.dir/build.make:442: texellibtest] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1625: test/texellib/CMakeFiles/texellibtest.dir/all] Error 2\nmake: *** [Makefile:101: all] Error 2\n```\n\nFull log:\n```==> Starting build()...\n-- The CXX compiler identification is GNU 14.2.1\n-- The C compiler identification is GNU 14.2.1\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: /usr/bin/cc - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- Setting build type: Release\n-- Performing Test supported_-Wno-misleading-indentation\n-- Performing Test supported_-Wno-misleading-indentation - Success\n-- Performing Test supported_-Wno-unused-result\n-- Performing Test supported_-Wno-unused-result - Success\n-- Performing Test supported_-Wno-psabi\n-- Performing Test supported_-Wno-psabi - Success\n-- Performing Test supported_-fno-stack-protector\n-- Performing Test supported_-fno-stack-protector - Success\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n-- Found Threads: TRUE\n-- Could NOT find Armadillo (missing: ARMADILLO_INCLUDE_DIR) \n-- Could NOT find GSL (missing: GSL_INCLUDE_DIR GSL_LIBRARY GSL_CBLAS_LIBRARY) (found version \"\")\n-- Found PkgConfig: /usr/bin/pkg-config (found version \"2.4.3\")\n-- Checking for module 'gtkmm-3.0'\n--   Package 'gtkmm-3.0' not found\nNot building bookgui\n-- Could NOT find Torch (missing: Torch_DIR)\nNot building torchutil\n-- Could NOT find Python3 (missing: Python3_EXECUTABLE Interpreter) \nNot building torchutiltest\n-- Configuring done (1.5s)\n-- Generating done (0.0s)\n-- Build files have been written to: /tmp/makepkg/texel/src/build\n[  0%] Building CXX object test/gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\n[  1%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/book/book.cpp.o\n[  2%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/debug/logger.cpp.o\n[  2%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/book/polyglot.cpp.o\n[  3%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/debug/searchTreeSampler.cpp.o\n[  4%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/debug/treeLogger.cpp.o\n[  5%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/hw/cluster.cpp.o\n[  6%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/hw/clustertt.cpp.o\n[  6%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/hw/largePageAlloc.cpp.o\n[  7%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/hw/numa.cpp.o\n[  8%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/hw/parallel.cpp.o\n[  9%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/nn/nneval.cpp.o\n[ 10%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/nn/nntypes.cpp.o\n[ 11%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/tb/kpkTable.cpp.o\n[ 12%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/tb/krkpTable.cpp.o\n[ 12%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/tb/krpkrTable.cpp.o\n[ 13%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/tb/tbgen.cpp.o\n[ 14%] Linking CXX static library ../../lib/libgtest.a\n[ 14%] Built target gtest\n[ 15%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/tb/tbprobe.cpp.o\n[ 16%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/util/random.cpp.o\n[ 17%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/util/timeUtil.cpp.o\n[ 18%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/util/util.cpp.o\n[ 18%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/Lzma86Dec.c.o\n[ 19%] Building CXX object test/gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\n[ 20%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/LzFind.c.o\n[ 21%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/Lzma86Enc.c.o\n[ 22%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/LzmaDec.c.o\n[ 23%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/Alloc.c.o\n[ 24%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/Bra86.c.o\n[ 25%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/lzma/LzmaEnc.c.o\n[ 25%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/compression/wrap.c.o\n[ 26%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/gtb-dec.c.o\n[ 27%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/gtb-att.c.o\n[ 28%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/sysport/sysport.c.o\n[ 29%] Building C object lib/texellib/CMakeFiles/texellib.dir/tb/gtb/gtb-probe.c.o\n[ 29%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/tb/syzygy/rtb-probe.cpp.o\n[ 30%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/bitBoard.cpp.o\n[ 31%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/computerPlayer.cpp.o\n[ 32%] Linking CXX static library ../../lib/libgtest_main.a\n[ 32%] Built target gtest_main\n[ 33%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/endGameEval.cpp.o\n[ 34%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/evaluate.cpp.o\n[ 35%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/game.cpp.o\n[ 36%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/history.cpp.o\n[ 36%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/humanPlayer.cpp.o\n[ 37%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/killerTable.cpp.o\n[ 38%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/material.cpp.o\n[ 39%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/move.cpp.o\n[ 40%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/moveGen.cpp.o\n[ 41%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/parameters.cpp.o\n[ 41%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/piece.cpp.o\n[ 42%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/position.cpp.o\n[ 43%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/search.cpp.o\n[ 44%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/textio.cpp.o\n[ 45%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/transpositionTable.cpp.o\n/tmp/makepkg/texel/src/texel-1.12/lib/texellib/search.cpp: In instantiation of ‘int Search::search(int, int, int, int, bool) [with bool tb = true]’:\n/tmp/makepkg/texel/src/texel-1.12/lib/texellib/search.hpp:425:28:   required from here\n  425 |         return search<true>(alpha, beta, ply, depth, inCheck);\n      |                ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/makepkg/texel/src/texel-1.12/lib/texellib/search.cpp:888:17: warning: unused variable ‘sVal’ [-Wunused-variable]\n  888 |             int sVal = std::numeric_limits<int>::min();\n      |                 ^~~~\n/tmp/makepkg/texel/src/texel-1.12/lib/texellib/search.cpp: In instantiation of ‘int Search::search(int, int, int, int, bool) [with bool tb = false]’:\n/tmp/makepkg/texel/src/texel-1.12/lib/texellib/search.hpp:427:29:   required from here\n  427 |         return search<false>(alpha, beta, ply, depth, inCheck);\n      |                ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/tmp/makepkg/texel/src/texel-1.12/lib/texellib/search.cpp:888:17: warning: unused variable ‘sVal’ [-Wunused-variable]\n  888 |             int sVal = std::numeric_limits<int>::min();\n      |                 ^~~~\n[ 46%] Building CXX object lib/texellib/CMakeFiles/texellib.dir/nndata.cpp.o\n[ 46%] Linking CXX static library libtexellib.a\n[ 46%] Built target texellib\n[ 48%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/pg/cspsolver.cpp.o\n[ 48%] Building CXX object app/texel/CMakeFiles/texel.dir/enginecontrol.cpp.o\n[ 48%] Building CXX object app/syncengine/CMakeFiles/syncengine.dir/syncengine.cpp.o\n[ 48%] Building CXX object app/uciadapter/CMakeFiles/uciadapter.dir/ctgbook.cpp.o\n[ 49%] Linking CXX executable ../../syncengine\n[ 50%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/pg/extproofkernel.cpp.o\n[ 51%] Building CXX object app/uciadapter/CMakeFiles/uciadapter.dir/uciadapter.cpp.o\n[ 51%] Built target syncengine\n[ 52%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/pg/pkseq.cpp.o\n[ 53%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/pg/proofgame.cpp.o\n[ 54%] Linking CXX executable ../../uciadapter\n[ 55%] Building CXX object app/texel/CMakeFiles/texel.dir/texel.cpp.o\n[ 56%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/pg/proofgamefilter.cpp.o\n[ 57%] Building CXX object app/texel/CMakeFiles/texel.dir/tuigame.cpp.o\n[ 58%] Building CXX object app/texel/CMakeFiles/texel.dir/uciprotocol.cpp.o\n[ 58%] Built target uciadapter\n[ 59%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/pg/proofkernel.cpp.o\n[ 60%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/bookbuild.cpp.o\n[ 60%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/gametree.cpp.o\n[ 61%] Linking CXX executable ../../texel\n[ 62%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/gsprt.cpp.o\n[ 63%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/nnutil.cpp.o\n[ 64%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/posutil.cpp.o\n[ 65%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/revmovegen.cpp.o\n[ 66%] Building CXX object lib/texelutillib/CMakeFiles/texelutillib.dir/tbpath.cpp.o\n[ 66%] Linking CXX static library libtexelutillib.a\n[ 66%] Built target texelutillib\n[ 67%] Building CXX object app/texelutil/CMakeFiles/texelutil.dir/chesstool.cpp.o\n[ 68%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/bitBoardTest.cpp.o\n[ 69%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/bookBuildTest.cpp.o\n[ 70%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/bookTest.cpp.o\n[ 70%] Building CXX object app/texelutil/CMakeFiles/texelutil.dir/matchbookcreator.cpp.o\n[ 71%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/computerPlayerTest.cpp.o\n[ 72%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/cspsolverTest.cpp.o\n[ 73%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/evaluateTest.cpp.o\n[ 74%] Building CXX object app/texelutil/CMakeFiles/texelutil.dir/matchrunner.cpp.o\n[ 75%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/gameTreeTest.cpp.o\n[ 76%] Building CXX object app/texelutil/CMakeFiles/texelutil.dir/posgen.cpp.o\n[ 77%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/gameTest.cpp.o\n[ 78%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/nnutilTest.cpp.o\n/usr/bin/ld: /tmp/ccNcctxq.ltrans11.ltrans.o: in function `Evaluate::EvalHashTables::initNetData()::{lambda()#1}::operator()() const [clone .isra.0]':\n<artificial>:(.text+0x688f): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0x6899): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [app/texel/CMakeFiles/texel.dir/build.make:151: texel] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1430: app/texel/CMakeFiles/texel.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\n[ 78%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/historyTest.cpp.o\n[ 79%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/proofgameTest.cpp.o\n[ 80%] Building CXX object app/texelutil/CMakeFiles/texelutil.dir/spsa.cpp.o\n[ 80%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/proofkernelTest.cpp.o\n[ 81%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/killerTableTest.cpp.o\n[ 82%] Building CXX object app/texelutil/CMakeFiles/texelutil.dir/texelutil.cpp.o\n[ 83%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/moveGenTest.cpp.o\n[ 84%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/revmovegenTest.cpp.o\n[ 85%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/moveTest.cpp.o\n[ 86%] Linking CXX executable ../../texelutil\n[ 87%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/nnTest.cpp.o\n[ 88%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/parallelTest.cpp.o\n[ 89%] Building CXX object test/texelutil/CMakeFiles/texelutiltest.dir/texelutiltest.cpp.o\n[ 90%] Linking CXX executable ../../texelutiltest\n[ 91%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/pieceTest.cpp.o\n[ 91%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/polyglotTest.cpp.o\n[ 92%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/positionTest.cpp.o\n[ 93%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/searchTest.cpp.o\n[ 94%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/tbgenTest.cpp.o\n[ 95%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/tbTest.cpp.o\n[ 96%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/texelTest.cpp.o\n[ 96%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/textioTest.cpp.o\n[ 97%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/transpositionTableTest.cpp.o\n[ 98%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/treeLoggerTest.cpp.o\n[ 99%] Building CXX object test/texellib/CMakeFiles/texellibtest.dir/utilTest.cpp.o\n[100%] Linking CXX executable ../../texellibtest\n/usr/bin/ld: /tmp/ccZLqtHN.ltrans20.ltrans.o: in function `Evaluate::EvalHashTables::initNetData()::{lambda()#1}::operator()() const [clone .isra.0]':\n<artificial>:(.text+0xbc7f): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0xbc89): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [app/texelutil/CMakeFiles/texelutil.dir/build.make:184: texelutil] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1463: app/texelutil/CMakeFiles/texelutil.dir/all] Error 2\n/usr/bin/ld: /tmp/ccQAMROf.ltrans31.ltrans.o: in function `BookBuild::Book::extendBook(BookBuild::Book::PositionSelector&, int, int, TranspositionTable&) [clone .constprop.0]':\n<artificial>:(.text+0x2004): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0x2011): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [test/texelutil/CMakeFiles/texelutiltest.dir/build.make:217: texelutiltest] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1659: test/texelutil/CMakeFiles/texelutiltest.dir/all] Error 2\n/usr/bin/ld: /tmp/ccEoh0uV.ltrans41.ltrans.o: in function `Evaluate::EvalHashTables::initNetData()::{lambda()#1}::operator()() const [clone .isra.0]':\n<artificial>:(.text+0x64e0): undefined reference to `gNNDataSize'\n/usr/bin/ld: <artificial>:(.text+0x64ea): undefined reference to `gNNDataData'\ncollect2: error: ld returned 1 exit status\nmake[2]: *** [test/texellib/CMakeFiles/texellibtest.dir/build.make:442: texellibtest] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1625: test/texellib/CMakeFiles/texellibtest.dir/all] Error 2\nmake: *** [Makefile:101: all] Error 2\n```\n\nBuild environment: Linux distribution with `CMake 4.0` and `GCC 14`",
+      "reactions": {
+        "url": "https://api.github.com/repos/peterosterlund2/texel/issues/8/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "timeline_url": "https://api.github.com/repos/peterosterlund2/texel/issues/8/timeline",
+      "performed_via_github_app": null,
+      "state_reason": "completed",
+      "pinned_comment": null,
+      "score": 1.0
+    },
+    {
+      "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/794",
+      "repository_url": "https://api.github.com/repos/tromp/ChessPositionRanking",
+      "labels_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/794/labels{/name}",
+      "comments_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/794/comments",
+      "events_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/794/events",
+      "html_url": "https://github.com/tromp/ChessPositionRanking/issues/794",
+      "id": 970989791,
+      "node_id": "MDU6SXNzdWU5NzA5ODk3OTE=",
+      "number": 794,
+      "title": "RB1r1r2/4K2B/2pQ1p2/5PN1/1N3kbB/q4bN1/q3BB1r/N2nq1BQ b - - 0 1",
+      "user": {
+        "login": "tromp",
+        "id": 2347227,
+        "node_id": "MDQ6VXNlcjIzNDcyMjc=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/2347227?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/tromp",
+        "html_url": "https://github.com/tromp",
+        "followers_url": "https://api.github.com/users/tromp/followers",
+        "following_url": "https://api.github.com/users/tromp/following{/other_user}",
+        "gists_url": "https://api.github.com/users/tromp/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/tromp/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/tromp/subscriptions",
+        "organizations_url": "https://api.github.com/users/tromp/orgs",
+        "repos_url": "https://api.github.com/users/tromp/repos",
+        "events_url": "https://api.github.com/users/tromp/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/tromp/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "labels": [
+        {
+          "id": 3269722231,
+          "node_id": "MDU6TGFiZWwzMjY5NzIyMjMx",
+          "url": "https://api.github.com/repos/tromp/ChessPositionRanking/labels/Illegal",
+          "name": "Illegal",
+          "color": "D7310C",
+          "default": false,
+          "description": "",
+          "archived_at": null,
+          "archived_by": null
+        }
+      ],
+      "state": "closed",
+      "locked": false,
+      "assignees": [
+
+      ],
+      "milestone": {
+        "url": "https://api.github.com/repos/tromp/ChessPositionRanking/milestones/1",
+        "html_url": "https://github.com/tromp/ChessPositionRanking/milestone/1",
+        "labels_url": "https://api.github.com/repos/tromp/ChessPositionRanking/milestones/1/labels",
+        "id": 7059062,
+        "node_id": "MI_kwDOFxhxh84Aa7Z2",
+        "number": 1,
+        "title": "10k",
+        "description": null,
+        "creator": {
+          "login": "tromp",
+          "id": 2347227,
+          "node_id": "MDQ6VXNlcjIzNDcyMjc=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/2347227?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tromp",
+          "html_url": "https://github.com/tromp",
+          "followers_url": "https://api.github.com/users/tromp/followers",
+          "following_url": "https://api.github.com/users/tromp/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tromp/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tromp/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tromp/subscriptions",
+          "organizations_url": "https://api.github.com/users/tromp/orgs",
+          "repos_url": "https://api.github.com/users/tromp/repos",
+          "events_url": "https://api.github.com/users/tromp/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tromp/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "open_issues": 0,
+        "closed_issues": 923,
+        "state": "open",
+        "created_at": "2021-08-14T19:01:03Z",
+        "updated_at": "2021-12-16T16:29:26Z",
+        "due_on": null,
+        "closed_at": null
+      },
+      "comments": 13,
+      "created_at": "2021-08-14T20:28:46Z",
+      "updated_at": "2021-11-15T18:46:11Z",
+      "closed_at": "2021-09-08T19:37:17Z",
+      "assignee": null,
+      "author_association": "OWNER",
+      "issue_field_values": [
+
+      ],
+      "type": null,
+      "status": null,
+      "active_lock_reason": null,
+      "sub_issues_summary": {
+        "total": 0,
+        "completed": 0,
+        "percent_completed": 0
+      },
+      "issue_dependencies_summary": {
+        "blocked_by": 0,
+        "total_blocked_by": 0,
+        "blocking": 0,
+        "total_blocking": 0
+      },
+      "body": "RB1r1r2/4K2B/2pQ1p2/5PN1/1N3kbB/q4bN1/q3BB1r/N2nq1BQ b - - 0 1\r\n\r\n![img](http://www.fen-to-image.com/image/36/RB1r1r2/4K2B/2pQ1p2/5PN1/1N3kbB/q4bN1/q3BB1r/N2nq1BQ)\r\n\r\n Single Check\r\n wx 1 wp 1 wpr 7 wpx 0 maxuwp 0 minopp 1\r\n bx 4 bp 2 bpr 4 bpx 2 maxubp 1 minopp 1\r\n\r\n [WRONG not considering last move] Legal with axpb a1q b8B b8B cxpd d8B d8Q exRd d1b e8B gxnf7 f8N g1q hxrg g8N h1r\r\n\r\nProof Game Requested.",
+      "reactions": {
+        "url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/794/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "timeline_url": "https://api.github.com/repos/tromp/ChessPositionRanking/issues/794/timeline",
+      "performed_via_github_app": null,
+      "state_reason": "completed",
+      "pinned_comment": null,
+      "score": 1.0
+    }
+  ],
+  "search_type": "lexical"
+}

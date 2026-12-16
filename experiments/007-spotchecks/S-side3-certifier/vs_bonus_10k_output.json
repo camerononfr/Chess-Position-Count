@@ -1,0 +1,18 @@
+{
+  "default": {
+    "index": 0,
+    "fen4": "1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -",
+    "verdict": "UNKNOWN",
+    "elapsed_ms": 33.5661,
+    "reason": "UNKNOWN_SURVIVING_WITNESS",
+    "certificate": null
+  },
+  "high_budget": {
+    "index": 0,
+    "fen4": "1Q2B3/P1B3p1/qr1PPrNb/Nr4p1/4nQ2/1B2RBP1/1k3b2/nb1K2rb w - -",
+    "verdict": "UNKNOWN",
+    "elapsed_ms": 14.9898,
+    "reason": "UNKNOWN_SURVIVING_WITNESS",
+    "certificate": null
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "caveat1": {
+    "name": "caveat1_useNonForcedIrreversible",
+    "plies": 79,
+    "moves_pgn": "1. e3 f5 2. e4 Nh6 3. e5 Ng4 4. e6 Nc6 5. b4 Nh6 6. Bb2 Ng4 7. Qf3 Nh6 8. Qa3 Ng4 9. Qa6 Nh6 10. Qb6 axb6 11. Bd4 Ng4 12. Bc5 bxc5 13. Bd3 c4 14. Nc3 cxd3 15. cxd3 b6 16. Nb5 Ba6 17. Na7 Nb8 18. Nc8 Bb7 19. g3 Na6 20. Nf3 Nc5 21. Nh4 Ne4 22. dxe4 Nh6 23. exf5 Ng4 24. Rg1 Bg2 25. f6 Bh1 26. Rg2 Nh6 27. f4 Ng4 28. f5 Nf2 29. g4 Nd3+ 30. Kd1 Nxb4 31. Ke1 Nxa2 32. g5 Nb4 33. Ra7 Nc6 34. g6 Ne5 35. Nf3 Ng4 36. Ng5 Nf2 37. Nf7 Nh3 38. Nh6 Ng5 39. Ng8 Nf7 40. exf7#",
+    "pre_final_fen": "r1NqkbNr/R1pppnpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 11 40",
+    "pre_final_fen_01": "r1NqkbNr/R1pppnpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 0 1",
+    "pre_final_has_legal_ep": false,
+    "pre_final_ep_moves_san": [],
+    "final_fen": "r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 40",
+    "final_fen_01": "r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1",
+    "piece_count": 23,
+    "in_check": true,
+    "texel_pre_final": {
+      "returncode": 0,
+      "stdout": "r1NqkbNr/R1pppnpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 0 1 unknown: kernel: bPb1xPa0 bPa0xPb0 wPe0xPf1 wPc0xQd1 wPd1xNe0 bPa0xQb1 bPb0xDBa0 bPa0xLBbQ extKernel: bPb7-b6 wPa2-a5 bPb6xa5 wPb2-b4 bPa5xb4 wPe2-e4 bPf7-f5 wPe4xf5 wPc2-c4 bQd8-d5 wPc4xd5 bNb8-e6 wPd5xe6 wQd1-b6 bPa7xb6 wDBc1-a3 bPb4xa3 bPa3-a2 wLBf1-b1 bPa2xb1Q",
+      "stderr_summary": [
+        "min cost: 46 queue: 0 nodes: 0 time: 2.14577e-06",
+        "min cost: 46 queue: 0 nodes: 0 time: 9.53674e-07",
+        "found:2 nodes:618 csp:37 cspNodes:40"
+      ]
+    },
+    "texel_final": {
+      "returncode": 0,
+      "stdout": "r1NqkbNr/R1pppPpp/1p3PP1/5P2/8/8/3P2RP/4K2b b kq - 0 1 illegal: No proof kernel forced: wxLB",
+      "stderr_summary": [
+        "min cost: 47 queue: 0 nodes: 0 time: 1.19209e-06",
+        "Checking move: e6f7 (Q, kq, -, 0)",
+        "found:2 nodes:622 csp:37 cspNodes:40",
+        "Forced last move: b7b6 (-, kq, -, 0)",
+        "New goalPos: r1NqkbNr/Rppppqpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1",
+        "min cost: 45 queue: 0 nodes: 0 time: 7.15256e-07",
+        "Checking move: e6f7 (R, kq, -, 0)",
+        "found:2 nodes:623 csp:37 cspNodes:40",
+        "Forced last move: b7b6 (-, kq, -, 0)",
+        "New goalPos: r1NqkbNr/Rpppprpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1",
+        "min cost: 45 queue: 0 nodes: 0 time: 7.15256e-07",
+        "Only irreversible moves possible, assuming move: e6f7 (Q, kq, -, 0)",
+        "New goalPos: r1NqkbNr/R1pppqpp/1p2PPP1/5P2/8/8/3P2RP/4K2b w kq - 0 1",
+        "Forced last move: b7b6 (-, kq, -, 0)",
+        "New goalPos: r1NqkbNr/Rppppqpp/4PPP1/5P2/8/8/3P2RP/4K2b b kq - 0 1",
+        "min cost: 45 queue: 0 nodes: 0 time: 7.15256e-07"
+      ]
+    }
+  },
+  "caveat2_exhaustive": {
+    "total_triples_checked": 260100,
+    "unique_best_false_count": 192,
+    "complete_and_unique_best_false": 0,
+    "complete_and_negative_nProm": 0,
+    "sample_unique_best_false_mask11": [
+      {
+        "data": "BWBW",
+        "goal": "BW"
+      },
+      {
+        "data": "BWWBW",
+        "goal": "BW"
+      },
+      {
+        "data": "BWBWW",
+        "goal": "BW"
+      },
+      {
+        "data": "BWBBW",
+        "goal": "BW"
+      },
+      {
+        "data": "BBWBW",
+        "goal": "BW"
+      },
+      {
+        "data": "BWWWBW",
+        "goal": "BW"
+      },
+      {
+        "data": "BWWBWW",
+        "goal": "BW"
+      },
+      {
+        "data": "BWWBBW",
+        "goal": "BW"
+      }
+    ]
+  },
+  "caveat2_6pawn_game": {
+    "name": "caveat2_6pawn_cfile_sanity",
+    "plies": 105,
+    "moves_pgn": "1. Nc3 d6 2. Na4 f6 3. Nb6 cxb6 4. c4 Nh6 5. c5 Ng8 6. c6 Nh6 7. c7 Bd7 8. c8=Q Be6 9. Qc3 Bd7 10. Qa3 Bc8 11. Nf3 Ng8 12. Nd4 Nh6 13. Ne6 Ng8 14. Nc5 dxc5 15. e3 Nh6 16. g3 Ng8 17. Bh3 Nh6 18. Bf5 Ng8 19. Ke2 Nh6 20. Re1 Ng8 21. Kf1 Nh6 22. Kg1 Ng8 23. b4 Nh6 24. Bb2 Ng8 25. Be5 fxe5 26. Qe2 Nh6 27. Rec1 Ng8 28. Rc3 Nh6 29. Rd3 Ng8 30. Rd4 exd4 31. Qd1 Nh6 32. Qb2 c4 33. a4 c3 34. Ra3 c2 35. Rc3 dxc3 36. Bd3 b5 37. Bc4 bxc4 38. d4 Nf5 39. b5 Nd6 40. a5 Bd7 41. Qa3 Bc6 42. bxc6 Qd7 43. Qb2 Qe6 44. Qa3 Qd5 45. Qb2 Qb5 46. Qa3 Qb6 47. axb6 Ne4 48. Qb2 Nc5 49. dxc5 Na6 50. Qa3 Nb8 51. Qa5 Na6 52. Qa4 Nc7 53. bxc7",
+    "pre_final_fen": "r3kb1r/ppn1p1pp/1PP5/2P5/Q1p5/2p1P1P1/2p2P1P/3Q2K1 w kq - 7 53",
+    "pre_final_fen_01": "r3kb1r/ppn1p1pp/1PP5/2P5/Q1p5/2p1P1P1/2p2P1P/3Q2K1 w kq - 0 1",
+    "pre_final_has_legal_ep": false,
+    "pre_final_ep_moves_san": [],
+    "final_fen": "r3kb1r/ppP1p1pp/2P5/2P5/Q1p5/2p1P1P1/2p2P1P/3Q2K1 b kq - 0 53",
+    "final_fen_01": "r3kb1r/ppP1p1pp/2P5/2P5/Q1p5/2p1P1P1/2p2P1P/3Q2K1 b kq - 0 1",
+    "piece_count": 22,
+    "in_check": false
+  },
+  "caveat3": {
+    "name": "caveat3_includeAllEpSquares_false",
+    "plies": 61,
+    "moves_pgn": "1. e4 f5 2. e5 Nf6 3. Nc3 Nd5 4. Nxd5 Nc6 5. Ne3 Nb8 6. Nxf5 Nc6 7. Nd4 Nb8 8. f4 Nc6 9. f5 Nb8 10. f6 Nc6 11. g4 Nb8 12. g5 Nc6 13. g6 Nb8 14. Ne6 Nc6 15. Nxd8 Nb8 16. Ne6 Nc6 17. Nxf8 Nb8 18. Ne6 Nc6 19. Nc5 Nb8 20. Na4 Nc6 21. Nb6 Nb8 22. Nxc8 Nc6 23. Nb6 Nb8 24. Nd5 Nc6 25. Nf4 Nb8 26. Ne6 Na6 27. Ke2 Nb8 28. Kd3 Na6 29. Kc4 Nc5 30. Kxc5 d5 31. f7+",
+    "pre_final_fen": "r3k2r/ppp1p1pp/4NPP1/2KpP3/8/8/PPPP3P/R1BQ1BNR w kq d6 0 31",
+    "pre_final_fen_01": "r3k2r/ppp1p1pp/4NPP1/2KpP3/8/8/PPPP3P/R1BQ1BNR w kq d6 0 1",
+    "pre_final_has_legal_ep": true,
+    "pre_final_ep_moves_san": [
+      "exd6"
+    ],
+    "final_fen": "r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - 0 31",
+    "final_fen_01": "r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1",
+    "piece_count": 26,
+    "in_check": true,
+    "texel_pre_final": {
+      "returncode": 0,
+      "stdout": "r3k2r/ppp1p1pp/4NPP1/2KpP3/8/8/PPPP3P/R1BQ1BNR w kq d6 0 1 unknown: kernel: wxLB wxDB wxPf1 wPe0xNd1 wPd1xNe0 extKernel: wxc8 wxf8 wxf7 wPe2-e3 bNb8-d4 wPe3xd4 bNg8-e5 wPd4xe5",
+      "stderr_summary": [
+        "min cost: 32 queue: 0 nodes: 0 time: 1.43051e-06",
+        "Checking move: d7d5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Checking move: b6c5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search",
+        "Checking move: c6c5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search",
+        "Checking move: d6c5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search",
+        "Checking move: e1d1 (Q, kq, -, 0)",
+        "found:2 nodes:8 csp:1 cspNodes:23",
+        "min cost: 34 queue: 0 nodes: 0 time: 9.53674e-07",
+        "Checking move: e1d1 (R, kq, -, 0)",
+        "found:2 nodes:66 csp:1 cspNodes:23",
+        "Move rejected by recursive proof game search",
+        "Checking move: e1d1 (B, kq, -, 0)",
+        "found:2 nodes:66 csp:1 cspNodes:23",
+        "min cost: 34 queue: 0 nodes: 0 time: 1.43051e-06",
+        "min cost: 31 queue: 0 nodes: 0 time: 1.90735e-06",
+        "Forced last move: d7d5 (-, kq, -, 0)",
+        "New goalPos: r3k2r/ppppp1pp/4NPP1/2K1P3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1",
+        "Checking move: b6c5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search",
+        "Checking move: c6c5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search",
+        "Checking move: d6c5 (-, kq, -, 0)",
+        "found:2 nodes:5 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search",
+        "Checking move: e1d1 (Q, kq, -, 0)",
+        "found:2 nodes:8 csp:1 cspNodes:23",
+        "min cost: 34 queue: 0 nodes: 0 time: 1.19209e-06",
+        "Checking move: e1d1 (R, kq, -, 0)",
+        "found:2 nodes:66 csp:1 cspNodes:23",
+        "Move rejected by recursive proof game search",
+        "Checking move: e1d1 (B, kq, -, 0)",
+        "found:2 nodes:66 csp:1 cspNodes:23",
+        "min cost: 34 queue: 0 nodes: 0 time: 9.53674e-07",
+        "Only irreversible moves possible, assuming move: e1d1 (Q, kq, -, 0)",
+        "New goalPos: r3k2r/ppppp1pp/4NPP1/2K1P3/8/8/PPPP3P/R1BqQBNR w kq - 0 1",
+        "min cost: 34 queue: 0 nodes: 0 time: 9.53674e-07",
+        "found:2 nodes:8 csp:1 cspNodes:23"
+      ]
+    },
+    "texel_final": {
+      "returncode": 0,
+      "stdout": "r3k2r/ppp1pPpp/4N1P1/2KpP3/8/8/PPPP3P/R1BQ1BNR b kq - 0 1 illegal: No possible last move, all moves rejected",
+      "stderr_summary": [
+        "min cost: 33 queue: 0 nodes: 0 time: 2.86102e-06",
+        "Checking move: f6f7 (-, kq, -, 0)",
+        "found:2 nodes:6 csp:1 cspNodes:16",
+        "Move rejected by recursive proof game search"
+      ]
+    }
+  }
+}

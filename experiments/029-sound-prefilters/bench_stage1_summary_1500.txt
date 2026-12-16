@@ -1,0 +1,37 @@
+=== DIRECT TEXEL STAGE-1 TIMING BENCHMARK (n=1500, seed=20261206, chunks=0..9, batch=150) ===
+Verdict agreement with saved pilot1e7/s1: 1500/1500 (mismatches=0)
+Total texel stage-1 time (sum of per-pos): 37.852 s  (batch wall: 38.587 s)
+Per-position texel time (ms): mean=25.23, median=12.66, p90=35.01, p95=70.03, p99=290.45, max=1052.50
+Total prefilter time (all 1500 pos): 400.668 ms (267.11 us/pos, 1.059% of texel stage-1 time)
+
+--- Count Share vs Measured Stage-1 CPU Time Share (with 10,000-resample Bootstrap 95% CI) ---
+  N1_SEALED_CAP (marginal)      : count=   7/1500 ( 0.47%) | time_share= 0.13% +- 0.13% (delta SE=0.07%, boot 95% CI [0.02%, 0.27%]) | mean_rej=  6.94ms vs mean_pass= 25.32ms
+  N2_PAWN_PROM (marginal)       : count=   5/1500 ( 0.33%) | time_share= 0.06% +- 0.11% (delta SE=0.06%, boot 95% CI [0.00%, 0.20%]) | mean_rej=  4.89ms vs mean_pass= 25.30ms
+  N3a_CHAIN_K1 (marginal)       : count= 335/1500 (22.33%) | time_share=13.88% +- 2.57% (delta SE=1.31%, boot 95% CI [11.54%, 16.64%]) | mean_rej= 15.68ms vs mean_pass= 27.98ms
+  N3b_CHAIN_K2 (marginal)       : count= 374/1500 (24.93%) | time_share=18.23% +- 3.43% (delta SE=1.75%, boot 95% CI [15.16%, 21.92%]) | mean_rej= 18.45ms vs mean_pass= 27.49ms
+  N4a_RETRO_NO_CHAIN (marg)     : count=  90/1500 ( 6.00%) | time_share= 5.60% +- 2.68% (delta SE=1.37%, boot 95% CI [3.24%, 8.52%]) | mean_rej= 23.57ms vs mean_pass= 25.34ms
+  K1-fast union (N1|N2|N3a|N4a) : count= 396/1500 (26.40%) | time_share=19.00% +- 3.75% (delta SE=1.92%, boot 95% CI [15.60%, 23.01%]) | mean_rej= 18.16ms vs mean_pass= 27.77ms
+  FULL UNION (N1|N2|N3b|N4)     : count= 442/1500 (29.47%) | time_share=24.85% +- 4.58% (delta SE=2.33%, boot 95% CI [20.61%, 29.77%]) | mean_rej= 21.28ms vs mean_pass= 26.89ms
+
+  NET Stage-1 time saved (Full Union minus prefilter runtime):
+    23.79% (delta SE=2.29%, boot 95% CI [19.63%, 28.65%])  -> speedup = 1.312x
+
+--- Per Stage-1 Verdict/Reason Timing Breakdown ---
+  unknown                                   : n=1028 (rej=   0) | sum= 19.10s (50.45% time) | mean= 18.58ms  med= 12.04ms  p90= 31.09ms  max= 299.41ms
+  No proof kernel                           : n= 365 (rej= 344) | sum= 15.57s (41.14% time) | mean= 42.66ms  med= 14.66ms  p90= 44.81ms  max=1052.50ms
+  No possible last move, all moves rejected : n=  93 (rej=  91) | sum=  2.84s ( 7.51% time) | mean= 30.57ms  med=  6.25ms  p90= 85.74ms  max= 312.84ms
+  No extended proof kernel                  : n=   7 (rej=   0) | sum=  0.32s ( 0.84% time) | mean= 45.56ms  med= 22.92ms  p90= 92.02ms  max= 183.99ms
+  No proof kernel [forced]                  : n=   1 (rej=   1) | sum=  0.02s ( 0.04% time) | mean= 16.73ms  med= 16.73ms  p90= 16.73ms  max=  16.73ms
+  No possible last move                     : n=   1 (rej=   1) | sum=  0.00s ( 0.01% time) | mean=  3.51ms  med=  3.51ms  p90=  3.51ms  max=   3.51ms
+  Other                                     : n=   5 (rej=   5) | sum=  0.00s ( 0.01% time) | mean=  0.61ms  med=  0.50ms  p90=  0.91ms  max=   1.09ms
+
+--- Per First-Match Pre-filter Bucket Timing Breakdown ---
+  N1_SEALED_CAP   : n=   7 ( 0.47%) | sum=  0.05s ( 0.13% time) | mean=  6.94ms  med=  6.00ms  p90= 15.34ms  max=  16.73ms
+  N2_PAWN_PROM    : n=   3 ( 0.20%) | sum=  0.02s ( 0.06% time) | mean=  7.56ms  med=  0.50ms  p90= 17.49ms  max=  21.74ms
+  N3_CHAIN_DP     : n= 365 (24.33%) | sum=  6.83s (18.04% time) | mean= 18.71ms  med= 13.60ms  p90= 26.41ms  max= 219.75ms
+  N4_RETRO_ENH    : n=  67 ( 4.47%) | sum=  2.50s ( 6.62% time) | mean= 37.38ms  med=  6.31ms  p90= 95.11ms  max= 312.84ms
+  PASS            : n=1058 (70.53%) | sum= 28.45s (75.15% time) | mean= 26.89ms  med= 12.38ms  p90= 35.70ms  max=1052.50ms
+
+--- Slow positions (> 1000 ms in texel stage 1): count=1 ---
+  idx= 675   1052.50ms  s1=No proof kernel                         pf=PASS            1Rn4n/3q1RNN/2qp3Q/N3q2Q/P5pN/pbk1RN2/2bN2KB/2r2r2 b - - 0 1
+  Trimmed (excluding >1000ms, n=1499): time_share=25.56% (delta SE=2.31%, boot 95% CI [21.29%, 30.31%])

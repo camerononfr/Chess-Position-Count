@@ -1,0 +1,13 @@
+KRw: |U| = 399112 (owner to move 175168, opponent 223944)  [7 s]
+  seeds in this cell (proof games replayed here): 1 ['4k3/8/8/8/3R4/8/8/4K3 w']
+  closure from seeds: 399064  [116 s]
+  certified via a promotion from a reachable KP position: 2 (KP file: True)
+  GAP certified by session-5 proof games (replayed here): 40; closure now 399106
+  static (otm, opp)        (175168, 223944)   C24 (175168, 223944)
+  1-ply unreachable        (0, 6)   C24 (0, 6)
+  2-ply unreachable        (0, 0)   C24 (0, 0)
+  reachable                (175168, 223938)   C24 (175168, 223938)
+  unsettled                (0, 0)  []
+  proof games replayed here: 41
+  partition check: 399106 + 6 + 0 + 0 = 399112 vs |U| 399112
+  CELL KRw: MATCHES C24  [116 s]

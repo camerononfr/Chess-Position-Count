@@ -1,0 +1,24 @@
+# 4,000,000 draws: cprgen gen 777 0 40 100000 12 (rule tallies, first match)
+draws 4000000 1.000000
+rank_rejections 1234885 0.308721
+rule_adjK 410205 0.102551
+rule_budTrapped 319832 0.079958
+rule_cornerB 4498 0.001125
+rule_epBad 2838 0.000709
+rule_ntmChk 2659464 0.664866
+rule_pawnCap 16371 0.004093
+rule_retro1 28164 0.007041
+rule_survivor 333251 0.083313
+rule_tm3 119045 0.029761
+rule_trompDbl 106332 0.026583
+# V-H's fresh 1M sample (session 3, Python randrange, D:/tools/tmp/vh/fresh1m_fens.txt) classified by cprgen classify
+ 102680 adjK
+  80137 budTrapped
+   1118 cornerB
+    733 epBad
+ 664020 ntmChk
+   3988 pawnCap
+   7084 retro1
+  83525 survivor
+  30090 tm3
+  26625 trompDbl

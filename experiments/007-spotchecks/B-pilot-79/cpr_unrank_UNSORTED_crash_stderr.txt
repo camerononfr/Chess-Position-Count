@@ -1,0 +1,2 @@
+cpr.exe: src\Chess\Position\Ranking.hs:(375,5)-(383,37): Non-exhaustive patterns in function placeOpp
+

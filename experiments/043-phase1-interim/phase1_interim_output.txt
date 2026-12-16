@@ -1,0 +1,28 @@
+phase-1 interim from 900 files in D:\tools\runs\big9e8\s1 (read-only)
+draws 900,000,000; survivors 74,872,441 (0.0831916); candidates 50,801,071 (0.0564456)
+m_cpr histogram over candidates: {1: 48904584, 2: 1525820, 3: 339579, 4: 18729, 5: 729, 6: 10949, 7: 9, 8: 32, 9: 12, 10: 604, 12: 10, 15: 9, 20: 5}
+sum 1/m = 49787408.586; mean 1/m over candidates = 0.980046 (pilot 0.97997)
+
+U = (N/n) sum 1/m + B_omit: the estimate if every candidate were legal, i.e. an estimate of an upper limit on L
+  U = 4.827627e+44  (without B_omit 4.827560e+44); SE 6.6177e+40 (0.0137%); SE_phase1 6.6171e+40
+  95% two-sided CI [4.826330e+44, 4.828924e+44]  (+-0.0269%)
+  relative variance per draw (phase 1): 16.9091  (pilot 16.92, C17 model 17.05)
+  95% one-sided upper limit on L: U + 1.645 SE + C11 bound = 4.828880e+44
+  cross-check, 018/estimate.py compute(..., no stage-2 rows) high: L 4.827627e+44, SE 6.6177e+40 -> MATCH
+
+chunk level: mean chunk estimate 4.827560e+44 (+B_omit 4.827627e+44); SE from the spread of 900 chunks 6.5400e+40 = 0.988 x draw-level SE_phase1; lag-1 autocorrelation -0.0770 (|r1| < 0.100 expected)
+  before / after the 5 Dec stop: chunks 0-67 mean 4.826216e+44 vs 68-899 mean 4.827670e+44, z = -0.70
+  before / after the 6 Dec shutdown: chunks 0-331 mean 4.828080e+44 vs 332-899 mean 4.827257e+44, z = +0.63
+
+comparisons (independent samples; z = difference / sqrt(SE1^2 + SE2^2)):
+  pilot 1e7, same quantity (its "unknowns legal" end, 0 stage-2 illegal): 4.823586e+44 SE 6.2749e+41; big run - pilot = +0.0838%, z = +0.64
+  survivor rate: big run 0.0831916, pilot 0.0831706, z = +0.24
+  candidate rate: big run 0.0564456, pilot 0.0564026, z = +0.59
+  Osterlund 4.823692e+44 (SE 1.974e+41, CI [4.819822e+44, 4.827561e+44]): U is +0.0816% above it, z = +1.89; Osterlund estimates L itself, U an upper limit, so U >= L is expected and U - Osterlund estimates the illegal share among candidates
+  implied illegal share among our candidates if Osterlund were exact: 0.0815% (SE 0.0431%)
+
+what the final estimate would be for a given illegal share q among candidates (ESTIMATED projection; the unknowns band comes on top):
+  q = 0.000%: L ~ 4.827627e+44
+  q = 0.017%: L ~ 4.826806e+44
+  q = 0.035%: L ~ 4.825937e+44
+  q = 0.100%: L ~ 4.822799e+44

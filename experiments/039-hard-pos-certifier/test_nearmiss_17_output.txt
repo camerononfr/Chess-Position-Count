@@ -1,0 +1,28 @@
+=== Near-Miss Legal Perturbations of 17_illegal.txt (Proved via texelutil + Replayed in python-chess) ===
+  [LEGAL REPLAY OK] O1_bBa2_to_d1      (166 plies, 11.19s) | 2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/1PP1nQ2/3bQrR1 w - -
+  [LEGAL REPLAY OK] O2_swap_wPg3_wRg4  (161 plies, 11.51s) | 3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nP1/3Q2R1/NKb2PPk/R2Nr1n1 b - -
+  [UNRESOLVED     ] O4_bRe7_to_e3      (timeout, 18.06s) | 2NRB3/1b1p1p1q/1p2p1Qb/1r2P1N1/2b1N1PK/1k2r1nb/1Q1R2rN/B4B2 b - -
+  [LEGAL REPLAY OK] O5_wRa2_to_c1      (201 plies, 13.78s) | B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/1P6/bNRkb1r1 b - -
+  [LEGAL REPLAY OK] O6_bNa8_to_g8      (169 plies, 11.95s) | 5Rn1/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -
+  [UNRESOLVED     ] O8_bBa8_to_c8      (timeout, 18.05s) | 2b3n1/NPnR1q1p/K1p5/Np2k3/Q2pB2b/1Np2r1P/5n2/rBR1rr1R w - -
+  [UNRESOLVED     ] O10_bBb8_to_d8     (timeout, 18.04s) | q1Bb1n2/qbp1r1q1/Rp4kb/2Q3N1/5R2/pP3r1r/1R1R1p2/2NRBK1Q b - -
+  [LEGAL REPLAY OK] O11_wRh7_to_f7     (169 plies, 11.51s) | Q1KBkq1B/1N1nrRp1/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -
+  [UNRESOLVED     ] O12_bBa7_to_g7     (timeout, 18.07s) | 4bB1b/2pq2br/1pR2B2/1bN1bpqr/Rq3k2/1Q2RPRn/1P1Q3K/1N6 w - -
+  [UNRESOLVED     ] O13_wBh7_to_f1     (texel_unknown_fail,  0.24s) | 1qk1B3/b1p2pp1/1b2bBpR/1p4qN/1R1P2n1/1BK2r1N/N6r/2NQnB2 w - -
+  [LEGAL REPLAY OK] O14_wBb1_to_h3     (172 plies,  9.34s) | 4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1RB/nqP5/2kB2Bn w - -
+  [UNRESOLVED     ] O15_bBa6_to_d3     (timeout, 18.04s) | q2b1n1q/1pN2b2/2nr1q2/1P1qqRB1/kpQ1N3/rnRbRB2/4K1P1/N7 w - -
+  [LEGAL REPLAY OK] O16_wBh3_to_d1     (169 plies,  5.26s) | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1b1/Nb1R2P1/1K1B2Nk b - -
+  [LEGAL REPLAY OK] O17_bBh6_to_f8     (164 plies, 13.54s) | bn1Rbbk1/r1n3pq/BB1pRqP1/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -
+
+=== certify.py on Verified Near-Miss Legal Perturbations ===
+cert039-v1 summary: total=8 illegal=0 unknown=8 elapsed=0.246s
+--------------------------------------------------------------------------------------------------------------
+[O1_bBa2_to_d1] UNKNOWN |     5.11 ms | UNKNOWN_SURVIVING_WITNESS    | 2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/1PP1nQ2/3bQrR1 w - -
+[O2_swap_wPg3_wRg4] UNKNOWN |     5.14 ms | UNKNOWN_SURVIVING_WITNESS    | 3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nP1/3Q2R1/NKb2PPk/R2Nr1n1 b - -
+[O5_wRa2_to_c1] UNKNOWN |    99.07 ms | UNKNOWN_SURVIVING_WITNESS    | B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/1P6/bNRkb1r1 b - -
+[O6_bNa8_to_g8] UNKNOWN |    14.12 ms | UNKNOWN_SURVIVING_WITNESS    | 5Rn1/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -
+[O11_wRh7_to_f7] UNKNOWN |     8.19 ms | UNKNOWN_SURVIVING_WITNESS    | Q1KBkq1B/1N1nrRp1/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -
+[O14_wBb1_to_h3] UNKNOWN |    59.18 ms | UNKNOWN_SURVIVING_WITNESS    | 4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1RB/nqP5/2kB2Bn w - -
+[O16_wBh3_to_d1] UNKNOWN |     7.30 ms | UNKNOWN_SURVIVING_WITNESS    | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1b1/Nb1R2P1/1K1B2Nk b - -
+[O17_bBh6_to_f8] UNKNOWN |    10.36 ms | UNKNOWN_SURVIVING_WITNESS    | bn1Rbbk1/r1n3pq/BB1pRqP1/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -
+SUMMARY: 8/14 perturbations proved legal & replayed; FALSE_ILLEGALS = 0 (elapsed 179.17s)

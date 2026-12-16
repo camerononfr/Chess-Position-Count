@@ -1,0 +1,8 @@
+survivors.fen lines=842 distinct=842; tsv 'unknown' rows=842
+survivors.fen == tsv unknown rows (same order, '<fen4> 0 1'): True
+texel_final_out.txt non-blank lines=842; distinct 6-field FENs=842
+survivors without a verdict=0; with >1 verdict=0; verdict lines not in survivors=0
+texel output order == survivors order: True
+verdict split: {'legal:': 569, 'illegal:': 268, 'unknown:': 5}
+proof replays: PASS 569, FAIL 0
+legal targets with castling rights / EP square: {('castling', False): 568, ('castling', True): 1, ('ep', False): 568, ('ep', True): 1}

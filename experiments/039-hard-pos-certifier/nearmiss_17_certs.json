@@ -1,0 +1,99 @@
+{
+  "schema_version": "cert039-v1",
+  "tool": "experiments/039-hard-pos-certifier/certify.py",
+  "definition": "DECISIONS.md D1 (4-field FEN, historical castling, strictly legal EP)",
+  "config": {
+    "max_nodes": 20000000,
+    "max_kernels": 200000,
+    "max_retro_branch": 4,
+    "max_rank_branches": 64
+  },
+  "summary": {
+    "total": 8,
+    "illegal": 0,
+    "unknown": 8,
+    "elapsed_sec": 0.4578
+  },
+  "results": [
+    {
+      "index": 0,
+      "label": "O1_bBa2_to_d1",
+      "input_fen": "O1_bBa2_to_d1 | 2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/1PP1nQ2/3bQrR1 w - -",
+      "fen4": "2N3B1/1n3P1r/4rn1R/2pqp1k1/BQ1b4/KP1N1nn1/1PP1nQ2/3bQrR1 w - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 13.528,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 1,
+      "label": "O2_swap_wPg3_wRg4",
+      "input_fen": "O2_swap_wPg3_wRg4 | 3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nP1/3Q2R1/NKb2PPk/R2Nr1n1 b - -",
+      "fen4": "3B2Q1/b2Npp2/3Q1nrq/1PB3b1/b4nP1/3Q2R1/NKb2PPk/R2Nr1n1 b - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 9.072,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 2,
+      "label": "O5_wRa2_to_c1",
+      "input_fen": "O5_wRa2_to_c1 | B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/1P6/bNRkb1r1 b - -",
+      "fen4": "B6n/BNr3QQ/p4p2/1RRN2rq/1KQ3b1/PnB4r/1P6/bNRkb1r1 b - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 170.621,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 3,
+      "label": "O6_bNa8_to_g8",
+      "input_fen": "O6_bNa8_to_g8 | 5Rn1/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -",
+      "fen4": "5Rn1/2p1b2b/1pBq1R2/2Pq2b1/b1Nk3r/1n2R1P1/n1Qr4/QNqBbK2 b - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 22.68,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 4,
+      "label": "O11_wRh7_to_f7",
+      "input_fen": "O11_wRh7_to_f7 | Q1KBkq1B/1N1nrRp1/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -",
+      "fen4": "Q1KBkq1B/1N1nrRp1/1r4Np/4b3/BQQRP2n/r3b3/qR5P/1q1N4 b - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 9.368,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 5,
+      "label": "O14_wBb1_to_h3",
+      "input_fen": "O14_wBb1_to_h3 | 4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1RB/nqP5/2kB2Bn w - -",
+      "fen4": "4R3/2b1P1p1/nNq1nrq1/3R4/2p1KQ2/RP1Pn1RB/nqP5/2kB2Bn w - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 91.745,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 6,
+      "label": "O16_wBh3_to_d1",
+      "input_fen": "O16_wBh3_to_d1 | qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1b1/Nb1R2P1/1K1B2Nk b - -",
+      "fen4": "qQ1b1b1n/2rpr3/6Q1/3Q1np1/qr1P2P1/NR2r1b1/Nb1R2P1/1K1B2Nk b - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 40.819,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    },
+    {
+      "index": 7,
+      "label": "O17_bBh6_to_f8",
+      "input_fen": "O17_bBh6_to_f8 | bn1Rbbk1/r1n3pq/BB1pRqP1/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -",
+      "fen4": "bn1Rbbk1/r1n3pq/BB1pRqP1/2P2B2/QQ1P2pN/3Q2b1/6Q1/2K4N w - -",
+      "verdict": "UNKNOWN",
+      "elapsed_ms": 39.337,
+      "reason": "UNKNOWN_SURVIVING_WITNESS",
+      "certificate": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+b07496 1nK1B2R/Qq3N1Q/2QpNp2/1p1P4/n1R2b2/BqR1Q3/1qqn1P2/1r3kq1 w - - resolved (legal) after retries/fallback
+b07496 1nNn3K/rR5Q/PnqB1n1Q/1qRb3b/k1N5/1Rr1b3/2QrPp1R/1B6 b - - resolved (legal) after retries/fallback
+b07496 B1K4R/4qRQ1/p1rR1N1P/3NQ1r1/1bBnbB2/6nn/3rrNN1/1kq1q3 w - - resolved (legal) after retries/fallback
+b07496 1N1nb3/q4PN1/4Bb1B/QP1br2Q/1P4r1/1R2qbp1/n1q5/K1krRn1N w - - resolved (legal) after retries/fallback
+b07497 1q6/B1n1B2p/p5b1/P4qbP/rP2nR2/pNp1bK2/RBB5/nbN1N2k b - - resolved (legal) after retries/fallback
+b07497 1Bn3qQ/2r4P/bNP1bNP1/3N1q2/b1Q3Rp/1B1KQbR1/3R2N1/bk6 w - - resolved (legal) after retries/fallback
+b07497 1Q1RB3/2r1pN2/p1Pp2q1/1RPP2B1/P2RBrQ1/1n1q2q1/qk2KNQ1/n7 w - - resolved (legal) after retries/fallback
+b07497 R1rN1n2/1n4b1/2R3P1/r3B1p1/1BQ1K1QN/P4N1b/b1Q1q2r/3n1k1B w - - resolved (legal) after retries/fallback

@@ -1,0 +1,14 @@
+﻿test start: 2026-12-05T09:04:31.0162616+11:00
+command line: cmd.exe /c ""D:\tools\venv\Scripts\python.exe" -I -c "import subprocess,time; subprocess.run(['ping','-n','20','127.0.0.1'],stdout=subprocess.DEVNULL); time.sleep(1)" >> "C:\Users\eljay\AppData\Local\Temp\hidden_launch_test.txt" 2>&1"
+Create: ReturnValue 0, pid 27248
+root: cmd.exe pid 27248 session 1 in-job False
+  child of 27248: conhost.exe pid 30000 session 1 in-job False main-window 0 visible n/a
+  child of 27248: python.exe pid 19540 session 1 in-job False main-window 0 visible n/a
+  child of 19540: python.exe pid 34692 session 1 in-job True main-window 0 visible n/a
+  child of 34692: PING.EXE pid 22008 session 1 in-job False main-window 0 visible n/a
+Windows Terminal processes started since the test began:
+(end)
+Windows Terminal (AppModel-Runtime) events since the test began:
+(end)
+root still running after ~26 s: False
+test end: 2026-12-05T09:04:57.8734922+11:00

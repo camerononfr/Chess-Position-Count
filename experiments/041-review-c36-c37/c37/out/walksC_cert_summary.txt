@@ -1,0 +1,6 @@
+2026-12-07 22:27:06 done in 500.8 s; 2050 positions; engine sha256 7bf3c18ffd239107492c67193c7667c49a14cabcba6a39ed8863018db000f9d1
+settings: nodes=None kernels=None retro=None rank=None (None = certify.py defaults 20M/200k/4/64)
+  UNKNOWN  UNKNOWN_BUDGET_EXCEEDED          61
+  UNKNOWN  UNKNOWN_SURVIVING_WITNESS        1989
+  time ms: median 9.91, p99 6335.7, max 9722.9
+KNOWN-LEGAL INPUT: false ILLEGAL verdicts = 0

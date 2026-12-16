@@ -1,0 +1,60 @@
+{
+ "n": 1000000,
+ "nlegal": 56011,
+ "wlegal": 54898.316666666666,
+ "order": [
+  [
+   "ntmChk",
+   739411,
+   260589
+  ],
+  [
+   "budTrapped",
+   103257,
+   157332
+  ],
+  [
+   "retro1",
+   35615,
+   121717
+  ],
+  [
+   "tm3",
+   19720,
+   101997
+  ],
+  [
+   "adjK",
+   15385,
+   86612
+  ],
+  [
+   "pawnCap",
+   3049,
+   83563
+  ],
+  [
+   "cornerB",
+   783,
+   82780
+  ],
+  [
+   "trompDbl",
+   163,
+   82617
+  ],
+  [
+   "epBad",
+   11,
+   82606
+  ]
+ ],
+ "residual": {
+  "legal": 56011,
+  "texel:No possible last": 5302,
+  "texel:Other": 288,
+  "texel:No proof kernel": 20605,
+  "texel:No extended proof": 388,
+  "texel:manual": 12
+ }
+}

@@ -1,0 +1,23 @@
+old_reason | designated route | confirmed | texel reason  -> count
+  14  Adjacent Kings                         python-chess  True  texel: King capture possible
+  73  Both Kings in Check                    python-chess  True  texel: King capture possible
+  38  Side Not To Move in Check              python-chess  True  texel: King capture possible
+   2  Illegal Capture-Promotion Budget       texelutil     True  texel: No possible last move
+   4  Illegal Capture-Promotion Budget       texelutil     True  texel: No proof kernel
+   4  Illegal Opposing Pawn Budget           texelutil     True  texel: No proof kernel
+   1  Illegal Promotion Budget Exceeded      texelutil     True  texel: Other
+   1  Illegal White Pawn Capture Budget      texelutil     True  texel: Other
+   7  No Possible Last Move (1-ply retro)    texelutil     True  texel: No possible last move
+   4  Triple+ Check                          texelutil     True  texel: No possible last move
+   2  Triple+ Check                          texelutil     True  texel: Other
+confirmed: 150 / 150
+NOT confirmed: []
+confirmed only via a texel reason under bug investigation:
+   ('263', 'Illegal Opposing Pawn Budget', 'No proof kernel', 'r2B2N1/Q2q2Bk/1Rr5/b7/1RnR1npP/q1p3qp/3QPP2/n1NK1R1b w - - 0 1')
+   ('444', 'Illegal Capture-Promotion Budget', 'No proof kernel', 'Q1n1B2Q/p2K3p/4Q3/P3bN2/k2Np1qQ/q2P2qN/2R2bNn/rBr4q w - - 0 1')
+   ('541', 'Illegal Opposing Pawn Budget', 'No proof kernel', '2NNbBk1/P3RrBp/1P2b1q1/2R4b/2NQ1P1K/1BPn1Q1q/6B1/2nr2r1 w - - 0 1')
+   ('799', 'Illegal Opposing Pawn Budget', 'No proof kernel', 'nN4q1/nrP4n/Q1N4q/2B4p/2R1pN2/nPKB2bn/kP1R1B2/2brb3 b - - 0 1')
+   ('810', 'Illegal Capture-Promotion Budget', 'No proof kernel', '5kB1/2p3N1/nb6/1RPp1b1p/6r1/QbRq3B/NKn2bR1/1Q1RRQQn w - - 0 1')
+   ('902', 'Illegal Opposing Pawn Budget', 'No proof kernel', '1q2Knq1/1PQ1b3/8/Q1Q1q1kr/1pB1rN2/RRNq3R/p2n3P/2nNbB2 w - - 0 1')
+   ('949', 'Illegal Capture-Promotion Budget', 'No proof kernel', 'QK3NNr/N2p2P1/Nnr4n/n4qR1/bqb2R2/1k2qb2/p2B1B2/2B2NR1 w - - 0 1')
+   ('966', 'Illegal Capture-Promotion Budget', 'No proof kernel', '4B2N/b1pq1p1Q/5kBp/p1N3R1/PRQr1rp1/3n2Pn/1pNN4/B1bKb3 b - - 0 1')
